@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan repayment calculator · Scalar Yield</title>
+<meta name="description" content="Monthly instalment and the interest inside it — with the formula shown.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F8F0E3">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/brand/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="hd"><div class="wrap hd-in">
+<a class="hd-brand" href="/"><img src="/brand/icon-192.png" alt="" width="28" height="28"><span>Scalar <b>Yield</b></span></a>
+<nav class="hd-nav" aria-label="Primary"><a href="/markets/">Markets</a><a href="/atlas/">Money Atlas</a><a href="/tools/" class='on'>Calculators</a><a href="/articles/">Articles</a><a href="/news/">News</a><a href="/about/">About</a></nav>
+<span class="hd-free"><i class="dot"></i>Free · no login</span>
+<button class="bg" id="bg" aria-label="Open menu"><span></span></button>
+</div></header>
+<div class="ms" id="ms"><a href="/markets/">Markets</a><a href="/atlas/">Money Atlas</a><a href="/tools/">Calculators</a><a href="/articles/">Articles</a><a href="/news/">News</a><a href="/about/">About</a></div>
+<main class="wrap">
+<div class="ph">
+<p class="crumb"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/tools/">Calculators</a> &nbsp;›&nbsp; <span>Loan repayment</span></p>
+<span class="up" style="display:block;margin-top:18px">Monthly instalment and the interest inside it</span>
+<h1>Loan repayment</h1>
+</div>
+<section class="sec">
+<div class="calc" data-calc="emi">
+<div class="f"><label>Loan amount</label><input id="cA" type="number" value="1000000" min="0" step="10000" inputmode="decimal"></div><div class="f"><label>Rate % / yr</label><input id="cB" type="number" value="8.5" min="0" step="0.1" inputmode="decimal"></div><div class="f"><label>Years</label><input id="cC" type="number" value="15" min="1" step="1" inputmode="decimal"></div>
+<div class="out"><b id="cOut">—</b><small id="cSub">result</small></div>
+</div>
+<p class="note">No currency symbol is used. Enter the amount in whatever unit you think in — the arithmetic is scale-free.</p>
+</section>
+<section class="sec"><div class="prose"><h2>The arithmetic</h2>
+<p>A repayment loan has a level instalment. Solve for the payment <b>P</b> that makes the present value of
+all instalments equal the amount borrowed <b>A</b>, with monthly rate <b>r</b> and <b>n</b> months:</p>
+<p style="font-variant-numeric:tabular-nums"><b>P = A × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</b></p>
+<p>Total interest is simply total payments minus the amount borrowed. On a long loan at a high rate, that
+number is often close to the principal itself.</p>
+<h3>Why the early years feel slow</h3>
+<p>Interest is charged on the outstanding balance, and the balance is at its largest in month one. Early
+instalments are mostly interest; later ones are mostly principal. That is arithmetic, not a trick of the lender.</p>
+<p><a href="/tools/">All calculators</a> · <a href="/articles/">Evergreen reads</a></p></div></section>
+</main><footer class="ft"><div class="wrap">
+<div class="ft-in">
+<div>
+<div class="ft-b"><img src="/brand/icon-192.png" alt="" width="26" height="26">Scalar Yield</div>
+<p class="ft-tag">Analyse · Capitalise · Maximise</p>
+<p class="ft-p">An independent finance desk covering 15 economies and every listed instrument it can verify.
+Free to read, free to use, no account needed.</p>
+</div>
+<div><h4>Markets</h4><ul><li><a href="/markets/#equities">Equities</a></li><li><a href="/markets/#bonds">Government bonds</a></li><li><a href="/markets/#funds">Funds</a></li><li><a href="/markets/#etfs">ETFs</a></li><li><a href="/markets/#crypto">Crypto spot</a></li><li><a href="/markets/#indices">Indices</a></li><li><a href="/markets/#fx">Currency pairs</a></li><li><a href="/markets/#commodities">Commodities</a></li></ul></div>
+<div><h4>Desk</h4><ul><li><a href="/atlas/">Money Atlas</a></li><li><a href="/tools/">Calculators</a></li><li><a href="/articles/">Articles</a></li><li><a href="/news/">Newsroom</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms &amp; conditions</a></li><li><a href="/disclaimer/">Financial disclaimer</a></li><li><a href="/editorial/">Editorial standards</a></li></ul></div>
+</div>
+<div class="ft-bot">
+<span>© 2026 Scalar Yield · Kushal Kumar Daga</span>
+<span>Education, never stock tips · no paid placements</span>
+</div>
+</div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

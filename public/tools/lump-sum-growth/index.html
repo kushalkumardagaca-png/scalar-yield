@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lump-sum growth calculator · Scalar Yield</title>
+<meta name="description" content="What patience makes of a single amount — with the formula shown.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F8F0E3">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/brand/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="hd"><div class="wrap hd-in">
+<a class="hd-brand" href="/"><img src="/brand/icon-192.png" alt="" width="28" height="28"><span>Scalar <b>Yield</b></span></a>
+<nav class="hd-nav" aria-label="Primary"><a href="/markets/">Markets</a><a href="/atlas/">Money Atlas</a><a href="/tools/" class='on'>Calculators</a><a href="/articles/">Articles</a><a href="/news/">News</a><a href="/about/">About</a></nav>
+<span class="hd-free"><i class="dot"></i>Free · no login</span>
+<button class="bg" id="bg" aria-label="Open menu"><span></span></button>
+</div></header>
+<div class="ms" id="ms"><a href="/markets/">Markets</a><a href="/atlas/">Money Atlas</a><a href="/tools/">Calculators</a><a href="/articles/">Articles</a><a href="/news/">News</a><a href="/about/">About</a></div>
+<main class="wrap">
+<div class="ph">
+<p class="crumb"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/tools/">Calculators</a> &nbsp;›&nbsp; <span>Lump-sum growth</span></p>
+<span class="up" style="display:block;margin-top:18px">What patience makes of a single amount</span>
+<h1>Lump-sum growth</h1>
+</div>
+<section class="sec">
+<div class="calc" data-calc="lump">
+<div class="f"><label>Principal</label><input id="cA" type="number" value="100000" min="0" step="1000" inputmode="decimal"></div><div class="f"><label>Years</label><input id="cB" type="number" value="20" min="1" step="1" inputmode="decimal"></div><div class="f"><label>Return % / yr</label><input id="cC" type="number" value="10" min="0" step="0.5" inputmode="decimal"></div>
+<div class="out"><b id="cOut">—</b><small id="cSub">result</small></div>
+</div>
+<p class="note">No currency symbol is used. Enter the amount in whatever unit you think in — the arithmetic is scale-free.</p>
+</section>
+<section class="sec"><div class="prose"><h2>The arithmetic</h2>
+<p>A single amount compounding annually grows as:</p>
+<p style="font-variant-numeric:tabular-nums"><b>FV = P × (1 + r)<sup>n</sup></b></p>
+<p>Doubling time is roughly 72 ÷ the annual return. At 8% that is about nine years; at 12% about six.</p>
+<h3>The part that is usually skipped</h3>
+<p>Subtract inflation to get the real result, and subtract fees and tax before that. A 10% nominal return
+with 5% inflation is roughly 4.8% real — and less once a fee is taken out of it.</p>
+<p><a href="/tools/">All calculators</a> · <a href="/articles/">Evergreen reads</a></p></div></section>
+</main><footer class="ft"><div class="wrap">
+<div class="ft-in">
+<div>
+<div class="ft-b"><img src="/brand/icon-192.png" alt="" width="26" height="26">Scalar Yield</div>
+<p class="ft-tag">Analyse · Capitalise · Maximise</p>
+<p class="ft-p">An independent finance desk covering 15 economies and every listed instrument it can verify.
+Free to read, free to use, no account needed.</p>
+</div>
+<div><h4>Markets</h4><ul><li><a href="/markets/#equities">Equities</a></li><li><a href="/markets/#bonds">Government bonds</a></li><li><a href="/markets/#funds">Funds</a></li><li><a href="/markets/#etfs">ETFs</a></li><li><a href="/markets/#crypto">Crypto spot</a></li><li><a href="/markets/#indices">Indices</a></li><li><a href="/markets/#fx">Currency pairs</a></li><li><a href="/markets/#commodities">Commodities</a></li></ul></div>
+<div><h4>Desk</h4><ul><li><a href="/atlas/">Money Atlas</a></li><li><a href="/tools/">Calculators</a></li><li><a href="/articles/">Articles</a></li><li><a href="/news/">Newsroom</a></li><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms &amp; conditions</a></li><li><a href="/disclaimer/">Financial disclaimer</a></li><li><a href="/editorial/">Editorial standards</a></li></ul></div>
+</div>
+<div class="ft-bot">
+<span>© 2026 Scalar Yield · Kushal Kumar Daga</span>
+<span>Education, never stock tips · no paid placements</span>
+</div>
+</div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
