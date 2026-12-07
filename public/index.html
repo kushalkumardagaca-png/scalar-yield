@@ -4359,7 +4359,14 @@ window.__dyLoadStart=(window.performance&&performance.now)?performance.now():Dat
 <div class="topbar-inner">
 <a class="tb-logo" href="/" title="SCALAR YIELD home"><img alt="SCALAR YIELD" height="48" src="/brand/emblem-transparent.png" width="48"/></a>
 <div class="tb-mid"><a class="topbar-title" href="/"><span class="tb-a"><span class="tb-word">SCALAR</span><span class="tb-edge">YIELD</span></span></a><span class="tb-tagline">Money decisions, settled by arithmetic — not opinion.</span></div>
-<div class="tb-acts"><button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this blog" class="tb-act" id="searchToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg></button><button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div>
+<div class="tb-acts">
+<div class="tb-ccy" style="display:flex;align-items:center;gap:6px;margin-right:6px">
+ <label for="syCcy" style="font:700 8px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Currency</label>
+ <select id="syCcy" aria-label="Display currency"
+   style="font:700 10px/1 Inter,sans-serif;padding:7px 9px;border:1px solid #EADCC8;border-radius:999px;
+          background:#FFFDF8;color:#241610;cursor:pointer"></select>
+</div>
+<button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this blog" class="tb-act" id="searchToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg></button><button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div>
 </div>
 </div><header class="blog-head">
 <div class="header-widget section section" id="header"><div class="widget Header" data-version="2" id="Header1">
@@ -4374,47 +4381,16 @@ window.__dyLoadStart=(window.performance&&performance.now)?performance.now():Dat
 <div class="title"><a class="header-title" href="/">Scalar Yield</a></div>
 <p class="description">SCALAR YIELD publishes finance news, practical money guides, market insights and transparent calculations, written by Kushal Kumar Daga. Contact scalaryield.official@gmail.com.</p>
 </div></div>
-</header><div class="page-list section section" id="page_list_top"><div class="widget PageList" data-version="2" id="PageList1">
-<div class="kd-nav widget-content">
-<h2 class="title" style="display:none">Menu Pages</h2>
-<ul class="tabs kd-r1">
-<li><a class="kd-n1" href="/financial-calculators/"><b aria-hidden="true"></b><span>Personal<br/>Calculators</span><em aria-hidden="true"></em></a></li>
-<li><a class="kd-n1" href="/country-money-atlas/"><b aria-hidden="true"></b><span>Money<br/>Atlas</span><em aria-hidden="true"></em></a></li>
-<li><a class="kd-n1" href="/corporate-finance-calculators/"><b aria-hidden="true"></b><span>For<br/>Corporate</span><em aria-hidden="true"></em></a></li>
-</ul>
-<ul class="tabs kd-r2">
-<li><a href="/about/">About Us</a></li>
-<li><a href="/contact/">Contact Us</a></li>
-<li><a href="/financial-disclaimer/">Financial Disclaimer</a></li>
-<li><a href="/privacy-policy/">Privacy Policy</a></li>
-<li><a href="/terms/">Terms &amp; Conditions</a></li>
-</ul>
-<script>//<![CDATA[
-/* SCALAR YIELD — 'you are here' tab marker.
-   Compares the page SLUG, not the whole URL, so Blogger's rewritten page
-   addresses (.../p/name.html vs .../p/name_01486068069.html) and trailing
-   slashes or query strings no longer break the match. */
- (function(){var here=location.pathname.split('?')[0].split('#')[0];
-  function slug(u){var p=(u||'').split('?')[0].split('#')[0].replace(/\/$/,'');
-   var seg=p.substring(p.lastIndexOf('/')+1).replace(/\.html?$/i,'');
-   return seg.replace(/_\d{6,}$/,'').replace(/^p_/,'').toLowerCase();}
-  var mine=slug(here); if(!mine) return;
-  var as=document.querySelectorAll('.kd-nav a');
-  for(var k=0;k<as.length;k++){var t=slug(as[k].getAttribute('href')||'');
-   if(t&&t===mine){if(as[k].parentElement)as[k].parentElement.classList.add('selected');
-    as[k].setAttribute('aria-current','page');}}})();
- //]]></script>
-</div>
-</div></div><div class="kv-hero"><div aria-hidden="true" class="kv-glyphs"><span>₹</span><span>$</span><span>€</span><span>£</span><span>¥</span></div>
+</header><div class="page-list section section" id="page_list_top"><div class="widget PageList" data-version="2" id="PageList1"> <div class="kd-nav widget-content"><h2 class="title" style="display:none">Menu Pages</h2><ul class="tabs kd-r1"><li><a class="kd-n1" href="/markets/"><b aria-hidden="true"></b><span>All<br/>Instruments</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/country-money-atlas/"><b aria-hidden="true"></b><span>Money<br/>Atlas</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/financial-calculators/"><b aria-hidden="true"></b><span>Calculators</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/corporate-finance-calculators/"><b aria-hidden="true"></b><span>For<br/>Corporate</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/commodities/"><b aria-hidden="true"></b><span>Commodities</span><em aria-hidden="true"></em></a></li></ul><ul class="tabs kd-r2"><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact us</a></li><li><a href="/financial-disclaimer/">Financial disclaimer</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms/">Terms & conditions</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div></div></div><div class="kv-hero"><div aria-hidden="true" class="kv-glyphs"><span>₹</span><span>$</span><span>€</span><span>£</span><span>¥</span></div>
 <div class="kv-hero-in">
 <div class="kv-copy">
-<span class="kv-badge"><i></i>Clarity for every money move</span>
-<h1 class="kv-head"><span class="me-brand">Scalar Yield</span> — free money calculators and a 186-country atlas.<br/><span class="kv-headsub">Less noise, more <span aria-hidden="true" class="kv-flip" id="kvFlip"><span class="kv-word on">research.</span><span class="kv-word">data.</span><span class="kv-word">analytics.</span><span class="kv-word">arithmetic.</span><span class="kv-word">evidence.</span><span class="kv-word">clarity.</span><span class="kv-word">maths.</span><span class="kv-word">numbers.</span><span class="kv-word">context.</span><span class="kv-word">honesty.</span><svg aria-hidden="true" class="kv-squig" viewbox="0 0 120 12"><path d="M2 8C20 2 40 11 60 6S100 3 118 7"></path></svg></span><span class="kv-srword">research.</span></span></h1>
-<p class="kv-bluf kv-bluf-one"><strong>SCALAR YIELD</strong> — an independent finance desk: fifteen money calculators, twelve corporate desks and a 186-country atlas. Every formula shown, every source dated. <b>Education, never stock tips.</b></p>
+<span class="kv-badge"><i></i>Instruments · Prices · News · Calculators</span>
+<h1 class="kv-head"><span class="me-brand">Scalar&#160;Yield</span> &#8212; the complete financial hub.</h1>
+<p class="kv-bluf kv-bluf-one"><strong>SCALAR YIELD</strong> &#8212; 1,87,807 instruments across 12 asset classes and 15 economies, live spot prices, the day’s news and analysis, and free calculators that print their working. Free, no login, no paywall.</p>
 <!-- homepage hero: search removed on request -->
 <!-- homepage hero: Explore / Your calculation buttons removed on request -->
 <div class="kv-trust">
-<span><svg viewbox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"></path></svg> A source-led publisher's perspective</span>
+<span><svg viewbox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"></path></svg> A source-led publisher’s perspective</span>
 <span><svg viewbox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"></path></svg> Education. Not stock tips.</span>
 </div>
 </div>
@@ -4488,7 +4464,26 @@ window.__dyLoadStart=(window.performance&&performance.now)?performance.now():Dat
 })();
 //]]>
 
- </script><section class="kd-sec kd-engage" id="kd-engage"><!-- homepage: 'Read it? Question it.' heading and paragraph removed on request -->
+ </script>
+<section id="syCounters" style="max-width:1160px;margin:26px auto 0;padding:0 18px">
+ <div style="border:1px solid #EADCC8;border-radius:16px;background:#FFFDF8;padding:18px 20px;
+             box-shadow:0 14px 34px -34px rgba(36,22,16,.6)">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap">
+   <b style="font:800 10px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9C4522">
+     The live index</b>
+   <span style="font:600 9px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">
+     updated <span id="syUpdated">on every rebuild</span></span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:14px">
+   <div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Instruments</span><b id="syInstruments" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Pages live</span><b id="syPages" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Asset classes</span><b id="syClasses" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Economies</span><b id="syEconomies" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Commodity series</span><b id="syCommodities" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Calculators</span><b id="syCalcs" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div><div style="border:1px solid #EADCC8;border-radius:10px;background:#FBF4E8;padding:10px 12px"><span style="display:block;font:700 8.5px/1.4 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Planned</span><b id="syPlanned" style="display:block;margin-top:5px;font:800 17px/1.1 Inter,sans-serif;color:#241610;font-variant-numeric:tabular-nums">—</b></div>
+  </div>
+  <p style="margin:12px 0 0;font:400 10.5px/1.6 Inter,sans-serif;color:#7A6A58">
+   Counted from the pages that actually exist, not typed by hand. As each instrument, desk,
+   article and directory page is published, these numbers move with it.
+  </p>
+ </div>
+</section>
+<section class="kd-sec kd-engage" id="kd-engage"><!-- homepage: 'Read it? Question it.' heading and paragraph removed on request -->
 <div class="kd-eg-row">
 <a class="kd-eg" href="mailto:scalaryield.official@gmail.com"><span class="kd-eg-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m4.5 7 7.5 5.5L19.5 7"></path></svg></span><span class="kd-eg-copy"><strong>Email the editorial desk</strong><small>Reader mail, corrections and interview requests</small></span><span aria-hidden="true" class="kd-eg-arrow">→</span></a>
 <a class="kd-eg" href="/contact/"><span class="kd-eg-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 5h14v11H9l-4 4Z"></path><path d="M8 9h8M8 12h5"></path></svg></span><span class="kd-eg-copy"><strong>Open the contact desk</strong><small>Partnerships, press and formal enquiries</small></span><span aria-hidden="true" class="kd-eg-arrow">→</span></a>
@@ -5089,5 +5084,6 @@ var modified=schemaModified(),titleBox=D.querySelector('.item-post .post-title-c
 
 var bc=D.querySelector('.dy-breadcrumb');if(bc){var parts=[{"@type":"ListItem","position":1,"name":"Home","item":"/"},{"@type":"ListItem","position":2,"name":D.title.split(/[|\u2014]/)[0].trim(),"item":location.href.split('#')[0]}],sc=D.createElement('script');sc.type='application/ld+json';sc.text=JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":parts});D.head.appendChild(sc);}
 })();
-//]]></script></body>
+//]]></script><script src="/assets/live.js" defer></script><script src="/assets/currency.js" defer></script>
+</body>
 </html>

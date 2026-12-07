@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html class="v2" dir="ltr" lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <meta content="en" http-equiv="Content-Language"/>
-<title>15 Free Personal Finance Calculators (EMI, SIP, Tax)</title>
+<title>15 free personal finance calculators — Scalar Yield</title>
 <meta content="Calculate loan EMI, SIP growth, SWP corpus life, PPF, FD and retirement across 15 free tools, with every formula and assumption shown step by step." name="description"/>
 <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
@@ -19,7 +19,7 @@
 <meta content="en_IN" property="og:locale"/>
 <meta content="/brand/03-og-1200x630.png" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Playfair+Display:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <style>
 @font-face{font-family:"Playfair Display";src:url("/fonts/playfair.woff2") format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
@@ -4359,7 +4359,14 @@ window.__dyLoadStart=(window.performance&&performance.now)?performance.now():Dat
 <div class="topbar-inner">
 <a class="tb-logo" href="/" title="SCALAR YIELD home"><img alt="SCALAR YIELD" height="48" src="/brand/emblem-transparent.png" width="48"/></a>
 <div class="tb-mid"><a class="topbar-title" href="/"><span class="tb-a"><span class="tb-word">SCALAR</span><span class="tb-edge">YIELD</span></span></a><span class="tb-tagline">Money decisions, settled by arithmetic — not opinion.</span></div>
-<div class="tb-acts"><button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this blog" class="tb-act" id="searchToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg></button><button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div>
+<div class="tb-acts">
+<div class="tb-ccy" style="display:flex;align-items:center;gap:6px;margin-right:6px">
+ <label for="syCcy" style="font:700 8px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7A6A58">Currency</label>
+ <select id="syCcy" aria-label="Display currency"
+   style="font:700 10px/1 Inter,sans-serif;padding:7px 9px;border:1px solid #EADCC8;border-radius:999px;
+          background:#FFFDF8;color:#241610;cursor:pointer"></select>
+</div>
+<button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this blog" class="tb-act" id="searchToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg></button><button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div>
 </div>
 </div><header class="blog-head">
 <div class="header-widget section section" id="header"><div class="widget Header" data-version="2" id="Header1">
@@ -4374,38 +4381,7 @@ window.__dyLoadStart=(window.performance&&performance.now)?performance.now():Dat
 <div class="title"><a class="header-title" href="/">Scalar Yield</a></div>
 <p class="description">SCALAR YIELD publishes finance news, practical money guides, market insights and transparent calculations, written by Kushal Kumar Daga. Contact scalaryield.official@gmail.com.</p>
 </div></div>
-</header><div class="page-list section section" id="page_list_top"><div class="widget PageList" data-version="2" id="PageList1">
-<div class="kd-nav widget-content">
-<h2 class="title" style="display:none">Menu Pages</h2>
-<ul class="tabs kd-r1">
-<li><a class="kd-n1" href="/financial-calculators/"><b aria-hidden="true"></b><span>Personal<br/>Calculators</span><em aria-hidden="true"></em></a></li>
-<li><a class="kd-n1" href="/country-money-atlas/"><b aria-hidden="true"></b><span>Money<br/>Atlas</span><em aria-hidden="true"></em></a></li>
-<li><a class="kd-n1" href="/corporate-finance-calculators/"><b aria-hidden="true"></b><span>For<br/>Corporate</span><em aria-hidden="true"></em></a></li>
-</ul>
-<ul class="tabs kd-r2">
-<li><a href="/about/">About Us</a></li>
-<li><a href="/contact/">Contact Us</a></li>
-<li><a href="/financial-disclaimer/">Financial Disclaimer</a></li>
-<li><a href="/privacy-policy/">Privacy Policy</a></li>
-<li><a href="/terms/">Terms &amp; Conditions</a></li>
-</ul>
-<script>//<![CDATA[
-/* SCALAR YIELD — 'you are here' tab marker.
-   Compares the page SLUG, not the whole URL, so Blogger's rewritten page
-   addresses (.../p/name.html vs .../p/name_01486068069.html) and trailing
-   slashes or query strings no longer break the match. */
- (function(){var here=location.pathname.split('?')[0].split('#')[0];
-  function slug(u){var p=(u||'').split('?')[0].split('#')[0].replace(/\/$/,'');
-   var seg=p.substring(p.lastIndexOf('/')+1).replace(/\.html?$/i,'');
-   return seg.replace(/_\d{6,}$/,'').replace(/^p_/,'').toLowerCase();}
-  var mine=slug(here); if(!mine) return;
-  var as=document.querySelectorAll('.kd-nav a');
-  for(var k=0;k<as.length;k++){var t=slug(as[k].getAttribute('href')||'');
-   if(t&&t===mine){if(as[k].parentElement)as[k].parentElement.classList.add('selected');
-    as[k].setAttribute('aria-current','page');}}})();
- //]]></script>
-</div>
-</div></div><div class="search-section section section" id="search_top"><div class="widget BlogSearch" data-version="2" id="BlogSearch1">
+</header><div class="page-list section section" id="page_list_top"><div class="widget PageList" data-version="2" id="PageList1"> <div class="kd-nav widget-content"><h2 class="title" style="display:none">Menu Pages</h2><ul class="tabs kd-r1"><li><a class="kd-n1" href="/markets/"><b aria-hidden="true"></b><span>All<br/>Instruments</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/country-money-atlas/"><b aria-hidden="true"></b><span>Money<br/>Atlas</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/financial-calculators/"><b aria-hidden="true"></b><span>Calculators</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/corporate-finance-calculators/"><b aria-hidden="true"></b><span>For<br/>Corporate</span><em aria-hidden="true"></em></a></li><li><a class="kd-n1" href="/commodities/"><b aria-hidden="true"></b><span>Commodities</span><em aria-hidden="true"></em></a></li></ul><ul class="tabs kd-r2"><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact us</a></li><li><a href="/financial-disclaimer/">Financial disclaimer</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms/">Terms &amp; conditions</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div></div></div><div class="search-section section section" id="search_top"><div class="widget BlogSearch" data-version="2" id="BlogSearch1">
 <h3 class="title">Search This Blog</h3>
 <div class="widget-content" role="search">
 <form action="/search" target="_top">
@@ -4552,12 +4528,16 @@ html.js.kc-in.kc-board{transition-delay:.15s}
 <div class="kc-hcopy">
 <span class="kc-badge">✳ the calculator desk · free · no sign-up</span>
 <h1>15 free personal finance calculators, with the working shown</h1>
-<p class="kc-bluf">Fifteen calculators cover loans, savings, retirement and inflation in one place. Every desk shows the formula it used, the rate you typed and the currency you chose, so any answer can be checked line by line. Nothing is stored and no account is needed. These are illustrations, not personal advice.</p>
+<p class="kc-bluf">Loans, savings, retirement and inflation on one bench. Drag a slider or type the exact figure; the currency follows your location and you can change it on any desk. Every formula is printed under the answer.</p>
 <p class="kc-subhead">Money maths,<br/><span aria-hidden="true" class="kc-flip" id="kcWord"><i class="on">sorted.</i><i>settled.</i><i>solved.</i><i>simplified.</i><i>decoded.</i><i>crunched.</i><i>planned.</i><i>handled.</i><i>done.</i></span></p>
 <svg aria-hidden="true" class="kc-squig" viewbox="0 0 300 14"><path d="M4 9 C 60 3, 110 13, 158 7 S 258 4, 296 9"></path></svg>
 <p class="kc-lede">SIP, lump sum, SWP, annuity, loan EMI and interest on every kind of account — drag a slider or type the exact figure, pick your country &amp; currency inside each table, and watch the working stay in the open.</p>
 <p class="kc-geoline"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12 h18 M12 3 c3.5 3 3.5 15 0 18 M12 3 c-3.5 3 -3.5 15 0 18"></path></svg><em id="kcGeoNote" style="font-style:normal">detecting your location…</em></p>
-</div>
+<!-- SCALAR-YIELD-PURPOSE --><div class="me-doc" style="max-width:1180px;margin:26px auto 0;padding:0 20px"><h2>What the desk covers</h2>
+<p>Borrowing and repayment, savings and compounding, retirement and withdrawals, inflation and real return, and the household ratios that decide whether a month works. Fifteen calculators, one page, no sign-up.</p>
+<h2>How to read an answer</h2>
+<p>Each desk shows the formula, the rate you typed, the compounding assumption and the currency in use. If two calculators disagree, they are using different assumptions — the printout tells you which.</p>
+</div></div>
 <div class="kcd-panel">
 <div class="kcd-deck"><div aria-hidden="true" class="kcd-track" id="kcDeck">
 <div class="kcd-slide"><span class="kcd-caveat">what's inside ✳</span>
@@ -5968,7 +5948,7 @@ cards.forEach(function(a){var t=target(a);if(t)io.observe(t)})}})();</script><na
  Promise.race([fetch(PROVS[ix]).then(function(r){ return r.json(); }),new Promise(function(_,no){ setTimeout(function(){ no(new Error('slow')); },3500); })]).then(function(j){
  if (got) return;
  var cc = j && (j.country_code || j.country);
- if (cc && C[cc]){ got = true; applyAll(cc); say('currency & country set from your location &#8212; switch inside any table'); }
+ if (cc && C[cc]){ got = true; applyAll(cc); say('currency & country set from your location — switch inside any table'); }
  else tryGeo(ix + 1);
  }).catch(function(){ tryGeo(ix + 1); });
  }
@@ -9120,5 +9100,6 @@ var modified=schemaModified(),titleBox=D.querySelector('.item-post .post-title-c
 
 var bc=D.querySelector('.dy-breadcrumb');if(bc){var parts=[{"@type":"ListItem","position":1,"name":"Home","item":"/"},{"@type":"ListItem","position":2,"name":D.title.split(/[|\u2014]/)[0].trim(),"item":location.href.split('#')[0]}],sc=D.createElement('script');sc.type='application/ld+json';sc.text=JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":parts});D.head.appendChild(sc);}
 })();
-//]]></script></body>
+//]]></script><script src="/assets/live.js" defer></script><script src="/assets/currency.js" defer></script>
+</body>
 </html>
