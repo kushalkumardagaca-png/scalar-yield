@@ -84,41 +84,6 @@ html body:not(#syNever) .lg-marq li::after {
 }
 @keyframes lgMarq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-/* ---------- the policy switcher: the pages know about each other ---------- */
-html body:not(#syNever) .lg-tabs {
-  display: flex; flex-wrap: wrap; gap: 8px;
-  justify-content: center;
-  padding: clamp(18px, 2.4vw, 28px) 0 0;
-}
-html body:not(#syNever) .lg-tabs a {
-  position: relative; overflow: hidden;
-  display: inline-flex; align-items: center; gap: 7px;
-  padding: 9px 16px; border-radius: 999px;
-  border: 1px solid var(--line, #EADCC8);
-  background: rgba(255, 253, 248, .85);
-  font: 600 12px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .02em; color: #5A4433; text-decoration: none;
-  transition: transform .35s var(--ease, ease), color .3s, border-color .3s, background .3s, box-shadow .35s;
-}
-html body:not(#syNever) .lg-tabs a::before {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(120deg, rgba(188, 91, 51, .12), transparent 70%);
-  opacity: 0; transition: opacity .35s;
-}
-html body:not(#syNever) .lg-tabs a:hover {
-  transform: translateY(-2px); color: var(--accent-dark, #9C4522);
-  border-color: rgba(188, 91, 51, .4); box-shadow: 0 12px 24px -20px rgba(36, 22, 16, .8);
-}
-html body:not(#syNever) .lg-tabs a:hover::before { opacity: 1; }
-html body:not(#syNever) .lg-tabs a.on {
-  background: linear-gradient(135deg, #9C4522, #7C3E20);
-  border-color: #7C3E20; color: #FFF3E3;
-  box-shadow: 0 14px 26px -20px rgba(36, 22, 16, .9);
-}
-html body:not(#syNever) .lg-tabs a.on::after {
-  content: "•"; margin-left: 2px; color: #FFCF9E;
-}
-
 /* ---------- callout: how to use this page ---------- */
 html body:not(#syNever) .lg-line {
   display: flex; gap: 15px; align-items: flex-start;
@@ -409,15 +374,12 @@ html body:not(#syNever) .lg-sign a.lg-btn2:hover { background: rgba(255, 247, 23
   html body:not(#syNever) .lg-meta { gap: 7px; }
   html body:not(#syNever) .lg-meta li { padding: 6px 10px; font-size: 11px; }
   html body:not(#syNever) .lg-quote { padding: 20px 20px 18px 22px; }
-  html body:not(#syNever) .lg-tabs { gap: 6px; justify-content: flex-start; }
-  html body:not(#syNever) .lg-tabs a { padding: 8px 13px; font-size: 11.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html body:not(#syNever) .lg-marq-in { animation: none; }
   html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-step,
   html body:not(#syNever) .lg-box, html body:not(#syNever) .lg-myth,
   html body:not(#syNever) .lg-ladder li, html body:not(#syNever) .lg-meta li,
-  html body:not(#syNever) .lg-tabs a { transition: none; }
   html body:not(#syNever) .lg-ladder .lg-bar i { transition: none; }
 }
 
@@ -430,13 +392,6 @@ html body:not(#syNever) .lg-sign a.lg-btn2:hover { background: rgba(255, 247, 23
   html body:not(#syNever) .lg-meta span { font-size: 11.5px; }
   html body:not(#syNever) .hero.legal .hero-trust { font-size: 11.5px; gap: 6px 16px; }
   /* the page switcher scrolls sideways rather than wrapping into a wall */
-  html body:not(#syNever) .lg-tabs {
-    flex-wrap: nowrap !important; overflow-x: auto; justify-content: flex-start;
-    padding: 14px 16px 2px; gap: 7px;
-    scrollbar-width: none; -webkit-overflow-scrolling: touch;
-  }
-  html body:not(#syNever) .lg-tabs::-webkit-scrollbar { display: none; }
-  html body:not(#syNever) .lg-tabs a { flex: 0 0 auto; padding: 8px 13px; font-size: 11.5px; }
   /* cards: softer lift, tighter padding on a phone */
   html body:not(#syNever) .ab-sec > h2 { max-width: none; }
   html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-step { padding: 16px 15px; }
@@ -460,3 +415,7 @@ html body:not(#syNever) .lg-sign a.lg-btn2:hover { background: rgba(255, 247, 23
   html body:not(#syNever) .hero.legal .lg-meta b { font-size: 8.5px !important; letter-spacing: .08em !important; }
   html body:not(#syNever) .hero.legal .lg-meta span { font-size: 11px !important; }
 }
+
+/* the page-switcher strip was removed — the document starts on its own rhythm */
+html body:not(#syNever) .about-wrap { padding-top: 0; }
+html body:not(#syNever) .ab-sec:first-child { padding-top: clamp(26px, 3.4vw, 44px); }

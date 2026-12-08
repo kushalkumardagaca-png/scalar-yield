@@ -120,7 +120,7 @@
   }
 
   /* ---------- scroll reveals ---------- */
-  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub, .ab-sec, .lg-tabs, .lg-sign');
+  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub, .ab-sec, .lg-sign');
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -138,7 +138,7 @@
     /* cards and every repeated block arrive one after another */
     var kids = document.querySelectorAll(
       '.pg-card, .pmv > li, .who > li, .cover > li, .steps > li, .promi > li, .pg-rules > li, .fs-line > li,' +
-      '.lg-card, .lg-step, .lg-box, .lg-myth, .lg-ladder > li, .lg-line, .lg-quote, .lg-meta > li, .lg-tabs a,' +
+      '.lg-card, .lg-step, .lg-box, .lg-myth, .lg-ladder > li, .lg-line, .lg-quote, .lg-meta > li,' +
       '.kd-r1 > li, .ft-page-links > li');
     kids.forEach(function (c, idx) {
       c.classList.add('rv', 'rv-d' + ((idx % 4) + 1));
