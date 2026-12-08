@@ -1,0 +1,74 @@
+/* ============================================================================
+   SCALAR YIELD — brand tweaks over the theme
+   Softer, warm light-brown footer instead of the near-black block.
+   ========================================================================== */
+
+html body:not(#syNever) .site-footer {
+  background: linear-gradient(125deg, #7A5844 0%, #6B4A36 62%, #5E4030 100%) !important;
+  border-top: 1px solid #8A6A50 !important;
+  color: #FBF1E2 !important;
+}
+
+/* the wordmark and headings inside it */
+html body:not(#syNever) .ft-identity > b,
+html body:not(#syNever) .ft-group h2 {
+  color: #FFF7EA !important;
+}
+html body:not(#syNever) .ft-by {
+  color: #E4CDB4 !important;
+}
+html body:not(#syNever) .ft-identity p {
+  color: #EEDBC6 !important;
+}
+html body:not(#syNever) .ft-eyebrow {
+  color: #F3C79A !important;
+}
+
+/* rules inside the footer: warm, never grey */
+html body:not(#syNever) .ft-intro {
+  border-bottom-color: rgba(255, 231, 205, .22) !important;
+}
+html body:not(#syNever) .ft-groups,
+html body:not(#syNever) .ft-pub {
+  border-top-color: rgba(255, 231, 205, .22) !important;
+}
+html body:not(#syNever) .ft-page-links a {
+  color: #F6E7D4 !important;
+  border-bottom-color: rgba(255, 231, 205, .18) !important;
+}
+html body:not(#syNever) .ft-page-links a:hover {
+  color: #FFD9B0 !important;
+}
+html body:not(#syNever) .ft-facts li b { color: #FFF7EA !important; }
+html body:not(#syNever) .ft-facts li span { color: #E6D2BA !important; }
+html body:not(#syNever) .ft-topics,
+html body:not(#syNever) .ft-topics summary { color: #EBD8C1 !important; }
+html body:not(#syNever) .fd-rooms a { color: #F0DCC5 !important; }
+
+/* the social circles: light rings on the brown, not dark on black */
+html body:not(#syNever) .fd-soc a {
+  background: rgba(255, 241, 224, .10) !important;
+  border: 1px solid rgba(255, 231, 205, .34) !important;
+  color: #FBEFDE !important;
+}
+html body:not(#syNever) .fd-soc a:hover {
+  background: rgba(255, 241, 224, .22) !important;
+  border-color: rgba(255, 231, 205, .6) !important;
+}
+html body:not(#syNever) .fd-soc a svg {
+  stroke: #FBEFDE !important;
+  fill: none !important;
+}
+html body:not(#syNever) .fd-soc a svg path,
+html body:not(#syNever) .fd-soc a svg rect,
+html body:not(#syNever) .fd-soc a svg circle {
+  stroke: currentColor !important;
+}
+
+/* emblem tile */
+html body:not(#syNever) .ft-pub .ft-logo {
+  background: rgba(255, 247, 234, .92) !important;
+  border: 1px solid rgba(255, 231, 205, .35) !important;
+  padding: 2px !important;
+  object-fit: contain !important;
+}
