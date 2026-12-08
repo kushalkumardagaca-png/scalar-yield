@@ -379,3 +379,39 @@ html body:not(#syNever) .cl-desk-d {
   margin: 0 0 12px !important; font: 400 13.2px/1.6 var(--font-body, Inter, sans-serif);
   color: #6B5642; max-width: 70ch;
 }
+
+/* ============================================================================
+   HUB LINK HYGIENE — on a hub the receipt is the link into the desk's page;
+   the inputs and the note beside it stay reserved for using the calculator.
+   ========================================================================== */
+html body:not(#syNever) .cl-in { cursor: default; }
+html body:not(#syNever) .cl-in .cl-field input,
+html body:not(#syNever) .cl-in .cl-field select,
+html body:not(#syNever) .cl-in .cl-field label { cursor: auto; }
+
+/* the receipt, as a link: same look, unmistakably openable */
+html body:not(#syNever) a.cl-out {
+  display: block; text-decoration: none; color: inherit;
+  position: relative;
+  transition: background .34s, box-shadow .34s;
+}
+html body:not(#syNever) a.cl-out:hover {
+  background: linear-gradient(170deg, rgba(246, 227, 211, .72), rgba(246, 227, 211, .2) 72%);
+  box-shadow: inset 3px 0 0 rgba(188, 91, 51, .55);
+}
+html body:not(#syNever) a.cl-out:hover .cl-row b { color: var(--accent-dark, #9C4522); }
+html body:not(#syNever) a.cl-out:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: -3px; }
+html body:not(#syNever) .cl-out-cta {
+  display: inline-flex; align-items: center; gap: 6px; margin: 14px 0 0;
+  padding: 8px 13px; border-radius: 999px;
+  border: 1px solid rgba(188, 91, 51, .34); background: rgba(255, 253, 248, .8);
+  font: 700 9.5px/1 var(--font-body, Inter, sans-serif); letter-spacing: .13em; text-transform: uppercase;
+  color: var(--accent-dark, #9C4522);
+  transition: background .28s, color .28s, border-color .28s, transform .28s var(--ease, ease);
+}
+html body:not(#syNever) .cl-out-cta svg { width: 11px; height: 11px; }
+html body:not(#syNever) a.cl-out:hover .cl-out-cta {
+  background: #9C4522; border-color: #9C4522; color: #FFF4E6; transform: translateX(2px);
+}
+/* the note is reading matter, not a doorway */
+html body:not(#syNever) .cl-out .cl-note { cursor: default; }

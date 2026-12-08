@@ -160,7 +160,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/break-even/">Break-Even Calculator</a></h3>
       <p class="cl-desk-d">Units and revenue needed before the business stops losing money.</p>
-      <div class="cl-card" id="break-even" role="link" tabindex="0" data-open="/corporate-calculators/break-even/">
+      <div class="cl-card" id="break-even" data-open="/corporate-calculators/break-even/" role="link" tabindex="0">
         <div class="cl" data-calc="break-even">
           <div class="cl-head">
             <span class="cl-kick">Break-Even Calculator</span>
@@ -168,7 +168,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/break-even/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="break-even-fixed"><span>Fixed costs / month</span><b data-for="fixed">500000</b></label>
             <div class="cl-inputwrap">
@@ -191,7 +191,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="varc" value="900" min="0" max="1000000" step="10" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/break-even/" aria-label="Open the full Break-even page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -199,8 +199,9 @@ img{display:block}
 <div class="cl-row"><span>Break-even revenue</span><b data-out="rev">—</b></div>
 <div class="cl-row"><span>Contribution per unit</span><b data-out="cm">—</b></div>
 <div class="cl-row"><span>Contribution margin</span><b data-out-pct="cmp">—</b></div>
-              <p class="cl-note">If price sits below variable cost, every extra sale is a faster way to lose money. No volume fixes a negative contribution.</p>
-            </div>
+              <p class="cl-note" data-nolink>If price sits below variable cost, every extra sale is a faster way to lose money. No volume fixes a negative contribution.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>BEP units = Fixed ÷ (Price − Variable)</div>
         </div>
@@ -208,7 +209,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/profit-margins/">Profit & Margin Calculator</a></h3>
       <p class="cl-desk-d">Gross, operating and net margin from one set of numbers.</p>
-      <div class="cl-card" id="profit-margins" role="link" tabindex="0" data-open="/corporate-calculators/profit-margins/">
+      <div class="cl-card" id="profit-margins" data-open="/corporate-calculators/profit-margins/" role="link" tabindex="0">
         <div class="cl" data-calc="profit-margins">
           <div class="cl-head">
             <span class="cl-kick">Profit & Margin Calculator</span>
@@ -216,7 +217,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/profit-margins/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="profit-margins-rev"><span>Revenue</span><b data-for="rev">10000000</b></label>
             <div class="cl-inputwrap">
@@ -246,7 +247,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="other" value="0" min="0" max="100000000" step="1000" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/profit-margins/" aria-label="Open the full Profit & margins page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -254,8 +255,9 @@ img{display:block}
 <div class="cl-row"><span>Operating profit</span><b data-out="op">—</b></div>
 <div class="cl-row big"><span>Net profit</span><b data-out="net">—</b></div>
 <div class="cl-row"><span>Net margin</span><b data-out-pct="nm">—</b></div>
-              <p class="cl-note">Revenue is vanity, profit is sanity, cash is oxygen. Track all three, and never let the first one hide the third.</p>
-            </div>
+              <p class="cl-note" data-nolink>Revenue is vanity, profit is sanity, cash is oxygen. Track all three, and never let the first one hide the third.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>GP = Rev − COGS · OP = GP − Opex · Net = OP + Other</div>
         </div>
@@ -263,7 +265,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/markup-margin/">Markup ↔ Margin Converter</a></h3>
       <p class="cl-desk-d">Convert a markup into the margin it actually represents.</p>
-      <div class="cl-card" id="markup-margin" role="link" tabindex="0" data-open="/corporate-calculators/markup-margin/">
+      <div class="cl-card" id="markup-margin" data-open="/corporate-calculators/markup-margin/" role="link" tabindex="0">
         <div class="cl" data-calc="markup-margin">
           <div class="cl-head">
             <span class="cl-kick">Markup ↔ Margin Converter</span>
@@ -271,7 +273,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/markup-margin/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="markup-margin-cost"><span>Cost per unit</span><b data-for="cost">1000</b></label>
             <div class="cl-inputwrap">
@@ -287,15 +289,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="markup" value="40" min="0" max="200" step="1" data-suffix="%">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/markup-margin/" aria-label="Open the full Markup ↔ margin page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row big"><span>Selling price</span><b data-out="price">—</b></div>
 <div class="cl-row"><span>Margin on price</span><b data-out-pct="margin">—</b></div>
 <div class="cl-row"><span>Profit per unit</span><b data-out="profit">—</b></div>
-              <p class="cl-note">A 40% markup is only a 28.6% margin. Know which one you are quoting before someone asks.</p>
-            </div>
+              <p class="cl-note" data-nolink>A 40% markup is only a 28.6% margin. Know which one you are quoting before someone asks.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>Price = Cost × (1 + markup) · Margin = (Price − Cost) ÷ Price</div>
         </div>
@@ -303,7 +306,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/burn-runway/">Burn Rate & Runway Calculator</a></h3>
       <p class="cl-desk-d">Months of cash left, and the month it reaches zero.</p>
-      <div class="cl-card" id="burn-runway" role="link" tabindex="0" data-open="/corporate-calculators/burn-runway/">
+      <div class="cl-card" id="burn-runway" data-open="/corporate-calculators/burn-runway/" role="link" tabindex="0">
         <div class="cl" data-calc="burn-runway">
           <div class="cl-head">
             <span class="cl-kick">Burn Rate & Runway Calculator</span>
@@ -311,7 +314,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/burn-runway/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="burn-runway-cash"><span>Cash in bank today</span><b data-for="cash">5000000</b></label>
             <div class="cl-inputwrap">
@@ -334,15 +337,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="cashOut" value="1400000" min="0" max="100000000" step="10000" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/burn-runway/" aria-label="Open the full Burn & runway page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row"><span>Net burn / month</span><b data-out="burn">—</b></div>
 <div class="cl-row big"><span>Runway left</span><b data-out="months">—</b></div>
 <div class="cl-row"><span>Cash hits zero</span><b data-out="date">—</b></div>
-              <p class="cl-note">Below six months, raise or cut — and decide early. The worst fundraising conversations happen at two months of runway.</p>
-            </div>
+              <p class="cl-note" data-nolink>Below six months, raise or cut — and decide early. The worst fundraising conversations happen at two months of runway.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>Burn = Outflow − Inflow · Runway = Cash ÷ Burn</div>
         </div>
@@ -350,7 +354,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/inventory-eoq/">Inventory & EOQ Calculator</a></h3>
       <p class="cl-desk-d">The order quantity that minimises ordering plus holding cost.</p>
-      <div class="cl-card" id="inventory-eoq" role="link" tabindex="0" data-open="/corporate-calculators/inventory-eoq/">
+      <div class="cl-card" id="inventory-eoq" data-open="/corporate-calculators/inventory-eoq/" role="link" tabindex="0">
         <div class="cl" data-calc="inventory-eoq">
           <div class="cl-head">
             <span class="cl-kick">Inventory & EOQ Calculator</span>
@@ -358,7 +362,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/inventory-eoq/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="inventory-eoq-D"><span>Annual demand (units)</span><b data-for="D">24000</b></label>
             <div class="cl-inputwrap">
@@ -381,15 +385,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="H" value="120" min="1" max="100000" step="1" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/inventory-eoq/" aria-label="Open the full Inventory & EOQ page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row big"><span>Economic order qty</span><b data-out="q">—</b></div>
 <div class="cl-row"><span>Orders per year</span><b data-out-num="orders" data-dp="2">—</b></div>
 <div class="cl-row"><span>Ordering + holding / year</span><b data-out="cost">—</b></div>
-              <p class="cl-note">The model assumes steady demand and stable costs. If either moves violently, re-run it — the answer is only as good as those two assumptions.</p>
-            </div>
+              <p class="cl-note" data-nolink>The model assumes steady demand and stable costs. If either moves violently, re-run it — the answer is only as good as those two assumptions.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>EOQ = √(2 × D × O ÷ H)</div>
         </div>
@@ -397,7 +402,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/ltv-cac/">LTV : CAC Calculator</a></h3>
       <p class="cl-desk-d">Whether a customer is worth more than they cost to acquire.</p>
-      <div class="cl-card" id="ltv-cac" role="link" tabindex="0" data-open="/corporate-calculators/ltv-cac/">
+      <div class="cl-card" id="ltv-cac" data-open="/corporate-calculators/ltv-cac/" role="link" tabindex="0">
         <div class="cl" data-calc="ltv-cac">
           <div class="cl-head">
             <span class="cl-kick">LTV : CAC Calculator</span>
@@ -405,7 +410,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/ltv-cac/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="ltv-cac-rev"><span>Revenue / customer / year</span><b data-for="rev">24000</b></label>
             <div class="cl-inputwrap">
@@ -435,7 +440,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="cac" value="8000" min="100" max="1000000" step="100" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/ltv-cac/" aria-label="Open the full LTV : CAC page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -443,8 +448,9 @@ img{display:block}
 <div class="cl-row big"><span>LTV : CAC</span><b data-out="ratio">—</b></div>
 <div class="cl-row"><span>CAC payback</span><b data-out="payback">—</b></div>
 <div class="cl-row"><span>Verdict</span><b data-out="verdict">—</b></div>
-              <p class="cl-note">If a customer costs more than they return, you are buying work, not building a business. The payback period matters as much as the ratio.</p>
-            </div>
+              <p class="cl-note" data-nolink>If a customer costs more than they return, you are buying work, not building a business. The payback period matters as much as the ratio.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>LTV = Revenue × GM ÷ Churn · healthy ≥ 3× CAC</div>
         </div>
@@ -457,7 +463,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/business-loan-emi/">Business Loan EMI Calculator</a></h3>
       <p class="cl-desk-d">EMI, interest and the true cost once the processing fee is counted.</p>
-      <div class="cl-card" id="business-loan-emi" role="link" tabindex="0" data-open="/corporate-calculators/business-loan-emi/">
+      <div class="cl-card" id="business-loan-emi" data-open="/corporate-calculators/business-loan-emi/" role="link" tabindex="0">
         <div class="cl" data-calc="business-loan-emi">
           <div class="cl-head">
             <span class="cl-kick">Business Loan EMI Calculator</span>
@@ -465,7 +471,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/business-loan-emi/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="business-loan-emi-P"><span>Loan amount</span><b data-for="P">5000000</b></label>
             <div class="cl-inputwrap">
@@ -495,7 +501,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="fee" value="1" min="0" max="5" step="0.05" data-suffix="%">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/business-loan-emi/" aria-label="Open the full Business loan page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -503,8 +509,9 @@ img{display:block}
 <div class="cl-row"><span>Interest cost</span><b data-out="interest">—</b></div>
 <div class="cl-row"><span>Processing fee</span><b data-out="feeAmt">—</b></div>
 <div class="cl-row"><span>True cost of money</span><b data-out-pct="effective">—</b></div>
-              <p class="cl-note">A cheaper EMI over more years usually costs more in total. Compare totals, not months.</p>
-            </div>
+              <p class="cl-note" data-nolink>A cheaper EMI over more years usually costs more in total. Compare totals, not months.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>EMI = P × i × (1+i)ⁿ ÷ ((1+i)ⁿ − 1), plus an upfront fee</div>
         </div>
@@ -512,7 +519,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/npv-irr/">NPV, IRR & Payback Calculator</a></h3>
       <p class="cl-desk-d">Three answers to one capital decision: worth, return and speed.</p>
-      <div class="cl-card" id="npv-irr" role="link" tabindex="0" data-open="/corporate-calculators/npv-irr/">
+      <div class="cl-card" id="npv-irr" data-open="/corporate-calculators/npv-irr/" role="link" tabindex="0">
         <div class="cl" data-calc="npv-irr">
           <div class="cl-head">
             <span class="cl-kick">NPV, IRR & Payback Calculator</span>
@@ -520,7 +527,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/npv-irr/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="npv-irr-c0"><span>Initial outlay</span><b data-for="c0">10000000</b></label>
             <div class="cl-inputwrap">
@@ -571,7 +578,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="f5" value="3000000" min="-100000000" max="1000000000" step="10000" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/npv-irr/" aria-label="Open the full NPV · IRR · Payback page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -579,8 +586,9 @@ img{display:block}
 <div class="cl-row"><span>IRR / year</span><b data-out-pct="irr">—</b></div>
 <div class="cl-row"><span>Payback</span><b data-out="payback">—</b></div>
 <div class="cl-row"><span>Profitability index</span><b data-out-num="pi" data-dp="2">—</b></div>
-              <p class="cl-note">A project with an IRR above your cost of funds is a yes; the size of the NPV decides how big a yes. Both matter, and neither is a forecast.</p>
-            </div>
+              <p class="cl-note" data-nolink>A project with an IRR above your cost of funds is a yes; the size of the NPV decides how big a yes. Both matter, and neither is a forecast.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>NPV = Σ CFₜ ÷ (1+r)ᵗ − C₀ · IRR: the r where NPV = 0</div>
         </div>
@@ -588,7 +596,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/cagr/">CAGR Calculator</a></h3>
       <p class="cl-desk-d">The single annual rate that turns a start value into an end value.</p>
-      <div class="cl-card" id="cagr" role="link" tabindex="0" data-open="/corporate-calculators/cagr/">
+      <div class="cl-card" id="cagr" data-open="/corporate-calculators/cagr/" role="link" tabindex="0">
         <div class="cl" data-calc="cagr">
           <div class="cl-head">
             <span class="cl-kick">CAGR Calculator</span>
@@ -596,7 +604,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/cagr/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="cagr-b"><span>Beginning value</span><b data-for="b">10000000</b></label>
             <div class="cl-inputwrap">
@@ -619,15 +627,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="5" min="1" max="40" step="1" data-suffix="yr">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/cagr/" aria-label="Open the full CAGR page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row big"><span>CAGR / year</span><b data-out="cagr">—</b></div>
 <div class="cl-row"><span>Total growth</span><b data-out-pct="total">—</b></div>
 <div class="cl-row"><span>Doubles every</span><b data-out="doubling">—</b></div>
-              <p class="cl-note">CAGR smooths the drama. Always ask what happened inside the average — a flat year and a boom year can average to the same number.</p>
-            </div>
+              <p class="cl-note" data-nolink>CAGR smooths the drama. Always ask what happened inside the average — a flat year and a boom year can average to the same number.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>CAGR = (End ÷ Begin)^(1÷years) − 1</div>
         </div>
@@ -635,7 +644,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/roce-roe-roa/">ROCE, ROE & ROA Calculator</a></h3>
       <p class="cl-desk-d">Three lenses on whether the business earns its keep.</p>
-      <div class="cl-card" id="roce-roe-roa" role="link" tabindex="0" data-open="/corporate-calculators/roce-roe-roa/">
+      <div class="cl-card" id="roce-roe-roa" data-open="/corporate-calculators/roce-roe-roa/" role="link" tabindex="0">
         <div class="cl" data-calc="roce-roe-roa">
           <div class="cl-head">
             <span class="cl-kick">ROCE, ROE & ROA Calculator</span>
@@ -643,7 +652,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/roce-roe-roa/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="roce-roe-roa-ebit"><span>Operating profit (EBIT)</span><b data-for="ebit">2500000</b></label>
             <div class="cl-inputwrap">
@@ -680,7 +689,7 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="assets" value="30000000" min="1" max="1000000000" step="1000" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/roce-roe-roa/" aria-label="Open the full ROCE · ROE · ROA page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
@@ -688,8 +697,9 @@ img{display:block}
 <div class="cl-row big"><span>ROE</span><b data-out="roe">—</b></div>
 <div class="cl-row"><span>ROA</span><b data-out-pct="roa">—</b></div>
 <div class="cl-row"><span>Verdict</span><b data-out="verdict">—</b></div>
-              <p class="cl-note">ROCE above your borrowing cost means the machine earns its keep. Below it, growth makes the problem bigger.</p>
-            </div>
+              <p class="cl-note" data-nolink>ROCE above your borrowing cost means the machine earns its keep. Below it, growth makes the problem bigger.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>ROCE = EBIT ÷ Capital Employed · ROE = Net profit ÷ Equity · ROA = Net profit ÷ Assets</div>
         </div>
@@ -697,7 +707,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/valuation/">Business Valuation Calculator</a></h3>
       <p class="cl-desk-d">Two defensible methods, priced side by side.</p>
-      <div class="cl-card" id="valuation" role="link" tabindex="0" data-open="/corporate-calculators/valuation/">
+      <div class="cl-card" id="valuation" data-open="/corporate-calculators/valuation/" role="link" tabindex="0">
         <div class="cl" data-calc="valuation">
           <div class="cl-head">
             <span class="cl-kick">Business Valuation Calculator</span>
@@ -705,7 +715,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/valuation/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="valuation-ebitda"><span>EBITDA</span><b data-for="ebitda">20000000</b></label>
             <div class="cl-inputwrap">
@@ -742,15 +752,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="wacc" value="14" min="5" max="40" step="0.5" data-suffix="%">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/valuation/" aria-label="Open the full Valuation page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row"><span>Enterprise value (multiple)</span><b data-out="ev">—</b></div>
 <div class="cl-row big"><span>Terminal value (Gordon)</span><b data-out="tv">—</b></div>
 <div class="cl-row"><span>Gap between the two</span><b data-out-pct="gap">—</b></div>
-              <p class="cl-note">A valuation is an argument, not a fact. Build it on two methods, state the inputs, and show what breaks it.</p>
-            </div>
+              <p class="cl-note" data-nolink>A valuation is an argument, not a fact. Build it on two methods, state the inputs, and show what breaks it.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>EV = EBITDA × Multiple · TV = FCF × (1+g) ÷ (d − g)</div>
         </div>
@@ -763,7 +774,7 @@ img{display:block}
 
       <h3 class="cl-desk-t"><a href="/corporate-calculators/formula-shelf/">The Formula Shelf</a></h3>
       <p class="cl-desk-d">Every formula on this desk, printed on one page.</p>
-      <div class="cl-card" id="formula-shelf" role="link" tabindex="0" data-open="/corporate-calculators/formula-shelf/">
+      <div class="cl-card" id="formula-shelf" data-open="/corporate-calculators/formula-shelf/" role="link" tabindex="0">
         <div class="cl" data-calc="formula-shelf">
           <div class="cl-head">
             <span class="cl-kick">The Formula Shelf</span>
@@ -771,7 +782,7 @@ img{display:block}
             <a class="cl-open" href="/corporate-calculators/formula-shelf/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
           </div>
           <div class="cl-body">
-            <div class="cl-in">
+            <div class="cl-in" data-nolink>
           <div class="cl-field">
             <label class="cl-lab" for="formula-shelf-rev"><span>Revenue</span><b data-for="rev">10000000</b></label>
             <div class="cl-inputwrap">
@@ -787,15 +798,16 @@ img{display:block}
             <input type="range" aria-hidden="true" tabindex="-1" data-in="cost" value="6000000" min="0" max="1000000000" step="1000" data-fmt="money">
           </div>
             </div>
-            <div class="cl-out">
+            <a class="cl-out cl-out-link" href="/corporate-calculators/formula-shelf/" aria-label="Open the full Formula shelf page">
               <p class="cl-receipt-lab"><span>The receipt</span>
                 <button class="cl-copy" type="button" data-copy-receipt>copy</button>
               </p>
 <div class="cl-row"><span>Gross margin</span><b data-out-pct="gm">—</b></div>
 <div class="cl-row"><span>Markup on cost</span><b data-out-pct="mu">—</b></div>
 <div class="cl-row"><span>Break-even contribution</span><b data-out="cm">—</b></div>
-              <p class="cl-note">A formula you cannot state is a result you cannot defend. Print this page and keep it beside the numbers.</p>
-            </div>
+              <p class="cl-note" data-nolink>A formula you cannot state is a result you cannot defend. Print this page and keep it beside the numbers.</p>
+              <span class="cl-out-cta">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
+            </a>
           </div>
           <div class="cl-formula"><span class="lab">Formula</span>Every formula on this page is the one the calculators run</div>
         </div>

@@ -229,7 +229,7 @@
   /* copy a receipt */
   document.querySelectorAll('[data-copy-receipt]').forEach(function (btn) {
     btn.addEventListener('click', function (e) {
-      e.stopPropagation();
+      e.preventDefault(); e.stopPropagation();
       var card = btn.closest('[data-calc]');
       var lines = [];
       card.querySelectorAll('.cl-row').forEach(function (r) {
@@ -248,14 +248,23 @@
   /* the whole calculator on a hub page is a link to its page */
   document.querySelectorAll('[data-open]').forEach(function (card) {
     card.addEventListener('click', function (e) {
-      if (e.target.closest('a, button, input, select, label, summary')) return;
+      /* the controls, and the note beside the receipt, are for using the calculator */
+      if (e.target.closest('a, button, input, select, label, summary, [data-nolink]')) return;
       var href = card.getAttribute('data-open');
       if (href) window.location.href = href;
     });
     card.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || e.target.closest('input, select, button, a')) return;
+      if (e.key !== 'Enter' || e.target.closest('input, select, button, a, [data-nolink]')) return;
       var href = card.getAttribute('data-open');
       if (href) window.location.href = href;
+    });
+  });
+
+  /* on a hub the receipt is a real link, but the note beside it and the copy
+     button belong to the calculator, so they never leave the page */
+  document.querySelectorAll('a.cl-out').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.target.closest('[data-nolink], [data-copy-receipt]')) { e.preventDefault(); e.stopPropagation(); }
     });
   });
 
