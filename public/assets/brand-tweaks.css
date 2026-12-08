@@ -4,8 +4,11 @@
    ========================================================================== */
 
 html body:not(#syNever) .site-footer {
-  background: linear-gradient(125deg, #7A5844 0%, #6B4A36 62%, #5E4030 100%) !important;
-  border-top: 1px solid #8A6A50 !important;
+  background:
+    radial-gradient(760px 300px at 14% -14%, rgba(232, 170, 106, .30), transparent 70%),
+    radial-gradient(600px 260px at 92% 108%, rgba(201, 120, 66, .26), transparent 72%),
+    linear-gradient(120deg, #8A4A2A 0%, #6E3820 55%, #582B17 100%) !important;
+  border-top: 1px solid #B36A3C !important;
   color: #FBF1E2 !important;
 }
 
