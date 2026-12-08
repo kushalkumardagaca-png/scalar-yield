@@ -120,7 +120,7 @@
   }
 
   /* ---------- scroll reveals ---------- */
-  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub');
+  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub, .ab-sec, .lg-tabs, .lg-sign');
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -135,10 +135,26 @@
       t.classList.add('rv');
       io.observe(t);
     });
-    /* cards arrive one after another */
-    document.querySelectorAll('.pg-card').forEach(function (c, idx) {
+    /* cards and every repeated block arrive one after another */
+    var kids = document.querySelectorAll(
+      '.pg-card, .pmv > li, .who > li, .cover > li, .steps > li, .promi > li, .pg-rules > li, .fs-line > li,' +
+      '.lg-card, .lg-step, .lg-box, .lg-myth, .lg-ladder > li, .lg-line, .lg-quote, .lg-meta > li, .lg-tabs a,' +
+      '.kd-r1 > li, .ft-page-links > li');
+    kids.forEach(function (c, idx) {
       c.classList.add('rv', 'rv-d' + ((idx % 4) + 1));
       io.observe(c);
+    });
+    /* section headings rise on their own beat */
+    document.querySelectorAll('.ab-sec > h2, .lg-doc > section > h2').forEach(function (h, idx) {
+      h.classList.add('rv', 'rv-d' + ((idx % 3) + 1));
+      io.observe(h);
+    });
+    /* the certainty bars fill when their row arrives */
+    document.querySelectorAll('.lg-ladder li').forEach(function (li) {
+      var b = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); b.unobserve(e.target); } });
+      }, { threshold: .4 });
+      b.observe(li);
     });
   } else {
     targets.forEach(function (t) { t.classList.add('in'); });

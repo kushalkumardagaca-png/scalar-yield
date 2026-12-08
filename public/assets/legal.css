@@ -1,341 +1,462 @@
 /* ============================================================================
-   LEGAL — policy pages (disclaimer, privacy, terms)
-   Own hero card, own note deck, one shared document skin.
-   No eyebrow / kicker labels above headings. Ever.
+   LEGAL — policy pages, rebuilt in the Milled Edge language.
+   Same section scaffold + heading scale as the About page (.ab-sec).
+   No index, no numbers, no eyebrows. Everything animates.
    ========================================================================== */
 
-/* ---------- 1. hero, policy flavour ---------- */
+/* ---------- the hero, policy flavour ---------- */
 html body:not(#syNever) .hero.legal {
   background:
-    radial-gradient(760px 380px at 88% -12%, rgba(188, 91, 51, .13), transparent 66%),
-    radial-gradient(620px 320px at 6% 108%, rgba(240, 192, 132, .16), transparent 70%),
+    radial-gradient(780px 400px at 88% -14%, rgba(188, 91, 51, .14), transparent 66%),
+    radial-gradient(640px 340px at 4% 110%, rgba(240, 192, 132, .18), transparent 70%),
     linear-gradient(180deg, #FDF7EC 0%, #F8F0E3 100%);
 }
+html body:not(#syNever) .hero.legal .hero-copy { min-width: 0; }
+html body:not(#syNever) .hero.legal h1 { font-size: clamp(26px, 3.6vw, 45px); }
+html body:not(#syNever) .hero.legal .flip { min-width: 0; }
 html body:not(#syNever) .hero.legal .hero-badge {
-  border-color: rgba(156, 69, 34, .3);
-  background: rgba(246, 227, 211, .55);
+  border-color: rgba(156, 69, 34, .3); background: rgba(246, 227, 211, .55);
 }
-/* the policy hero stacks three quiet figures under the headline */
+
+/* the stance strip under the headline */
 html body:not(#syNever) .lg-meta {
-  display: flex; flex-wrap: wrap; gap: 10px;
-  margin: 20px 0 0; padding: 0; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 9px;
+  margin: 20px 0 14px; padding: 0; list-style: none;
 }
 html body:not(#syNever) .lg-meta li {
   display: flex; align-items: baseline; gap: 7px;
   padding: 7px 13px; border-radius: 999px;
-  background: rgba(255, 253, 248, .78);
+  background: rgba(255, 253, 248, .8);
   border: 1px solid var(--line, #EADCC8);
   font: 600 11.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .02em; color: #4A382C;
-  transition: transform .35s var(--ease, ease), box-shadow .35s, border-color .35s;
+  color: #4A382C;
+  transition: transform .4s var(--ease, ease), box-shadow .4s, border-color .3s, background .3s;
 }
 html body:not(#syNever) .lg-meta li:hover {
-  transform: translateY(-2px); border-color: rgba(188, 91, 51, .38);
-  box-shadow: 0 10px 22px -16px rgba(36, 22, 16, .6);
+  transform: translateY(-3px); border-color: rgba(188, 91, 51, .42);
+  background: #FFFDF8;
+  box-shadow: 0 14px 26px -20px rgba(36, 22, 16, .75);
 }
 html body:not(#syNever) .lg-meta b {
-  font: 700 11px/1 var(--font-body, Inter, sans-serif);
-  color: var(--muted, #7A6A58); letter-spacing: .1em; text-transform: uppercase;
+  font: 700 10px/1 var(--font-body, Inter, sans-serif);
+  color: var(--muted, #7A6A58); letter-spacing: .12em; text-transform: uppercase;
 }
 html body:not(#syNever) .lg-meta span {
   font: 700 12.5px/1 var(--font-display, "Playfair Display", Georgia, serif);
   color: var(--accent-dark, #9C4522);
 }
 
-/* ---------- 2. the policy note card: a numbered clause stub ---------- */
+/* ---------- the note card: a policy desk, no clause numbers ---------- */
 html body:not(#syNever) .note.legal { transform: rotate(1.1deg); }
 html body:not(#syNever) .note.legal:hover { transform: rotate(-.2deg) translateY(-5px); }
 html body:not(#syNever) .note.legal::before {
-  background: rgba(198, 118, 78, .42);
-  transform: translateX(-50%) rotate(-2.2deg);
+  background: rgba(198, 118, 78, .42); transform: translateX(-50%) rotate(-2.2deg);
 }
-html body:not(#syNever) .note.legal .note-pane { position: relative; padding-top: 6px; }
-/* a faint clause stamp so the card reads as a document, not an advert */
-html body:not(#syNever) .note-stamp {
-  position: absolute; right: 2px; top: -2px;
-  font: 700 9px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .14em; text-transform: uppercase;
-  color: rgba(156, 69, 34, .5);
-  border: 1px solid rgba(188, 91, 51, .28);
-  border-radius: 4px; padding: 3px 5px;
-  transform: rotate(-3deg);
-}
-html body:not(#syNever) .note.legal .note-q { padding-right: 78px; }
-html body:not(#syNever) .note.legal .note-fine strong { color: #8A6A4E; font-weight: 700; }
+html body:not(#syNever) .note.legal .note-fine { font-size: 12px; color: #9C866B; }
+html body:not(#syNever) .note.legal .note-q { font-size: clamp(15.5px, 1.5vw, 18.5px); }
 
-/* ---------- 3. document skin ---------- */
-html body:not(#syNever) .lg-wrap {
-  max-width: 1200px; margin: 0 auto;
-  display: grid; grid-template-columns: minmax(0, 246px) minmax(0, 1fr);
-  gap: clamp(24px, 3.6vw, 54px);
-  padding: clamp(28px, 4vw, 52px) 0 8px;
-  align-items: start;
+/* ---------- the principle ticker ---------- */
+html body:not(#syNever) .lg-marq {
+  position: relative; overflow: hidden;
+  border-bottom: 1px solid var(--line, #EADCC8);
+  background: linear-gradient(90deg, #FBF3E6, #FDF8EF 40%, #F8EEE0);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
 }
+html body:not(#syNever) .lg-marq { width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+html body:not(#syNever) .lg-marq-in {
+  display: flex !important; flex: 0 0 auto;
+  width: max-content !important; max-width: none !important; min-width: 0 !important;
+  animation: lgMarq 44s linear infinite;
+}
+html body:not(#syNever) .lg-marq-in > ul { flex: 0 0 auto; width: auto !important; }
+html body:not(#syNever) .lg-marq-in li { flex: 0 0 auto; }
+html body:not(#syNever) .lg-marq:hover .lg-marq-in { animation-play-state: paused; }
+html body:not(#syNever) .lg-marq ul { display: flex; margin: 0; padding: 0; list-style: none; }
+html body:not(#syNever) .lg-marq li {
+  display: inline-flex; align-items: center; gap: 20px;
+  padding: 11px 20px 11px 0;
+  font: italic 600 14.5px/1 var(--font-display, "Playfair Display", Georgia, serif);
+  color: #7C4324; white-space: nowrap;
+}
+html body:not(#syNever) .lg-marq li::after {
+  content: "✦"; font-style: normal; font-size: 10px; color: rgba(188, 91, 51, .7);
+}
+@keyframes lgMarq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-/* sticky contents rail */
-html body:not(#syNever) .lg-rail {
-  position: sticky; top: 108px;
+/* ---------- the policy switcher: the pages know about each other ---------- */
+html body:not(#syNever) .lg-tabs {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  justify-content: center;
+  padding: clamp(18px, 2.4vw, 28px) 0 0;
+}
+html body:not(#syNever) .lg-tabs a {
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 16px; border-radius: 999px;
   border: 1px solid var(--line, #EADCC8);
-  border-radius: 14px;
-  background: rgba(255, 253, 248, .82);
-  padding: 16px 14px 12px;
-  box-shadow: 0 24px 50px -44px rgba(36, 22, 16, .7);
+  background: rgba(255, 253, 248, .85);
+  font: 600 12px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .02em; color: #5A4433; text-decoration: none;
+  transition: transform .35s var(--ease, ease), color .3s, border-color .3s, background .3s, box-shadow .35s;
 }
-html body:not(#syNever) .lg-rail h2 {
-  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .16em; text-transform: uppercase;
-  color: var(--muted, #7A6A58);
-  margin: 0 0 12px; padding: 0 0 10px;
-  border-bottom: 1px solid var(--line, #EADCC8);
+html body:not(#syNever) .lg-tabs a::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(188, 91, 51, .12), transparent 70%);
+  opacity: 0; transition: opacity .35s;
 }
-html body:not(#syNever) .lg-rail ol {
-  margin: 0; padding: 0; list-style: none; counter-reset: lg;
-  display: flex; flex-direction: column; gap: 1px;
+html body:not(#syNever) .lg-tabs a:hover {
+  transform: translateY(-2px); color: var(--accent-dark, #9C4522);
+  border-color: rgba(188, 91, 51, .4); box-shadow: 0 12px 24px -20px rgba(36, 22, 16, .8);
 }
-html body:not(#syNever) .lg-rail li { counter-increment: lg; }
-html body:not(#syNever) .lg-rail a {
-  display: flex; gap: 9px; align-items: baseline;
-  padding: 7px 8px; border-radius: 8px;
-  font: 500 13px/1.35 var(--font-body, Inter, sans-serif);
-  color: #4A382C; text-decoration: none;
-  transition: background .2s, color .2s, padding-left .25s var(--ease, ease);
+html body:not(#syNever) .lg-tabs a:hover::before { opacity: 1; }
+html body:not(#syNever) .lg-tabs a.on {
+  background: linear-gradient(135deg, #9C4522, #7C3E20);
+  border-color: #7C3E20; color: #FFF3E3;
+  box-shadow: 0 14px 26px -20px rgba(36, 22, 16, .9);
 }
-html body:not(#syNever) .lg-rail a::before {
-  content: counter(lg, decimal-leading-zero);
-  font: 700 9.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .06em; color: rgba(188, 91, 51, .55);
-  padding-top: 2px; transition: color .2s;
+html body:not(#syNever) .lg-tabs a.on::after {
+  content: "•"; margin-left: 2px; color: #FFCF9E;
 }
-html body:not(#syNever) .lg-rail a:hover,
-html body:not(#syNever) .lg-rail a.on {
-  background: var(--accent-soft, #F6E3D3); color: var(--accent-dark, #9C4522);
-  padding-left: 12px;
-}
-html body:not(#syNever) .lg-rail a:hover::before,
-html body:not(#syNever) .lg-rail a.on::before { color: var(--accent, #BC5B33); }
-html body:not(#syNever) .lg-rail .lg-rail-foot {
-  margin: 14px 0 0; padding-top: 12px;
-  border-top: 1px dashed var(--line, #EADCC8);
-  font: 400 11.5px/1.55 var(--font-body, Inter, sans-serif);
-  color: var(--muted, #7A6A58);
-}
-html body:not(#syNever) .lg-rail .lg-rail-foot a { color: var(--accent-dark, #9C4522); }
 
-/* the document itself */
-html body:not(#syNever) .lg-doc { min-width: 0; }
-html body:not(#syNever) .lg-doc > section {
-  padding: 0 0 clamp(22px, 3vw, 34px);
-  margin: 0 0 clamp(22px, 3vw, 30px);
-  border-bottom: 1px solid var(--line, #EADCC8);
-  scroll-margin-top: 118px;
-}
-html body:not(#syNever) .lg-doc > section:last-of-type { border-bottom: 0; }
-html body:not(#syNever) .lg-doc h2 {
-  display: flex; align-items: baseline; gap: 12px;
-  font: 700 clamp(21px, 2.4vw, 29px)/1.2 var(--font-display, "Playfair Display", Georgia, serif);
-  letter-spacing: -.01em; color: var(--ink, #241610);
-  margin: 0 0 12px;
-}
-html body:not(#syNever) .lg-doc h2 em { font-style: normal; color: var(--accent-dark, #9C4522); }
-html body:not(#syNever) .lg-n {
-  flex: 0 0 auto;
-  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .08em; color: var(--accent, #BC5B33);
-  background: rgba(246, 227, 211, .75);
-  border-radius: 5px; padding: 5px 7px;
-  transform: translateY(-3px);
-}
-html body:not(#syNever) .lg-doc p {
-  margin: 0 0 13px; line-height: 1.78; color: #33241A; max-width: 76ch;
-}
-html body:not(#syNever) .lg-doc p strong { color: var(--ink, #241610); }
-html body:not(#syNever) .lg-doc a { color: var(--accent-dark, #9C4522); text-underline-offset: 2px; }
-html body:not(#syNever) .lg-doc ul, html body:not(#syNever) .lg-doc ol {
-  margin: 0 0 14px; padding-left: 0; list-style: none; max-width: 76ch;
-}
-html body:not(#syNever) .lg-doc li {
-  position: relative; padding: 0 0 9px 24px; line-height: 1.72; color: #33241A;
-}
-html body:not(#syNever) .lg-doc ul > li::before {
-  content: ""; position: absolute; left: 4px; top: 10px;
-  width: 7px; height: 7px; border-radius: 2px;
-  background: rgba(188, 91, 51, .55); transform: rotate(45deg);
-}
-html body:not(#syNever) .lg-doc ol { counter-reset: lgli; }
-html body:not(#syNever) .lg-doc ol > li { counter-increment: lgli; }
-html body:not(#syNever) .lg-doc ol > li::before {
-  content: counter(lgli) "."; position: absolute; left: 0; top: 0;
-  font: 700 12px/1.72 var(--font-body, Inter, sans-serif);
-  color: var(--accent, #BC5B33);
-}
-html body:not(#syNever) .lg-doc li b, html body:not(#syNever) .lg-doc li strong { color: var(--ink, #241610); }
-
-/* a plain-language "in one line" callout */
+/* ---------- callout: how to use this page ---------- */
 html body:not(#syNever) .lg-line {
-  display: flex; gap: 14px; align-items: flex-start;
-  margin: 0 0 18px; padding: 15px 18px;
-  border-radius: 12px;
-  background: linear-gradient(120deg, rgba(246, 227, 211, .75), rgba(253, 247, 236, .55));
+  display: flex; gap: 15px; align-items: flex-start;
+  margin: 4px 0 22px; padding: 17px 20px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, rgba(246, 227, 211, .8), rgba(253, 247, 236, .6));
   border: 1px solid rgba(188, 91, 51, .22);
   border-left: 3px solid var(--accent, #BC5B33);
+  transition: transform .4s var(--ease, ease), box-shadow .4s;
 }
-html body:not(#syNever) .lg-line svg { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 3px; color: var(--accent-dark, #9C4522); }
-html body:not(#syNever) .lg-line p { margin: 0; font-size: 14.5px; line-height: 1.68; color: #4A2F20; }
+html body:not(#syNever) .lg-line:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px -34px rgba(36, 22, 16, .85);
+}
+html body:not(#syNever) .lg-line svg {
+  flex: 0 0 auto; width: 19px; height: 19px; margin-top: 3px;
+  color: var(--accent-dark, #9C4522);
+}
+html body:not(#syNever) .lg-line p { margin: 0; font-size: 14.8px; line-height: 1.68; color: #4A2F20; }
 html body:not(#syNever) .lg-line p b { color: var(--ink, #241610); }
 
-/* card grid used inside a clause */
+/* ---------- card grid ---------- */
 html body:not(#syNever) .lg-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px; margin: 0 0 16px;
+  gap: 14px; margin: 6px 0 18px;
 }
 html body:not(#syNever) .lg-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html body:not(#syNever) .lg-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 html body:not(#syNever) .lg-card {
   position: relative; overflow: hidden;
-  padding: 15px 16px; border-radius: 12px;
-  background: var(--surface, #FFFDF8);
+  padding: 18px 18px 17px; border-radius: 14px;
+  background: linear-gradient(180deg, #FFFDF8, #FEF8EE);
   border: 1px solid var(--line, #EADCC8);
-  transition: transform .35s var(--ease, ease), box-shadow .35s, border-color .35s;
+  transition: transform .45s var(--ease, ease), box-shadow .45s, border-color .3s;
+}
+html body:not(#syNever) .lg-card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+  background: linear-gradient(90deg, #BC5B33, #E0A05F);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .6s var(--ease, ease);
 }
 html body:not(#syNever) .lg-card::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit;
-  background: linear-gradient(130deg, rgba(188, 91, 51, .1), transparent 58%);
-  opacity: 0; transition: opacity .35s;
+  background: linear-gradient(130deg, rgba(188, 91, 51, .09), transparent 58%);
+  opacity: 0; transition: opacity .4s;
 }
 html body:not(#syNever) .lg-card:hover {
-  transform: translateY(-3px); border-color: rgba(188, 91, 51, .35);
-  box-shadow: 0 20px 40px -32px rgba(36, 22, 16, .8);
+  transform: translateY(-6px); border-color: #DCC3A0;
+  box-shadow: 0 30px 56px -42px rgba(36, 22, 16, .85);
 }
+html body:not(#syNever) .lg-card:hover::before { transform: scaleX(1); }
 html body:not(#syNever) .lg-card:hover::after { opacity: 1; }
+html body:not(#syNever) .lg-card .lg-ico {
+  position: relative; display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 11px;
+  background: var(--accent-soft, #F6E3D3); color: var(--accent-dark, #9C4522);
+  margin: 0 0 12px;
+  transition: transform .45s var(--ease, ease), background .3s;
+}
+html body:not(#syNever) .lg-card:hover .lg-ico { transform: rotate(-6deg) scale(1.08); background: #F2D8C2; }
+html body:not(#syNever) .lg-card .lg-ico svg { width: 18px; height: 18px; }
 html body:not(#syNever) .lg-card h3 {
-  position: relative;
-  margin: 0 0 5px; font: 700 14.5px/1.3 var(--font-body, Inter, sans-serif);
+  position: relative; margin: 0 0 5px;
+  font: 700 15px/1.3 var(--font-body, Inter, sans-serif);
   color: var(--ink, #241610); letter-spacing: -.005em;
 }
 html body:not(#syNever) .lg-card p {
-  position: relative; margin: 0; font-size: 13.2px; line-height: 1.6; color: #4A382C;
-}
-html body:not(#syNever) .lg-card code {
-  font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
-  background: rgba(246, 227, 211, .8); color: var(--accent-dark, #9C4522);
-  padding: 2px 5px; border-radius: 4px;
+  position: relative; margin: 0; font-size: 13.4px; line-height: 1.62; color: #4A382C;
 }
 
-/* a two-column do / never table */
-html body:not(#syNever) .lg-split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 16px; }
-html body:not(#syNever) .lg-box { border-radius: 12px; padding: 15px 17px; border: 1px solid var(--line, #EADCC8); background: var(--surface, #FFFDF8); }
+/* ---------- do / never ---------- */
+html body:not(#syNever) .lg-split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 6px 0 18px;
+}
+html body:not(#syNever) .lg-box {
+  position: relative; overflow: hidden;
+  border-radius: 14px; padding: 18px 20px;
+  border: 1px solid var(--line, #EADCC8);
+  transition: transform .45s var(--ease, ease), box-shadow .45s;
+}
+html body:not(#syNever) .lg-box:hover {
+  transform: translateY(-4px); box-shadow: 0 26px 48px -40px rgba(36, 22, 16, .9);
+}
 html body:not(#syNever) .lg-box h3 {
-  margin: 0 0 9px; font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .14em; text-transform: uppercase; color: var(--muted, #7A6A58);
+  margin: 0 0 11px;
+  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .14em; text-transform: uppercase;
 }
 html body:not(#syNever) .lg-box ul { margin: 0; padding: 0; list-style: none; }
-html body:not(#syNever) .lg-box li { position: relative; padding: 0 0 7px 22px; font-size: 13.4px; line-height: 1.6; color: #3A2A1E; }
+html body:not(#syNever) .lg-box li {
+  position: relative; padding: 0 0 8px 24px;
+  font-size: 13.6px; line-height: 1.6; color: #3A2A1E;
+  transition: transform .3s var(--ease, ease), color .3s;
+}
+html body:not(#syNever) .lg-box li:hover { transform: translateX(3px); color: #241610; }
 html body:not(#syNever) .lg-box li::before {
   position: absolute; left: 0; top: 0; font-weight: 700; font-size: 12px;
 }
-html body:not(#syNever) .lg-box.yes { border-color: rgba(90, 122, 74, .35); background: linear-gradient(160deg, rgba(243, 248, 236, .9), #FFFDF8); }
+html body:not(#syNever) .lg-box.yes {
+  border-color: rgba(90, 122, 74, .35);
+  background: linear-gradient(160deg, rgba(243, 248, 236, .92), #FFFDF8);
+}
 html body:not(#syNever) .lg-box.yes h3 { color: #4C6B3C; }
 html body:not(#syNever) .lg-box.yes li::before { content: "✓"; color: #5A7A4A; }
-html body:not(#syNever) .lg-box.no { border-color: rgba(160, 58, 34, .3); background: linear-gradient(160deg, rgba(252, 240, 235, .9), #FFFDF8); }
+html body:not(#syNever) .lg-box.no {
+  border-color: rgba(160, 58, 34, .3);
+  background: linear-gradient(160deg, rgba(252, 240, 235, .92), #FFFDF8);
+}
 html body:not(#syNever) .lg-box.no h3 { color: #A03A22; }
 html body:not(#syNever) .lg-box.no li::before { content: "✕"; color: #A03A22; }
 
-/* the closing signature block */
+/* ---------- the method strip (how figures are prepared) ---------- */
+html body:not(#syNever) .lg-steps {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px; margin: 6px 0 18px; padding: 0; list-style: none;
+}
+html body:not(#syNever) .lg-step {
+  position: relative; padding: 20px 18px 18px; border-radius: 14px;
+  background: var(--surface, #FFFDF8);
+  border: 1px solid var(--line, #EADCC8);
+  transition: transform .45s var(--ease, ease), box-shadow .45s, border-color .3s;
+}
+html body:not(#syNever) .lg-step:hover {
+  transform: translateY(-6px); border-color: #DCC3A0;
+  box-shadow: 0 28px 52px -40px rgba(36, 22, 16, .85);
+}
+html body:not(#syNever) .lg-step .lg-ico {
+  display: grid; place-items: center; width: 34px; height: 34px;
+  border-radius: 10px; background: var(--accent-soft, #F6E3D3);
+  color: var(--accent-dark, #9C4522); margin: 0 0 12px;
+  transition: transform .45s var(--ease, ease);
+}
+html body:not(#syNever) .lg-step:hover .lg-ico { transform: rotate(7deg) scale(1.07); }
+html body:not(#syNever) .lg-step .lg-ico svg { width: 17px; height: 17px; }
+html body:not(#syNever) .lg-step b {
+  display: block; font: 700 14.5px/1.3 var(--font-body, Inter, sans-serif);
+  color: var(--ink, #241610); margin: 0 0 4px;
+}
+html body:not(#syNever) .lg-step span { font-size: 13.2px; line-height: 1.6; color: #4A382C; }
+
+/* ---------- the certainty ladder ---------- */
+html body:not(#syNever) .lg-ladder {
+  margin: 6px 0 18px; padding: 0; list-style: none;
+  display: flex; flex-direction: column; gap: 10px;
+}
+html body:not(#syNever) .lg-ladder li {
+  display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 10px 18px;
+  align-items: center;
+  padding: 14px 18px; border-radius: 13px;
+  background: var(--surface, #FFFDF8);
+  border: 1px solid var(--line, #EADCC8);
+  transition: transform .4s var(--ease, ease), border-color .3s, box-shadow .4s;
+}
+html body:not(#syNever) .lg-ladder li:hover {
+  transform: translateX(4px); border-color: #DCC3A0;
+  box-shadow: 0 20px 40px -34px rgba(36, 22, 16, .8);
+}
+html body:not(#syNever) .lg-ladder .lg-rung {
+  font: italic 700 16px/1.2 var(--font-display, "Playfair Display", Georgia, serif);
+  color: var(--accent-dark, #9C4522);
+}
+html body:not(#syNever) .lg-ladder .lg-bar {
+  position: relative; height: 5px; border-radius: 99px;
+  background: rgba(188, 91, 51, .14); overflow: hidden; margin-bottom: 7px;
+}
+html body:not(#syNever) .lg-ladder .lg-bar i {
+  position: absolute; inset: 0 auto 0 0; width: 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #BC5B33, #E0A05F);
+  transition: width 1.1s var(--ease, ease);
+}
+html body:not(#syNever) .lg-ladder li.in .lg-bar i { width: var(--w, 60%); }
+html body:not(#syNever) .lg-ladder p { margin: 0; font-size: 13.4px; line-height: 1.6; color: #4A382C; max-width: none; }
+
+/* ---------- misconceptions ---------- */
+html body:not(#syNever) .lg-myths {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px; margin: 6px 0 18px;
+}
+html body:not(#syNever) .lg-myth {
+  position: relative; overflow: hidden;
+  padding: 22px 22px 20px 26px; border-radius: 14px;
+  background: linear-gradient(170deg, #FFFDF8, #FCF5E9);
+  border: 1px solid var(--line, #EADCC8);
+  transition: transform .45s var(--ease, ease), box-shadow .45s, border-color .3s;
+}
+html body:not(#syNever) .lg-myth:hover {
+  transform: translateY(-5px) rotate(-.35deg); border-color: #DCC3A0;
+  box-shadow: 0 30px 56px -44px rgba(36, 22, 16, .9);
+}
+html body:not(#syNever) .lg-myth::before {
+  content: "“"; position: absolute; left: 8px; top: 2px;
+  font: 700 54px/1 var(--font-display, "Playfair Display", Georgia, serif);
+  color: rgba(188, 91, 51, .18);
+  transition: color .4s, transform .45s var(--ease, ease);
+}
+html body:not(#syNever) .lg-myth:hover::before { color: rgba(188, 91, 51, .34); transform: translateY(-2px); }
+html body:not(#syNever) .lg-myth q {
+  display: block; quotes: none;
+  font: italic 700 16px/1.4 var(--font-display, "Playfair Display", Georgia, serif);
+  color: #7C4324; margin: 0 0 9px;
+}
+html body:not(#syNever) .lg-myth p { margin: 0; font-size: 13.5px; line-height: 1.65; color: #4A382C; }
+
+/* ---------- pull quote ---------- */
+html body:not(#syNever) .lg-quote {
+  position: relative; margin: 8px 0 20px; padding: 26px 30px 24px 34px;
+  border-left: 3px solid var(--accent, #BC5B33);
+  background: linear-gradient(120deg, rgba(246, 227, 211, .5), rgba(253, 247, 236, .2));
+  border-radius: 0 16px 16px 0;
+}
+html body:not(#syNever) .lg-quote p {
+  margin: 0; max-width: 60ch;
+  font: italic 600 clamp(18px, 1.9vw, 23px)/1.45 var(--font-display, "Playfair Display", Georgia, serif);
+  color: #6E3A20;
+}
+html body:not(#syNever) .lg-quote cite {
+  display: block; margin-top: 9px;
+  font: 600 11px/1.4 var(--font-body, Inter, sans-serif);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--muted, #7A6A58);
+  font-style: normal;
+}
+
+/* ---------- closing signature ---------- */
 html body:not(#syNever) .lg-sign {
-  margin: 4px 0 0; padding: 22px 24px;
-  border-radius: 14px;
+  margin: 10px 0 0; padding: 26px 28px;
+  border-radius: 16px;
   background: linear-gradient(150deg, #7C3E20 0%, #8A4A2A 45%, #5E2F1A 100%);
   color: #F7E9D8;
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center;
-  box-shadow: 0 30px 60px -44px rgba(36, 22, 16, .95);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: center;
+  box-shadow: 0 34px 66px -46px rgba(36, 22, 16, .95);
+  position: relative; overflow: hidden;
 }
+html body:not(#syNever) .lg-sign::before {
+  content: ""; position: absolute; inset: -40% -10% auto auto;
+  width: 380px; height: 380px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 208, 153, .18), transparent 62%);
+  animation: syFloat 9s ease-in-out infinite;
+}
+html body:not(#syNever) .lg-sign > * { position: relative; }
 html body:not(#syNever) .lg-sign h2 {
-  margin: 0 0 6px; color: #FFF7EA;
-  font: 700 clamp(20px, 2.2vw, 26px)/1.2 var(--font-display, "Playfair Display", Georgia, serif);
-  display: block;
+  margin: 0 0 7px !important; color: #FFF7EA !important;
+  font: 700 clamp(19px, 2.1vw, 25px)/1.22 var(--font-display, "Playfair Display", Georgia, serif) !important;
 }
-html body:not(#syNever) .lg-sign p { margin: 0; font-size: 13.6px; line-height: 1.62; color: rgba(255, 240, 224, .84); max-width: 54ch; }
+html body:not(#syNever) .lg-sign p {
+  margin: 0; font-size: 13.8px; line-height: 1.62;
+  color: rgba(255, 240, 224, .85); max-width: 56ch;
+}
 html body:not(#syNever) .lg-sign .lg-sig-name {
   font: italic 700 15px/1.3 var(--font-display, "Playfair Display", Georgia, serif);
-  color: #FFE9CF; margin: 10px 0 0;
+  color: #FFE9CF; margin: 12px 0 0;
 }
-html body:not(#syNever) .lg-sign .lg-sig-name span { display: block; font: 600 11px/1.5 var(--font-body, Inter, sans-serif); font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 233, 207, .6); margin-top: 4px; }
-html body:not(#syNever) .lg-sign a.lg-btn {
+html body:not(#syNever) .lg-sign .lg-sig-name span {
+  display: block; font: 600 10.5px/1.5 var(--font-body, Inter, sans-serif);
+  font-style: normal; letter-spacing: .12em; text-transform: uppercase;
+  color: rgba(255, 233, 207, .62); margin-top: 5px;
+}
+html body:not(#syNever) .lg-sign a.lg-btn,
+html body:not(#syNever) .lg-sign a.lg-btn2 {
   display: inline-flex; align-items: center; gap: 9px;
   padding: 12px 20px; border-radius: 999px;
-  background: #FFF7EA; color: #7C3E20;
   font: 700 11.5px/1 var(--font-body, Inter, sans-serif);
   letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
   white-space: nowrap;
-  transition: transform .3s var(--ease, ease), box-shadow .3s;
+  transition: transform .3s var(--ease, ease), box-shadow .3s, background .3s, color .3s;
 }
-html body:not(#syNever) .lg-sign a.lg-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 26px -16px rgba(0, 0, 0, .7); }
+html body:not(#syNever) .lg-sign a.lg-btn { background: #FFF7EA; color: #7C3E20; }
+html body:not(#syNever) .lg-sign a.lg-btn:hover { transform: translateY(-2px); box-shadow: 0 16px 28px -16px rgba(0, 0, 0, .7); }
+html body:not(#syNever) .lg-sign .lg-sig-acts { display: flex; flex-direction: column; gap: 9px; align-items: flex-end; }
+html body:not(#syNever) .lg-sign a.lg-btn2 {
+  background: rgba(255, 247, 234, .1); color: #FFE6C9;
+  border: 1px solid rgba(255, 233, 207, .32);
+}
+html body:not(#syNever) .lg-sign a.lg-btn2:hover { background: rgba(255, 247, 234, .2); transform: translateY(-2px); }
 
-/* ---------- 4. responsive ---------- */
+/* ---------- responsive ---------- */
 @media (max-width: 980px) {
-  html body:not(#syNever) .lg-wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  html body:not(#syNever) .lg-rail { position: static; order: -1; }
-  html body:not(#syNever) .lg-rail ol { flex-direction: row; flex-wrap: wrap; gap: 6px; }
-  html body:not(#syNever) .lg-rail a { padding: 6px 10px; background: rgba(246, 227, 211, .5); border-radius: 999px; font-size: 12px; }
-  html body:not(#syNever) .lg-rail a::before { display: none; }
-  html body:not(#syNever) .lg-rail a:hover, html body:not(#syNever) .lg-rail a.on { padding-left: 10px; }
-  html body:not(#syNever) .lg-rail .lg-rail-foot { display: none; }
-  html body:not(#syNever) .lg-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body:not(#syNever) .lg-grid.three, html body:not(#syNever) .lg-grid.four,
+  html body:not(#syNever) .lg-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
-  html body:not(#syNever) .lg-grid, html body:not(#syNever) .lg-grid.three, html body:not(#syNever) .lg-split { grid-template-columns: minmax(0, 1fr); }
-  html body:not(#syNever) .lg-sign { grid-template-columns: minmax(0, 1fr); padding: 20px 18px; }
-  html body:not(#syNever) .lg-doc h2 { flex-wrap: wrap; gap: 8px; }
+  html body:not(#syNever) .lg-grid, html body:not(#syNever) .lg-grid.three,
+  html body:not(#syNever) .lg-grid.four, html body:not(#syNever) .lg-split,
+  html body:not(#syNever) .lg-steps, html body:not(#syNever) .lg-myths { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .lg-sign { grid-template-columns: minmax(0, 1fr); padding: 22px 18px; }
+  html body:not(#syNever) .lg-sign .lg-sig-acts { align-items: flex-start; }
+  html body:not(#syNever) .lg-ladder li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   html body:not(#syNever) .lg-meta { gap: 7px; }
   html body:not(#syNever) .lg-meta li { padding: 6px 10px; font-size: 11px; }
+  html body:not(#syNever) .lg-quote { padding: 20px 20px 18px 22px; }
+  html body:not(#syNever) .lg-tabs { gap: 6px; justify-content: flex-start; }
+  html body:not(#syNever) .lg-tabs a { padding: 8px 13px; font-size: 11.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-meta li,
-  html body:not(#syNever) .lg-rail a { transition: none; }
+  html body:not(#syNever) .lg-marq-in { animation: none; }
+  html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-step,
+  html body:not(#syNever) .lg-box, html body:not(#syNever) .lg-myth,
+  html body:not(#syNever) .lg-ladder li, html body:not(#syNever) .lg-meta li,
+  html body:not(#syNever) .lg-tabs a { transition: none; }
+  html body:not(#syNever) .lg-ladder .lg-bar i { transition: none; }
 }
 
-/* hero layout fixes for the legal hero */
-html body:not(#syNever) .hero.legal .hero-copy { min-width: 0; }
-html body:not(#syNever) .hero.legal h1 { font-size: clamp(26px, 3.5vw, 44px); }
-html body:not(#syNever) .hero.legal .flip { min-width: 0; }
-html body:not(#syNever) .hero.legal .lg-meta { margin: 18px 0 12px; }
-html body:not(#syNever) .hero.legal .hero-trust { margin-top: 2px; }
-html body:not(#syNever) .note.legal .note-fine { font-size: 12px; color: #9C866B; }
-/* the stamp sits under the tape, and the title clears it */
-html body:not(#syNever) .note.legal .note-top { padding-right: 84px; }
-html body:not(#syNever) .note.legal .note-stamp { top: -4px; }
-html body:not(#syNever) .note.legal .note-q { padding-right: 0; }
-/* the contents rail heading is a small label, not a big title */
-html body:not(#syNever) .lg-rail h2 { font-size: 10.5px; letter-spacing: .16em; }
-
-/* the theme pins every h2 to 27px !important — these two need their own scale */
-html body:not(#syNever) .lg-rail h2 {
-  font: 700 11px/1 var(--font-body, Inter, sans-serif) !important;
-  letter-spacing: .16em !important; text-transform: uppercase !important;
-}
-html body:not(#syNever) .lg-doc h2 {
-  font-size: clamp(20px, 2.2vw, 27px) !important;
-  line-height: 1.24 !important;
-  font-family: var(--font-display, "Playfair Display", Georgia, serif) !important;
-  font-weight: 700 !important;
-}
-html body:not(#syNever) .lg-sign h2 {
-  font-size: clamp(19px, 2.1vw, 25px) !important;
-  color: #FFF7EA !important;
-  font-family: var(--font-display, "Playfair Display", Georgia, serif) !important;
-}
-
-/* the mobile contents list: two tidy columns, not a tall chip stack */
-@media (max-width: 980px) {
-  html body:not(#syNever) .lg-rail { padding: 13px 12px 10px; }
-  html body:not(#syNever) .lg-rail ol {
-    display: grid !important; grid-template-columns: 1fr 1fr; gap: 5px;
+/* ---------- mobile refinements ---------- */
+@media (max-width: 700px) {
+  /* the stance strip becomes a two-line wrap of smaller pills, not a stack */
+  html body:not(#syNever) .lg-meta { gap: 6px; margin: 16px 0 12px; }
+  html body:not(#syNever) .lg-meta li { padding: 5px 9px; gap: 5px; font-size: 10.5px; }
+  html body:not(#syNever) .lg-meta b { font-size: 9px; letter-spacing: .1em; }
+  html body:not(#syNever) .lg-meta span { font-size: 11.5px; }
+  html body:not(#syNever) .hero.legal .hero-trust { font-size: 11.5px; gap: 6px 16px; }
+  /* the page switcher scrolls sideways rather than wrapping into a wall */
+  html body:not(#syNever) .lg-tabs {
+    flex-wrap: nowrap !important; overflow-x: auto; justify-content: flex-start;
+    padding: 14px 16px 2px; gap: 7px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
   }
-  html body:not(#syNever) .lg-rail a {
-    display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    font-size: 11.5px; padding: 6px 9px; border: 1px solid rgba(234, 220, 200, .9);
-  }
-  html body:not(#syNever) .lg-rail a:hover, html body:not(#syNever) .lg-rail a.on { padding-left: 9px; }
+  html body:not(#syNever) .lg-tabs::-webkit-scrollbar { display: none; }
+  html body:not(#syNever) .lg-tabs a { flex: 0 0 auto; padding: 8px 13px; font-size: 11.5px; }
+  /* cards: softer lift, tighter padding on a phone */
+  html body:not(#syNever) .ab-sec > h2 { max-width: none; }
+  html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-step { padding: 16px 15px; }
+  html body:not(#syNever) .lg-card:hover, html body:not(#syNever) .lg-step:hover,
+  html body:not(#syNever) .lg-box:hover, html body:not(#syNever) .lg-myth:hover { transform: translateY(-3px); }
+  html body:not(#syNever) .lg-marq li { font-size: 13px; padding: 9px 16px 9px 0; }
 }
-@media (max-width: 560px) {
-  html body:not(#syNever) .lg-rail a { font-size: 11px; padding: 5px 8px; }
+
+/* five pills must sit on two lines, not four */
+@media (max-width: 700px) {
+  html body:not(#syNever) .hero.legal .lg-meta { display: flex !important; flex-wrap: wrap !important; max-width: 100% !important; }
+  html body:not(#syNever) .hero.legal .lg-meta li {
+    flex: 0 0 auto !important; width: auto !important; min-width: 0 !important;
+  }
+}
+
+/* keep the stance strip to two dense lines on a phone */
+@media (max-width: 480px) {
+  html body:not(#syNever) .hero.legal .lg-meta { gap: 5px !important; }
+  html body:not(#syNever) .hero.legal .lg-meta li { padding: 4px 8px !important; gap: 4px !important; }
+  html body:not(#syNever) .hero.legal .lg-meta b { font-size: 8.5px !important; letter-spacing: .08em !important; }
+  html body:not(#syNever) .hero.legal .lg-meta span { font-size: 11px !important; }
 }
