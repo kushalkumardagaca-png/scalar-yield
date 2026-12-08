@@ -3,13 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Scalar Yield</title>
-</head>
-<body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#F8F0E3;color:#241610;font-family:Georgia,serif;text-align:center">
-<div>
-  <p style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9C4522;font-family:Helvetica,Arial,sans-serif">Scalar Yield</p>
-  <p style="font-size:28px;margin:14px 0 0">The site is being rebuilt.</p>
+<title>Scalar Yield — header &amp; footer</title>
+<style>
+/* --- fonts (local files, no network) --- */
+@font-face{font-family:"Playfair Display";src:url("/fonts/playfair.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
+
+/* --- theme tokens (from the Milled Edge :root block) --- */
+:root{
+  --paper:#F8F0E3; --surface:#FFFDF8; --ink:#241610; --muted:#7A6A58;
+  --accent:#BC5B33; --accent-dark:#9C4522; --accent-soft:#F6E3D3; --line:#EADCC8;
+  --footer-bg:#1D1109;
+  --font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --me-max:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:400 16.5px/1.78 var(--font-body);-webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility}
+a{color:inherit}
+img{display:block}
+</style>
+<link rel="stylesheet" href="/assets/me-theme.css">
+
+<!-- ============================== HEADER ============================== -->
+<div class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="tb-logo" href="/" title="SCALAR YIELD home">
+      <img alt="SCALAR YIELD" height="48" src="/brand/icon-192.png" width="48">
+    </a>
+    <div class="tb-mid">
+      <a class="topbar-title" href="/">
+        <span class="tb-a"><span class="tb-word">SCALAR</span><span class="tb-edge">YIELD</span></span>
+      </a>
+      <span class="tb-tagline">Money decisions, settled by arithmetic — not opinion.</span>
+    </div>
+    <div class="tb-acts">
+      <button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this site" class="tb-act" id="searchToggle" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg>
+      </button>
+      <button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+  </div>
 </div>
+
+<nav class="kd-nav widget-content" aria-label="Main">
+  <h2 class="title" style="display:none">Menu Pages</h2>
+  <ul class="tabs kd-r1">
+    <li><a class="kd-n1" href="/calculators/"><b aria-hidden="true">01</b><span>Personal<br>Calculators</span><em aria-hidden="true"></em></a></li>
+    <li><a class="kd-n1" href="/money-atlas/"><b aria-hidden="true">02</b><span>Money<br>Atlas</span><em aria-hidden="true"></em></a></li>
+    <li><a class="kd-n1" href="/corporate-calculators/"><b aria-hidden="true">03</b><span>For<br>Corporate</span><em aria-hidden="true"></em></a></li>
+  </ul>
+  <ul class="tabs kd-r2">
+    <li><a href="/about/">About Us</a></li>
+    <li><a href="/contact/">Contact Us</a></li>
+    <li><a href="/disclaimer/">Financial Disclaimer</a></li>
+    <li><a href="/privacy/">Privacy Policy</a></li>
+    <li><a href="/terms/">Terms &amp; Conditions</a></li>
+  </ul>
+</nav>
+
+<main class="spacer"></main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="footer-dir">
+    <div class="ft-intro">
+      <div class="ft-identity">
+        <b>SCALAR YIELD</b>
+        <span class="ft-by">By Kushal Kumar Daga</span>
+        <p>Money decisions, settled by arithmetic — not opinion.</p>
+        <div class="fd-soc">
+          <a aria-label="Email" href="mailto:scalaryield.official@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="13" rx="1.5" width="18" x="3" y="5.5"></rect><path d="m4 7.5 8 5.5 8-5.5"></path></svg></a>
+          <a aria-label="Instagram" href="https://www.instagram.com/scalaryield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="16" rx="4.6" width="16" x="4" y="4"></rect><circle cx="12" cy="12" r="3.7"></circle><circle cx="16.9" cy="7.1" r=".9"></circle></svg></a>
+          <a aria-label="X" href="https://x.com/ScalarYield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l7.2 9.1L4.4 20h2.3l5.6-5.9 4.6 5.9H20l-7.5-9.5L19.4 4h-2.3l-5.1 5.4L7.8 4H4Z"></path></svg></a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/company/scalar-yield/" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="12" rx="1.5" width="4" x="3.5" y="9"></rect><circle cx="5.5" cy="5.6" r="2.1"></circle><path d="M10.5 21V9h4v1.7c.8-1.2 2-1.9 3.6-1.9 2.5 0 4.4 1.8 4.4 4.9V21h-4v-6.7c0-1.5-.6-2.4-1.9-2.4-1.3 0-2.1.9-2.1 2.4V21h-4Z"></path></svg></a>
+          <a aria-label="Facebook" href="https://www.facebook.com/scalaryield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.6 1.7-1.6H17V3.8c-.3 0-1.4-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3h2.8v8"></path></svg></a>
+          <a aria-label="Bluesky" href="https://bsky.app/profile/scalaryield.bsky.social" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 11c-1.2-2.5-4.4-6-7.3-8C2 1.2 1 1.5 1 4.2c0 .6.3 5.2.5 5.9.8 2.6 3.7 3.5 6.3 3-4.5.7-5.7 3-3.2 5.3 4.8 4.4 6.8-1 7.4-2.7.6 1.7 2.1 7.1 7.3 2.7 2.7-2.3 1.2-4.6-3.3-5.3 2.6.5 5.5-.4 6.3-3 .2-.7.5-5.3.5-5.9C23 1.5 22 1.2 19.3 3 16.4 5 13.2 8.5 12 11Z"></path></svg></a>
+          <a aria-label="Tumblr" href="https://www.tumblr.com/scalaryield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 21c-4.1 0-6-2.4-6-5.8V10H5V6.7c3.2-1.1 4.6-3.5 4.8-5.7H13v5h4v4h-4v4.5c0 1.7.9 2.3 2.1 2.3.7 0 1.3-.2 1.9-.5V20c-.8.6-1.8 1-3 1Z"></path></svg></a>
+        </div>
+      </div>
+      <div class="ft-pub">
+        <img alt="SCALAR YIELD" class="ft-logo" height="56" src="/brand/emblem-transparent.png" width="56">
+        <ul class="ft-facts">
+          <li><b>© 2026 SCALAR YIELD</b><span>All rights reserved · Kushal Kumar Daga</span></li>
+          <li><b>Published 5 November 2026</b><span>Independent finance desk, India</span></li>
+          <li><b>No paid placements</b><span>Education, never stock tips</span></li>
+          <li><b>Sources in the open</b><span>World Bank, BIS, RBI and exchange prints</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-groups">
+      <nav aria-labelledby="footer-explore-title" class="ft-group ft-explore">
+        <span class="ft-eyebrow">The working desk</span>
+        <h2 id="footer-explore-title">Explore</h2>
+        <ul class="ft-page-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/calculators/">Calculator</a></li>
+          <li><a href="/corporate-calculators/">For Corporate</a></li>
+          <li><a href="/money-atlas/">Money Atlas</a></li>
+          <li><a href="/commodities/">Commodities</a></li>
+        </ul>
+        <details class="ft-topics">
+          <summary>What the desks cover</summary>
+          <div class="fd-rooms">
+            <a href="/calculators/">EMI &amp; loan maths</a>
+            <a href="/calculators/#desks">SIP &amp; retirement</a>
+            <a href="/calculators/#desks">Budget &amp; emergency fund</a>
+            <a href="/corporate-calculators/">Break-even &amp; margins</a>
+            <a href="/corporate-calculators/">NPV, IRR &amp; valuation</a>
+            <a href="/money-atlas/">Policy rates by country</a>
+            <a href="/money-atlas/">Inflation &amp; real returns</a>
+            <a href="/money-atlas/">Tax and take-home</a>
+          </div>
+        </details>
+      </nav>
+      <nav aria-labelledby="footer-information-title" class="ft-group ft-information">
+        <span class="ft-eyebrow">About this publication</span>
+        <h2 id="footer-information-title">About &amp; Policies</h2>
+        <ul class="ft-page-links">
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact Us</a></li>
+          <li><a href="/disclaimer/">Financial Disclaimer</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
+          <li><a href="/terms/">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
