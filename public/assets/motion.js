@@ -42,7 +42,18 @@
     pi.classList.add('run');
   }
 
-  /* ---------- the hand-drawn underline under the headline ---------- */
+  /* ---------- wrap the chip labels so the hover underline has a target ---------- */
+  document.querySelectorAll('.kd-r1 a.kd-n1 > span').forEach(function (sp) {
+    sp.classList.add('kd-n1-label');
+  });
+  /* the chips moved: the bullet dots are gone, so re-measure the word window */
+  var fl = document.querySelector('.flip');
+  if (fl) {
+    var mx = 0;
+    fl.querySelectorAll('span').forEach(function (s) { if (s.scrollWidth > mx) mx = s.scrollWidth; });
+  }
+
+  /* ---------- a soft light that follows the pointer over the note ---------- */
   var h1 = document.querySelector('.hero h1');
   if (h1 && !document.querySelector('.squig')) {
     var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -53,8 +64,63 @@
     h1.parentNode.insertBefore(svg, h1.nextSibling);
   }
 
+  var glow = document.querySelector('.note');
+  if (glow && !glow.querySelector('.note-glow')) {
+    var g = document.createElement('span');
+    g.className = 'note-glow';
+    g.setAttribute('aria-hidden', 'true');
+    glow.insertBefore(g, glow.firstChild);
+    glow.addEventListener('mousemove', function (e) {
+      var r = glow.getBoundingClientRect();
+      g.style.left = (e.clientX - r.left) + 'px';
+      g.style.top = (e.clientY - r.top) + 'px';
+    });
+  }
+
+  /* ---------- numbers count up when the fact strip arrives ---------- */
+  function countUp(el) {
+    var raw = el.getAttribute('data-count');
+    if (!raw) return;
+    var target = parseFloat(raw);
+    var prefix = el.getAttribute('data-pre') || '';
+    var suffix = el.getAttribute('data-suf') || '';
+    var dec = (raw.split('.')[1] || '').length;
+    var t0 = null, dur = 1400;
+    function tick(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      var v = target * e;
+      var out;
+      if (dec) out = v.toFixed(dec);
+      else out = Math.round(v).toLocaleString('en-IN');
+      el.textContent = prefix + out + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var facts = document.querySelectorAll('.pg-facts b');
+  if (facts.length && !reduce) {
+    facts.forEach(function (b, idx) {
+      var txt = b.textContent.trim();
+      var m = txt.match(/^([^0-9]*)([0-9][0-9,]*\.?[0-9]*)(.*)$/);
+      if (!m) return;
+      b.setAttribute('data-count', m[2].replace(/,/g, ''));
+      b.setAttribute('data-pre', m[1]);
+      b.setAttribute('data-suf', m[3]);
+    });
+    if ('IntersectionObserver' in window) {
+      var fio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { countUp(e.target); fio.unobserve(e.target); }
+        });
+      }, { threshold: .5 });
+      facts.forEach(function (b) { fio.observe(b); });
+    }
+  }
+
   /* ---------- scroll reveals ---------- */
-  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .hero-copy > *');
+  var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub');
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
