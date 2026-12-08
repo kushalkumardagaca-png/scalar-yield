@@ -55,8 +55,8 @@ html body:not(#syNever) .flip {
   vertical-align: bottom;
   overflow: hidden;
   text-align: left;
-  min-width: 5.2em;
-  margin-right: .02em;
+  margin-right: .04em;
+  transition: width .55s cubic-bezier(.22,.61,.36,1);
 }
 html body:not(#syNever) .flip span {
   position: absolute;

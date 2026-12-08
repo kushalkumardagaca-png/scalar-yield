@@ -162,3 +162,36 @@
     tick();
   }
 })();
+
+/* ---------- legal pages: contents rail tracking + clause reveals ---------- */
+(function () {
+  var rail = document.querySelector('.lg-rail ol');
+  if (!rail) return;
+  var links = [].slice.call(rail.querySelectorAll('a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if (!secs.length) return;
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var id = '#' + e.target.id;
+        links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === id); });
+      });
+    }, { rootMargin: '-20% 0px -62% 0px', threshold: [0, 0.2] });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+  /* copy-link on every clause number */
+  document.querySelectorAll('.lg-doc > section').forEach(function (s) {
+    var n = s.querySelector('.lg-n');
+    if (!n) return;
+    n.style.cursor = 'pointer';
+    n.title = 'Copy a link to this clause';
+    n.addEventListener('click', function () {
+      var url = location.origin + location.pathname + '#' + s.id;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var old = n.textContent;
+      n.textContent = 'copied';
+      setTimeout(function () { n.textContent = old; }, 1200);
+    });
+  });
+})();

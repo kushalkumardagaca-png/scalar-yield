@@ -6,8 +6,12 @@
   'use strict';
 
   /* ---------- 1. the changing word ---------- */
-  var words = ['arithmetic', 'evidence', 'numbers', 'maths', 'clarity', 'sources'];
   var flip = document.querySelector('.flip');
+  var words = ['arithmetic', 'evidence', 'numbers', 'maths', 'clarity', 'sources'];
+  if (flip && flip.getAttribute('data-words')) {
+    var custom = flip.getAttribute('data-words').split(',').map(function (w) { return w.trim(); }).filter(Boolean);
+    if (custom.length) words = custom;
+  }
   if (flip) {
     flip.innerHTML = '';   /* the static word stays for crawlers until here */
     flip.setAttribute('aria-hidden', 'true');
@@ -17,20 +21,25 @@
       flip.appendChild(s);
     });
     var spans = flip.querySelectorAll('span');
-    /* size the window to the longest word so nothing is clipped */
-    var widest = 0;
-    spans.forEach(function (s) {
-      var w = s.getBoundingClientRect().width;
-      if (w > widest) widest = w;
-    });
-    if (widest) flip.style.minWidth = Math.ceil(widest) + 6 + 'px';
-    window.addEventListener('resize', function () {
-      var m = 0;
-      spans.forEach(function (s) { if (s.scrollWidth > m) m = s.scrollWidth; });
-      if (m) flip.style.minWidth = Math.ceil(m) + 6 + 'px';
-    });
+    /* the window is the width of the word on screen, so no gap opens before the dash */
+    var widths = [];
+    function measure() {
+      widths = [];
+      spans.forEach(function (s) {
+        s.style.width = 'auto';
+        widths.push(Math.ceil(s.getBoundingClientRect().width));
+      });
+    }
     var wi = 0;
+    function sizeTo(n) {
+      if (widths[n]) flip.style.width = widths[n] + 2 + 'px';
+    }
+    measure();
+    window.addEventListener('resize', function () { measure(); sizeTo(wi); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); sizeTo(wi); });
+    setTimeout(function () { measure(); sizeTo(wi); }, 600);
     spans[0].classList.add('on');
+    sizeTo(0);
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduce) {
       setInterval(function () {
@@ -39,6 +48,7 @@
         wi = (wi + 1) % spans.length;
         spans[wi].classList.remove('out');
         spans[wi].classList.add('on');
+        sizeTo(wi);
       }, 1900);
     }
   }

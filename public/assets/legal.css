@@ -1,0 +1,341 @@
+/* ============================================================================
+   LEGAL — policy pages (disclaimer, privacy, terms)
+   Own hero card, own note deck, one shared document skin.
+   No eyebrow / kicker labels above headings. Ever.
+   ========================================================================== */
+
+/* ---------- 1. hero, policy flavour ---------- */
+html body:not(#syNever) .hero.legal {
+  background:
+    radial-gradient(760px 380px at 88% -12%, rgba(188, 91, 51, .13), transparent 66%),
+    radial-gradient(620px 320px at 6% 108%, rgba(240, 192, 132, .16), transparent 70%),
+    linear-gradient(180deg, #FDF7EC 0%, #F8F0E3 100%);
+}
+html body:not(#syNever) .hero.legal .hero-badge {
+  border-color: rgba(156, 69, 34, .3);
+  background: rgba(246, 227, 211, .55);
+}
+/* the policy hero stacks three quiet figures under the headline */
+html body:not(#syNever) .lg-meta {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin: 20px 0 0; padding: 0; list-style: none;
+}
+html body:not(#syNever) .lg-meta li {
+  display: flex; align-items: baseline; gap: 7px;
+  padding: 7px 13px; border-radius: 999px;
+  background: rgba(255, 253, 248, .78);
+  border: 1px solid var(--line, #EADCC8);
+  font: 600 11.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .02em; color: #4A382C;
+  transition: transform .35s var(--ease, ease), box-shadow .35s, border-color .35s;
+}
+html body:not(#syNever) .lg-meta li:hover {
+  transform: translateY(-2px); border-color: rgba(188, 91, 51, .38);
+  box-shadow: 0 10px 22px -16px rgba(36, 22, 16, .6);
+}
+html body:not(#syNever) .lg-meta b {
+  font: 700 11px/1 var(--font-body, Inter, sans-serif);
+  color: var(--muted, #7A6A58); letter-spacing: .1em; text-transform: uppercase;
+}
+html body:not(#syNever) .lg-meta span {
+  font: 700 12.5px/1 var(--font-display, "Playfair Display", Georgia, serif);
+  color: var(--accent-dark, #9C4522);
+}
+
+/* ---------- 2. the policy note card: a numbered clause stub ---------- */
+html body:not(#syNever) .note.legal { transform: rotate(1.1deg); }
+html body:not(#syNever) .note.legal:hover { transform: rotate(-.2deg) translateY(-5px); }
+html body:not(#syNever) .note.legal::before {
+  background: rgba(198, 118, 78, .42);
+  transform: translateX(-50%) rotate(-2.2deg);
+}
+html body:not(#syNever) .note.legal .note-pane { position: relative; padding-top: 6px; }
+/* a faint clause stamp so the card reads as a document, not an advert */
+html body:not(#syNever) .note-stamp {
+  position: absolute; right: 2px; top: -2px;
+  font: 700 9px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .14em; text-transform: uppercase;
+  color: rgba(156, 69, 34, .5);
+  border: 1px solid rgba(188, 91, 51, .28);
+  border-radius: 4px; padding: 3px 5px;
+  transform: rotate(-3deg);
+}
+html body:not(#syNever) .note.legal .note-q { padding-right: 78px; }
+html body:not(#syNever) .note.legal .note-fine strong { color: #8A6A4E; font-weight: 700; }
+
+/* ---------- 3. document skin ---------- */
+html body:not(#syNever) .lg-wrap {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(0, 246px) minmax(0, 1fr);
+  gap: clamp(24px, 3.6vw, 54px);
+  padding: clamp(28px, 4vw, 52px) 0 8px;
+  align-items: start;
+}
+
+/* sticky contents rail */
+html body:not(#syNever) .lg-rail {
+  position: sticky; top: 108px;
+  border: 1px solid var(--line, #EADCC8);
+  border-radius: 14px;
+  background: rgba(255, 253, 248, .82);
+  padding: 16px 14px 12px;
+  box-shadow: 0 24px 50px -44px rgba(36, 22, 16, .7);
+}
+html body:not(#syNever) .lg-rail h2 {
+  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .16em; text-transform: uppercase;
+  color: var(--muted, #7A6A58);
+  margin: 0 0 12px; padding: 0 0 10px;
+  border-bottom: 1px solid var(--line, #EADCC8);
+}
+html body:not(#syNever) .lg-rail ol {
+  margin: 0; padding: 0; list-style: none; counter-reset: lg;
+  display: flex; flex-direction: column; gap: 1px;
+}
+html body:not(#syNever) .lg-rail li { counter-increment: lg; }
+html body:not(#syNever) .lg-rail a {
+  display: flex; gap: 9px; align-items: baseline;
+  padding: 7px 8px; border-radius: 8px;
+  font: 500 13px/1.35 var(--font-body, Inter, sans-serif);
+  color: #4A382C; text-decoration: none;
+  transition: background .2s, color .2s, padding-left .25s var(--ease, ease);
+}
+html body:not(#syNever) .lg-rail a::before {
+  content: counter(lg, decimal-leading-zero);
+  font: 700 9.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .06em; color: rgba(188, 91, 51, .55);
+  padding-top: 2px; transition: color .2s;
+}
+html body:not(#syNever) .lg-rail a:hover,
+html body:not(#syNever) .lg-rail a.on {
+  background: var(--accent-soft, #F6E3D3); color: var(--accent-dark, #9C4522);
+  padding-left: 12px;
+}
+html body:not(#syNever) .lg-rail a:hover::before,
+html body:not(#syNever) .lg-rail a.on::before { color: var(--accent, #BC5B33); }
+html body:not(#syNever) .lg-rail .lg-rail-foot {
+  margin: 14px 0 0; padding-top: 12px;
+  border-top: 1px dashed var(--line, #EADCC8);
+  font: 400 11.5px/1.55 var(--font-body, Inter, sans-serif);
+  color: var(--muted, #7A6A58);
+}
+html body:not(#syNever) .lg-rail .lg-rail-foot a { color: var(--accent-dark, #9C4522); }
+
+/* the document itself */
+html body:not(#syNever) .lg-doc { min-width: 0; }
+html body:not(#syNever) .lg-doc > section {
+  padding: 0 0 clamp(22px, 3vw, 34px);
+  margin: 0 0 clamp(22px, 3vw, 30px);
+  border-bottom: 1px solid var(--line, #EADCC8);
+  scroll-margin-top: 118px;
+}
+html body:not(#syNever) .lg-doc > section:last-of-type { border-bottom: 0; }
+html body:not(#syNever) .lg-doc h2 {
+  display: flex; align-items: baseline; gap: 12px;
+  font: 700 clamp(21px, 2.4vw, 29px)/1.2 var(--font-display, "Playfair Display", Georgia, serif);
+  letter-spacing: -.01em; color: var(--ink, #241610);
+  margin: 0 0 12px;
+}
+html body:not(#syNever) .lg-doc h2 em { font-style: normal; color: var(--accent-dark, #9C4522); }
+html body:not(#syNever) .lg-n {
+  flex: 0 0 auto;
+  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .08em; color: var(--accent, #BC5B33);
+  background: rgba(246, 227, 211, .75);
+  border-radius: 5px; padding: 5px 7px;
+  transform: translateY(-3px);
+}
+html body:not(#syNever) .lg-doc p {
+  margin: 0 0 13px; line-height: 1.78; color: #33241A; max-width: 76ch;
+}
+html body:not(#syNever) .lg-doc p strong { color: var(--ink, #241610); }
+html body:not(#syNever) .lg-doc a { color: var(--accent-dark, #9C4522); text-underline-offset: 2px; }
+html body:not(#syNever) .lg-doc ul, html body:not(#syNever) .lg-doc ol {
+  margin: 0 0 14px; padding-left: 0; list-style: none; max-width: 76ch;
+}
+html body:not(#syNever) .lg-doc li {
+  position: relative; padding: 0 0 9px 24px; line-height: 1.72; color: #33241A;
+}
+html body:not(#syNever) .lg-doc ul > li::before {
+  content: ""; position: absolute; left: 4px; top: 10px;
+  width: 7px; height: 7px; border-radius: 2px;
+  background: rgba(188, 91, 51, .55); transform: rotate(45deg);
+}
+html body:not(#syNever) .lg-doc ol { counter-reset: lgli; }
+html body:not(#syNever) .lg-doc ol > li { counter-increment: lgli; }
+html body:not(#syNever) .lg-doc ol > li::before {
+  content: counter(lgli) "."; position: absolute; left: 0; top: 0;
+  font: 700 12px/1.72 var(--font-body, Inter, sans-serif);
+  color: var(--accent, #BC5B33);
+}
+html body:not(#syNever) .lg-doc li b, html body:not(#syNever) .lg-doc li strong { color: var(--ink, #241610); }
+
+/* a plain-language "in one line" callout */
+html body:not(#syNever) .lg-line {
+  display: flex; gap: 14px; align-items: flex-start;
+  margin: 0 0 18px; padding: 15px 18px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, rgba(246, 227, 211, .75), rgba(253, 247, 236, .55));
+  border: 1px solid rgba(188, 91, 51, .22);
+  border-left: 3px solid var(--accent, #BC5B33);
+}
+html body:not(#syNever) .lg-line svg { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 3px; color: var(--accent-dark, #9C4522); }
+html body:not(#syNever) .lg-line p { margin: 0; font-size: 14.5px; line-height: 1.68; color: #4A2F20; }
+html body:not(#syNever) .lg-line p b { color: var(--ink, #241610); }
+
+/* card grid used inside a clause */
+html body:not(#syNever) .lg-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px; margin: 0 0 16px;
+}
+html body:not(#syNever) .lg-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html body:not(#syNever) .lg-card {
+  position: relative; overflow: hidden;
+  padding: 15px 16px; border-radius: 12px;
+  background: var(--surface, #FFFDF8);
+  border: 1px solid var(--line, #EADCC8);
+  transition: transform .35s var(--ease, ease), box-shadow .35s, border-color .35s;
+}
+html body:not(#syNever) .lg-card::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(130deg, rgba(188, 91, 51, .1), transparent 58%);
+  opacity: 0; transition: opacity .35s;
+}
+html body:not(#syNever) .lg-card:hover {
+  transform: translateY(-3px); border-color: rgba(188, 91, 51, .35);
+  box-shadow: 0 20px 40px -32px rgba(36, 22, 16, .8);
+}
+html body:not(#syNever) .lg-card:hover::after { opacity: 1; }
+html body:not(#syNever) .lg-card h3 {
+  position: relative;
+  margin: 0 0 5px; font: 700 14.5px/1.3 var(--font-body, Inter, sans-serif);
+  color: var(--ink, #241610); letter-spacing: -.005em;
+}
+html body:not(#syNever) .lg-card p {
+  position: relative; margin: 0; font-size: 13.2px; line-height: 1.6; color: #4A382C;
+}
+html body:not(#syNever) .lg-card code {
+  font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: rgba(246, 227, 211, .8); color: var(--accent-dark, #9C4522);
+  padding: 2px 5px; border-radius: 4px;
+}
+
+/* a two-column do / never table */
+html body:not(#syNever) .lg-split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 16px; }
+html body:not(#syNever) .lg-box { border-radius: 12px; padding: 15px 17px; border: 1px solid var(--line, #EADCC8); background: var(--surface, #FFFDF8); }
+html body:not(#syNever) .lg-box h3 {
+  margin: 0 0 9px; font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .14em; text-transform: uppercase; color: var(--muted, #7A6A58);
+}
+html body:not(#syNever) .lg-box ul { margin: 0; padding: 0; list-style: none; }
+html body:not(#syNever) .lg-box li { position: relative; padding: 0 0 7px 22px; font-size: 13.4px; line-height: 1.6; color: #3A2A1E; }
+html body:not(#syNever) .lg-box li::before {
+  position: absolute; left: 0; top: 0; font-weight: 700; font-size: 12px;
+}
+html body:not(#syNever) .lg-box.yes { border-color: rgba(90, 122, 74, .35); background: linear-gradient(160deg, rgba(243, 248, 236, .9), #FFFDF8); }
+html body:not(#syNever) .lg-box.yes h3 { color: #4C6B3C; }
+html body:not(#syNever) .lg-box.yes li::before { content: "✓"; color: #5A7A4A; }
+html body:not(#syNever) .lg-box.no { border-color: rgba(160, 58, 34, .3); background: linear-gradient(160deg, rgba(252, 240, 235, .9), #FFFDF8); }
+html body:not(#syNever) .lg-box.no h3 { color: #A03A22; }
+html body:not(#syNever) .lg-box.no li::before { content: "✕"; color: #A03A22; }
+
+/* the closing signature block */
+html body:not(#syNever) .lg-sign {
+  margin: 4px 0 0; padding: 22px 24px;
+  border-radius: 14px;
+  background: linear-gradient(150deg, #7C3E20 0%, #8A4A2A 45%, #5E2F1A 100%);
+  color: #F7E9D8;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center;
+  box-shadow: 0 30px 60px -44px rgba(36, 22, 16, .95);
+}
+html body:not(#syNever) .lg-sign h2 {
+  margin: 0 0 6px; color: #FFF7EA;
+  font: 700 clamp(20px, 2.2vw, 26px)/1.2 var(--font-display, "Playfair Display", Georgia, serif);
+  display: block;
+}
+html body:not(#syNever) .lg-sign p { margin: 0; font-size: 13.6px; line-height: 1.62; color: rgba(255, 240, 224, .84); max-width: 54ch; }
+html body:not(#syNever) .lg-sign .lg-sig-name {
+  font: italic 700 15px/1.3 var(--font-display, "Playfair Display", Georgia, serif);
+  color: #FFE9CF; margin: 10px 0 0;
+}
+html body:not(#syNever) .lg-sign .lg-sig-name span { display: block; font: 600 11px/1.5 var(--font-body, Inter, sans-serif); font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 233, 207, .6); margin-top: 4px; }
+html body:not(#syNever) .lg-sign a.lg-btn {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 12px 20px; border-radius: 999px;
+  background: #FFF7EA; color: #7C3E20;
+  font: 700 11.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
+  white-space: nowrap;
+  transition: transform .3s var(--ease, ease), box-shadow .3s;
+}
+html body:not(#syNever) .lg-sign a.lg-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 26px -16px rgba(0, 0, 0, .7); }
+
+/* ---------- 4. responsive ---------- */
+@media (max-width: 980px) {
+  html body:not(#syNever) .lg-wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  html body:not(#syNever) .lg-rail { position: static; order: -1; }
+  html body:not(#syNever) .lg-rail ol { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+  html body:not(#syNever) .lg-rail a { padding: 6px 10px; background: rgba(246, 227, 211, .5); border-radius: 999px; font-size: 12px; }
+  html body:not(#syNever) .lg-rail a::before { display: none; }
+  html body:not(#syNever) .lg-rail a:hover, html body:not(#syNever) .lg-rail a.on { padding-left: 10px; }
+  html body:not(#syNever) .lg-rail .lg-rail-foot { display: none; }
+  html body:not(#syNever) .lg-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  html body:not(#syNever) .lg-grid, html body:not(#syNever) .lg-grid.three, html body:not(#syNever) .lg-split { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .lg-sign { grid-template-columns: minmax(0, 1fr); padding: 20px 18px; }
+  html body:not(#syNever) .lg-doc h2 { flex-wrap: wrap; gap: 8px; }
+  html body:not(#syNever) .lg-meta { gap: 7px; }
+  html body:not(#syNever) .lg-meta li { padding: 6px 10px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body:not(#syNever) .lg-card, html body:not(#syNever) .lg-meta li,
+  html body:not(#syNever) .lg-rail a { transition: none; }
+}
+
+/* hero layout fixes for the legal hero */
+html body:not(#syNever) .hero.legal .hero-copy { min-width: 0; }
+html body:not(#syNever) .hero.legal h1 { font-size: clamp(26px, 3.5vw, 44px); }
+html body:not(#syNever) .hero.legal .flip { min-width: 0; }
+html body:not(#syNever) .hero.legal .lg-meta { margin: 18px 0 12px; }
+html body:not(#syNever) .hero.legal .hero-trust { margin-top: 2px; }
+html body:not(#syNever) .note.legal .note-fine { font-size: 12px; color: #9C866B; }
+/* the stamp sits under the tape, and the title clears it */
+html body:not(#syNever) .note.legal .note-top { padding-right: 84px; }
+html body:not(#syNever) .note.legal .note-stamp { top: -4px; }
+html body:not(#syNever) .note.legal .note-q { padding-right: 0; }
+/* the contents rail heading is a small label, not a big title */
+html body:not(#syNever) .lg-rail h2 { font-size: 10.5px; letter-spacing: .16em; }
+
+/* the theme pins every h2 to 27px !important — these two need their own scale */
+html body:not(#syNever) .lg-rail h2 {
+  font: 700 11px/1 var(--font-body, Inter, sans-serif) !important;
+  letter-spacing: .16em !important; text-transform: uppercase !important;
+}
+html body:not(#syNever) .lg-doc h2 {
+  font-size: clamp(20px, 2.2vw, 27px) !important;
+  line-height: 1.24 !important;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif) !important;
+  font-weight: 700 !important;
+}
+html body:not(#syNever) .lg-sign h2 {
+  font-size: clamp(19px, 2.1vw, 25px) !important;
+  color: #FFF7EA !important;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif) !important;
+}
+
+/* the mobile contents list: two tidy columns, not a tall chip stack */
+@media (max-width: 980px) {
+  html body:not(#syNever) .lg-rail { padding: 13px 12px 10px; }
+  html body:not(#syNever) .lg-rail ol {
+    display: grid !important; grid-template-columns: 1fr 1fr; gap: 5px;
+  }
+  html body:not(#syNever) .lg-rail a {
+    display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-size: 11.5px; padding: 6px 9px; border: 1px solid rgba(234, 220, 200, .9);
+  }
+  html body:not(#syNever) .lg-rail a:hover, html body:not(#syNever) .lg-rail a.on { padding-left: 9px; }
+}
+@media (max-width: 560px) {
+  html body:not(#syNever) .lg-rail a { font-size: 11px; padding: 5px 8px; }
+}
