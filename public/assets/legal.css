@@ -530,29 +530,6 @@ html body:not(#syNever) .ct-soc .ct-handle {
 html body:not(#syNever) .ct-soc .ct-handle svg { width: 12px; height: 12px; opacity: .7; transition: transform .35s var(--ease, ease), opacity .3s; }
 html body:not(#syNever) .ct-soc:hover .ct-handle svg { transform: translate(2px, -2px); opacity: 1; }
 
-/* enquiry-type picker */
-html body:not(#syNever) .ct-picks { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
-html body:not(#syNever) .ct-pick {
-  display: inline-flex; align-items: center; gap: 7px;
-  padding: 9px 15px; border-radius: 999px; cursor: pointer;
-  border: 1px solid rgba(234, 220, 200, 1); background: rgba(255, 253, 248, .9);
-  font: 600 12px/1 var(--font-body, Inter, sans-serif); color: #5A4433;
-  transition: transform .3s var(--ease, ease), background .25s, color .25s, border-color .25s, box-shadow .3s;
-}
-html body:not(#syNever) .ct-pick:hover { transform: translateY(-2px); border-color: rgba(188, 91, 51, .4); color: var(--accent-dark, #9C4522); }
-html body:not(#syNever) .ct-pick.on {
-  background: linear-gradient(135deg, #9C4522, #7C3E20); border-color: #7C3E20; color: #FFF4E6;
-  box-shadow: 0 14px 26px -22px rgba(36, 22, 16, .9);
-}
-html body:not(#syNever) .ct-draft {
-  margin: 0 0 14px; padding: 16px 18px; border-radius: 13px;
-  background: #FCF6EC; border: 1px dashed rgba(188, 91, 51, .35);
-  font: 400 12.7px/1.65 ui-monospace, SFMono-Regular, Menlo, monospace;
-  color: #4A382C; white-space: pre-wrap; overflow-wrap: anywhere;
-  transition: opacity .3s;
-}
-html body:not(#syNever) .ct-draft:empty { display: none; }
-
 /* FAQ */
 html body:not(#syNever) .ct-faq { display: flex; flex-direction: column; gap: 9px; margin: 6px 0 0; }
 html body:not(#syNever) .ct-faq details {
@@ -594,5 +571,5 @@ html body:not(#syNever) .ct-faq .ct-ans p:last-child { margin-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html body:not(#syNever) .ct-soc, html body:not(#syNever) .ct-route,
-  html body:not(#syNever) .ct-mail, html body:not(#syNever) .ct-pick { transition: none; }
+  html body:not(#syNever) .ct-mail, html body:not(#syNever) .ct-soc { transition: none; }
 }

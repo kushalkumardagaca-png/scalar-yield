@@ -158,6 +158,7 @@ img{display:block}
     <div class="lg-marq-in"><ul><li>Corrections jump the queue</li><li>One shared inbox</li><li>No personal advice, ever</li><li>One topic per message</li><li>No passwords, ever</li><li>A reply from a person</li><li>Education, not advice</li></ul><ul><li>Corrections jump the queue</li><li>One shared inbox</li><li>No personal advice, ever</li><li>One topic per message</li><li>No passwords, ever</li><li>A reply from a person</li><li>Education, not advice</li></ul></div>
   </div>
 <main class="page" style="padding:0">
+  <div class="lg-tabs"><a href="/about/">About Us</a><a href="/contact/" class="on">Contact Us</a><a href="/disclaimer/">Financial Disclaimer</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms &amp; Conditions</a></div>
 
   <div class="about-wrap">
     <section class="ab-sec">
@@ -238,60 +239,9 @@ img{display:block}
     <span class="ct-handle">scalaryield.official@gmail.com<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
   </a></li></ul>
     </section>
-    <section class="ab-sec">
-      <h2>A draft you can review</h2>
-      <p>Choose what your message is about and a suggested subject line and body appear below. Copy it into your own mail app, change anything you like, and send it yourself — nothing is sent from this page.</p>
 
-      <div class="ct-picks" role="group" aria-label="Choose an enquiry type">
-        <button class="ct-pick on" type="button" data-kind="correction">A correction</button>
-        <button class="ct-pick" type="button" data-kind="calculator">A calculator query</button>
-        <button class="ct-pick" type="button" data-kind="privacy">A privacy request</button>
-        <button class="ct-pick" type="button" data-kind="topic">A topic suggestion</button>
-        <button class="ct-pick" type="button" data-kind="press">Press or permissions</button>
-      </div>
-      <pre class="ct-draft" id="ctDraft" aria-live="polite"></pre>
-      <div class="ct-mail-acts" style="justify-self:start">
-        <a class="ct-act solid" id="ctOpen" href="mailto:scalaryield.official@gmail.com">Open in your mail app
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
-        </a>
-        <button class="ct-act" type="button" id="ctCopyDraft">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5A2.5 2.5 0 0012.5 4H6.5A2.5 2.5 0 004 6.5v6A2.5 2.5 0 006.5 15"/></svg>
-          Copy the draft
-        </button>
-      </div>
       <script>
       (function () {
-        var MAIL = "scalaryield.official@gmail.com";
-        var drafts = {
-          correction: ["Correction: [page title]", "Page: https://scalaryield.com/...\nWhat it says: \nWhat it should say: \nA public source, with its date: \n\nNothing here needs my personal records — this is about the page."],
-          calculator: ["Calculator issue: [tool name]", "Tool: https://scalaryield.com/...\nCountry and currency used: \nSample figures (invented or rounded): \nWhat I expected: \nWhat appeared: \nBrowser and device: "],
-          privacy: ["Privacy request", "The section of the privacy policy this relates to: \nWhat I am asking for (access, correction or deletion): \nThe email address I wrote from, if relevant: \n\nI have not included any passwords or identity documents."],
-          topic: ["Topic suggestion: [subject]", "The question I would like explained as a page: \nWhy it is worth a page: \nThe kind of reader it would help: \n\nNo personal financial records are included."],
-          press: ["Press or permissions: [subject]", "Who I am writing for: \nWhat I would like to do (quote, republish, translate, interview): \nThe page or passage concerned: \nTimeline: "]
-        };
-        var pre = document.getElementById("ctDraft");
-        var open = document.getElementById("ctOpen");
-        var copyBtn = document.getElementById("ctCopyDraft");
-        var kind = "correction";
-        function render() {
-          var d = drafts[kind];
-          pre.textContent = "To: " + MAIL + "\nSubject: " + d[0] + "\n\n" + d[1];
-          open.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(d[0]) + "&body=" + encodeURIComponent(d[1]);
-        }
-        document.querySelectorAll(".ct-pick").forEach(function (b) {
-          b.addEventListener("click", function () {
-            document.querySelectorAll(".ct-pick").forEach(function (x) { x.classList.remove("on"); });
-            b.classList.add("on"); kind = b.getAttribute("data-kind"); render();
-          });
-        });
-        if (copyBtn) copyBtn.addEventListener("click", function () {
-          var t = pre.textContent;
-          if (navigator.clipboard) navigator.clipboard.writeText(t);
-          var old = copyBtn.innerHTML; copyBtn.classList.add("copied");
-          copyBtn.textContent = "Copied";
-          setTimeout(function () { copyBtn.innerHTML = old; copyBtn.classList.remove("copied"); }, 1400);
-        });
-        render();
         document.querySelectorAll("[data-copy]").forEach(function (b) {
           b.addEventListener("click", function () {
             if (navigator.clipboard) navigator.clipboard.writeText(b.getAttribute("data-copy"));
@@ -307,9 +257,7 @@ img{display:block}
           });
         });
       })();
-      </script>
-    </section>
-    <section class="ab-sec">
+      </script>    <section class="ab-sec">
       <h2>Questions readers ask first</h2>
       <p>Eight answers that settle most messages before they are written.</p>
 <div class="ct-faq"><details open><summary>Will you tell me what to do with my money?</summary><div class="ct-ans"><p>No. This is education, not personal advice, and it is not registered to give it. What a question here can do is become a page that explains the principle behind it. For a decision about your own file, the right call is a professional who can see your whole position and is accountable for the answer.</p></div></details><details><summary>How quickly will I hear back?</summary><div class="ct-ans"><p>There is no support queue and no promised response time. Messages are read by the publisher as capacity allows. A correction that carries a page link and a checkable public source goes to the front of the line, because accuracy outranks everything else here.</p></div></details><details><summary>Can I send my real bank statements or portfolio screenshots?</summary><div class="ct-ans"><p>Please do not. A rounded or invented example reproduces almost any problem with a calculator, and it costs you nothing if it leaks. If a screenshot is genuinely needed, hide names, balances, account numbers and anything that identifies you.</p></div></details><details><summary>Do you accept guest posts, sponsored articles or paid links?</summary><div class="ct-ans"><p>No. No guest posts, no sponsored or commissioned content, no paid reviews and no payment for ratings, endorsements, mentions or link placement — all of that is written into the privacy policy, not just this page.</p></div></details><details><summary>Can I republish a page or a calculator result?</summary><div class="ct-ans"><p>Short quotations with attribution and a link are welcome. Whole pages, translations and mirrors need written permission. Calculator output is an illustration built on the assumptions printed beside it, so quote the assumptions with the number and never present it as a forecast.</p></div></details><details><summary>Is there a newsletter, WhatsApp or Telegram channel?</summary><div class="ct-ans"><p>No. There is no broadcast list and no messaging channel. Updates appear on the page itself with a review date. Any account outside the seven listed above that claims to be Scalar Yield should be treated as unverified.</p></div></details><details><summary>Why do two calculators disagree about the same loan?</summary><div class="ct-ans"><p>Almost always a different assumption rather than a different sum: reducing balance versus flat rate, whether processing fees are financed, how often interest compounds, and whether a prepayment is applied at the start or the end of the year. Check those four before deciding a tool is wrong.</p></div></details><details><summary>What do you need if a page will not load?</summary><div class="ct-ans"><p>The page address, the device and browser, and what you expected to happen. A screenshot helps if it carries no personal details. Reproducible breakage is fixed ahead of new material.</p></div></details></div>
