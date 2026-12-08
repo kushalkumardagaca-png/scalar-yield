@@ -341,3 +341,9 @@ html body:not(#syNever) .call a:hover {
   html body:not(#syNever) .ab-sec { padding: 26px 0; }
   html body:not(#syNever) .ab-sec > h2 { max-width: 100%; }
 }
+
+/* SITE RULE: no eyebrow/kicker labels above headings, on any page, ever. */
+html body:not(#syNever) .ab-kick,html body:not(#syNever) .pg-kick,html body:not(#syNever) .kicker{display:none !important}
+
+/* Founder timeline labels: no shouting caps */
+html body:not(#syNever) .fs-line time { text-transform:none; letter-spacing:.02em; font-size:11px; font-style:normal; }
