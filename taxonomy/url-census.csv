@@ -1,0 +1,16 @@
+Group,Page Type,URLs
+Core,Home page,1
+Core,"Legal pages (Privacy, Terms, Disclaimer, About, Contact)",5
+Core,Money Atlas hub,1
+Core,Calculator tabs — Financial + Corporate Finance,2
+Core,News tab — all news aggregated,1
+Core,Evergreen + Trending tab,1
+Calculators,Calculator pages,27
+Categories,Class hubs,12
+Categories,Category pages,59
+Instruments,Instrument pages,187807
+Articles,Articles — 26/day × 365 × 10 years,94900
+
+,SUBTOTAL (non-core),282805
+,CORE,11
+,TOTAL URLS,282816

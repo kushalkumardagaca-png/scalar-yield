@@ -1,0 +1,630 @@
+[
+  {
+    "key": "equity-stocks",
+    "title": "Equity stocks",
+    "cats": [
+      {
+        "key": "country-region",
+        "title": "Country and region",
+        "scope": "equities grouped by issuer/listing country and region"
+      },
+      {
+        "key": "exchange-venue",
+        "title": "Exchange and venue",
+        "scope": "shares grouped by their reported listing exchange or trading venue"
+      },
+      {
+        "key": "sector-industry",
+        "title": "Sector and industry",
+        "scope": "equities grouped by the provider's industry classifications"
+      },
+      {
+        "key": "market-cap",
+        "title": "Market capitalization",
+        "scope": "equities grouped by reported market-capitalization bands"
+      },
+      {
+        "key": "share-class",
+        "title": "Share class",
+        "scope": "common, preferred, and other provider-classified share types"
+      },
+      {
+        "key": "listing-status",
+        "title": "Listing and primary status",
+        "scope": "primary listings and other supported listing records"
+      }
+    ]
+  },
+  {
+    "key": "depositary-receipts",
+    "title": "Depositary receipts",
+    "cats": [
+      {
+        "key": "underlying-country",
+        "title": "Underlying country",
+        "scope": "depositary receipts grouped by the issuer's underlying country"
+      },
+      {
+        "key": "receipt-program",
+        "title": "Receipt program and type",
+        "scope": "depositary receipts grouped by provider-reported receipt type"
+      },
+      {
+        "key": "receipt-exchange",
+        "title": "Exchange and venue",
+        "scope": "depositary receipts grouped by reported listing venue"
+      },
+      {
+        "key": "receipt-underlying",
+        "title": "Issuer and underlying security",
+        "scope": "receipts connected to their issuer and underlying security"
+      }
+    ]
+  },
+  {
+    "key": "bonds-fixed-income",
+    "title": "Bonds and fixed income",
+    "cats": [
+      {
+        "key": "bond-issuer-type",
+        "title": "Issuer type",
+        "scope": "government, sovereign, corporate, and other reported bond issuers"
+      },
+      {
+        "key": "bond-country",
+        "title": "Country and region",
+        "scope": "fixed-income records grouped by reported country or region"
+      },
+      {
+        "key": "bond-maturity",
+        "title": "Maturity and duration",
+        "scope": "bonds grouped by reported maturity or duration information"
+      },
+      {
+        "key": "bond-credit-quality",
+        "title": "Credit quality",
+        "scope": "bond records grouped by supported credit-quality classifications"
+      },
+      {
+        "key": "bond-coupon-structure",
+        "title": "Coupon and structure",
+        "scope": "fixed, floating, inflation-linked, and other reported bond structures"
+      },
+      {
+        "key": "bond-currency",
+        "title": "Currency",
+        "scope": "bonds grouped by their quoted or denomination currency"
+      }
+    ]
+  },
+  {
+    "key": "market-indices",
+    "title": "Market indices",
+    "cats": [
+      {
+        "key": "index-country",
+        "title": "Country and region",
+        "scope": "benchmarks grouped by the market or region they represent"
+      },
+      {
+        "key": "index-scope",
+        "title": "Market scope",
+        "scope": "broad-market, sector, and other supported benchmark scopes"
+      },
+      {
+        "key": "index-asset-class",
+        "title": "Asset class",
+        "scope": "equity, bond, commodity, volatility, and other supported index classes"
+      },
+      {
+        "key": "index-weighting",
+        "title": "Index construction and format",
+        "scope": "provider-classified main benchmarks, CFD products, crypto-capitalization indices, synthetic indices, and other index formats"
+      },
+      {
+        "key": "index-provider",
+        "title": "Index provider and family",
+        "scope": "indices grouped by their reported provider or benchmark family"
+      }
+    ]
+  },
+  {
+    "key": "etfs",
+    "title": "Exchange-traded funds (ETFs)",
+    "cats": [
+      {
+        "key": "etf-asset-class",
+        "title": "Asset class",
+        "scope": "equity, bond, commodity, crypto, currency, and other ETF exposures"
+      },
+      {
+        "key": "etf-country",
+        "title": "Country and region",
+        "scope": "ETFs grouped by supported market or regional exposure"
+      },
+      {
+        "key": "etf-sector-theme",
+        "title": "Sector and theme",
+        "scope": "sector and thematic ETF classifications where provider data exists"
+      },
+      {
+        "key": "etf-benchmark",
+        "title": "Tracked benchmark",
+        "scope": "ETFs grouped by the benchmark they report tracking"
+      },
+      {
+        "key": "etf-strategy",
+        "title": "Investment strategy",
+        "scope": "active, passive, leveraged, inverse, and other reported ETF strategies"
+      },
+      {
+        "key": "etf-distribution",
+        "title": "Distribution and structure",
+        "scope": "accumulating, distributing, and other supported ETF structures"
+      }
+    ]
+  },
+  {
+    "key": "index-funds",
+    "title": "Index funds",
+    "cats": [
+      {
+        "key": "indexfund-country",
+        "title": "Country and region",
+        "scope": "index funds grouped by the market or region they track"
+      },
+      {
+        "key": "indexfund-asset-class",
+        "title": "Asset class",
+        "scope": "equity, fixed-income, commodity, and other index-fund exposures"
+      },
+      {
+        "key": "indexfund-market-cap",
+        "title": "Market-cap segment",
+        "scope": "broad-market, large-cap, mid-cap, and small-cap index strategies"
+      },
+      {
+        "key": "indexfund-benchmark",
+        "title": "Tracked benchmark",
+        "scope": "index funds grouped by their reported underlying benchmark"
+      },
+      {
+        "key": "indexfund-wrapper",
+        "title": "Fund wrapper",
+        "scope": "ETF, mutual-fund, or other wrapper where provider data identifies it"
+      }
+    ]
+  },
+  {
+    "key": "mutual-funds",
+    "title": "Mutual funds",
+    "cats": [
+      {
+        "key": "mf-asset-class",
+        "title": "Asset class",
+        "scope": "equity, debt, hybrid, and other supported mutual-fund asset classes"
+      },
+      {
+        "key": "mf-equity-style",
+        "title": "Equity style and market cap",
+        "scope": "large-cap, mid-cap, small-cap, multi-cap, and flexi-cap styles"
+      },
+      {
+        "key": "mf-debt-duration",
+        "title": "Debt duration and risk",
+        "scope": "debt schemes grouped by reported duration or credit-risk profile"
+      },
+      {
+        "key": "mf-geography",
+        "title": "Country and region",
+        "scope": "mutual funds grouped by reported geographic investment focus"
+      },
+      {
+        "key": "mf-sector-theme",
+        "title": "Sector and theme",
+        "scope": "sectoral and thematic mutual-fund classifications where available"
+      },
+      {
+        "key": "mf-tax-goal",
+        "title": "Tax-saving and goal-based",
+        "scope": "supported tax-saving and solution-oriented fund categories"
+      },
+      {
+        "key": "mf-management-style",
+        "title": "Management style",
+        "scope": "active, passive, and other reported management approaches"
+      }
+    ]
+  },
+  {
+    "key": "other-funds",
+    "title": "Other funds",
+    "cats": [
+      {
+        "key": "otherfund-type",
+        "title": "Fund type",
+        "scope": "supported fund records outside the ETF, index-fund, and mutual-fund routes"
+      },
+      {
+        "key": "otherfund-asset-class",
+        "title": "Asset class",
+        "scope": "other funds grouped by their reported underlying exposure"
+      },
+      {
+        "key": "otherfund-geography",
+        "title": "Country and region",
+        "scope": "other funds grouped by reported market or regional focus"
+      },
+      {
+        "key": "otherfund-strategy",
+        "title": "Strategy and theme",
+        "scope": "supported strategy and thematic classifications"
+      },
+      {
+        "key": "otherfund-provider-subtype",
+        "title": "Provider subtype",
+        "scope": "funds grouped by the source's own subtype labels"
+      }
+    ]
+  },
+  {
+    "key": "futures",
+    "title": "Futures",
+    "cats": [
+      {
+        "key": "future-underlying",
+        "title": "Underlying asset class",
+        "scope": "equity, index, commodity, currency, rates, and other underlyings"
+      },
+      {
+        "key": "future-contract-family",
+        "title": "Contract family",
+        "scope": "futures grouped by their reported contract or product family"
+      },
+      {
+        "key": "future-exchange",
+        "title": "Country and exchange",
+        "scope": "contracts grouped by supported country and trading venue"
+      },
+      {
+        "key": "future-expiry",
+        "title": "Expiry and tenor",
+        "scope": "contracts grouped by available expiry or tenor data"
+      },
+      {
+        "key": "future-settlement",
+        "title": "Settlement and delivery",
+        "scope": "cash-settled, deliverable, and other reported settlement details"
+      },
+      {
+        "key": "future-liquidity",
+        "title": "Reported activity",
+        "scope": "futures grouped by reported volume or open-interest ranges"
+      }
+    ]
+  },
+  {
+    "key": "options",
+    "title": "Options",
+    "cats": [
+      {
+        "key": "option-underlying",
+        "title": "Underlying asset",
+        "scope": "supported equity, index, and futures underlyings for option research; standalone option contracts are not exposed by the connected global scan"
+      },
+      {
+        "key": "option-call-put",
+        "title": "Call and put",
+        "scope": "call and put option-chain data must be verified at the exchange; this directory supplies underlying instruments only"
+      },
+      {
+        "key": "option-expiry",
+        "title": "Expiry",
+        "scope": "option expiry and tenor require exchange option-chain verification; directory rows are related underlyings"
+      },
+      {
+        "key": "option-strike",
+        "title": "Strike and moneyness",
+        "scope": "strike and moneyness are not normalized in the connected scan; use underlying quotes as discovery context"
+      },
+      {
+        "key": "option-exchange",
+        "title": "Country and exchange",
+        "scope": "related underlyings grouped by their reported country and venue; this is not a complete option-chain feed"
+      },
+      {
+        "key": "option-style",
+        "title": "Exercise style",
+        "scope": "exercise style is not exposed consistently; related underlyings are shown without inferring American or European terms"
+      }
+    ]
+  },
+  {
+    "key": "commodities",
+    "title": "Commodities",
+    "cats": [
+      {
+        "key": "commodity-precious",
+        "title": "Precious metals and gemstones",
+        "scope": "gold, silver, platinum, palladium, and supported gemstone benchmarks"
+      },
+      {
+        "key": "commodity-base-metals",
+        "title": "Base and industrial metals",
+        "scope": "copper, aluminium, zinc, nickel, lead, and other supported metals"
+      },
+      {
+        "key": "commodity-minerals",
+        "title": "Minerals and elements",
+        "scope": "iron ore, lithium, cobalt, uranium, coal, and supported mineral markets"
+      },
+      {
+        "key": "commodity-gases",
+        "title": "Gas and chemical futures",
+        "scope": "gas-linked, fertilizer, and chemical futures available in the provider feed; industrial-gas coverage can be limited"
+      },
+      {
+        "key": "commodity-energy",
+        "title": "Energy and fuels",
+        "scope": "WTI, Brent, natural gas, gasoline, heating oil, and supported fuels"
+      },
+      {
+        "key": "commodity-grains",
+        "title": "Grains and oilseeds",
+        "scope": "wheat, corn, soybeans, rice, oats, and supported oilseed markets"
+      },
+      {
+        "key": "commodity-fibres-softs",
+        "title": "Fibres and soft commodities",
+        "scope": "cotton, jute where available, sugar, coffee, cocoa, and other softs"
+      },
+      {
+        "key": "commodity-livestock",
+        "title": "Livestock",
+        "scope": "live cattle, lean hogs, and other supported livestock contracts"
+      },
+      {
+        "key": "commodity-forestry",
+        "title": "Forestry and building materials",
+        "scope": "lumber and other supported forestry or building-material benchmarks"
+      }
+    ]
+  },
+  {
+    "key": "forex",
+    "title": "Currencies and foreign exchange",
+    "cats": [
+      {
+        "key": "fx-base-currency",
+        "title": "Base currency",
+        "scope": "FX pairs grouped by their base currency"
+      },
+      {
+        "key": "fx-quote-currency",
+        "title": "Quote currency",
+        "scope": "FX pairs grouped by their quote currency"
+      },
+      {
+        "key": "fx-pair-class",
+        "title": "Major, minor, and emerging pairs",
+        "scope": "pair classes only where the source can support the classification"
+      },
+      {
+        "key": "fx-region",
+        "title": "Country and region",
+        "scope": "supported local and regional currency markets"
+      },
+      {
+        "key": "fx-venue",
+        "title": "Provider and venue",
+        "scope": "pairs grouped by their reported source or trading venue"
+      }
+    ]
+  },
+  {
+    "key": "crypto-spot",
+    "title": "Cryptocurrency spot markets",
+    "cats": [
+      {
+        "key": "crypto-major",
+        "title": "Major coins and networks",
+        "scope": "Bitcoin, Ethereum, Solana, and other supported networks"
+      },
+      {
+        "key": "crypto-stablecoins",
+        "title": "Stablecoins",
+        "scope": "stablecoin markets where identified by the source"
+      },
+      {
+        "key": "crypto-defi",
+        "title": "Decentralized finance",
+        "scope": "supported DeFi assets grouped by available classifications"
+      },
+      {
+        "key": "crypto-layer2",
+        "title": "Layer 2 and scaling",
+        "scope": "supported scaling-network assets where identifiable"
+      },
+      {
+        "key": "crypto-exchange-tokens",
+        "title": "Exchange tokens",
+        "scope": "supported exchange-related crypto assets"
+      },
+      {
+        "key": "crypto-infrastructure",
+        "title": "Infrastructure and oracles",
+        "scope": "supported infrastructure, oracle, and protocol assets"
+      },
+      {
+        "key": "crypto-themes",
+        "title": "Gaming, payments, and other themes",
+        "scope": "theme classifications only when supported by reliable metadata"
+      },
+      {
+        "key": "crypto-quote-venue",
+        "title": "Quote currency and venue",
+        "scope": "spot crypto instruments grouped by quote currency or exchange"
+      }
+    ]
+  },
+  {
+    "key": "crypto-derivatives",
+    "title": "Crypto derivatives",
+    "cats": [
+      {
+        "key": "cryptoderiv-futures",
+        "title": "Crypto futures",
+        "scope": "supported crypto-linked futures contracts"
+      },
+      {
+        "key": "cryptoderiv-perpetuals",
+        "title": "Perpetual contracts",
+        "scope": "crypto-classified derivative records; perpetual status must be verified with each venue"
+      },
+      {
+        "key": "cryptoderiv-options",
+        "title": "Crypto options",
+        "scope": "related crypto derivative records for discovery; standalone option-chain records are not exposed consistently by the connected scan"
+      },
+      {
+        "key": "cryptoderiv-underlying",
+        "title": "Underlying crypto asset",
+        "scope": "derivatives grouped by their reported underlying asset"
+      },
+      {
+        "key": "cryptoderiv-venue",
+        "title": "Exchange and venue",
+        "scope": "crypto derivatives grouped by reported trading venue"
+      }
+    ]
+  },
+  {
+    "key": "economic-data",
+    "title": "Economic indicators",
+    "cats": [
+      {
+        "key": "econ-growth",
+        "title": "Growth and GDP",
+        "scope": "reported GDP and economic-growth indicators"
+      },
+      {
+        "key": "econ-inflation",
+        "title": "Inflation and prices",
+        "scope": "reported inflation and price indicators"
+      },
+      {
+        "key": "econ-employment",
+        "title": "Employment and labour",
+        "scope": "reported employment and labour-market indicators"
+      },
+      {
+        "key": "econ-rates",
+        "title": "Rates and monetary policy",
+        "scope": "reported policy-rate and monetary indicators"
+      },
+      {
+        "key": "econ-trade",
+        "title": "Trade and external accounts",
+        "scope": "reported trade and external-balance indicators"
+      },
+      {
+        "key": "econ-fiscal",
+        "title": "Fiscal and public debt",
+        "scope": "reported government-finance and public-debt indicators"
+      },
+      {
+        "key": "econ-production",
+        "title": "Production, housing, and sentiment",
+        "scope": "other supported production, housing, and sentiment series"
+      }
+    ]
+  },
+  {
+    "key": "structured-products",
+    "title": "Structured products",
+    "cats": [
+      {
+        "key": "structured-protection",
+        "title": "Capital protection",
+        "scope": "products classified as capital-protected when stated by the source"
+      },
+      {
+        "key": "structured-leverage",
+        "title": "Leveraged and inverse",
+        "scope": "leveraged or inverse products where provider data identifies them"
+      },
+      {
+        "key": "structured-notes-warrants",
+        "title": "Notes and warrants",
+        "scope": "supported structured notes, certificates, and warrant records"
+      },
+      {
+        "key": "structured-underlying",
+        "title": "Underlying asset",
+        "scope": "products grouped by the reported underlying"
+      },
+      {
+        "key": "structured-issuer-maturity",
+        "title": "Issuer and maturity",
+        "scope": "products grouped by issuer or maturity where available"
+      }
+    ]
+  },
+  {
+    "key": "reits",
+    "title": "REITs and listed real estate",
+    "cats": [
+      {
+        "key": "reit-country",
+        "title": "Country and region",
+        "scope": "REITs grouped by reported listing country or region"
+      },
+      {
+        "key": "reit-property-sector",
+        "title": "Property sector",
+        "scope": "residential, retail, industrial, office, and other supported sectors"
+      },
+      {
+        "key": "reit-structure",
+        "title": "REIT structure",
+        "scope": "equity, mortgage, and other structures when identified"
+      },
+      {
+        "key": "reit-market-cap",
+        "title": "Market capitalization",
+        "scope": "REITs grouped by reported market-capitalization bands"
+      },
+      {
+        "key": "reit-exchange",
+        "title": "Exchange and venue",
+        "scope": "REITs grouped by reported listing venue"
+      }
+    ]
+  },
+  {
+    "key": "other-instruments",
+    "title": "Other and not-yet-classified instruments",
+    "cats": [
+      {
+        "key": "other-type",
+        "title": "Provider instrument type",
+        "scope": "records grouped by the provider's reported instrument type"
+      },
+      {
+        "key": "other-subtype",
+        "title": "Provider subtype",
+        "scope": "records grouped by the provider's reported subtype"
+      },
+      {
+        "key": "other-country",
+        "title": "Country and region",
+        "scope": "unclassified records grouped by reported country or region"
+      },
+      {
+        "key": "other-exchange",
+        "title": "Exchange and venue",
+        "scope": "unclassified records grouped by reported exchange or venue"
+      }
+    ]
+  }
+]

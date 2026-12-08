@@ -1,0 +1,36 @@
+Group,Category,URLs
+A. INSTRUMENT PAGES,,
+,Equities,60111
+,↳ Depositary receipts (inside Equities),2412
+,↳ REITs (inside Equities),896
+,Government bonds,40000
+,Funds (all types),40000
+,↳ Mutual funds (inside Funds),34220
+,↳ Index funds (inside Funds),3890
+,↳ Other funds (inside Funds),1890
+,Crypto spot,20000
+,ETFs,17989
+,Market indices,5000
+,FX pairs,4589
+,Spot commodities,118
+,Subtotal instruments,187807
+B. CORE & SUPPORT PAGES,,
+,Home page,1
+,"Legal pages (Privacy, Terms, Disclaimer, About, Contact)",5
+,Money Atlas hub,1
+,Calculator tabs (Financial + Corporate Finance),2
+,News tab — all news,1
+,Evergreen + Trending tab,1
+,Calculator pages,27
+,Category pages (12 class hubs + 59 category pages),71
+,Subtotal core & support,109
+C. ARTICLE PAGES — 10 YEARS,,
+,Global wrap — 1/day,3650
+,Country news — 10/day,36500
+,Category news — 5/day,18250
+,Evergreen — 5/day,18250
+,Trending — 5/day,18250
+,Subtotal articles,94900
+TOTAL,ALL URLS,282816
+
+CHECK,8 primary classes,187807

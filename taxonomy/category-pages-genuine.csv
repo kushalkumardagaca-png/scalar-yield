@@ -1,0 +1,400 @@
+S.No,Level,Name,Instruments,Status
+C1,Class,Equities,60111,EXACT — locked scope
+C2,Class,Government bonds,40000,EXACT — locked scope
+C3,Class,Mutual funds,34220,EXACT — locked scope
+C4,Class,Crypto spot,20000,EXACT — locked scope
+C5,Class,ETFs,17989,EXACT — locked scope
+C6,Class,Market indices,5000,EXACT — locked scope
+C7,Class,FX pairs,4589,EXACT — locked scope
+C8,Class,Index funds,3890,EXACT — locked scope
+C9,Class,Depositary receipts,2412,EXACT — locked scope
+C10,Class,Other funds,1890,EXACT — locked scope
+C11,Class,REITs,896,EXACT — locked scope
+C12,Class,Spot commodities,118,EXACT — locked scope
+,,CLASS TOTAL,191115,
+,,,,
+K1,Category,Equity stocks — Country and region,,AT INGEST — 16 lanes
+K2,Category,Equity stocks — Exchange and venue,,AT INGEST — 12 lanes
+K3,Category,Equity stocks — Sector and industry,,AT INGEST — 10 lanes
+K4,Category,Equity stocks — Market capitalization,,AT INGEST — 5 lanes
+K5,Category,Equity stocks — Share class,,AT INGEST — 3 lanes
+K6,Category,Equity stocks — Listing and primary status,,AT INGEST — 2 lanes
+K7,Category,Depositary receipts — Underlying country,,AT INGEST — 5 lanes
+K8,Category,Depositary receipts — Receipt program and type,,AT INGEST — 3 lanes
+K9,Category,Depositary receipts — Exchange and venue,,AT INGEST — 3 lanes
+K10,Category,Depositary receipts — Issuer and underlying security,,AT INGEST — 4 lanes
+K11,Category,Bonds and fixed income — Issuer type,,AT INGEST — 2 lanes
+K12,Category,Bonds and fixed income — Country and region,,AT INGEST — 5 lanes
+K13,Category,Bonds and fixed income — Maturity and duration,,AT INGEST — 4 lanes
+K14,Category,Bonds and fixed income — Credit quality,,AT INGEST — 1 lanes
+K15,Category,Bonds and fixed income — Coupon and structure,,AT INGEST — 2 lanes
+K16,Category,Bonds and fixed income — Currency,,AT INGEST — 2 lanes
+K17,Category,Market indices — Country and region,,AT INGEST — 16 lanes
+K18,Category,Market indices — Market scope,,AT INGEST — 5 lanes
+K19,Category,Market indices — Asset class,,AT INGEST — 5 lanes
+K20,Category,Market indices — Index construction and format,,AT INGEST — 5 lanes
+K21,Category,Market indices — Index provider and family,,AT INGEST — 7 lanes
+K22,Category,Exchange-traded funds (ETFs) — Asset class,,AT INGEST — 5 lanes
+K23,Category,Exchange-traded funds (ETFs) — Country and region,,AT INGEST — 5 lanes
+K24,Category,Exchange-traded funds (ETFs) — Sector and theme,,AT INGEST — 4 lanes
+K25,Category,Exchange-traded funds (ETFs) — Tracked benchmark,,AT INGEST — 4 lanes
+K26,Category,Exchange-traded funds (ETFs) — Investment strategy,,AT INGEST — 4 lanes
+K27,Category,Exchange-traded funds (ETFs) — Distribution and structure,,AT INGEST — 3 lanes
+K28,Category,Index funds — Country and region,,AT INGEST — 5 lanes
+K29,Category,Index funds — Asset class,,AT INGEST — 4 lanes
+K30,Category,Index funds — Market-cap segment,,AT INGEST — 4 lanes
+K31,Category,Index funds — Tracked benchmark,,AT INGEST — 4 lanes
+K32,Category,Index funds — Fund wrapper,,AT INGEST — 3 lanes
+K33,Category,Mutual funds — Asset class,,AT INGEST — 4 lanes
+K34,Category,Mutual funds — Equity style and market cap,,AT INGEST — 5 lanes
+K35,Category,Mutual funds — Debt duration and risk,,AT INGEST — 4 lanes
+K36,Category,Mutual funds — Country and region,,AT INGEST — 5 lanes
+K37,Category,Mutual funds — Sector and theme,,AT INGEST — 4 lanes
+K38,Category,Mutual funds — Tax-saving and goal-based,,AT INGEST — 3 lanes
+K39,Category,Mutual funds — Management style,,AT INGEST — 3 lanes
+K40,Category,Other funds — Fund type,,AT INGEST — 3 lanes
+K41,Category,Other funds — Asset class,,AT INGEST — 4 lanes
+K42,Category,Other funds — Country and region,,AT INGEST — 5 lanes
+K43,Category,Other funds — Strategy and theme,,AT INGEST — 4 lanes
+K44,Category,Other funds — Provider subtype,,AT INGEST — 3 lanes
+K45,Category,Commodities — Precious metals and gemstones,8,EXACT — 5 lanes
+K46,Category,Commodities — Base and industrial metals,11,EXACT — 6 lanes
+K47,Category,Commodities — Minerals and elements,35,EXACT — 5 lanes
+K48,Category,Commodities — Gases and chemicals,7,EXACT — 3 lanes
+K49,Category,Commodities — Energy and fuels,13,EXACT — 6 lanes
+K50,Category,Commodities — Grains and oilseeds,19,EXACT — 6 lanes
+K51,Category,Commodities — Fibres and soft commodities,12,EXACT — 4 lanes
+K52,Category,Commodities — Livestock,8,EXACT — 3 lanes
+K53,Category,Commodities — Forestry and building materials,5,EXACT — 1 lanes
+K54,Category,Currencies and foreign exchange — Base currency,,AT INGEST — 5 lanes
+K55,Category,Currencies and foreign exchange — Quote currency,,AT INGEST — 5 lanes
+K56,Category,"Currencies and foreign exchange — Major, minor, and emerging pairs",,AT INGEST — 3 lanes
+K57,Category,Currencies and foreign exchange — Country and region,,AT INGEST — 5 lanes
+K58,Category,Currencies and foreign exchange — Provider and venue,,AT INGEST — 4 lanes
+K59,Category,Cryptocurrency spot markets — Major coins and networks,,AT INGEST — 3 lanes
+K60,Category,Cryptocurrency spot markets — Stablecoins,,AT INGEST — 3 lanes
+K61,Category,Cryptocurrency spot markets — Decentralized finance,,AT INGEST — 3 lanes
+K62,Category,Cryptocurrency spot markets — Layer 2 and scaling,,AT INGEST — 3 lanes
+K63,Category,Cryptocurrency spot markets — Exchange tokens,,AT INGEST — 3 lanes
+K64,Category,Cryptocurrency spot markets — Infrastructure and oracles,,AT INGEST — 3 lanes
+K65,Category,"Cryptocurrency spot markets — Gaming, payments, and other themes",,AT INGEST — 3 lanes
+K66,Category,Cryptocurrency spot markets — Quote currency and venue,,AT INGEST — 4 lanes
+K67,Category,REITs and listed real estate — Country and region,,AT INGEST — 5 lanes
+K68,Category,REITs and listed real estate — Property sector,,AT INGEST — 4 lanes
+K69,Category,REITs and listed real estate — REIT structure,,AT INGEST — 2 lanes
+K70,Category,REITs and listed real estate — Market capitalization,,AT INGEST — 1 lanes
+K71,Category,REITs and listed real estate — Exchange and venue,,AT INGEST — 5 lanes
+,,CATEGORY TOTAL (known only),"118 of 187,807 measured","71 categories, 312 lanes"
+,,,,
+L1,Lane,Equity stocks — Country and region — India,,AT INGEST
+L2,Lane,Equity stocks — Country and region — United States,,AT INGEST
+L3,Lane,Equity stocks — Country and region — China,,AT INGEST
+L4,Lane,Equity stocks — Country and region — United Kingdom,,AT INGEST
+L5,Lane,Equity stocks — Country and region — Japan,,AT INGEST
+L6,Lane,Equity stocks — Country and region — Hong Kong,,AT INGEST
+L7,Lane,Equity stocks — Country and region — Germany,,AT INGEST
+L8,Lane,Equity stocks — Country and region — France,,AT INGEST
+L9,Lane,Equity stocks — Country and region — Canada,,AT INGEST
+L10,Lane,Equity stocks — Country and region — Australia,,AT INGEST
+L11,Lane,Equity stocks — Country and region — Brazil,,AT INGEST
+L12,Lane,Equity stocks — Country and region — South Korea,,AT INGEST
+L13,Lane,Equity stocks — Country and region — Singapore,,AT INGEST
+L14,Lane,Equity stocks — Country and region — Indonesia,,AT INGEST
+L15,Lane,Equity stocks — Country and region — United Arab Emirates,,AT INGEST
+L16,Lane,Equity stocks — Country and region — Saudi Arabia,,AT INGEST
+L17,Lane,Equity stocks — Exchange and venue — NSE India,,AT INGEST
+L18,Lane,Equity stocks — Exchange and venue — BSE India,,AT INGEST
+L19,Lane,Equity stocks — Exchange and venue — NYSE,,AT INGEST
+L20,Lane,Equity stocks — Exchange and venue — Nasdaq,,AT INGEST
+L21,Lane,Equity stocks — Exchange and venue — London Stock Exchange,,AT INGEST
+L22,Lane,Equity stocks — Exchange and venue — Tokyo Stock Exchange,,AT INGEST
+L23,Lane,Equity stocks — Exchange and venue — Hong Kong Exchange,,AT INGEST
+L24,Lane,Equity stocks — Exchange and venue — Shanghai Exchange,,AT INGEST
+L25,Lane,Equity stocks — Exchange and venue — Shenzhen Exchange,,AT INGEST
+L26,Lane,Equity stocks — Exchange and venue — Toronto Exchange,,AT INGEST
+L27,Lane,Equity stocks — Exchange and venue — Australian Exchange,,AT INGEST
+L28,Lane,Equity stocks — Exchange and venue — Euronext,,AT INGEST
+L29,Lane,Equity stocks — Sector and industry — Technology services,,AT INGEST
+L30,Lane,Equity stocks — Sector and industry — Electronic technology,,AT INGEST
+L31,Lane,Equity stocks — Sector and industry — Finance,,AT INGEST
+L32,Lane,Equity stocks — Sector and industry — Energy minerals,,AT INGEST
+L33,Lane,Equity stocks — Sector and industry — Health technology,,AT INGEST
+L34,Lane,Equity stocks — Sector and industry — Consumer non-durables,,AT INGEST
+L35,Lane,Equity stocks — Sector and industry — Producer manufacturing,,AT INGEST
+L36,Lane,Equity stocks — Sector and industry — Utilities,,AT INGEST
+L37,Lane,Equity stocks — Sector and industry — Transportation,,AT INGEST
+L38,Lane,Equity stocks — Sector and industry — Non-energy minerals,,AT INGEST
+L39,Lane,Equity stocks — Market capitalization — Mega cap · above $200B,,AT INGEST
+L40,Lane,Equity stocks — Market capitalization — Large cap · $10B–$200B,,AT INGEST
+L41,Lane,Equity stocks — Market capitalization — Mid cap · $2B–$10B,,AT INGEST
+L42,Lane,Equity stocks — Market capitalization — Small cap · $300M–$2B,,AT INGEST
+L43,Lane,Equity stocks — Market capitalization — Micro cap · below $300M,,AT INGEST
+L44,Lane,Equity stocks — Share class — Common shares,,AT INGEST
+L45,Lane,Equity stocks — Share class — Preferred shares,,AT INGEST
+L46,Lane,Equity stocks — Share class — Non-primary listings,,AT INGEST
+L47,Lane,Equity stocks — Listing and primary status — Primary listings,,AT INGEST
+L48,Lane,Equity stocks — Listing and primary status — Other supported listings,,AT INGEST
+L49,Lane,Depositary receipts — Underlying country — United States,,AT INGEST
+L50,Lane,Depositary receipts — Underlying country — India,,AT INGEST
+L51,Lane,Depositary receipts — Underlying country — United Kingdom,,AT INGEST
+L52,Lane,Depositary receipts — Underlying country — Canada,,AT INGEST
+L53,Lane,Depositary receipts — Underlying country — China,,AT INGEST
+L54,Lane,Depositary receipts — Receipt program and type — American depositary receipts,,AT INGEST
+L55,Lane,Depositary receipts — Receipt program and type — Global depositary receipts,,AT INGEST
+L56,Lane,Depositary receipts — Receipt program and type — Other depositary receipt records,,AT INGEST
+L57,Lane,Depositary receipts — Exchange and venue — NYSE,,AT INGEST
+L58,Lane,Depositary receipts — Exchange and venue — NASDAQ,,AT INGEST
+L59,Lane,Depositary receipts — Exchange and venue — LSE,,AT INGEST
+L60,Lane,Depositary receipts — Issuer and underlying security — Technology issuers,,AT INGEST
+L61,Lane,Depositary receipts — Issuer and underlying security — Banking issuers,,AT INGEST
+L62,Lane,Depositary receipts — Issuer and underlying security — Energy issuers,,AT INGEST
+L63,Lane,Depositary receipts — Issuer and underlying security — Healthcare issuers,,AT INGEST
+L64,Lane,Bonds and fixed income — Issuer type — Corporate bonds,,AT INGEST
+L65,Lane,Bonds and fixed income — Issuer type — Government bonds,,AT INGEST
+L66,Lane,Bonds and fixed income — Country and region — United States,,AT INGEST
+L67,Lane,Bonds and fixed income — Country and region — India,,AT INGEST
+L68,Lane,Bonds and fixed income — Country and region — United Kingdom,,AT INGEST
+L69,Lane,Bonds and fixed income — Country and region — Germany,,AT INGEST
+L70,Lane,Bonds and fixed income — Country and region — France,,AT INGEST
+L71,Lane,Bonds and fixed income — Maturity and duration — Maturing in 2026,,AT INGEST
+L72,Lane,Bonds and fixed income — Maturity and duration — Maturing in 2030,,AT INGEST
+L73,Lane,Bonds and fixed income — Maturity and duration — Maturing in 2035,,AT INGEST
+L74,Lane,Bonds and fixed income — Maturity and duration — Maturing in 2040,,AT INGEST
+L75,Lane,Bonds and fixed income — Credit quality — Bond records (ratings are not normalized by this feed),,AT INGEST
+L76,Lane,Bonds and fixed income — Coupon and structure — Fixed-coupon text matches,,AT INGEST
+L77,Lane,Bonds and fixed income — Coupon and structure — Floating-rate text matches,,AT INGEST
+L78,Lane,Bonds and fixed income — Currency — USD,,AT INGEST
+L79,Lane,Bonds and fixed income — Currency — EUR,,AT INGEST
+L80,Lane,Market indices — Country and region — India,,AT INGEST
+L81,Lane,Market indices — Country and region — United States,,AT INGEST
+L82,Lane,Market indices — Country and region — China,,AT INGEST
+L83,Lane,Market indices — Country and region — United Kingdom,,AT INGEST
+L84,Lane,Market indices — Country and region — Japan-linked benchmarks,,AT INGEST
+L85,Lane,Market indices — Country and region — Hong Kong,,AT INGEST
+L86,Lane,Market indices — Country and region — Germany,,AT INGEST
+L87,Lane,Market indices — Country and region — France,,AT INGEST
+L88,Lane,Market indices — Country and region — Canada,,AT INGEST
+L89,Lane,Market indices — Country and region — Australia,,AT INGEST
+L90,Lane,Market indices — Country and region — Brazil,,AT INGEST
+L91,Lane,Market indices — Country and region — South Korea,,AT INGEST
+L92,Lane,Market indices — Country and region — Singapore,,AT INGEST
+L93,Lane,Market indices — Country and region — Indonesia,,AT INGEST
+L94,Lane,Market indices — Country and region — United Arab Emirates,,AT INGEST
+L95,Lane,Market indices — Country and region — Saudi Arabia,,AT INGEST
+L96,Lane,Market indices — Market scope — Main benchmark indices,,AT INGEST
+L97,Lane,Market indices — Market scope — CFD index products,,AT INGEST
+L98,Lane,Market indices — Market scope — Crypto market-cap indices,,AT INGEST
+L99,Lane,Market indices — Market scope — Synthetic indices,,AT INGEST
+L100,Lane,Market indices — Market scope — Other provider index types,,AT INGEST
+L101,Lane,Market indices — Asset class — Main market benchmarks,,AT INGEST
+L102,Lane,Market indices — Asset class — Bond indices,,AT INGEST
+L103,Lane,Market indices — Asset class — Commodity indices,,AT INGEST
+L104,Lane,Market indices — Asset class — Crypto capitalization indices,,AT INGEST
+L105,Lane,Market indices — Asset class — Other asset indices,,AT INGEST
+L106,Lane,Market indices — Index construction and format — Main benchmarks,,AT INGEST
+L107,Lane,Market indices — Index construction and format — CFD index products,,AT INGEST
+L108,Lane,Market indices — Index construction and format — Crypto capitalization indices,,AT INGEST
+L109,Lane,Market indices — Index construction and format — Synthetic indices,,AT INGEST
+L110,Lane,Market indices — Index construction and format — Other provider index types,,AT INGEST
+L111,Lane,Market indices — Index provider and family — S&P Dow Jones,,AT INGEST
+L112,Lane,Market indices — Index provider and family — MSCI,,AT INGEST
+L113,Lane,Market indices — Index provider and family — FTSE Russell,,AT INGEST
+L114,Lane,Market indices — Index provider and family — CBOE benchmarks,,AT INGEST
+L115,Lane,Market indices — Index provider and family — Nifty indices,,AT INGEST
+L116,Lane,Market indices — Index provider and family — Nikkei and Japan-linked benchmarks,,AT INGEST
+L117,Lane,Market indices — Index provider and family — Other providers,,AT INGEST
+L118,Lane,Exchange-traded funds (ETFs) — Asset class — Equity ETFs,,AT INGEST
+L119,Lane,Exchange-traded funds (ETFs) — Asset class — Bond and fixed-income ETFs,,AT INGEST
+L120,Lane,Exchange-traded funds (ETFs) — Asset class — Commodity ETFs,,AT INGEST
+L121,Lane,Exchange-traded funds (ETFs) — Asset class — Crypto-related ETFs,,AT INGEST
+L122,Lane,Exchange-traded funds (ETFs) — Asset class — Index-tracking ETFs,,AT INGEST
+L123,Lane,Exchange-traded funds (ETFs) — Country and region — United States,,AT INGEST
+L124,Lane,Exchange-traded funds (ETFs) — Country and region — India,,AT INGEST
+L125,Lane,Exchange-traded funds (ETFs) — Country and region — Canada,,AT INGEST
+L126,Lane,Exchange-traded funds (ETFs) — Country and region — Australia,,AT INGEST
+L127,Lane,Exchange-traded funds (ETFs) — Country and region — United Kingdom,,AT INGEST
+L128,Lane,Exchange-traded funds (ETFs) — Sector and theme — Technology ETFs,,AT INGEST
+L129,Lane,Exchange-traded funds (ETFs) — Sector and theme — Energy ETFs,,AT INGEST
+L130,Lane,Exchange-traded funds (ETFs) — Sector and theme — Healthcare ETFs,,AT INGEST
+L131,Lane,Exchange-traded funds (ETFs) — Sector and theme — Financial-sector ETFs,,AT INGEST
+L132,Lane,Exchange-traded funds (ETFs) — Tracked benchmark — S&P 500 references,,AT INGEST
+L133,Lane,Exchange-traded funds (ETFs) — Tracked benchmark — MSCI benchmark references,,AT INGEST
+L134,Lane,Exchange-traded funds (ETFs) — Tracked benchmark — Nasdaq benchmark references,,AT INGEST
+L135,Lane,Exchange-traded funds (ETFs) — Tracked benchmark — FTSE benchmark references,,AT INGEST
+L136,Lane,Exchange-traded funds (ETFs) — Investment strategy — Leveraged ETFs,,AT INGEST
+L137,Lane,Exchange-traded funds (ETFs) — Investment strategy — Inverse ETFs,,AT INGEST
+L138,Lane,Exchange-traded funds (ETFs) — Investment strategy — Active-management references,,AT INGEST
+L139,Lane,Exchange-traded funds (ETFs) — Investment strategy — Passive/index references,,AT INGEST
+L140,Lane,Exchange-traded funds (ETFs) — Distribution and structure — Distribution references,,AT INGEST
+L141,Lane,Exchange-traded funds (ETFs) — Distribution and structure — Accumulation references,,AT INGEST
+L142,Lane,Exchange-traded funds (ETFs) — Distribution and structure — Dividend-focused ETFs,,AT INGEST
+L143,Lane,Index funds — Country and region — United States,,AT INGEST
+L144,Lane,Index funds — Country and region — India,,AT INGEST
+L145,Lane,Index funds — Country and region — United Kingdom,,AT INGEST
+L146,Lane,Index funds — Country and region — Canada,,AT INGEST
+L147,Lane,Index funds — Country and region — Australia,,AT INGEST
+L148,Lane,Index funds — Asset class — Equity index-fund records,,AT INGEST
+L149,Lane,Index funds — Asset class — Fixed-income index-fund records,,AT INGEST
+L150,Lane,Index funds — Asset class — Commodity index-fund records,,AT INGEST
+L151,Lane,Index funds — Asset class — Multi-asset index-fund references,,AT INGEST
+L152,Lane,Index funds — Market-cap segment — Large-cap index references,,AT INGEST
+L153,Lane,Index funds — Market-cap segment — Mid-cap index references,,AT INGEST
+L154,Lane,Index funds — Market-cap segment — Small-cap index references,,AT INGEST
+L155,Lane,Index funds — Market-cap segment — Broad-market index references,,AT INGEST
+L156,Lane,Index funds — Tracked benchmark — S&P benchmark references,,AT INGEST
+L157,Lane,Index funds — Tracked benchmark — MSCI benchmark references,,AT INGEST
+L158,Lane,Index funds — Tracked benchmark — Nasdaq benchmark references,,AT INGEST
+L159,Lane,Index funds — Tracked benchmark — FTSE benchmark references,,AT INGEST
+L160,Lane,Index funds — Fund wrapper — ETF wrappers,,AT INGEST
+L161,Lane,Index funds — Fund wrapper — Mutual-fund wrappers,,AT INGEST
+L162,Lane,Index funds — Fund wrapper — Closed-end wrappers,,AT INGEST
+L163,Lane,Mutual funds — Asset class — Equity mutual-fund records,,AT INGEST
+L164,Lane,Mutual funds — Asset class — Debt and bond-fund records,,AT INGEST
+L165,Lane,Mutual funds — Asset class — Hybrid-fund references,,AT INGEST
+L166,Lane,Mutual funds — Asset class — Commodity-fund references,,AT INGEST
+L167,Lane,Mutual funds — Equity style and market cap — Large-cap style references,,AT INGEST
+L168,Lane,Mutual funds — Equity style and market cap — Mid-cap style references,,AT INGEST
+L169,Lane,Mutual funds — Equity style and market cap — Small-cap style references,,AT INGEST
+L170,Lane,Mutual funds — Equity style and market cap — Multi-cap references,,AT INGEST
+L171,Lane,Mutual funds — Equity style and market cap — Multi-asset style references,,AT INGEST
+L172,Lane,Mutual funds — Debt duration and risk — Short-duration references,,AT INGEST
+L173,Lane,Mutual funds — Debt duration and risk — Long-duration references,,AT INGEST
+L174,Lane,Mutual funds — Debt duration and risk — Credit-risk references,,AT INGEST
+L175,Lane,Mutual funds — Debt duration and risk — Corporate-debt references,,AT INGEST
+L176,Lane,Mutual funds — Country and region — India,,AT INGEST
+L177,Lane,Mutual funds — Country and region — United States,,AT INGEST
+L178,Lane,Mutual funds — Country and region — United Kingdom,,AT INGEST
+L179,Lane,Mutual funds — Country and region — Canada,,AT INGEST
+L180,Lane,Mutual funds — Country and region — Australia,,AT INGEST
+L181,Lane,Mutual funds — Sector and theme — Technology funds,,AT INGEST
+L182,Lane,Mutual funds — Sector and theme — Energy funds,,AT INGEST
+L183,Lane,Mutual funds — Sector and theme — Healthcare funds,,AT INGEST
+L184,Lane,Mutual funds — Sector and theme — Financial-sector funds,,AT INGEST
+L185,Lane,Mutual funds — Tax-saving and goal-based — Tax-saving references,,AT INGEST
+L186,Lane,Mutual funds — Tax-saving and goal-based — Retirement references,,AT INGEST
+L187,Lane,Mutual funds — Tax-saving and goal-based — Income-oriented references,,AT INGEST
+L188,Lane,Mutual funds — Management style — Active-management references,,AT INGEST
+L189,Lane,Mutual funds — Management style — Passive/index references,,AT INGEST
+L190,Lane,Mutual funds — Management style — Index-oriented references,,AT INGEST
+L191,Lane,Other funds — Fund type — Closed-end funds,,AT INGEST
+L192,Lane,Other funds — Fund type — ETF records,,AT INGEST
+L193,Lane,Other funds — Fund type — Mutual-fund records,,AT INGEST
+L194,Lane,Other funds — Asset class — Equity exposure,,AT INGEST
+L195,Lane,Other funds — Asset class — Bond exposure,,AT INGEST
+L196,Lane,Other funds — Asset class — Gold and commodity exposure,,AT INGEST
+L197,Lane,Other funds — Asset class — Crypto exposure,,AT INGEST
+L198,Lane,Other funds — Country and region — United States,,AT INGEST
+L199,Lane,Other funds — Country and region — India,,AT INGEST
+L200,Lane,Other funds — Country and region — United Kingdom,,AT INGEST
+L201,Lane,Other funds — Country and region — Canada,,AT INGEST
+L202,Lane,Other funds — Country and region — Australia,,AT INGEST
+L203,Lane,Other funds — Strategy and theme — Leveraged strategies,,AT INGEST
+L204,Lane,Other funds — Strategy and theme — Inverse strategies,,AT INGEST
+L205,Lane,Other funds — Strategy and theme — Income strategies,,AT INGEST
+L206,Lane,Other funds — Strategy and theme — Index strategies,,AT INGEST
+L207,Lane,Other funds — Provider subtype — ETF,,AT INGEST
+L208,Lane,Other funds — Provider subtype — Mutual,,AT INGEST
+L209,Lane,Other funds — Provider subtype — Closed-end,,AT INGEST
+L210,Lane,Commodities — Precious metals and gemstones — Gold,,AT INGEST
+L211,Lane,Commodities — Precious metals and gemstones — Silver,,AT INGEST
+L212,Lane,Commodities — Precious metals and gemstones — Platinum,,AT INGEST
+L213,Lane,Commodities — Precious metals and gemstones — Palladium,,AT INGEST
+L214,Lane,Commodities — Precious metals and gemstones — Diamond · where listed,,AT INGEST
+L215,Lane,Commodities — Base and industrial metals — Copper,,AT INGEST
+L216,Lane,Commodities — Base and industrial metals — Aluminium,,AT INGEST
+L217,Lane,Commodities — Base and industrial metals — Zinc,,AT INGEST
+L218,Lane,Commodities — Base and industrial metals — Nickel,,AT INGEST
+L219,Lane,Commodities — Base and industrial metals — Lead,,AT INGEST
+L220,Lane,Commodities — Base and industrial metals — Other base metals,,AT INGEST
+L221,Lane,Commodities — Minerals and elements — Iron ore,,AT INGEST
+L222,Lane,Commodities — Minerals and elements — Lithium,,AT INGEST
+L223,Lane,Commodities — Minerals and elements — Cobalt,,AT INGEST
+L224,Lane,Commodities — Minerals and elements — Uranium,,AT INGEST
+L225,Lane,Commodities — Minerals and elements — Coal,,AT INGEST
+L226,Lane,Commodities — Gases and chemicals — Natural-gas contracts,,AT INGEST
+L227,Lane,Commodities — Gases and chemicals — Fertilizer contracts,,AT INGEST
+L228,Lane,Commodities — Gases and chemicals — Chemical-product contracts,,AT INGEST
+L229,Lane,Commodities — Energy and fuels — WTI crude oil,,AT INGEST
+L230,Lane,Commodities — Energy and fuels — Brent crude oil,,AT INGEST
+L231,Lane,Commodities — Energy and fuels — Natural gas,,AT INGEST
+L232,Lane,Commodities — Energy and fuels — Gasoline,,AT INGEST
+L233,Lane,Commodities — Energy and fuels — Heating oil,,AT INGEST
+L234,Lane,Commodities — Energy and fuels — Other fuels,,AT INGEST
+L235,Lane,Commodities — Grains and oilseeds — Wheat,,AT INGEST
+L236,Lane,Commodities — Grains and oilseeds — Corn,,AT INGEST
+L237,Lane,Commodities — Grains and oilseeds — Soybeans,,AT INGEST
+L238,Lane,Commodities — Grains and oilseeds — Rice,,AT INGEST
+L239,Lane,Commodities — Grains and oilseeds — Oats,,AT INGEST
+L240,Lane,Commodities — Grains and oilseeds — Soybean meal,,AT INGEST
+L241,Lane,Commodities — Fibres and soft commodities — Cotton,,AT INGEST
+L242,Lane,Commodities — Fibres and soft commodities — Sugar,,AT INGEST
+L243,Lane,Commodities — Fibres and soft commodities — Coffee,,AT INGEST
+L244,Lane,Commodities — Fibres and soft commodities — Cocoa,,AT INGEST
+L245,Lane,Commodities — Livestock — Live cattle,,AT INGEST
+L246,Lane,Commodities — Livestock — Lean hogs,,AT INGEST
+L247,Lane,Commodities — Livestock — Other livestock,,AT INGEST
+L248,Lane,Commodities — Forestry and building materials — Lumber contracts,,AT INGEST
+L249,Lane,Currencies and foreign exchange — Base currency — USD pairs,,AT INGEST
+L250,Lane,Currencies and foreign exchange — Base currency — EUR pairs,,AT INGEST
+L251,Lane,Currencies and foreign exchange — Base currency — GBP pairs,,AT INGEST
+L252,Lane,Currencies and foreign exchange — Base currency — JPY pairs,,AT INGEST
+L253,Lane,Currencies and foreign exchange — Base currency — INR pairs,,AT INGEST
+L254,Lane,Currencies and foreign exchange — Quote currency — USD quote-currency matches,,AT INGEST
+L255,Lane,Currencies and foreign exchange — Quote currency — EUR quote-currency matches,,AT INGEST
+L256,Lane,Currencies and foreign exchange — Quote currency — JPY quote-currency matches,,AT INGEST
+L257,Lane,Currencies and foreign exchange — Quote currency — AUD quote-currency matches,,AT INGEST
+L258,Lane,Currencies and foreign exchange — Quote currency — CAD quote-currency matches,,AT INGEST
+L259,Lane,"Currencies and foreign exchange — Major, minor, and emerging pairs — Synthetic pairs",,AT INGEST
+L260,Lane,"Currencies and foreign exchange — Major, minor, and emerging pairs — CFD pairs",,AT INGEST
+L261,Lane,"Currencies and foreign exchange — Major, minor, and emerging pairs — Spread-bet pairs",,AT INGEST
+L262,Lane,Currencies and foreign exchange — Country and region — JPY-linked pairs,,AT INGEST
+L263,Lane,Currencies and foreign exchange — Country and region — INR-linked pairs,,AT INGEST
+L264,Lane,Currencies and foreign exchange — Country and region — CNY-linked pairs,,AT INGEST
+L265,Lane,Currencies and foreign exchange — Country and region — AUD-linked pairs,,AT INGEST
+L266,Lane,Currencies and foreign exchange — Country and region — NZD-linked pairs,,AT INGEST
+L267,Lane,Currencies and foreign exchange — Provider and venue — FX_IDC,,AT INGEST
+L268,Lane,Currencies and foreign exchange — Provider and venue — OANDA,,AT INGEST
+L269,Lane,Currencies and foreign exchange — Provider and venue — SAXO,,AT INGEST
+L270,Lane,Currencies and foreign exchange — Provider and venue — FOREXCOM,,AT INGEST
+L271,Lane,Cryptocurrency spot markets — Major coins and networks — Bitcoin markets,,AT INGEST
+L272,Lane,Cryptocurrency spot markets — Major coins and networks — Ethereum markets,,AT INGEST
+L273,Lane,Cryptocurrency spot markets — Major coins and networks — Solana markets,,AT INGEST
+L274,Lane,Cryptocurrency spot markets — Stablecoins — Tether markets,,AT INGEST
+L275,Lane,Cryptocurrency spot markets — Stablecoins — USD Coin markets,,AT INGEST
+L276,Lane,Cryptocurrency spot markets — Stablecoins — DAI markets,,AT INGEST
+L277,Lane,Cryptocurrency spot markets — Decentralized finance — Uniswap/DeFi references,,AT INGEST
+L278,Lane,Cryptocurrency spot markets — Decentralized finance — Aave/DeFi references,,AT INGEST
+L279,Lane,Cryptocurrency spot markets — Decentralized finance — Other DeFi-labelled records,,AT INGEST
+L280,Lane,Cryptocurrency spot markets — Layer 2 and scaling — Arbitrum markets,,AT INGEST
+L281,Lane,Cryptocurrency spot markets — Layer 2 and scaling — Optimism markets,,AT INGEST
+L282,Lane,Cryptocurrency spot markets — Layer 2 and scaling — Polygon markets,,AT INGEST
+L283,Lane,Cryptocurrency spot markets — Exchange tokens — BNB markets,,AT INGEST
+L284,Lane,Cryptocurrency spot markets — Exchange tokens — OKB markets,,AT INGEST
+L285,Lane,Cryptocurrency spot markets — Exchange tokens — Exchange-token references,,AT INGEST
+L286,Lane,Cryptocurrency spot markets — Infrastructure and oracles — Chainlink markets,,AT INGEST
+L287,Lane,Cryptocurrency spot markets — Infrastructure and oracles — Pyth markets,,AT INGEST
+L288,Lane,Cryptocurrency spot markets — Infrastructure and oracles — Oracle-labelled records,,AT INGEST
+L289,Lane,"Cryptocurrency spot markets — Gaming, payments, and other themes — Gaming-labelled records",,AT INGEST
+L290,Lane,"Cryptocurrency spot markets — Gaming, payments, and other themes — Payment-labelled records",,AT INGEST
+L291,Lane,"Cryptocurrency spot markets — Gaming, payments, and other themes — Metaverse-labelled records",,AT INGEST
+L292,Lane,Cryptocurrency spot markets — Quote currency and venue — USDT quote pairs,,AT INGEST
+L293,Lane,Cryptocurrency spot markets — Quote currency and venue — USD quote pairs,,AT INGEST
+L294,Lane,Cryptocurrency spot markets — Quote currency and venue — Binance listings,,AT INGEST
+L295,Lane,Cryptocurrency spot markets — Quote currency and venue — Coinbase listings,,AT INGEST
+L296,Lane,REITs and listed real estate — Country and region — United States,,AT INGEST
+L297,Lane,REITs and listed real estate — Country and region — India,,AT INGEST
+L298,Lane,REITs and listed real estate — Country and region — United Kingdom,,AT INGEST
+L299,Lane,REITs and listed real estate — Country and region — Canada,,AT INGEST
+L300,Lane,REITs and listed real estate — Country and region — Australia,,AT INGEST
+L301,Lane,REITs and listed real estate — Property sector — Residential property,,AT INGEST
+L302,Lane,REITs and listed real estate — Property sector — Retail property,,AT INGEST
+L303,Lane,REITs and listed real estate — Property sector — Industrial property,,AT INGEST
+L304,Lane,REITs and listed real estate — Property sector — Office property,,AT INGEST
+L305,Lane,REITs and listed real estate — REIT structure — Mortgage REIT references,,AT INGEST
+L306,Lane,REITs and listed real estate — REIT structure — Provider-labelled REIT listings (structure not normalized),,AT INGEST
+L307,Lane,REITs and listed real estate — Market capitalization — Reported market-cap data,,AT INGEST
+L308,Lane,REITs and listed real estate — Exchange and venue — NYSE,,AT INGEST
+L309,Lane,REITs and listed real estate — Exchange and venue — NASDAQ,,AT INGEST
+L310,Lane,REITs and listed real estate — Exchange and venue — LSE,,AT INGEST
+L311,Lane,REITs and listed real estate — Exchange and venue — NSE,,AT INGEST
+L312,Lane,REITs and listed real estate — Exchange and venue — BSE,,AT INGEST

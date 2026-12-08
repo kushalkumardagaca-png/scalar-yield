@@ -1,0 +1,90 @@
+S.No,Decision,Name,Filter tabs,Reason
+,CLASS HUBS,,,
+C1,Class hub,Equities,,Keep — one per asset class
+C2,Class hub,Government bonds,,Keep — one per asset class
+C3,Class hub,Mutual funds,,Keep — one per asset class
+C4,Class hub,Crypto spot,,Keep — one per asset class
+C5,Class hub,ETFs,,Keep — one per asset class
+C6,Class hub,Market indices,,Keep — one per asset class
+C7,Class hub,FX pairs,,Keep — one per asset class
+C8,Class hub,Index funds,,Keep — one per asset class
+C9,Class hub,Depositary receipts,,Keep — one per asset class
+C10,Class hub,Other funds,,Keep — one per asset class
+C11,Class hub,REITs,,Keep — one per asset class
+C12,Class hub,Spot commodities,,Keep — one per asset class
+,,,,
+,CATEGORY PAGES,,,
+P1,Category page,Equity stocks — Country and region,16,Keep — 16 filter tabs on one URL
+P2,Category page,Equity stocks — Exchange and venue,12,Keep — 12 filter tabs on one URL
+P3,Category page,Equity stocks — Sector and industry,10,Keep — 10 filter tabs on one URL
+P4,Category page,Equity stocks — Market capitalization,5,Keep — 5 filter tabs on one URL
+P5,Category page,Equity stocks — Share class,3,Keep — 3 filter tabs on one URL
+,DROP,Equity stocks — Listing and primary status,2,Near-duplicate of Share class; 'Other supported listings' is meaningless
+P6,Category page,Depositary receipts — Underlying country,5,Keep — 5 filter tabs on one URL
+P7,Category page,Depositary receipts — Receipt program and type,3,Keep — 3 filter tabs on one URL
+,DROP,Depositary receipts — Exchange and venue,3,"Duplicates Receipt program; only 2,412 DRs total"
+P8,Category page,Depositary receipts — Issuer and underlying security,4,Keep — 4 filter tabs on one URL
+P9,Category page,Bonds and fixed income — Issuer type,2,Keep — 2 filter tabs on one URL
+P10,Category page,Bonds and fixed income — Country and region,5,Keep — 5 filter tabs on one URL
+P11,Category page,Bonds and fixed income — Maturity and duration,4,Keep — 4 filter tabs on one URL
+,DROP,Bonds and fixed income — Credit quality,1,Single lane of text-matches; ratings not normalised
+,DROP,Bonds and fixed income — Coupon and structure,2,"Text-match lanes, not real categories"
+P12,Category page,Bonds and fixed income — Currency,2,Keep — 2 filter tabs on one URL
+P13,Category page,Market indices — Country and region,16,Keep — 16 filter tabs on one URL
+P14,Category page,Market indices — Market scope,5,Keep — 5 filter tabs on one URL
+P15,Category page,Market indices — Asset class,5,Keep — 5 filter tabs on one URL
+,DROP,Market indices — Index construction and format,5,Identical lanes to Market scope — pure duplicate
+P16,Category page,Market indices — Index provider and family,7,Keep — 7 filter tabs on one URL
+P17,Category page,Exchange-traded funds (ETFs) — Asset class,5,Keep — 5 filter tabs on one URL
+P18,Category page,Exchange-traded funds (ETFs) — Country and region,5,Keep — 5 filter tabs on one URL
+P19,Category page,Exchange-traded funds (ETFs) — Sector and theme,4,Keep — 4 filter tabs on one URL
+P20,Category page,Exchange-traded funds (ETFs) — Tracked benchmark,4,Keep — 4 filter tabs on one URL
+P21,Category page,Exchange-traded funds (ETFs) — Investment strategy,4,Keep — 4 filter tabs on one URL
+P22,Category page,Exchange-traded funds (ETFs) — Distribution and structure,3,Keep — 3 filter tabs on one URL
+P23,Category page,Index funds — Country and region,5,Keep — 5 filter tabs on one URL
+P24,Category page,Index funds — Asset class,4,Keep — 4 filter tabs on one URL
+P25,Category page,Index funds — Market-cap segment,4,Keep — 4 filter tabs on one URL
+P26,Category page,Index funds — Tracked benchmark,4,Keep — 4 filter tabs on one URL
+,DROP,Index funds — Fund wrapper,3,Duplicates Other funds → Fund type
+P27,Category page,Mutual funds — Asset class,4,Keep — 4 filter tabs on one URL
+P28,Category page,Mutual funds — Equity style and market cap,5,Keep — 5 filter tabs on one URL
+P29,Category page,Mutual funds — Debt duration and risk,4,Keep — 4 filter tabs on one URL
+P30,Category page,Mutual funds — Country and region,5,Keep — 5 filter tabs on one URL
+P31,Category page,Mutual funds — Sector and theme,4,Keep — 4 filter tabs on one URL
+P32,Category page,Mutual funds — Tax-saving and goal-based,3,Keep — 3 filter tabs on one URL
+P33,Category page,Mutual funds — Management style,3,Keep — 3 filter tabs on one URL
+P34,Category page,Other funds — Fund type,3,Keep — 3 filter tabs on one URL
+P35,Category page,Other funds — Asset class,4,Keep — 4 filter tabs on one URL
+P36,Category page,Other funds — Country and region,5,Keep — 5 filter tabs on one URL
+P37,Category page,Other funds — Strategy and theme,4,Keep — 4 filter tabs on one URL
+,DROP,Other funds — Provider subtype,3,Duplicates Fund type (ETF / Mutual / Closed-end)
+P38,Category page,Commodities — Precious metals and gemstones,5,Keep — 5 filter tabs on one URL
+P39,Category page,Commodities — Base and industrial metals,6,Keep — 6 filter tabs on one URL
+P40,Category page,Commodities — Minerals and elements,5,Keep — 5 filter tabs on one URL
+P41,Category page,Commodities — Gas and chemical futures,3,Keep — 3 filter tabs on one URL
+P42,Category page,Commodities — Energy and fuels,6,Keep — 6 filter tabs on one URL
+P43,Category page,Commodities — Grains and oilseeds,6,Keep — 6 filter tabs on one URL
+P44,Category page,Commodities — Fibres and soft commodities,4,Keep — 4 filter tabs on one URL
+P45,Category page,Commodities — Livestock,3,Keep — 3 filter tabs on one URL
+P46,Category page,Commodities — Forestry and building materials,1,Keep — 1 filter tabs on one URL
+P47,Category page,Currencies and foreign exchange — Base currency,5,Keep — 5 filter tabs on one URL
+P48,Category page,Currencies and foreign exchange — Quote currency,5,Keep — 5 filter tabs on one URL
+,DROP,"Currencies and foreign exchange — Major, minor, and emerging pairs",3,"Synthetic, CFD, spread-bet lanes — violates spot-only rule"
+,DROP,Currencies and foreign exchange — Country and region,5,Duplicates Base currency lanes
+P49,Category page,Currencies and foreign exchange — Provider and venue,4,Keep — 4 filter tabs on one URL
+P50,Category page,Cryptocurrency spot markets — Major coins and networks,3,Keep — 3 filter tabs on one URL
+P51,Category page,Cryptocurrency spot markets — Stablecoins,3,Keep — 3 filter tabs on one URL
+P52,Category page,Cryptocurrency spot markets — Decentralized finance,3,Keep — 3 filter tabs on one URL
+P53,Category page,Cryptocurrency spot markets — Layer 2 and scaling,3,Keep — 3 filter tabs on one URL
+P54,Category page,Cryptocurrency spot markets — Exchange tokens,3,Keep — 3 filter tabs on one URL
+P55,Category page,Cryptocurrency spot markets — Infrastructure and oracles,3,Keep — 3 filter tabs on one URL
+P56,Category page,"Cryptocurrency spot markets — Gaming, payments, and other themes",3,Keep — 3 filter tabs on one URL
+P57,Category page,Cryptocurrency spot markets — Quote currency and venue,4,Keep — 4 filter tabs on one URL
+P58,Category page,REITs and listed real estate — Country and region,5,Keep — 5 filter tabs on one URL
+P59,Category page,REITs and listed real estate — Property sector,4,Keep — 4 filter tabs on one URL
+,DROP,REITs and listed real estate — REIT structure,2,One lane literally says 'structure not normalised'
+,DROP,REITs and listed real estate — Market capitalization,1,Single junk lane 'Reported market-cap data'
+,DROP,REITs and listed real estate — Exchange and venue,5,896 REITs across 5 venues — too thin
+
+,TOTAL PAGES,71,,= 12 class hubs + 59 category pages
+,DROPPED,12,,277 filter tabs absorbed into kept pages

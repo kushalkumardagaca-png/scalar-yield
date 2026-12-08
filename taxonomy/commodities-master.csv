@@ -1,0 +1,119 @@
+group,commodity,unit,source
+Precious metals,Gold,USD/troy oz,LBMA spot · metals.live · MetalCharts
+Precious metals,Silver,USD/troy oz,LBMA spot · metals.live · MetalCharts
+Precious metals,Platinum,USD/troy oz,LBMA spot · metals.live · MetalCharts
+Precious metals,Palladium,USD/troy oz,LBMA spot · metals.live · MetalCharts
+Precious metals,Rhodium,USD/troy oz,metals.live · dailymetalprice
+Precious metals,Iridium,USD/troy oz,metals.live · dailymetalprice
+Precious metals,Ruthenium,USD/troy oz,metals.live · dailymetalprice
+Precious metals,Osmium,USD/troy oz,dailymetalprice (sparse)
+Base metals,Copper,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Aluminium,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Zinc,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Lead,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Nickel,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Tin,USD/tonne,LME · metals.live · MetalCharts
+Base metals,Iron ore,USD/dry tonne,World Bank · dailymetalprice
+Base metals,Steel rebar,USD/tonne,dailymetalprice · MetalCharts
+Base metals,Molybdenum,USD/lb,LME · dailymetalprice
+Base metals,Cobalt,USD/tonne,LME · metals.live
+Base metals,Aluminium alloy,USD/tonne,LME
+Battery metals,Lithium carbonate,USD/kg,MetalCharts · dailymetalprice
+Battery metals,Uranium,USD/lb U3O8,dailymetalprice · MetalCharts
+Battery metals,Manganese,USD/dmtu,USGS · trade press
+Battery metals,Graphite (flake),USD/tonne,trade press
+Battery metals,Vanadium pentoxide,USD/lb,trade press
+Minor metals,Gallium,USD/kg,dailymetalprice · trade press
+Minor metals,Germanium,USD/kg,dailymetalprice · trade press
+Minor metals,Indium,USD/kg,dailymetalprice · trade press
+Minor metals,Tellurium,USD/kg,dailymetalprice
+Minor metals,Antimony,USD/tonne,dailymetalprice · trade press
+Minor metals,Bismuth,USD/lb,trade press
+Minor metals,Cadmium,USD/kg,USGS · trade press
+Minor metals,Mercury,USD/flask,trade press
+Minor metals,Selenium,USD/lb,trade press
+Minor metals,Magnesium,USD/tonne,trade press
+Minor metals,Titanium sponge,USD/kg,trade press
+Minor metals,Tungsten (APT),USD/mtu,trade press
+Minor metals,Zirconium,USD/tonne,trade press
+Minor metals,Hafnium,USD/kg,Fastmarkets (paid)
+Minor metals,Rhenium,USD/kg,Fastmarkets (paid)
+Minor metals,Tantalum,USD/lb,trade press
+Minor metals,Niobium,USD/kg,trade press
+Minor metals,Chromium,USD/tonne,trade press
+Minor metals,Beryllium,USD/lb,USGS
+Minor metals,Arsenic,USD/lb,trade press
+Rare earths,Neodymium oxide,USD/kg,dailymetalprice · trade press
+Rare earths,Praseodymium oxide,USD/kg,trade press
+Rare earths,Dysprosium oxide,USD/kg,trade press
+Rare earths,Terbium oxide,USD/kg,trade press
+Rare earths,Lanthanum oxide,USD/kg,trade press
+Rare earths,Cerium oxide,USD/kg,trade press
+Rare earths,Samarium oxide,USD/kg,trade press
+Rare earths,Europium oxide,USD/kg,trade press
+Rare earths,Gadolinium oxide,USD/kg,trade press
+Rare earths,Yttrium oxide,USD/kg,trade press
+Energy,Crude oil — Brent,USD/barrel,EIA · World Bank
+Energy,Crude oil — WTI,USD/barrel,EIA · World Bank
+Energy,Crude oil — Dubai,USD/barrel,World Bank
+Energy,Crude oil — Urals,USD/barrel,World Bank
+Energy,Natural gas — Henry Hub,USD/MMBtu,EIA
+Energy,Natural gas — TTF Europe,EUR/MWh,ICE · trade press
+Energy,LNG — Japan/Korea (JKM),USD/MMBtu,World Bank · Platts
+Energy,Coal — Australia,USD/tonne,World Bank
+Energy,Coal — South Africa,USD/tonne,World Bank
+Energy,Coal — Colombia,USD/tonne,World Bank
+Energy,Gasoline (RBOB),USD/gal,EIA
+Energy,Diesel,USD/gal,EIA
+Energy,Heating oil,USD/gal,EIA
+Energy,Propane,USD/gal,EIA
+Energy,Ethanol,USD/gal,EIA · trade press
+Grains,Wheat — US HRW,USD/tonne,World Bank
+Grains,Wheat — US SRW,USD/tonne,World Bank
+Grains,Maize (corn),USD/tonne,World Bank
+Grains,Rice — Thailand 5%,USD/tonne,World Bank
+Grains,Rice — Thailand 25%,USD/tonne,World Bank
+Grains,Rice — Thailand A1,USD/tonne,World Bank
+Grains,Rice — Vietnam 5%,USD/tonne,World Bank
+Grains,Barley,USD/tonne,World Bank
+Grains,Sorghum,USD/tonne,World Bank
+Oilseeds,Soybeans,USD/tonne,World Bank
+Oilseeds,Soybean meal,USD/tonne,World Bank
+Oilseeds,Soybean oil,USD/tonne,World Bank
+Oilseeds,Palm oil,USD/tonne,World Bank
+Oilseeds,Palm-kernel oil,USD/tonne,World Bank
+Oilseeds,Coconut oil,USD/tonne,World Bank
+Oilseeds,Groundnut oil,USD/tonne,World Bank
+Oilseeds,Groundnuts,USD/tonne,World Bank
+Oilseeds,Sunflower oil,USD/tonne,World Bank
+Oilseeds,Rapeseed oil,USD/tonne,World Bank
+Softs,Cocoa,USD/kg,World Bank
+Softs,Coffee — Arabica,USD/kg,World Bank
+Softs,Coffee — Robusta,USD/kg,World Bank
+Softs,Tea — Colombo,USD/kg,World Bank
+Softs,Tea — Kolkata,USD/kg,World Bank
+Softs,Tea — Mombasa,USD/kg,World Bank
+Softs,Tea — average,USD/kg,World Bank
+Softs,Sugar — world,USD/kg,World Bank
+Softs,Sugar — EU,USD/kg,World Bank
+Softs,Cotton,USD/kg,World Bank
+Softs,Rubber (TSR20),USD/kg,World Bank
+Livestock & food,Beef,USD/kg,World Bank
+Livestock & food,Chicken,USD/kg,World Bank
+Livestock & food,Lamb,USD/kg,World Bank
+Livestock & food,Shrimp (Mexico),USD/kg,World Bank
+Livestock & food,Fish meal,USD/tonne,World Bank
+Livestock & food,Bananas — EU,USD/kg,World Bank
+Livestock & food,Bananas — US,USD/kg,World Bank
+Livestock & food,Oranges,USD/kg,World Bank
+Fertilizers,Urea — Eastern Europe,USD/tonne,World Bank
+Fertilizers,DAP,USD/tonne,World Bank
+Fertilizers,TSP,USD/tonne,World Bank
+Fertilizers,Phosphate rock,USD/tonne,World Bank
+Fertilizers,Potassium chloride,USD/tonne,World Bank
+Timber,Logs — Africa,USD/cubic m,World Bank
+Timber,Logs — SE Asia,USD/cubic m,World Bank
+Timber,Sawnwood — Africa,USD/cubic m,World Bank
+Timber,Sawnwood — SE Asia,USD/cubic m,World Bank
+Timber,Plywood,US cents/sheet,World Bank
+Other,Tobacco,USD/tonne,World Bank

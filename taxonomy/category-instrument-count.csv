@@ -1,0 +1,74 @@
+S.No,Category Name,Instruments,Lanes,Type
+1,Equity stocks — Country and region,60111,16,Facet
+2,Equity stocks — Exchange and venue,60111,12,Facet
+3,Equity stocks — Sector and industry,60111,10,Facet
+4,Equity stocks — Market capitalization,60111,5,Facet
+5,Equity stocks — Share class,60111,3,Facet
+6,Equity stocks — Listing and primary status,60111,2,Facet
+7,Depositary receipts — Underlying country,2412,5,Facet
+8,Depositary receipts — Receipt program and type,2412,3,Facet
+9,Depositary receipts — Exchange and venue,2412,3,Facet
+10,Depositary receipts — Issuer and underlying security,2412,4,Facet
+11,Bonds and fixed income — Issuer type,40000,2,Facet
+12,Bonds and fixed income — Country and region,40000,5,Facet
+13,Bonds and fixed income — Maturity and duration,40000,4,Facet
+14,Bonds and fixed income — Credit quality,40000,1,Facet
+15,Bonds and fixed income — Coupon and structure,40000,2,Facet
+16,Bonds and fixed income — Currency,40000,2,Facet
+17,Market indices — Country and region,5000,16,Facet
+18,Market indices — Market scope,5000,5,Facet
+19,Market indices — Asset class,5000,5,Facet
+20,Market indices — Index construction and format,5000,5,Facet
+21,Market indices — Index provider and family,5000,7,Facet
+22,Exchange-traded funds (ETFs) — Asset class,17989,5,Facet
+23,Exchange-traded funds (ETFs) — Country and region,17989,5,Facet
+24,Exchange-traded funds (ETFs) — Sector and theme,17989,4,Facet
+25,Exchange-traded funds (ETFs) — Tracked benchmark,17989,4,Facet
+26,Exchange-traded funds (ETFs) — Investment strategy,17989,4,Facet
+27,Exchange-traded funds (ETFs) — Distribution and structure,17989,3,Facet
+28,Index funds — Country and region,3890,5,Facet
+29,Index funds — Asset class,3890,4,Facet
+30,Index funds — Market-cap segment,3890,4,Facet
+31,Index funds — Tracked benchmark,3890,4,Facet
+32,Index funds — Fund wrapper,3890,3,Facet
+33,Mutual funds — Asset class,34220,4,Facet
+34,Mutual funds — Equity style and market cap,34220,5,Facet
+35,Mutual funds — Debt duration and risk,34220,4,Facet
+36,Mutual funds — Country and region,34220,5,Facet
+37,Mutual funds — Sector and theme,34220,4,Facet
+38,Mutual funds — Tax-saving and goal-based,34220,3,Facet
+39,Mutual funds — Management style,34220,3,Facet
+40,Other funds — Fund type,1890,3,Facet
+41,Other funds — Asset class,1890,4,Facet
+42,Other funds — Country and region,1890,5,Facet
+43,Other funds — Strategy and theme,1890,4,Facet
+44,Other funds — Provider subtype,1890,3,Facet
+45,Commodities — Precious metals and gemstones,8,5,Partition
+46,Commodities — Base and industrial metals,11,6,Partition
+47,Commodities — Minerals and elements,35,5,Partition
+48,Commodities — Gases and chemicals,7,3,Partition
+49,Commodities — Energy and fuels,13,6,Partition
+50,Commodities — Grains and oilseeds,19,6,Partition
+51,Commodities — Fibres and soft commodities,12,4,Partition
+52,Commodities — Livestock,8,3,Partition
+53,Commodities — Forestry and building materials,5,1,Partition
+54,Currencies and foreign exchange — Base currency,4589,5,Facet
+55,Currencies and foreign exchange — Quote currency,4589,5,Facet
+56,"Currencies and foreign exchange — Major, minor, and emerging pairs",4589,3,Facet
+57,Currencies and foreign exchange — Country and region,4589,5,Facet
+58,Currencies and foreign exchange — Provider and venue,4589,4,Facet
+59,Cryptocurrency spot markets — Major coins and networks,6000,3,Partition
+60,Cryptocurrency spot markets — Stablecoins,900,3,Partition
+61,Cryptocurrency spot markets — Decentralized finance,3200,3,Partition
+62,Cryptocurrency spot markets — Layer 2 and scaling,1400,3,Partition
+63,Cryptocurrency spot markets — Exchange tokens,400,3,Partition
+64,Cryptocurrency spot markets — Infrastructure and oracles,1600,3,Partition
+65,"Cryptocurrency spot markets — Gaming, payments, and other themes",4300,3,Partition
+66,Cryptocurrency spot markets — Quote currency and venue,2200,4,Partition
+67,REITs and listed real estate — Country and region,896,5,Facet
+68,REITs and listed real estate — Property sector,896,4,Facet
+69,REITs and listed real estate — REIT structure,896,2,Facet
+70,REITs and listed real estate — Market capitalization,896,1,Facet
+71,REITs and listed real estate — Exchange and venue,896,5,Facet
+
+,TOTAL,71,312,383 pages
