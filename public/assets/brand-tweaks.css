@@ -174,3 +174,203 @@ html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1[aria-current="page"]::before {
     letter-spacing: .08em !important;
   }
 }
+
+/* ============================================================================
+   LAYOUT — desktop uses the full screen, footer is compact
+   Design unchanged: same chips, same colours, same type.
+   ========================================================================== */
+
+/* ---------- desktop: fluid header, no 1200px island in the middle ---------- */
+@media (min-width: 821px) {
+  html body:not(#syNever) .topbar,
+  html body:not(#syNever) .topbar#topbar {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  html body:not(#syNever) .topbar-inner {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 clamp(22px, 3.4vw, 54px) !important;
+  }
+  html body:not(#syNever) .kd-nav {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: clamp(22px, 3.4vw, 54px) !important;
+    padding-right: clamp(22px, 3.4vw, 54px) !important;
+  }
+
+  /* footer runs edge to edge, with fluid gutters */
+  html body:not(#syNever) .site-footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 34px 0 0 !important;
+  }
+  html body:not(#syNever) .footer-dir {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 34px clamp(22px, 3.4vw, 54px) 20px !important;
+  }
+
+  /* the top block: identity left, facts right, on one line of blocks */
+  html body:not(#syNever) .ft-intro {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .78fr) !important;
+    gap: clamp(24px, 5vw, 80px) !important;
+    align-items: start !important;
+    padding: 0 0 20px !important;
+    margin: 0 !important;
+  }
+  html body:not(#syNever) .ft-identity > b { font-size: 30px !important; margin: 0 0 4px !important; }
+  html body:not(#syNever) .ft-by { font-size: 15px !important; margin: 0 0 6px !important; }
+  html body:not(#syNever) .ft-identity p { margin: 0 0 12px !important; max-width: 40ch !important; }
+  html body:not(#syNever) .fd-soc { margin: 0 !important; }
+
+  html body:not(#syNever) .ft-pub {
+    display: grid !important;
+    grid-template-columns: 44px minmax(0, 1fr) !important;
+    gap: 13px !important;
+    align-items: start !important;
+    justify-self: end !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  html body:not(#syNever) .ft-pub .ft-logo { width: 44px !important; height: 44px !important; border-radius: 10px !important; }
+  html body:not(#syNever) .ft-facts { gap: 7px !important; }
+  html body:not(#syNever) .ft-facts li b { font-size: 12px !important; line-height: 1.25 !important; }
+  html body:not(#syNever) .ft-facts li span { font-size: 11px !important; line-height: 1.35 !important; }
+
+  /* the two link groups share the full width in three tidy columns */
+  html body:not(#syNever) .ft-groups {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    gap: clamp(28px, 5vw, 90px) !important;
+    padding: 20px 0 0 !important;
+    margin: 0 !important;
+  }
+  html body:not(#syNever) .ft-eyebrow { margin: 0 0 2px !important; font-size: 10px !important; }
+  html body:not(#syNever) .ft-group h2 { font-size: 24px !important; margin: 0 0 6px !important; }
+  html body:not(#syNever) .ft-page-links a { padding: 6px 0 !important; font-size: 13px !important; }
+  html body:not(#syNever) .ft-topics { margin: 8px 0 0 !important; }
+  html body:not(#syNever) .ft-topics summary { padding: 2px 0 !important; }
+}
+
+/* ---------- phones and tablets: compact footer, two columns of links ---------- */
+@media (max-width: 820px) {
+  html body:not(#syNever) .site-footer { margin: 22px 0 0 !important; }
+  html body:not(#syNever) .footer-dir { padding: 24px 16px 18px !important; }
+
+  html body:not(#syNever) .ft-identity > b { font-size: 23px !important; margin: 0 0 3px !important; }
+  html body:not(#syNever) .ft-by { font-size: 12px !important; margin: 0 0 6px !important; }
+  html body:not(#syNever) .ft-identity p {
+    font-size: 12.5px !important; line-height: 1.5 !important; margin: 0 0 12px !important; max-width: 30ch !important;
+  }
+  html body:not(#syNever) .fd-soc {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+    gap: 6px !important; max-width: 300px !important;
+  }
+
+  html body:not(#syNever) .ft-pub {
+    grid-template-columns: 38px minmax(0, 1fr) !important;
+    gap: 11px !important;
+    margin: 16px 0 0 !important;
+    padding: 15px 0 0 !important;
+  }
+  html body:not(#syNever) .ft-pub .ft-logo { width: 38px !important; height: 38px !important; border-radius: 9px !important; }
+  html body:not(#syNever) .ft-facts { gap: 8px !important; }
+  html body:not(#syNever) .ft-facts li b { font-size: 12px !important; line-height: 1.25 !important; }
+  html body:not(#syNever) .ft-facts li span { font-size: 11px !important; line-height: 1.4 !important; }
+
+  html body:not(#syNever) .ft-groups { margin: 16px 0 0 !important; padding: 15px 0 0 !important; }
+  html body:not(#syNever) .ft-group { margin: 0 0 16px !important; }
+  html body:not(#syNever) .ft-group:last-child { margin-bottom: 0 !important; }
+  html body:not(#syNever) .ft-group h2 { font-size: 20px !important; margin: 0 0 6px !important; }
+  html body:not(#syNever) .ft-eyebrow { font-size: 8.5px !important; margin: 0 0 2px !important; }
+
+  /* the links themselves: two short columns instead of one tall list */
+  html body:not(#syNever) .ft-page-links {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    column-gap: 14px !important;
+    width: 100% !important;
+  }
+  html body:not(#syNever) .ft-page-links a {
+    padding: 7px 0 !important;
+    font-size: 12px !important;
+    line-height: 1.25 !important;
+    gap: 6px !important;
+  }
+  html body:not(#syNever) .ft-page-links a svg,
+  html body:not(#syNever) .ft-page-links a::after { display: none !important; }
+  html body:not(#syNever) .ft-topics { margin: 6px 0 0 !important; }
+  html body:not(#syNever) .ft-topics summary { padding: 4px 0 !important; font-size: 11.5px !important; }
+}
+
+/* ---------- footer pinned to the bottom, and shorter on both sizes ---------- */
+html body:not(#syNever) {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+}
+html body:not(#syNever) main.spacer { flex: 1 0 auto !important; }
+html body:not(#syNever) .site-footer { margin-top: auto !important; }
+
+@media (min-width: 821px) {
+  /* the four publication facts read as a 2 × 2 block instead of a tall stack */
+  html body:not(#syNever) .ft-facts {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    gap: 10px 26px !important;
+  }
+  html body:not(#syNever) .ft-pub { grid-template-columns: minmax(0, 1fr) !important; }
+  html body:not(#syNever) .ft-pub .ft-logo { display: none !important; }
+  html body:not(#syNever) .ft-intro { padding: 0 0 16px !important; }
+  html body:not(#syNever) .footer-dir { padding: 28px clamp(22px, 3.4vw, 54px) 16px !important; }
+  /* the two link groups sit side by side, links in two columns inside Explore */
+  html body:not(#syNever) .ft-groups { padding: 16px 0 0 !important; }
+  html body:not(#syNever) .ft-explore .ft-page-links {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    column-gap: 22px !important;
+  }
+  html body:not(#syNever) .ft-page-links a { padding: 5px 0 !important; }
+}
+
+@media (max-width: 820px) {
+  /* a phone footer: facts in pairs, the two groups side by side */
+  html body:not(#syNever) .ft-facts {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    gap: 9px 12px !important;
+  }
+  html body:not(#syNever) .ft-pub {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+    margin: 14px 0 0 !important;
+    padding: 13px 0 0 !important;
+  }
+  html body:not(#syNever) .ft-pub .ft-logo { display: none !important; }
+  html body:not(#syNever) .ft-facts li b { font-size: 11px !important; }
+  html body:not(#syNever) .ft-facts li span { font-size: 10px !important; line-height: 1.35 !important; }
+
+  html body:not(#syNever) .ft-groups {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    column-gap: 16px !important;
+    margin: 14px 0 0 !important;
+    padding: 13px 0 0 !important;
+  }
+  html body:not(#syNever) .ft-group { margin: 0 !important; }
+  html body:not(#syNever) .ft-group h2 { font-size: 17px !important; margin: 0 0 4px !important; }
+  html body:not(#syNever) .ft-eyebrow { font-size: 7.5px !important; letter-spacing: .1em !important; }
+  html body:not(#syNever) .ft-page-links {
+    display: block !important;
+    width: 100% !important;
+  }
+  html body:not(#syNever) .ft-page-links a { padding: 5px 0 !important; font-size: 11.5px !important; }
+  html body:not(#syNever) .ft-topics { margin: 5px 0 0 !important; }
+  html body:not(#syNever) .ft-topics summary { padding: 3px 0 !important; font-size: 10.5px !important; }
+  html body:not(#syNever) .fd-soc { max-width: 100% !important; gap: 6px !important; }
+  html body:not(#syNever) .footer-dir { padding: 22px 16px 16px !important; }
+}
