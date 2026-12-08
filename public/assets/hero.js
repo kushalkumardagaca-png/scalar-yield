@@ -39,7 +39,7 @@
         wi = (wi + 1) % spans.length;
         spans[wi].classList.remove('out');
         spans[wi].classList.add('on');
-      }, 2400);
+      }, 1900);
     }
   }
 
@@ -52,12 +52,24 @@
   var next = document.querySelector('[data-note="next"]');
   var pause = document.querySelector('[data-note="pause"]');
   var i = 0, timer = null, playing = true;
+  var NOTE_MS = 3200;   /* the note changes every 3.2 seconds */
+  var prog = document.querySelector('.note-prog i');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function paint() {
     track.style.transform = 'translateX(' + (-100 * i) + '%)';
     for (var d = 0; d < dots.length; d++) {
       dots[d].className = d === i ? 'on' : '';
+    }
+    /* restart the timer bar and the row-by-row entrance on every change */
+    if (prog) {
+      prog.classList.remove('run');
+      void prog.offsetWidth;
+      if (playing && !reduce) prog.classList.add('run');
+    }
+    for (var p = 0; p < panes.length; p++) {
+      panes[p].style.animation = 'none';
+      if (p === i) { void panes[p].offsetWidth; panes[p].style.animation = ''; }
     }
   }
   function go(n) {
@@ -67,7 +79,7 @@
   function start() {
     if (reduce || !playing) return;
     stop();
-    timer = setInterval(function () { go(i + 1); }, 6500);
+    timer = setInterval(function () { go(i + 1); }, NOTE_MS);
   }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
 
@@ -75,9 +87,10 @@
   if (next) next.addEventListener('click', function () { go(i + 1); start(); });
   if (pause) pause.addEventListener('click', function () {
     playing = !playing;
+    if (prog) { prog.classList.remove('run'); if (playing) { void prog.offsetWidth; prog.classList.add('run'); } }
     pause.textContent = playing ? '\u2715' : '\u25B6';
     pause.setAttribute('aria-label', playing ? 'Stop the notes rotating' : 'Resume the notes rotating');
-    if (playing) start(); else stop();
+    if (playing) start(); else { stop(); if (prog) prog.classList.remove('run'); }
   });
 
   var wrap = document.querySelector('.note');

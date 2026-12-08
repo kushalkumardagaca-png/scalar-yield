@@ -56,7 +56,7 @@ html body:not(#syNever) .flip {
   overflow: hidden;
   text-align: left;
   min-width: 5.2em;
-  margin-right: .12em;
+  margin-right: .02em;
 }
 html body:not(#syNever) .flip span {
   position: absolute;
