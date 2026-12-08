@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Personal Calculators — Scalar Yield</title>
-<meta name="description" content="Personal Calculators at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.">
+<meta name="description" content="Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place. Ev Formula shown, currency picker, nothing stored.">
 <meta name="theme-color" content="#F8F0E3">
-<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <style>
 /* --- fonts (local files, no network) --- */
-@font-face{font-family:"Playfair Display";src:url("../fonts/playfair.woff2") format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:"Inter";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("/fonts/playfair.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 
 /* --- theme tokens (from the Milled Edge :root block) --- */
 :root{
@@ -30,15 +30,16 @@ body{margin:0;background:var(--paper);color:var(--ink);
 a{color:inherit}
 img{display:block}
 </style>
-<link rel="stylesheet" href="../assets/me-theme.css">
-<link rel="stylesheet" href="../assets/mobile.css">
-<link rel="stylesheet" href="../assets/brand-tweaks.css">
-<link rel="stylesheet" href="../assets/page.css">
-<link rel="stylesheet" href="../assets/hero.css">
-<link rel="stylesheet" href="../assets/motion.css">
-<link rel="stylesheet" href="../assets/polish.css">
-<link rel="stylesheet" href="../assets/about.css">
-<link rel="stylesheet" href="../assets/legal.css">
+<link rel="stylesheet" href="/assets/me-theme.css">
+<link rel="stylesheet" href="/assets/mobile.css">
+<link rel="stylesheet" href="/assets/brand-tweaks.css">
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/hero.css">
+<link rel="stylesheet" href="/assets/motion.css">
+<link rel="stylesheet" href="/assets/polish.css">
+<link rel="stylesheet" href="/assets/about.css">
+<link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/calc.css">
 
 </head>
 <body>
@@ -48,7 +49,7 @@ img{display:block}
 <body>
 </head>
 <body>
-<!-- ============================== HEADER ============================== -->
+<div class="sy"><!-- ============================== HEADER ============================== -->
 <div class="topbar" id="topbar">
   <div class="topbar-inner">
     <a class="tb-logo" href="/" title="SCALAR YIELD home">
@@ -94,95 +95,852 @@ img{display:block}
   <section class="hero legal">
     <div class="hero-in">
       <div class="hero-copy">
-        <p class="hero-badge"><i aria-hidden="true"></i>Fifteen household tools</p>
-        <h1>Every formula <span class="flip" data-words="shown,visible,printed,checkable,open">shown</span>.</h1>
-        <p class="hero-lede">Fifteen personal-finance tools — EMI, SIP, real return, prepayment, emergency fund, retirement, budget and more — each one printing the formula it used and letting you change every input.</p>
-        <ul class="lg-meta"><li><b>Status</b><span>first tools in build</span></li><li><b>Cost to read</b><span>₹0</span></li><li><b>Account needed</b><span>none</span></li><li><b>Stance</b><span>education, not advice</span></li></ul>
-        <ul class="hero-trust"><li>Education, never advice</li><li>Opening when it is finished</li></ul>
+        <p class="hero-badge"><i aria-hidden="true"></i>Free · no sign-up · no storage</p>
+        <h1>Every formula <span class="flip" data-words="shown,printed,visible,checkable,open">shown</span>.</h1>
+        <p class="hero-lede">15 calculators, each printing the formula it used, the rate you typed and the currency you chose — so any answer can be checked line by line.</p>
+        <ul class="lg-meta"><li><b>Desks</b><span>15</span></li><li><b>Formula</b><span>always</span></li><li><b>Stored</b><span>nothing</span></li><li><b>Cost</b><span>₹0</span></li></ul>
+        <ul class="hero-trust"><li>Runs in your browser</li><li>Education, not advice</li></ul>
       </div>
-
       <div class="note-wrap">
         <div class="note legal">
-          <div class="note-top">
-            <span class="note-kick">Fifteen household tools</span>
+          <div class="note-top"><span class="note-kick">The desk</span>
             <span class="note-ctl">
               <button type="button" data-note="prev" aria-label="Previous note">‹</button>
               <button type="button" data-note="pause" aria-label="Stop the notes rotating">✕</button>
               <button type="button" data-note="next" aria-label="Next note">›</button>
             </span>
           </div>
-          <div class="note-stage">
-            <div class="note-track">
+          <div class="note-stage"><div class="note-track">
       <div class="note-pane">
-        <p class="note-q">What a calculator owes you</p>
-        <div class="note-row"><span>The result</span><b>obviously</b></div><div class="note-row"><span>The formula</span><b>printed</b></div><div class="note-row"><span>The assumptions</span><b>named</b></div><div class="note-row"><span>The export</span><b>yours to keep</b></div>
-        <p class="note-fine">A tool that shows only its answer is asking to be trusted. A tool that shows its working can be checked.</p>
+        <p class="note-q">Is the lower EMI the cheaper loan?</p>
+        <div class="note-row"><span>25 lakh, 15 years</span><b>₹25,364 a month</b></div><div class="note-row"><span>25 lakh, 20 years</span><b>₹22,493 a month</b></div><div class="note-row"><span>Extra interest for the 5 years</span><b>₹8.3 lakh</b></div>
+        <p class="note-fine">A longer tenure buys a smaller instalment with a larger total. That trade is the whole decision.</p>
       </div>
       <div class="note-pane">
-        <p class="note-q">Flat versus reducing</p>
-        <div class="note-row"><span>Flat 9% for 5 years</span><b>about 15.7% APR</b></div><div class="note-row"><span>Reducing 9%</span><b>9% APR</b></div><div class="note-row"><span>Same headline</span><b>different cost</b></div>
-        <p class="note-fine">The single most expensive misunderstanding in Indian household lending, and one line of arithmetic to settle.</p>
+        <p class="note-q">The rate is not the cost</p>
+        <div class="note-row"><span>At 9% for 15 years</span><b>interest ₹20.7 lakh</b></div><div class="note-row"><span>At 10% for 15 years</span><b>interest ₹23.4 lakh</b></div>
+        <p class="note-fine">Two loans can carry the same headline rate and different costs once fees, insurance and the disbursement amount are counted.</p>
       </div>
       <div class="note-pane">
-        <p class="note-q">What the tool cannot know</p>
-        <div class="note-row"><span>Your tax slab</span><b>yours</b></div><div class="note-row"><span>Your job security</span><b>yours</b></div><div class="note-row"><span>Your risk</span><b>yours</b></div><div class="note-row"><span>Your obligations</span><b>yours</b></div>
-        <p class="note-fine">The calculator computes. The circumstances that make a result sensible belong to the reader.</p>
+        <p class="note-q">Which lever costs the most?</p>
+        <div class="note-row"><span>Rate +1 point</span><b>adds ~₹1,450/mo</b></div><div class="note-row"><span>Tenure +5 years</span><b>cuts ₹2,871/mo</b></div><div class="note-row"><span>Interest for that</span><b>+₹8.3 lakh</b></div>
+        <p class="note-fine">A longer tenure feels cheaper every month and costs more every year. Both facts are true at once.</p>
       </div>
       <div class="note-pane">
-        <p class="note-q">Nothing is stored</p>
-        <div class="note-row"><span>Your inputs</span><b>in the tab</b></div><div class="note-row"><span>Sent to a server</span><b>no</b></div><div class="note-row"><span>Kept after closing</span><b>no</b></div>
-        <p class="note-fine">Every tool runs inside the browser. Close the tab and the numbers are gone, because there was never anywhere to put them.</p>
+        <p class="note-q">What the bank adds on</p>
+        <div class="note-row"><span>Processing fee</span><b>0.5–2%</b></div><div class="note-row"><span>Insurance</span><b>often bundled</b></div><div class="note-row"><span>GST on the fee</span><b>18%</b></div>
+        <p class="note-fine">The EMI is not the cost of the loan. The sanction letter has three more numbers in it.</p>
       </div>
       <div class="note-pane">
-        <p class="note-q">Why the formula is printed</p>
-        <div class="note-row"><span>To be checked</span><b>by you</b></div><div class="note-row"><span>To be argued with</span><b>line by line</b></div><div class="note-row"><span>To be corrected</span><b>if wrong</b></div>
-        <p class="note-fine">A published formula can be disputed at a specific step. A black box can only be believed or distrusted.</p>
+        <p class="note-q">Should you borrow at all?</p>
+        <div class="note-row"><span>Asset that earns</span><b>maybe</b></div><div class="note-row"><span>Consumption</span><b>usually not</b></div><div class="note-row"><span>A depreciating thing</span><b>almost never</b></div>
+        <p class="note-fine">The arithmetic can price a loan. It cannot tell you whether the thing you are buying is worth it.</p>
       </div>
-            </div>
-          </div>
-          <div class="note-foot">
-            <span>the working, always shown</span>
-            <span class="note-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span>
-          </div>
+          </div></div>
+          <div class="note-foot"><span>the working, always shown</span>
+            <span class="note-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
         </div>
       </div>
     </div>
   </section>
 
   <div class="lg-marq" aria-hidden="true">
-    <div class="lg-marq-in"><ul><li>Fifteen personal tools</li><li>The formula printed</li><li>Runs in your browser</li><li>Nothing stored</li><li>Nothing to sign up for</li><li>Education, not advice</li></ul><ul><li>Fifteen personal tools</li><li>The formula printed</li><li>Runs in your browser</li><li>Nothing stored</li><li>Nothing to sign up for</li><li>Education, not advice</li></ul></div>
+    <div class="lg-marq-in"><ul><li>15 calculators</li><li>The formula printed</li><li>Nothing stored</li><li>Your currency</li><li>Runs in your browser</li><li>Education, not advice</li></ul><ul><li>15 calculators</li><li>The formula printed</li><li>Nothing stored</li><li>Your currency</li><li>Runs in your browser</li><li>Education, not advice</li></ul></div>
   </div>
-<main class="page" style="padding:0">
-  <div class="about-wrap">
+<div class="about-wrap">
     <section class="ab-sec">
-      <h2>What this desk will be</h2>
-      <p class="ab-lead">Fifteen household calculators covering the questions that arrive every week: what a loan costs, what waiting costs, what a fee takes, what a fund needs to be, and what a budget can actually hold.</p>
+      <h2>Every desk on one page</h2>
+      <p class="ab-lead">Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place. Every desk shows the formula it used, the rate you typed and the currency you chose, so any answer can be checked line by line.</p>
+      <p>Each calculator below is live and complete: type or slide, and the receipt updates. The whole card is also a link to that calculator's own page, so you can read the explanation, the worked examples and the formula at leisure.</p>
+<ul class="cl-index"><li><a href="#loan-emi"><b>Loan EMI</b><span>every loan type</span></a></li><li><a href="#loan-affordability"><b>Affordability</b><span>know your ceiling</span></a></li><li><a href="#prepayment"><b>Prepay early</b><span>small extra, huge save</span></a></li><li><a href="#credit-card-payoff"><b>Card payoff</b><span>stop feeding the card</span></a></li><li><a href="#budget-planner"><b>Budget 50/30/20</b><span>every rupee gets a job</span></a></li><li><a href="#emergency-fund"><b>Emergency fund</b><span>sleep-at-night money</span></a></li><li><a href="#savings-goal"><b>Savings goal</b><span>work backwards</span></a></li><li><a href="#sip"><b>SIP</b><span>the quiet wealth machine</span></a></li><li><a href="#lump-sum"><b>Lump sum</b><span>patience, compounded</span></a></li><li><a href="#interest-income"><b>Interest & FD</b><span>ask about compounding</span></a></li><li><a href="#retirement"><b>Retirement</b><span>future you says thanks</span></a></li><li><a href="#swp"><b>SWP</b><span>a salary from your corpus</span></a></li><li><a href="#annuity"><b>Annuity</b><span>why pensions sleep</span></a></li><li><a href="#inflation"><b>Inflation</b><span>the silent thief</span></a></li><li><a href="#country-rates"><b>World desk</b><span>your country, your rates</span></a></li></ul>
+    </section>
+    <section class="ab-sec">
+      <h2>Borrow & repay</h2>
+      <p>4 desks in this group. Each one runs the standard textbook formula, printed beneath the receipt.</p>
+
+      <h3 class="cl-card-t"><a href="/calculators/loan-emi/">Loan EMI Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Monthly instalment, total interest and the exact date the loan ends.</p>
+      <div class="cl-card" id="loan-emi" role="link" tabindex="0" data-open="/calculators/loan-emi/">
+        <div class="cl" data-calc="loan-emi">
+          <div class="cl-head">
+            <span class="cl-kick">Loan EMI Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/loan-emi/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-emi-P"><span>Loan amount</span><b data-for="P">2500000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-emi-P" data-in="P" value="2500000" min="10000" max="10000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="P" value="2500000" min="10000" max="10000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-emi-rate"><span>Interest / year</span><b data-for="rate">9</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-emi-rate" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-emi-years"><span>Tenure</span><b data-for="years">15</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-emi-years" data-in="years" value="15" min="1" max="30" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="15" min="1" max="30" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Monthly EMI</span><b data-out="emi">—</b></div>
+<div class="cl-row"><span>Total you repay</span><b data-out="total">—</b></div>
+<div class="cl-row"><span>Of which interest</span><b data-out="interest">—</b></div>
+<div class="cl-row"><span>Interest as a share</span><b data-out-pct="share">—</b></div>
+              <p class="cl-note">The tenure is the biggest lever you control: stretching a loan lowers the instalment and raises the interest. Pull it down if you can afford to.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>EMI = P × i × (1+i)ⁿ ÷ ((1+i)ⁿ − 1)</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/loan-affordability/">How Much Can I Borrow?</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Flip the EMI maths: the biggest loan a given monthly payment can carry.</p>
+      <div class="cl-card" id="loan-affordability" role="link" tabindex="0" data-open="/calculators/loan-affordability/">
+        <div class="cl" data-calc="loan-affordability">
+          <div class="cl-head">
+            <span class="cl-kick">How Much Can I Borrow?</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/loan-affordability/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-affordability-income"><span>Monthly take-home</span><b data-for="income">80000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-affordability-income" data-in="income" value="80000" min="10000" max="1000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="income" value="80000" min="10000" max="1000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-affordability-share"><span>Share of income for EMI</span><b data-for="share">35</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-affordability-share" data-in="share" value="35" min="10" max="60" step="1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="share" value="35" min="10" max="60" step="1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-affordability-rate"><span>Interest / year</span><b data-for="rate">9</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-affordability-rate" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="loan-affordability-years"><span>Tenure</span><b data-for="years">20</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="loan-affordability-years" data-in="years" value="20" min="1" max="30" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="20" min="1" max="30" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row"><span>Affordable EMI</span><b data-out="emi">—</b></div>
+<div class="cl-row big"><span>Maximum loan</span><b data-out="loan">—</b></div>
+<div class="cl-row"><span>Over the full tenure</span><b data-out="total">—</b></div>
+              <p class="cl-note">The bank approves what you can repay. You should approve what you can still live on after paying it.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Max loan = EMI × (1 − (1+i)⁻ⁿ) ÷ i</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/prepayment/">Loan Prepayment Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">What one extra payment a month does to the interest and the finish date.</p>
+      <div class="cl-card" id="prepayment" role="link" tabindex="0" data-open="/calculators/prepayment/">
+        <div class="cl" data-calc="prepayment">
+          <div class="cl-head">
+            <span class="cl-kick">Loan Prepayment Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/prepayment/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="prepayment-P"><span>Loan outstanding</span><b data-for="P">2500000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="prepayment-P" data-in="P" value="2500000" min="10000" max="10000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="P" value="2500000" min="10000" max="10000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="prepayment-rate"><span>Interest / year</span><b data-for="rate">9</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="prepayment-rate" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="9" min="1" max="30" step="0.05" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="prepayment-years"><span>Years left</span><b data-for="years">15</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="prepayment-years" data-in="years" value="15" min="1" max="30" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="15" min="1" max="30" step="1" data-suffix="yr">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="prepayment-extra"><span>Extra paid every month</span><b data-for="extra">5000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="prepayment-extra" data-in="extra" value="5000" min="0" max="100000" step="500" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="extra" value="5000" min="0" max="100000" step="500" data-fmt="money">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Interest saved</span><b data-out="saved">—</b></div>
+<div class="cl-row"><span>Loan ends sooner by</span><b data-out="sooner">—</b></div>
+<div class="cl-row"><span>New payoff time</span><b data-out="newMonths">—</b></div>
+<div class="cl-row"><span>Interest with the extra</span><b data-out="interest">—</b></div>
+              <p class="cl-note">Check for a prepayment penalty first. Most floating-rate home loans in India carry none; some fixed-rate and personal loans do.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Same amortisation, with every extra payment applied to principal</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/credit-card-payoff/">Credit Card Payoff Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">How many months a balance needs, and what the interest really costs.</p>
+      <div class="cl-card" id="credit-card-payoff" role="link" tabindex="0" data-open="/calculators/credit-card-payoff/">
+        <div class="cl" data-calc="credit-card-payoff">
+          <div class="cl-head">
+            <span class="cl-kick">Credit Card Payoff Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/credit-card-payoff/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="credit-card-payoff-B"><span>Balance outstanding</span><b data-for="B">200000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="credit-card-payoff-B" data-in="B" value="200000" min="5000" max="2000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="B" value="200000" min="5000" max="2000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="credit-card-payoff-apr"><span>Card interest / year</span><b data-for="apr">36</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="credit-card-payoff-apr" data-in="apr" value="36" min="12" max="48" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="apr" value="36" min="12" max="48" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="credit-card-payoff-pay"><span>You repay every month</span><b data-for="pay">10000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="credit-card-payoff-pay" data-in="pay" value="10000" min="500" max="500000" step="500" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="pay" value="10000" min="500" max="500000" step="500" data-fmt="money">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Months to clear</span><b data-out="months">—</b></div>
+<div class="cl-row"><span>Interest you will pay</span><b data-out="interest">—</b></div>
+<div class="cl-row"><span>Total you repay</span><b data-out="total">—</b></div>
+<div class="cl-row"><span>Verdict</span><b data-out="verdict">—</b></div>
+              <p class="cl-note">Paying only the minimum is how a phone becomes a two-year loan. The minimum is designed to keep the balance alive, not to end it.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>n = −ln(1 − B·i ÷ P) ÷ ln(1+i)</div>
+        </div>
+      </div>
 
     </section>
     <section class="ab-sec">
-      <h2>What every tool will carry</h2>
-      <div class="lg-grid four"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span><h3>The formula</h3><p>Written out, in the same notation a school textbook would use.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>The assumptions</h3><p>Compounding frequency, timing of payments, tax treatment — named, not implied.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>A year-by-year view</h3><p>Where a schedule matters, the schedule is shown, not just the total.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></svg></span><h3>An export</h3><p>Print or download the result with the assumptions attached, so it can be re-checked later.</p></div></div>
+      <h2>Budget & safety net</h2>
+      <p>3 desks in this group. Each one runs the standard textbook formula, printed beneath the receipt.</p>
+
+      <h3 class="cl-card-t"><a href="/calculators/budget-planner/">Budget Planner — 50/30/20</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Split take-home pay into needs, wants and savings, and see what is left.</p>
+      <div class="cl-card" id="budget-planner" role="link" tabindex="0" data-open="/calculators/budget-planner/">
+        <div class="cl" data-calc="budget-planner">
+          <div class="cl-head">
+            <span class="cl-kick">Budget Planner — 50/30/20</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/budget-planner/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="budget-planner-income"><span>Monthly take-home</span><b data-for="income">80000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="budget-planner-income" data-in="income" value="80000" min="10000" max="2000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="income" value="80000" min="10000" max="2000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="budget-planner-needs"><span>Needs share</span><b data-for="needs">50</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="budget-planner-needs" data-in="needs" value="50" min="30" max="80" step="1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="needs" value="50" min="30" max="80" step="1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="budget-planner-wants"><span>Wants share</span><b data-for="wants">30</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="budget-planner-wants" data-in="wants" value="30" min="0" max="50" step="1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="wants" value="30" min="0" max="50" step="1" data-suffix="%">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row"><span>Needs</span><b data-out="needsAmt">—</b></div>
+<div class="cl-row"><span>Wants</span><b data-out="wantsAmt">—</b></div>
+<div class="cl-row big"><span>Savings</span><b data-out="savingsAmt">—</b></div>
+<div class="cl-row"><span>Savings rate</span><b data-out-pct="savRate">—</b></div>
+              <p class="cl-note">If the savings share has to drop this month, name what it is being traded for. Unnamed savings always find a way to get spent.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Needs 50% · Wants 30% · Savings 20% — slide to fit your life</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/emergency-fund/">Emergency Fund Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">The size of the buffer that keeps a bad month from becoming debt.</p>
+      <div class="cl-card" id="emergency-fund" role="link" tabindex="0" data-open="/calculators/emergency-fund/">
+        <div class="cl" data-calc="emergency-fund">
+          <div class="cl-head">
+            <span class="cl-kick">Emergency Fund Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/emergency-fund/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="emergency-fund-exp"><span>Essential spend per month</span><b data-for="exp">35000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="emergency-fund-exp" data-in="exp" value="35000" min="5000" max="500000" step="500" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="exp" value="35000" min="5000" max="500000" step="500" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="emergency-fund-months"><span>Months of cover</span><b data-for="months">6</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="emergency-fund-months" data-in="months" value="6" min="1" max="24" step="1" data-suffix="mo" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="months" value="6" min="1" max="24" step="1" data-suffix="mo">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="emergency-fund-saved"><span>Already saved</span><b data-for="saved">0</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="emergency-fund-saved" data-in="saved" value="0" min="0" max="5000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="saved" value="0" min="0" max="5000000" step="1000" data-fmt="money">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Your target fund</span><b data-out="target">—</b></div>
+<div class="cl-row"><span>Still to build</span><b data-out="gap">—</b></div>
+<div class="cl-row"><span>Progress</span><b data-out-pct="progress">—</b></div>
+              <p class="cl-note">This fund is not for investments. Keep it boring, keep it liquid, keep it out of the brokerage account.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Target = monthly essentials × months of cover</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/savings-goal/">Savings Goal Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">The exact monthly amount that lands a target by a given date.</p>
+      <div class="cl-card" id="savings-goal" role="link" tabindex="0" data-open="/calculators/savings-goal/">
+        <div class="cl" data-calc="savings-goal">
+          <div class="cl-head">
+            <span class="cl-kick">Savings Goal Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/savings-goal/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="savings-goal-target"><span>Target amount</span><b data-for="target">2000000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="savings-goal-target" data-in="target" value="2000000" min="10000" max="100000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="target" value="2000000" min="10000" max="100000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="savings-goal-years"><span>Years to get there</span><b data-for="years">5</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="savings-goal-years" data-in="years" value="5" min="1" max="40" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="5" min="1" max="40" step="1" data-suffix="yr">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="savings-goal-rate"><span>Expected return / year</span><b data-for="rate">10</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="savings-goal-rate" data-in="rate" value="10" min="0" max="20" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="10" min="0" max="20" step="0.5" data-suffix="%">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Save every month</span><b data-out="monthly">—</b></div>
+<div class="cl-row"><span>You put in</span><b data-out="invested">—</b></div>
+<div class="cl-row"><span>Growth does the rest</span><b data-out="growth">—</b></div>
+              <p class="cl-note">Name the goal. Unnamed savings always find a way to get spent on something else.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>P = FV × i ÷ [((1+i)ⁿ − 1) × (1+i)]</div>
+        </div>
+      </div>
 
     </section>
     <section class="ab-sec">
-      <h2>What the desk will not do</h2>
-      <p class="ab-lead">No tool will recommend a product, rank a lender or produce a figure that only makes sense if you buy something. A calculator is a lens on arithmetic, not a route to a sale.</p>
+      <h2>Save & invest</h2>
+      <p>3 desks in this group. Each one runs the standard textbook formula, printed beneath the receipt.</p>
+
+      <h3 class="cl-card-t"><a href="/calculators/sip/">SIP Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">What a fixed monthly investment becomes, and how much of it is growth.</p>
+      <div class="cl-card" id="sip" role="link" tabindex="0" data-open="/calculators/sip/">
+        <div class="cl" data-calc="sip">
+          <div class="cl-head">
+            <span class="cl-kick">SIP Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/sip/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="sip-m"><span>Monthly investment</span><b data-for="m">15000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="sip-m" data-in="m" value="15000" min="500" max="1000000" step="500" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="m" value="15000" min="500" max="1000000" step="500" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="sip-rate"><span>Expected return / year</span><b data-for="rate">12</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="sip-rate" data-in="rate" value="12" min="1" max="25" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="12" min="1" max="25" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="sip-years"><span>Years</span><b data-for="years">20</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="sip-years" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Total value</span><b data-out="fv">—</b></div>
+<div class="cl-row"><span>You invest</span><b data-out="invested">—</b></div>
+<div class="cl-row"><span>Est. gains</span><b data-out="gains">—</b></div>
+              <p class="cl-note">Monthly compounding, contributions at the start of each month, gains shown before tax. Change the assumption and the answer moves.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>FV = P × [((1+i)ⁿ − 1) ÷ i] × (1+i)</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/lump-sum/">Lump Sum Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">What one deposit becomes when it is left alone for years.</p>
+      <div class="cl-card" id="lump-sum" role="link" tabindex="0" data-open="/calculators/lump-sum/">
+        <div class="cl" data-calc="lump-sum">
+          <div class="cl-head">
+            <span class="cl-kick">Lump Sum Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/lump-sum/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="lump-sum-P"><span>One-time amount</span><b data-for="P">1000000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="lump-sum-P" data-in="P" value="1000000" min="10000" max="100000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="P" value="1000000" min="10000" max="100000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="lump-sum-rate"><span>Expected return / year</span><b data-for="rate">12</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="lump-sum-rate" data-in="rate" value="12" min="1" max="25" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="12" min="1" max="25" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="lump-sum-years"><span>Years</span><b data-for="years">15</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="lump-sum-years" data-in="years" value="15" min="1" max="40" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="15" min="1" max="40" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Total value</span><b data-out="fv">—</b></div>
+<div class="cl-row"><span>You invest</span><b data-out="P">—</b></div>
+<div class="cl-row"><span>Est. gains</span><b data-out="gains">—</b></div>
+<div class="cl-row"><span>Doubles every</span><b data-out="doubling">—</b></div>
+              <p class="cl-note">Monthly compounding, gains shown before tax. A lump sum is also a timing decision: the entry price matters, and it is unknowable in advance.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>FV = P × (1+i)ⁿ, i = annual rate ÷ 12</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/interest-income/">Interest Income Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Maturity value of a deposit under any compounding frequency.</p>
+      <div class="cl-card" id="interest-income" role="link" tabindex="0" data-open="/calculators/interest-income/">
+        <div class="cl" data-calc="interest-income">
+          <div class="cl-head">
+            <span class="cl-kick">Interest Income Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/interest-income/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="interest-income-P"><span>Deposit</span><b data-for="P">500000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="interest-income-P" data-in="P" value="500000" min="1000" max="100000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="P" value="500000" min="1000" max="100000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="interest-income-rate"><span>Interest / year</span><b data-for="rate">7</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="interest-income-rate" data-in="rate" value="7" min="1" max="15" step="0.05" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="7" min="1" max="15" step="0.05" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="interest-income-years"><span>Years</span><b data-for="years">5</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="interest-income-years" data-in="years" value="5" min="1" max="30" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="5" min="1" max="30" step="1" data-suffix="yr">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="interest-income-freq">Compounding</label>
+            <div class="cl-inputwrap"><select id="interest-income-freq" data-in="freq" style="width:100%;padding:8px 10px;border:1px solid var(--line,#EADCC8);border-radius:9px;background:#FFFDF8;font:600 13px/1.2 var(--font-body,Inter,sans-serif);color:#241610"><option value="0" selected>Monthly compounding</option><option value="1">Quarterly compounding</option><option value="2">Half-yearly compounding</option><option value="3">Yearly compounding</option><option value="4">Simple interest</option></select></div>
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Maturity value</span><b data-out="m">—</b></div>
+<div class="cl-row"><span>Interest earned</span><b data-out="interest">—</b></div>
+<div class="cl-row"><span>Effective annual rate</span><b data-out-pct="eff">—</b></div>
+              <p class="cl-note">Ask for the compounding frequency before comparing two deposit rates. A quoted annual rate says nothing about how often it is applied.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>M = P × (1 + r/m)^(m×Y) · simple: P × (1 + r×Y)</div>
+        </div>
+      </div>
 
     </section>
     <section class="ab-sec">
-      <h2>How the tools behave</h2>
-      <div class="lg-grid four"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 018 0V10"/></svg></span><h3>No account</h3><p>Nothing to sign in to, and nothing typed into a tool is transmitted anywhere.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><h3>Instant</h3><p>Every calculation runs in the browser, so the answer appears as you type.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M4 5.5v15"/></svg></span><h3>Explained</h3><p>Every tool has a companion explainer that walks through the same arithmetic in words.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 010 5M18 20c0-2.6-1-4.7-2.6-5.6"/></svg></span><h3>Correctable</h3><p>If a tool is wrong, a correction is dated and published on the page itself.</p></div></div>
+      <h2>Plan future income</h2>
+      <p>4 desks in this group. Each one runs the standard textbook formula, printed beneath the receipt.</p>
+
+      <h3 class="cl-card-t"><a href="/calculators/retirement/">Retirement Corpus Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">The corpus you need, and the monthly SIP that builds it.</p>
+      <div class="cl-card" id="retirement" role="link" tabindex="0" data-open="/calculators/retirement/">
+        <div class="cl" data-calc="retirement">
+          <div class="cl-head">
+            <span class="cl-kick">Retirement Corpus Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/retirement/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="retirement-age"><span>Current age</span><b data-for="age">32</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="retirement-age" data-in="age" value="32" min="18" max="65" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="age" value="32" min="18" max="65" step="1" data-suffix="yr">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="retirement-retAge"><span>Retire at</span><b data-for="retAge">60</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="retirement-retAge" data-in="retAge" value="60" min="40" max="75" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="retAge" value="60" min="40" max="75" step="1" data-suffix="yr">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="retirement-exp"><span>Monthly expense today</span><b data-for="exp">50000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="retirement-exp" data-in="exp" value="50000" min="5000" max="1000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="exp" value="50000" min="5000" max="1000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="retirement-infl"><span>Inflation / year</span><b data-for="infl">6</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="retirement-infl" data-in="infl" value="6" min="2" max="12" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="infl" value="6" min="2" max="12" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="retirement-preRet"><span>Return before retiring</span><b data-for="preRet">11</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="retirement-preRet" data-in="preRet" value="11" min="1" max="20" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="preRet" value="11" min="1" max="20" step="0.5" data-suffix="%">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Corpus needed</span><b data-out="corpus">—</b></div>
+<div class="cl-row"><span>SIP every month</span><b data-out="sip">—</b></div>
+<div class="cl-row"><span>Years to build</span><b data-out="years">—</b></div>
+<div class="cl-row"><span>Monthly expense then</span><b data-out="expAtRet">—</b></div>
+              <p class="cl-note">The 4% rule is a planning convention from long-run return studies, not a guarantee. Sequence of returns and inflation both bite harder than a single average suggests.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Corpus = 25 × first-year expenses at retirement (the 4% rule)</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/swp/">SWP Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">What survives when you withdraw a fixed amount every month.</p>
+      <div class="cl-card" id="swp" role="link" tabindex="0" data-open="/calculators/swp/">
+        <div class="cl" data-calc="swp">
+          <div class="cl-head">
+            <span class="cl-kick">SWP Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/swp/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="swp-corpus"><span>Corpus</span><b data-for="corpus">10000000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="swp-corpus" data-in="corpus" value="10000000" min="100000" max="500000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="corpus" value="10000000" min="100000" max="500000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="swp-w"><span>Monthly withdrawal</span><b data-for="w">60000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="swp-w" data-in="w" value="60000" min="5000" max="2000000" step="1000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="w" value="60000" min="5000" max="2000000" step="1000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="swp-rate"><span>Expected return / year</span><b data-for="rate">8</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="swp-rate" data-in="rate" value="8" min="1" max="20" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="8" min="1" max="20" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="swp-years"><span>After years</span><b data-for="years">20</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="swp-years" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Balance left</span><b data-out="bal">—</b></div>
+<div class="cl-row"><span>You withdraw</span><b data-out="withdrawn">—</b></div>
+<div class="cl-row"><span>Corpus earns</span><b data-out="earned">—</b></div>
+<div class="cl-row"><span>Verdict</span><b data-out="verdict">—</b></div>
+              <p class="cl-note">Withdraw less than the corpus earns and it never ages. Withdraw more and no return assumption saves it.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>Bal = W(1+i)ⁿ − S × [((1+i)ⁿ − 1) ÷ i]</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/annuity/">Annuity Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Turn a corpus into a level monthly income for a fixed term.</p>
+      <div class="cl-card" id="annuity" role="link" tabindex="0" data-open="/calculators/annuity/">
+        <div class="cl" data-calc="annuity">
+          <div class="cl-head">
+            <span class="cl-kick">Annuity Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/annuity/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="annuity-corpus"><span>Corpus</span><b data-for="corpus">5000000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="annuity-corpus" data-in="corpus" value="5000000" min="100000" max="500000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="corpus" value="5000000" min="100000" max="500000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="annuity-rate"><span>Return / year</span><b data-for="rate">7</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="annuity-rate" data-in="rate" value="7" min="1" max="20" step="0.5" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="7" min="1" max="20" step="0.5" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="annuity-years"><span>Payout years</span><b data-for="years">20</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="annuity-years" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="20" min="1" max="40" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>Monthly income</span><b data-out="pmt">—</b></div>
+<div class="cl-row"><span>Total paid out</span><b data-out="total">—</b></div>
+<div class="cl-row"><span>Share from earnings</span><b data-out-pct="earnShare">—</b></div>
+              <p class="cl-note">A fixed-term annuity ends when the term ends. A lifetime annuity needs mortality assumptions this desk does not pretend to know.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>PMT = W × i ÷ (1 − (1+i)⁻ⁿ)</div>
+        </div>
+      </div>
+
+      <h3 class="cl-card-t"><a href="/calculators/inflation/">Inflation Calculator</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">What something will cost later, and what today’s money will buy then.</p>
+      <div class="cl-card" id="inflation" role="link" tabindex="0" data-open="/calculators/inflation/">
+        <div class="cl" data-calc="inflation">
+          <div class="cl-head">
+            <span class="cl-kick">Inflation Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/inflation/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="inflation-c"><span>It costs today</span><b data-for="c">100000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="inflation-c" data-in="c" value="100000" min="100" max="100000000" step="100" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="c" value="100000" min="100" max="100000000" step="100" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="inflation-rate"><span>Inflation / year</span><b data-for="rate">6</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="inflation-rate" data-in="rate" value="6" min="1" max="15" step="0.1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="6" min="1" max="15" step="0.1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="inflation-years"><span>Years from now</span><b data-for="years">10</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="inflation-years" data-in="years" value="10" min="1" max="50" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="10" min="1" max="50" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row big"><span>It will cost</span><b data-out="f">—</b></div>
+<div class="cl-row"><span>Price multiplier</span><b data-out="mult">—</b></div>
+<div class="cl-row"><span>Today’s money buys</span><b data-out="power">—</b></div>
+              <p class="cl-note">Cash held at zero interest is the only "investment" guaranteed to lose. The rate is not negative; the purchasing power is.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>F = C × (1+f)ⁿ · purchasing power = C ÷ (1+f)ⁿ</div>
+        </div>
+      </div>
 
     </section>
     <section class="ab-sec">
-      <h2>Written down, not assumed</h2>
-      <div class="lg-grid four"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>What it is</h3><p>A desk of general financial education, published free, with no account and no paywall.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 018 0V10"/></svg></span><h3>What it is not</h3><p>Not advice, not a recommendation, and not a professional engagement of any kind.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></svg></span><h3>When it opens</h3><p>When it is finished and useful. This page disappears on that day.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7.5l8 5.5 8-5.5"/></svg></span><h3>Ask about it</h3><p>Questions, corrections and topic suggestions all reach the publisher at one address.</p></div></div>
+      <h2>Country reference</h2>
+      <p>1 desk in this group. Each one runs the standard textbook formula, printed beneath the receipt.</p>
+
+      <h3 class="cl-card-t"><a href="/calculators/country-rates/">Country Rates & Schemes</a></h3>
+      <p class="cl-card-d" style="margin:0 0 12px">Typical deposit, lending and policy rates across fifteen economies.</p>
+      <div class="cl-card" id="country-rates" role="link" tabindex="0" data-open="/calculators/country-rates/">
+        <div class="cl" data-calc="country-rates">
+          <div class="cl-head">
+            <span class="cl-kick">Country Rates & Schemes</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            <a class="cl-open" href="/calculators/country-rates/">Open the full page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="country-rates-P"><span>Deposit or loan amount</span><b data-for="P">1000000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="country-rates-P" data-in="P" value="1000000" min="10000" max="100000000" step="10000" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="P" value="1000000" min="10000" max="100000000" step="10000" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="country-rates-rate"><span>Rate you were quoted</span><b data-for="rate">7</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="country-rates-rate" data-in="rate" value="7" min="0.5" max="20" step="0.1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rate" value="7" min="0.5" max="20" step="0.1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="country-rates-years"><span>Years</span><b data-for="years">5</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="country-rates-years" data-in="years" value="5" min="1" max="30" step="1" data-suffix="yr" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="years" value="5" min="1" max="30" step="1" data-suffix="yr">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row"><span>Maturity value</span><b data-out="m">—</b></div>
+<div class="cl-row"><span>Yearly gain</span><b data-out="gain">—</b></div>
+<div class="cl-row"><span>Monthly gain</span><b data-out="mgain">—</b></div>
+<div class="cl-row"><span>Effective rate</span><b data-out-pct="eff">—</b></div>
+              <p class="cl-note">These are indicative reference rates from official sources, not offers. Your bank sets your rate, and it is the only one that applies to you.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>M = P × (1 + r/m)^(m×Y), with r taken from the country you pick</div>
+        </div>
+      </div>
+
+    </section>
+    <section class="ab-sec">
+      <h2>How these desks are built</h2>
+      <div class="lg-grid four"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span><h3>Textbook formulas</h3><p>The same formulas printed in CFA, CA and banking literature — nothing hidden, nothing invented.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></svg></span><h3>Your currency</h3><p>Each desk carries its own currency picker, so every number speaks your money's language.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 018 0V10"/></svg></span><h3>Nothing stored</h3><p>No account, no upload, no analytics on inputs. Every calculation runs inside your browser.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 010 5M18 20c0-2.6-1-4.7-2.6-5.6"/></svg></span><h3>Correctable</h3><p>If a desk is wrong, a correction is dated and published on the page itself.</p></div></div>
+      <blockquote class="lg-quote"><p>The arithmetic is shown so it can be checked, the assumptions are named so they can be argued with.</p><cite>Why every desk prints its formula</cite></blockquote>
 
     </section>
       <div class="lg-sign">
         <div>
           <h2>A calculator that hides its formula is asking for faith.</h2>
-          <p>Each of the fifteen tools is being built with the arithmetic visible, the assumptions printed and a worked example beside it. They will open together, not one at a time.</p>
+          <p>These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.</p>
           <p class="lg-sig-name">Kushal Kumar Daga<span>Publisher, Scalar Yield</span></p>
         </div>
         <div class="lg-sig-acts">
@@ -192,9 +950,7 @@ img{display:block}
           <a class="lg-btn2" href="/sitemap/">Sitemap</a><a class="lg-btn2" href="/contact/">Contact Us</a>
         </div>
       </div>
-
-  </div>
-</main>
+</div>
 
 <!-- ============================== FOOTER ============================== -->
 <footer class="site-footer">
@@ -231,13 +987,13 @@ img{display:block}
         <details class="ft-topics">
           <summary>What the desks cover</summary>
           <div class="fd-rooms">
-            <a href="/calculators/">EMI &amp; loan maths</a>
-            <a href="/calculators/#desks">SIP &amp; retirement</a>
-            <a href="/calculators/#desks">Budget &amp; emergency fund</a>
-            <a href="/corporate-calculators/">Break-even &amp; margins</a>
-            <a href="/corporate-calculators/">NPV, IRR &amp; valuation</a>
-            <a href="/money-atlas/">Policy rates by country</a>
-            <a href="/money-atlas/">Inflation &amp; real returns</a>
+            <a href="/calculators/loan-emi/">EMI &amp; loan maths</a>
+            <a href="/calculators/sip/">SIP &amp; retirement</a>
+            <a href="/calculators/emergency-fund/">Budget &amp; emergency fund</a>
+            <a href="/corporate-calculators/break-even/">Break-even &amp; margins</a>
+            <a href="/corporate-calculators/npv-irr/">NPV, IRR &amp; valuation</a>
+            <a href="/calculators/country-rates/">Policy rates by country</a>
+            <a href="/calculators/inflation/">Inflation &amp; real returns</a>
             <a href="/money-atlas/">Tax and take-home</a>
           </div>
         </details>
@@ -259,7 +1015,75 @@ img{display:block}
 
 <div id="end"></div>
 
-<script src="../assets/motion.js" defer></script>
-<script src="../assets/hero.js" defer></script>
+<script src="/assets/motion.js" defer></script>
+<script src="/assets/hero.js" defer></script>
+</body>
+</html>
+  <script src="/assets/calc.js" defer></script>
+  <script>window.addEventListener('load',function(){
+    var C=window.SYCalc, F=C.F; if(!F) return;
+    C.def('loan-emi', function(s, card) {
+      var cur = s.cur; var {P,rate,years} = s;
+      var e=F.emi(P,rate,years); return {emi: SYCalc.moneyExact(e,cur), total: e*years*12, interest: e*years*12-P, share:(e*years*12-P)/P*100};
+    });
+    C.def('loan-affordability', function(s, card) {
+      var cur = s.cur; var {income,share,rate,years} = s;
+      var emi=income*share/100; var loan=F.maxLoan(emi,rate,years); return {emi:emi, loan:loan, total:emi*years*12};
+    });
+    C.def('prepayment', function(s, card) {
+      var cur = s.cur; var {P,rate,years,extra} = s;
+      var r=F.prepay(P,rate,years,extra); return {saved:r.saved, sooner: (r.baseMonths-r.months)+" months", newMonths: r.months+" months", interest:r.interest};
+    });
+    C.def('credit-card-payoff', function(s, card) {
+      var cur = s.cur; var {B,apr,pay} = s;
+      var r=F.card(B,apr,pay); var months=isFinite(r.months)?r.months:0; return {months: isFinite(r.months)? r.months+" months":"never clears", interest: r.interest, total: isFinite(r.interest)? B+r.interest: 0, verdict: isFinite(r.months)? "clears in "+Math.floor(r.months/12)+" yr "+(r.months%12)+" mo" : "the payment is below the interest"};
+    });
+    C.def('budget-planner', function(s, card) {
+      var cur = s.cur; var {income,needs,wants} = s;
+      var n=income*needs/100, w=income*wants/100, s=income-n-w; return {needsAmt:n, wantsAmt:w, savingsAmt:s<0?0:s, savRate:(s<0?0:s)/income*100, you:(n/income*100)};
+    });
+    C.def('emergency-fund', function(s, card) {
+      var cur = s.cur; var {exp,months,saved} = s;
+      var t=exp*months; return {target:t, gap:Math.max(0,t-saved), progress: t? Math.min(100,saved/t*100):0};
+    });
+    C.def('savings-goal', function(s, card) {
+      var cur = s.cur; var {target,years,rate} = s;
+      var m=F.goal(target,rate,years); return {monthly:m, invested:m*years*12, growth: target-m*years*12};
+    });
+    C.def('sip', function(s, card) {
+      var cur = s.cur; var {m,rate,years} = s;
+      var fv=F.sip(m,rate,years); return {fv:fv, invested:m*years*12, gains:fv-m*years*12};
+    });
+    C.def('lump-sum', function(s, card) {
+      var cur = s.cur; var {P,rate,years} = s;
+      var fv=F.lump(P,rate,years); var d=rate>0? 72/rate:0; return {fv:fv, P:P, gains:fv-P, doubling: d? d.toFixed(1)+" years":"never"};
+    });
+    C.def('interest-income', function(s, card) {
+      var cur = s.cur; var {P,rate,years,freq} = s;
+      var map={0:1,1:12,2:4,3:2,4:1,5:0}; var f=map[freq]||4; var m=f? F.interest(P,rate,years,(f===12?"monthly":f===4?"quarterly":f===2?"half":"yearly")) : P*(1+rate*years/100); var eff=f? (Math.pow(1+rate/100/f,f)-1)*100 : rate; return {m:m, interest:m-P, eff:eff};
+    });
+    C.def('retirement', function(s, card) {
+      var cur = s.cur; var {age,retAge,exp,infl,preRet} = s;
+      var r=F.retirement(age,retAge,exp,infl,preRet); return {corpus:r.corpus, sip:r.sip, years:r.years+" years", expAtRet:r.expAtRet};
+    });
+    C.def('swp', function(s, card) {
+      var cur = s.cur; var {corpus,w,rate,years} = s;
+      var bal=F.swp(corpus,w,rate,years); var earned=F.lump(corpus,rate,years)-corpus; var withdrawn=w*years*12; return {bal:bal, withdrawn:withdrawn, earned:earned, verdict: bal>corpus? "it still grows": (bal>0? "it shrinks but survives":"it runs out, and then you are spending principal")};
+    });
+    C.def('annuity', function(s, card) {
+      var cur = s.cur; var {corpus,rate,years} = s;
+      var pmt=F.annuity(corpus,rate,years); var total=pmt*years*12; return {pmt:pmt, total:total, earnShare: total>corpus? (total-corpus)/total*100:0};
+    });
+    C.def('inflation', function(s, card) {
+      var cur = s.cur; var {c,rate,years} = s;
+      var f=F.inflation(c,rate,years); var pow=c/f; return {f:f, mult:(f/c).toFixed(2), power: (pow*100).toFixed(1)+"% of what it buys today"};
+    });
+    C.def('country-rates', function(s, card) {
+      var cur = s.cur; var {P,rate,years} = s;
+      var m=F.interest(P,rate,years,"quarterly"); var gain=m-P; return {m:m, gain:gain, mgain:gain/(years*12), eff:(Math.pow(1+rate/400,4)-1)*100};
+    });
+    C.refreshAll();
+  });</script>
+</div>
 </body>
 </html>

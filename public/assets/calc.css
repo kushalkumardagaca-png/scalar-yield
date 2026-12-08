@@ -1,0 +1,266 @@
+/* ============================================================================
+   CALCULATORS — the working desk. Shared skin for the hubs and the 27 pages.
+   Every block animates; nothing is stored; the formula is always printed.
+   ========================================================================== */
+
+/* ---------- the calculator shell ---------- */
+html body:not(#syNever) .cl {
+  position: relative; overflow: hidden;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #FFFDF8, #FDF6EC);
+  border: 1px solid var(--line, #EADCC8);
+  box-shadow: 0 34px 70px -60px rgba(36, 22, 16, .95);
+  transition: box-shadow .5s var(--ease, ease), border-color .4s;
+}
+html body:not(#syNever) .cl:hover { border-color: #DCC3A0; box-shadow: 0 40px 80px -56px rgba(36, 22, 16, .95); }
+html body:not(#syNever) .cl-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 18px; border-bottom: 1px dashed var(--line, #EADCC8);
+}
+html body:not(#syNever) .cl-kick {
+  font: 700 9.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .16em; text-transform: uppercase; color: var(--muted, #7A6A58);
+}
+html body:not(#syNever) .cl-cur { display: flex; align-items: center; gap: 6px; }
+html body:not(#syNever) .cl-cur select {
+  appearance: none; border: 1px solid var(--line, #EADCC8); border-radius: 999px;
+  background: #FFFDF8; color: #5A4433; cursor: pointer;
+  font: 700 11px/1 var(--font-body, Inter, sans-serif); padding: 6px 22px 6px 10px;
+  background-image: linear-gradient(45deg, transparent 50%, #9C4522 50%), linear-gradient(135deg, #9C4522 50%, transparent 50%);
+  background-position: right 10px top 50%, right 6px top 50%;
+  background-size: 4px 4px, 4px 4px; background-repeat: no-repeat;
+  transition: border-color .25s, box-shadow .25s;
+}
+html body:not(#syNever) .cl-cur select:hover { border-color: rgba(188, 91, 51, .45); }
+html body:not(#syNever) .cl-cur select:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: 2px; }
+
+html body:not(#syNever) .cl-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+html body:not(#syNever) .cl-in { padding: 16px 18px 18px; border-right: 1px dashed var(--line, #EADCC8); }
+html body:not(#syNever) .cl-out { padding: 16px 18px 18px; background: linear-gradient(170deg, rgba(246, 227, 211, .35), transparent 70%); }
+
+html body:not(#syNever) .cl-field { margin: 0 0 13px; }
+html body:not(#syNever) .cl-field:last-child { margin-bottom: 0; }
+html body:not(#syNever) .cl-lab {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  font: 600 12px/1.3 var(--font-body, Inter, sans-serif); color: #4A382C; margin: 0 0 6px;
+}
+html body:not(#syNever) .cl-lab b { font: 700 12.5px/1 var(--font-body, Inter, sans-serif); color: var(--accent-dark, #9C4522); font-variant-numeric: tabular-nums; }
+html body:not(#syNever) .cl-inputwrap { display: flex; align-items: center; gap: 8px; }
+html body:not(#syNever) .cl-field input[type="number"] {
+  width: 100%; min-width: 0; padding: 8px 10px;
+  border: 1px solid var(--line, #EADCC8); border-radius: 9px;
+  background: #FFFDF8; color: var(--ink, #241610);
+  font: 600 13.5px/1.2 var(--font-body, Inter, sans-serif); font-variant-numeric: tabular-nums;
+  transition: border-color .25s, box-shadow .25s, background .25s;
+}
+html body:not(#syNever) .cl-field input[type="number"]:focus {
+  outline: none; border-color: var(--accent, #BC5B33); background: #FFFBF3;
+  box-shadow: 0 0 0 3px rgba(188, 91, 51, .13);
+}
+html body:not(#syNever) .cl-field input[type="range"] {
+  -webkit-appearance: none; appearance: none; width: 100%; height: 4px; margin: 8px 0 0;
+  border-radius: 99px; background: rgba(188, 91, 51, .18); cursor: pointer;
+}
+html body:not(#syNever) .cl-field input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%;
+  background: #FFFDF8; border: 2.5px solid var(--accent, #BC5B33);
+  box-shadow: 0 2px 6px rgba(36, 22, 16, .25);
+  transition: transform .2s var(--ease, ease), background .2s;
+}
+html body:not(#syNever) .cl-field input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.15); background: #F6E3D3; }
+html body:not(#syNever) .cl-field input[type="range"]::-moz-range-thumb {
+  width: 14px; height: 14px; border-radius: 50%; background: #FFFDF8;
+  border: 2.5px solid var(--accent, #BC5B33);
+}
+
+/* receipt */
+html body:not(#syNever) .cl-receipt-lab {
+  font: 700 9.5px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
+  text-transform: uppercase; color: var(--muted, #7A6A58); margin: 0 0 11px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+html body:not(#syNever) .cl-copy {
+  border: 1px solid rgba(188, 91, 51, .3); background: transparent; color: var(--accent-dark, #9C4522);
+  border-radius: 6px; padding: 4px 8px; cursor: pointer;
+  font: 700 9.5px/1 var(--font-body, Inter, sans-serif); letter-spacing: .08em; text-transform: uppercase;
+  transition: background .2s, color .2s, border-color .2s;
+}
+html body:not(#syNever) .cl-copy:hover { background: #9C4522; color: #FFF4E6; border-color: #9C4522; }
+html body:not(#syNever) .cl-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  padding: 7px 0; border-bottom: 1px solid rgba(234, 220, 200, .85);
+  font: 400 12.8px/1.4 var(--font-body, Inter, sans-serif); color: #3A2A1E;
+}
+html body:not(#syNever) .cl-row b { font: 700 13.5px/1 var(--font-body, Inter, sans-serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
+html body:not(#syNever) .cl-row.big {
+  border-bottom: 0; padding-top: 11px; margin-top: 2px;
+  border-top: 1px dashed var(--line, #EADCC8);
+}
+html body:not(#syNever) .cl-row.big span { font-weight: 600; color: #2C1E14; }
+html body:not(#syNever) .cl-row.big b {
+  font: 700 20px/1.1 var(--font-display, "Playfair Display", Georgia, serif);
+  color: var(--accent-dark, #9C4522);
+}
+html body:not(#syNever) .cl-row.good b { color: #4C6B3C; }
+html body:not(#syNever) .cl-row.bad b { color: #A03A22; }
+html body:not(#syNever) .cl-split-lab {
+  margin: 12px 0 5px; font: 600 10.5px/1.3 var(--font-body, Inter, sans-serif);
+  letter-spacing: .06em; color: var(--muted, #7A6A58); text-transform: uppercase;
+}
+html body:not(#syNever) .cl-bar {
+  display: flex; height: 9px; border-radius: 99px; overflow: hidden;
+  background: rgba(188, 91, 51, .12);
+}
+html body:not(#syNever) .cl-bar i { display: block; transition: width .7s var(--ease, ease); }
+html body:not(#syNever) .cl-bar i.you { background: linear-gradient(90deg, #BC5B33, #D98A5A); }
+html body:not(#syNever) .cl-bar i.growth { background: linear-gradient(90deg, #7C4E2E, #C79A63); }
+html body:not(#syNever) .cl-note {
+  margin: 12px 0 0; font: 400 11.2px/1.55 var(--font-body, Inter, sans-serif); color: #A89478;
+}
+
+/* formula strip */
+html body:not(#syNever) .cl-formula {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 12px 18px; border-top: 1px dashed var(--line, #EADCC8);
+  background: rgba(246, 227, 211, .42);
+  font: 600 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #7C4324;
+}
+html body:not(#syNever) .cl-formula span.lab {
+  font: 700 9px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
+  text-transform: uppercase; color: var(--muted, #7A6A58);
+  border-right: 1px solid rgba(188, 91, 51, .3); padding-right: 10px;
+}
+
+/* ---------- hub: each calculator is one whole clickable section ---------- */
+html body:not(#syNever) .cl-card {
+  position: relative; cursor: pointer;
+  margin: 0 0 clamp(18px, 2.4vw, 28px);
+  transition: transform .45s var(--ease, ease);
+}
+html body:not(#syNever) .cl-card:hover { transform: translateY(-4px); }
+html body:not(#syNever) .cl-card::after {
+  content: ""; position: absolute; inset: 0; border-radius: 18px; pointer-events: none;
+  box-shadow: 0 0 0 0 rgba(188, 91, 51, 0);
+  transition: box-shadow .4s;
+}
+html body:not(#syNever) .cl-card:hover::after { box-shadow: 0 0 0 2px rgba(188, 91, 51, .22); }
+html body:not(#syNever) .cl-open {
+  display: inline-flex; align-items: center; gap: 7px;
+  font: 700 10.5px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .1em; text-transform: uppercase;
+  color: var(--accent-dark, #9C4522); text-decoration: none;
+  border: 1px solid rgba(188, 91, 51, .32); border-radius: 999px;
+  padding: 7px 12px; background: rgba(255, 253, 248, .9);
+  transition: background .25s, color .25s, transform .3s var(--ease, ease);
+}
+html body:not(#syNever) .cl-open:hover { background: #9C4522; color: #FFF4E6; transform: translateX(2px); }
+html body:not(#syNever) .cl-open svg { width: 12px; height: 12px; }
+html body:not(#syNever) .cl-card-t {
+  font: 700 clamp(17px, 1.9vw, 21px)/1.25 var(--font-display, "Playfair Display", Georgia, serif);
+  color: var(--ink, #241610); margin: 0 0 4px;
+}
+html body:not(#syNever) .cl-card-t a { color: inherit; text-decoration: none; }
+html body:not(#syNever) .cl-card-t a:hover { color: var(--accent-dark, #9C4522); }
+html body:not(#syNever) .cl-card-d { margin: 0; font-size: 13.2px; line-height: 1.6; color: #5A4433; max-width: 60ch; }
+
+/* the hub's own index of desks */
+html body:not(#syNever) .cl-index {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+  margin: 6px 0 0; padding: 0; list-style: none;
+}
+html body:not(#syNever) .cl-index a {
+  display: flex; flex-direction: column; gap: 3px;
+  padding: 14px 16px; border-radius: 13px; text-decoration: none;
+  background: var(--surface, #FFFDF8); border: 1px solid var(--line, #EADCC8);
+  transition: transform .35s var(--ease, ease), border-color .3s, box-shadow .35s, background .3s;
+}
+html body:not(#syNever) .cl-index a:hover {
+  transform: translateY(-3px); border-color: #DCC3A0; background: linear-gradient(120deg, #FFFDF8, #FDF4E8);
+  box-shadow: 0 22px 44px -38px rgba(36, 22, 16, .9);
+}
+html body:not(#syNever) .cl-index b { font: 700 13.8px/1.3 var(--font-body, Inter, sans-serif); color: var(--ink, #241610); }
+html body:not(#syNever) .cl-index span { font-size: 12px; line-height: 1.5; color: #6B5642; }
+
+/* ---------- single page extras ---------- */
+html body:not(#syNever) .cl-hero-calc { margin: 0 0 clamp(20px, 2.6vw, 30px); }
+html body:not(#syNever) .cl-worked {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+  margin: 6px 0 0;
+}
+html body:not(#syNever) .cl-rel {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 6px 0 0;
+}
+html body:not(#syNever) .cl-rel a {
+  display: flex; flex-direction: column; gap: 3px; padding: 15px 16px; border-radius: 13px;
+  text-decoration: none; background: var(--surface, #FFFDF8); border: 1px solid var(--line, #EADCC8);
+  transition: transform .35s var(--ease, ease), border-color .3s, box-shadow .35s;
+}
+html body:not(#syNever) .cl-rel a:hover { transform: translateY(-3px); border-color: #DCC3A0; box-shadow: 0 22px 44px -38px rgba(36, 22, 16, .9); }
+html body:not(#syNever) .cl-rel b { font: 700 13.5px/1.3 var(--font-body, Inter, sans-serif); color: var(--ink, #241610); }
+html body:not(#syNever) .cl-rel span { font-size: 12px; line-height: 1.5; color: #6B5642; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  html body:not(#syNever) .cl-body { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .cl-in { border-right: 0; border-bottom: 1px dashed var(--line, #EADCC8); }
+  html body:not(#syNever) .cl-index, html body:not(#syNever) .cl-rel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  html body:not(#syNever) .cl-index, html body:not(#syNever) .cl-rel,
+  html body:not(#syNever) .cl-worked { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .cl-head { padding: 12px 14px; flex-wrap: wrap; }
+  html body:not(#syNever) .cl-in, html body:not(#syNever) .cl-out { padding: 14px; }
+  html body:not(#syNever) .cl-row.big b { font-size: 18px; }
+  html body:not(#syNever) .cl-formula { padding: 11px 14px; font-size: 11.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body:not(#syNever) .cl-bar i, html body:not(#syNever) .cl-card { transition: none; }
+}
+
+/* inputs must never collapse: kill the site-wide full-bleed input rules */
+html body:not(#syNever) .cl .cl-in { min-width: 0; }
+html body:not(#syNever) .cl .cl-field input[type="number"] {
+  width: 100% !important; max-width: none !important; height: auto !important;
+  min-height: 0 !important; margin: 0 !important; padding: 8px 10px !important;
+  font-size: 13.5px !important; line-height: 1.2 !important; text-align: left !important;
+  border-radius: 9px !important;
+}
+html body:not(#syNever) .cl .cl-field input[type="range"] {
+  -webkit-appearance: none; appearance: none; width: 100% !important; height: 4px !important;
+  min-height: 0 !important; margin: 8px 0 0 !important; padding: 0 !important;
+  border: 0 !important; background: rgba(188, 91, 51, .18) !important;
+  border-radius: 99px !important; box-shadow: none !important;
+}
+html body:not(#syNever) .cl .cl-field input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%;
+  background: #FFFDF8; border: 2.5px solid var(--accent, #BC5B33);
+  box-shadow: 0 2px 6px rgba(36, 22, 16, .25);
+}
+html body:not(#syNever) .cl .cl-inputwrap select {
+  width: 100% !important; height: auto !important; min-height: 0 !important;
+  padding: 8px 26px 8px 10px !important; margin: 0 !important;
+  border: 1px solid var(--line, #EADCC8) !important; border-radius: 9px !important;
+  background-color: #FFFDF8 !important; color: var(--ink, #241610) !important;
+  font: 600 13px/1.2 var(--font-body, Inter, sans-serif) !important;
+  -webkit-appearance: none; appearance: none;
+}
+/* the big receipt line: serif, but never clipped */
+html body:not(#syNever) .cl-row.big b { font-size: clamp(15px, 1.5vw, 20px) !important; letter-spacing: -.01em; }
+html body:not(#syNever) .cl-row span { min-width: 0; }
+html body:not(#syNever) .cl-row b { min-width: 0; }
+
+/* the hub: one card, then the calculator, then the note */
+html body:not(#syNever) .cl-card {
+  display: block; margin: 0 0 clamp(18px, 2.2vw, 26px); padding: 0;
+  border-radius: 18px; cursor: pointer;
+}
+html body:not(#syNever) .cl-card:last-child { margin-bottom: 0; }
+html body:not(#syNever) .cl-card-t { margin: 0 0 4px !important; font: 700 clamp(17px, 1.6vw, 20px)/1.25 var(--font-display, "Playfair Display", Georgia, serif) !important; }
+html body:not(#syNever) .cl-card-t a { color: var(--ink, #241610); text-decoration: none; }
+html body:not(#syNever) .cl-card-t a:hover { color: var(--accent-dark, #9C4522); }
+html body:not(#syNever) .cl-card-d { margin: 0 0 12px !important; font-size: 13.4px; line-height: 1.6; color: #5A4433; max-width: 68ch; }
+
+/* page-level section headings stay .ab-sec h2; the calculator is a block inside */
+html body:not(#syNever) .cl-hero-calc { margin: 0 0 clamp(20px, 2.6vw, 30px); }
+html body:not(#syNever) .cl-hero-calc .cl { box-shadow: 0 44px 84px -58px rgba(36, 22, 16, .95); }

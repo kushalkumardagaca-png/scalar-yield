@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LTV : CAC Calculator — Scalar Yield</title>
+<meta name="description" content="LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire. Formula shown, currency picker, nothing stored. Education, never advice.">
+<meta name="theme-color" content="#F8F0E3">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+/* --- fonts (local files, no network) --- */
+@font-face{font-family:"Playfair Display";src:url("/fonts/playfair.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
+
+/* --- theme tokens (from the Milled Edge :root block) --- */
+:root{
+  --paper:#F8F0E3; --surface:#FFFDF8; --ink:#241610; --muted:#7A6A58;
+  --accent:#BC5B33; --accent-dark:#9C4522; --accent-soft:#F6E3D3; --line:#EADCC8;
+  --footer-bg:#1D1109;
+  --font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --me-max:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:400 16.5px/1.78 var(--font-body);-webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility}
+a{color:inherit}
+img{display:block}
+</style>
+<link rel="stylesheet" href="/assets/me-theme.css">
+<link rel="stylesheet" href="/assets/mobile.css">
+<link rel="stylesheet" href="/assets/brand-tweaks.css">
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/hero.css">
+<link rel="stylesheet" href="/assets/motion.css">
+<link rel="stylesheet" href="/assets/polish.css">
+<link rel="stylesheet" href="/assets/about.css">
+<link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/calc.css">
+
+</head>
+<body>
+</head>
+<body>
+</head>
+<body>
+</head>
+<body>
+<div class="sy"><!-- ============================== HEADER ============================== -->
+<div class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="tb-logo" href="/" title="SCALAR YIELD home">
+      <img alt="SCALAR YIELD" height="48" src="/brand/icon-192.png" width="48">
+    </a>
+    <div class="tb-mid">
+      <a class="topbar-title" href="/">
+        <span class="tb-a"><span class="tb-word">SCALAR</span><span class="tb-edge">YIELD</span></span>
+      </a>
+      <span class="tb-tagline">Money decisions, settled by arithmetic — not opinion.</span>
+    </div>
+    <div class="tb-acts">
+      <button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this site" class="tb-act" id="searchToggle" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg>
+      </button>
+      <button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<nav class="kd-nav widget-content" aria-label="Main">
+  <h2 class="title" style="display:none">Menu Pages</h2>
+  <ul class="tabs kd-r1">
+    <li><a class="kd-n1" href="/news/"><span>Daily<br>News</span></a></li>
+    <li><a class="kd-n1" href="/articles/"><span>Daily<br>Articles</span></a></li>
+    <li><a class="kd-n1" href="/calculators/"><span>Personal<br>Calculator</span></a></li>
+    <li><a class="kd-n1" href="/commodities/"><span>Commodities</span></a></li>
+    <li><a class="kd-n1" href="/instruments/"><span>Instruments</span></a></li>
+    <li><a class="kd-n1" href="/money-atlas/"><span>Money<br>Atlas</span></a></li>
+    <li><a class="kd-n1" href="/corporate-calculators/"><span>For<br>Corporates</span></a></li>
+  </ul>
+  <ul class="tabs kd-r2">
+    <li><a href="/about/">About Us</a></li>
+    <li><a href="/contact/">Contact Us</a></li>
+    <li><a href="/disclaimer/">Financial Disclaimer</a></li>
+    <li><a href="/privacy/">Privacy Policy</a></li>
+    <li><a href="/terms/">Terms &amp; Conditions</a></li>
+  </ul>
+</nav>
+
+  <section class="hero legal">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="hero-badge"><i aria-hidden="true"></i>unit economics</p>
+        <h1>LTV : CAC, with the working <span class="flip" data-words="shown,printed,visible,checkable,open">shown</span>.</h1>
+        <p class="hero-lede">Whether a customer is worth more than they cost to acquire. The ratio investors zoom into: lifetime value against acquisition cost.</p>
+        <ul class="lg-meta"><li><b>Formula</b><span>printed</span></li><li><b>Currency</b><span>yours</span></li><li><b>Stored</b><span>nothing</span></li><li><b>Cost</b><span>₹0</span></li></ul>
+        <ul class="hero-trust"><li>Runs in your browser</li><li>Education, not advice</li></ul>
+      </div>
+      <div class="note-wrap">
+        <div class="note legal">
+          <div class="note-top"><span class="note-kick">LTV : CAC</span>
+            <span class="note-ctl">
+              <button type="button" data-note="prev" aria-label="Previous note">‹</button>
+              <button type="button" data-note="pause" aria-label="Stop the notes rotating">✕</button>
+              <button type="button" data-note="next" aria-label="Next note">›</button>
+            </span>
+          </div>
+          <div class="note-stage"><div class="note-track">
+      <div class="note-pane">
+        <p class="note-q">Churn is the multiplier</p>
+        <div class="note-row"><span>20% churn</span><b>5-year life</b></div><div class="note-row"><span>40% churn</span><b>2.5-year life</b></div><div class="note-row"><span>Same revenue</span><b>half the value</b></div>
+        <p class="note-fine">Lifetime value is a division by churn. Improving retention moves the answer far more than raising price.</p>
+      </div>
+      <div class="note-pane">
+        <p class="note-q">Ratio versus payback</p>
+        <div class="note-row"><span>3× ratio, 12-month payback</span><b>fundable</b></div><div class="note-row"><span>5× ratio, 24-month payback</span><b>fragile</b></div><div class="note-row"><span>Cash</span><b>the tie-breaker</b></div>
+        <p class="note-fine">A beautiful ratio that pays back in two years still needs two years of cash to survive the growth.</p>
+      </div>
+      <div class="note-pane">
+        <p class="note-q">Churn is the multiplier</p>
+        <div class="note-row"><span>20% churn</span><b>5-year life</b></div><div class="note-row"><span>40% churn</span><b>2.5-year life</b></div><div class="note-row"><span>Same revenue</span><b>half the value</b></div>
+        <p class="note-fine">Lifetime value divides by churn. Retention moves it more than any pricing change.</p>
+      </div>
+      <div class="note-pane">
+        <p class="note-q">Payback before ratio</p>
+        <div class="note-row"><span>5× ratio</span><b>attractive</b></div><div class="note-row"><span>24-month payback</span><b>a cash trap</b></div><div class="note-row"><span>Growing fast</span><b>burns more</b></div>
+        <p class="note-fine">A great ratio with a slow payback means you fund growth with cash you do not have.</p>
+      </div>
+      <div class="note-pane">
+        <p class="note-q">Sector sanity</p>
+        <div class="note-row"><span>3× CAC</span><b>the usual floor</b></div><div class="note-row"><span>Below 1×</span><b>each sale loses money</b></div><div class="note-row"><span>Way above</span><b>check the churn assumption</b></div>
+        <p class="note-fine">Bear in mind the numerator is an assumption about the future. A very high ratio is often a very low churn estimate.</p>
+      </div>
+          </div></div>
+          <div class="note-foot"><span>the working, always shown</span>
+            <span class="note-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lg-marq" aria-hidden="true">
+    <div class="lg-marq-in"><ul><li>LTV : CAC</li><li>The formula printed</li><li>Nothing stored</li><li>Runs in your browser</li><li>Currency of your choice</li><li>Education, not advice</li><li>One named publisher</li></ul><ul><li>LTV : CAC</li><li>The formula printed</li><li>Nothing stored</li><li>Runs in your browser</li><li>Currency of your choice</li><li>Education, not advice</li><li>One named publisher</li></ul></div>
+  </div>
+<div class="about-wrap">
+  <div class="cl-hero-calc">
+      <div class="cl-card" id="ltv-cac">
+        <div class="cl" data-calc="ltv-cac">
+          <div class="cl-head">
+            <span class="cl-kick">LTV : CAC Calculator</span>
+            <span class="cl-cur"><select data-cur aria-label="Currency of the figures"><option value="INR" selected>₹ INR</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="AED">AED</option><option value="SGD">SGD</option></select></span>
+            
+          </div>
+          <div class="cl-body">
+            <div class="cl-in">
+          <div class="cl-field">
+            <label class="cl-lab" for="ltv-cac-rev"><span>Revenue / customer / year</span><b data-for="rev">24000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="ltv-cac-rev" data-in="rev" value="24000" min="100" max="10000000" step="100" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="rev" value="24000" min="100" max="10000000" step="100" data-fmt="money">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="ltv-cac-gm"><span>Gross margin</span><b data-for="gm">60</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="ltv-cac-gm" data-in="gm" value="60" min="0" max="100" step="1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="gm" value="60" min="0" max="100" step="1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="ltv-cac-churn"><span>Churn / year</span><b data-for="churn">20</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="ltv-cac-churn" data-in="churn" value="20" min="1" max="100" step="1" data-suffix="%" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="churn" value="20" min="1" max="100" step="1" data-suffix="%">
+          </div>
+          <div class="cl-field">
+            <label class="cl-lab" for="ltv-cac-cac"><span>Cost to acquire one customer</span><b data-for="cac">8000</b></label>
+            <div class="cl-inputwrap">
+              <input type="number" id="ltv-cac-cac" data-in="cac" value="8000" min="100" max="1000000" step="100" data-fmt="money" inputmode="decimal">
+            </div>
+            <input type="range" aria-hidden="true" tabindex="-1" data-in="cac" value="8000" min="100" max="1000000" step="100" data-fmt="money">
+          </div>
+            </div>
+            <div class="cl-out">
+              <p class="cl-receipt-lab"><span>The receipt</span>
+                <button class="cl-copy" type="button" data-copy-receipt>copy</button>
+              </p>
+<div class="cl-row"><span>Customer lifetime value</span><b data-out="ltv">—</b></div>
+<div class="cl-row big"><span>LTV : CAC</span><b data-out="ratio">—</b></div>
+<div class="cl-row"><span>CAC payback</span><b data-out="payback">—</b></div>
+<div class="cl-row"><span>Verdict</span><b data-out="verdict">—</b></div>
+              <p class="cl-note">If a customer costs more than they return, you are buying work, not building a business. The payback period matters as much as the ratio.</p>
+            </div>
+          </div>
+          <div class="cl-formula"><span class="lab">Formula</span>LTV = Revenue × GM ÷ Churn · healthy ≥ 3× CAC</div>
+        </div>
+      </div>
+  </div>
+    <section class="ab-sec">
+      <h2>What this desk does</h2>
+      <p class="ab-lead">The ratio investors zoom into: lifetime value against acquisition cost. Below three times and growth is an expensive hobby — you are buying revenue at a loss and calling it a strategy.</p>
+      <p>If a customer costs more than they return, you are buying work, not building a business. The payback period matters as much as the ratio.</p>
+
+    </section>
+    <section class="ab-sec">
+      <h2>Worked examples</h2>
+      <p>Three illustrations, computed with this desk's own arithmetic. Change any input above and these are the shapes the answer takes.</p>
+      <div class="lg-grid three"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span><h3>Example one</h3><p>₹24,000 revenue, 60% margin, 20% churn: an LTV of ₹72,000 against a CAC of ₹8,000 — a 9× ratio.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Example two</h3><p>Raise churn to 40% and LTV halves to ₹36,000, with the payback period doubling.</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M12 7l-5 2 2.5 4.5L12 9zm0 0l5 2-2.5 4.5L12 9z"/><circle cx="12" cy="4" r="1.2"/></svg></span><h3>Example three</h3><p>A 3× ratio with a 20-month payback can still kill a company that is growing fast.</p></div></div>
+
+    </section>
+    <section class="ab-sec">
+      <h2>Churn is the multiplier</h2>
+      <p>Lifetime value divides by churn. Retention moves it more than any pricing change.</p>
+      <div class="lg-grid three"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>20% churn</h3><p>5-year life</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>40% churn</h3><p>2.5-year life</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>Same revenue</h3><p>half the value</p></div></div>
+
+    </section>
+    <section class="ab-sec">
+      <h2>Payback before ratio</h2>
+      <p>A great ratio with a slow payback means you fund growth with cash you do not have.</p>
+      <div class="lg-grid three"><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>5× ratio</h3><p>attractive</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>24-month payback</h3><p>a cash trap</p></div><div class="lg-card"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>Growing fast</h3><p>burns more</p></div></div>
+
+    </section>
+    <section class="ab-sec">
+      <h2>The formula, in plain words</h2>
+      <p>Every calculator here prints the formula it ran. This is the same statement in words, so the arithmetic can be checked without a spreadsheet.</p>
+      <blockquote class="lg-quote"><p>LTV = Revenue × GM ÷ Churn · healthy ≥ 3× CAC</p><cite>The formula this desk uses</cite></blockquote>
+      <p>Assumptions are stated on the card above. Illustration only — education, never advice.</p>
+
+    </section>
+    <section class="ab-sec">
+      <h2>Related desks</h2>
+      <p>Others on the For Corporates desk, using the same assumptions and the same currency picker.</p>
+<div class="cl-rel"><a href="/corporate-calculators/break-even/"><b>Break-even</b><span>Units and revenue needed before the business stops losing money.</span></a><a href="/corporate-calculators/profit-margins/"><b>Profit & margins</b><span>Gross, operating and net margin from one set of numbers.</span></a><a href="/corporate-calculators/markup-margin/"><b>Markup ↔ margin</b><span>Convert a markup into the margin it actually represents.</span></a></div>
+    </section>
+      <div class="lg-sign">
+        <div>
+          <h2>Nothing you type leaves the page.</h2>
+          <p>This calculator runs entirely inside your browser: no account, no upload, no storage, and nothing sent to a server. Close the tab and the numbers are gone.</p>
+          <p class="lg-sig-name">Kushal Kumar Daga<span>Publisher, Scalar Yield</span></p>
+        </div>
+        <div class="lg-sig-acts">
+          <a class="lg-btn" href="/contact/">Write to the desk
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </a>
+          <a class="lg-btn2" href="/sitemap/">Sitemap</a><a class="lg-btn2" href="/corporate-calculators/">For Corporates</a>
+        </div>
+      </div>
+
+</div>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="footer-dir">
+    <div class="ft-intro">
+      <div class="ft-identity">
+        <b>SCALAR YIELD</b>
+        <span class="ft-by">By Kushal Kumar Daga</span>
+        <p>Money decisions, settled by arithmetic — not opinion.</p>
+        <div class="fd-soc"><a aria-label="Email" href="mailto:scalaryield.official@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="13" rx="1.5" width="18" x="3" y="5.5"></rect><path d="m4 7.5 8 5.5 8-5.5"></path></svg></a><a aria-label="Instagram" href="https://www.instagram.com/scalar_yield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="16" rx="4.6" width="16" x="4" y="4"></rect><circle cx="12" cy="12" r="3.7"></circle><circle cx="16.9" cy="7.1" r=".9"></circle></svg></a><a aria-label="X" href="https://x.com/scalar_yield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l7.2 9.1L4.4 20h2.3l5.6-5.9 4.6 5.9H20l-7.5-9.5L19.4 4h-2.3l-5.1 5.4L7.8 4H4Z"></path></svg></a><a aria-label="LinkedIn" href="https://www.linkedin.com/company/scalar-yield/" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="12" rx="1.5" width="4" x="3.5" y="9"></rect><circle cx="5.5" cy="5.6" r="2.1"></circle><path d="M10.5 21V9h4v1.7c.8-1.2 2-1.9 3.6-1.9 2.5 0 4.4 1.8 4.4 4.9V21h-4v-6.7c0-1.5-.6-2.4-1.9-2.4-1.3 0-2.1.9-2.1 2.4V21h-4Z"></path></svg></a><a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61596875092751" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.6 1.7-1.6H17V3.8c-.3 0-1.4-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3h2.8v8"></path></svg></a><a aria-label="Bluesky" href="https://bsky.app/profile/scalar-yield.bsky.social" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 11c-1.2-2.5-4.4-6-7.3-8C2 1.2 1 1.5 1 4.2c0 .6.3 5.2.5 5.9.8 2.6 3.7 3.5 6.3 3-4.5.7-5.7 3-3.2 5.3 4.8 4.4 6.8-1 7.4-2.7.6 1.7 2.1 7.1 7.3 2.7 2.7-2.3 1.2-4.6-3.3-5.3 2.6.5 5.5-.4 6.3-3 .2-.7.5-5.3.5-5.9C23 1.5 22 1.2 19.3 3 16.4 5 13.2 8.5 12 11Z"></path></svg></a><a aria-label="Mastodon" href="https://mastodon.social/@Scalar_yield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 9.6c0-2 1.6-3.4 3.6-3.8 1.3-.3 2.6-.4 3.9-.4s2.6.1 3.9.4c2 .4 3.6 1.8 3.6 3.8 0 3.4-.4 6-1 8.1-.4 1.4-1.8 2-3 1.6-1.3-.5-2.3-1.2-2.3-1.2s-.5.4-1.2.7c-.9.4-2 .6-3.1.3-1.5-.4-2.4-1.6-2.8-4-.3-1.5-.4-3.1-.4-4.9Z"></path><path d="M10.2 9.4v3.4M14.2 9.4v3.4"></path></svg></a><a aria-label="Tumblr" href="https://www.tumblr.com/scalar-yield" rel="me noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 21c-4.1 0-6-2.4-6-5.8V10H5V6.7c3.2-1.1 4.6-3.5 4.8-5.7H13v5h4v4h-4v4.5c0 1.7.9 2.3 2.1 2.3.7 0 1.3-.2 1.9-.5V20c-.8.6-1.8 1-3 1Z"></path></svg></a></div>
+      </div>
+      <div class="ft-pub">
+        <img alt="SCALAR YIELD" class="ft-logo" height="56" src="/brand/emblem-transparent.png" width="56">
+        <ul class="ft-facts">
+          <li><b>© 2026 SCALAR YIELD</b><span>All rights reserved · Kushal Kumar Daga</span></li>
+          <li><b>Published 5 November 2026</b><span>Independent finance desk, India</span></li>
+          <li><b>No paid placements</b><span>Education, never stock tips</span></li>
+          <li><b>Sources in the open</b><span>World Bank, BIS, RBI and exchange prints</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-groups">
+      <nav aria-labelledby="footer-explore-title" class="ft-group ft-explore">
+        <h2 id="footer-explore-title">Explore</h2>
+        <ul class="ft-page-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/news/">Daily News</a></li>
+          <li><a href="/calculators/">Calculator</a></li>
+          <li><a href="/corporate-calculators/">For Corporate</a></li>
+          <li><a href="/money-atlas/">Money Atlas</a></li>
+          <li><a href="/commodities/">Commodities</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
+        </ul>
+        <details class="ft-topics">
+          <summary>What the desks cover</summary>
+          <div class="fd-rooms">
+            <a href="/calculators/loan-emi/">EMI &amp; loan maths</a>
+            <a href="/calculators/sip/">SIP &amp; retirement</a>
+            <a href="/calculators/emergency-fund/">Budget &amp; emergency fund</a>
+            <a href="/corporate-calculators/break-even/">Break-even &amp; margins</a>
+            <a href="/corporate-calculators/npv-irr/">NPV, IRR &amp; valuation</a>
+            <a href="/calculators/country-rates/">Policy rates by country</a>
+            <a href="/calculators/inflation/">Inflation &amp; real returns</a>
+            <a href="/money-atlas/">Tax and take-home</a>
+          </div>
+        </details>
+      </nav>
+      <nav aria-labelledby="footer-information-title" class="ft-group ft-information">
+        <h2 id="footer-information-title">About &amp; Policies</h2>
+        <ul class="ft-page-links">
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact Us</a></li>
+          <li><a href="/disclaimer/">Financial Disclaimer</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div id="end"></div>
+
+<script src="/assets/motion.js" defer></script>
+<script src="/assets/hero.js" defer></script>
+</body>
+</html>
+  <script src="/assets/calc.js" defer></script>
+  <script>window.addEventListener('load',function(){
+    var C=window.SYCalc, F=C.F; if(!F) return;
+    C.def('ltv-cac', function(s, card) {
+      var cur = s.cur; var {rev,gm,churn,cac} = s;
+      var r=F.ltv(rev,gm,churn,cac); return {ltv:r.ltv, ratio: isFinite(r.ratio)? r.ratio.toFixed(2)+"×":"∞", payback: isFinite(r.payback)? r.payback.toFixed(1)+" months":"never", verdict: r.ratio>=3? "healthy: growth pays for itself": (r.ratio>=1? "marginal: growth consumes cash":"loss-making: every new customer costs money")};
+    });
+    C.refreshAll();
+  });</script>
+</div>
+</body>
+</html>
