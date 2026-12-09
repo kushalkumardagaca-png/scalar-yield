@@ -241,6 +241,44 @@
   }
 
 
+
+  /* ---------- teasers ----------
+     A related-desk card shows the number that desk answers with its own defaults,
+     so two cards never say the same thing. Computed once, in the reader's money,
+     and repainted whenever the currency changes. */
+  function paintTeasers() {
+    var els = document.querySelectorAll('[data-teaser]');
+    if (!els.length) return;
+    var cur = 'INR';
+    var sel = document.querySelector('[data-cur-sel]') || document.querySelector('[data-cur]');
+    if (sel) cur = sel.value || 'INR';
+    els.forEach(function (el) {
+      var name = el.getAttribute('data-teaser');
+      var fn = ECO[name];
+      if (!fn) { el.textContent = '\u2014'; return; }
+      try {
+        var card = document.querySelector('[data-calc="' + name + '"]');
+        var st = card ? readState(card) : (window.SY_DEFAULTS && window.SY_DEFAULTS[name]) || DEFAULTS[name] || { cur: cur };
+        st = Object.assign({}, st, { cur: cur, __teaser: true });
+        var out = fn(st, card || null);
+        var keys = Object.keys(out || {}), v = null, loose = null;
+        for (var i = 0; i < keys.length; i++) {
+          var cand = out[keys[i]];
+          if (typeof cand === 'string' && cand.indexOf('NaN') < 0 && cand !== '\u2014') { v = cand; break; }
+          if (isFinite(cand) && cand !== 0) { v = cand; break; }
+          if (loose === null && (isFinite(cand) || typeof cand === 'string')) loose = cand;
+        }
+        if (v === null) v = loose;
+        var kind = el.getAttribute('data-teaser-kind') || 'money';
+        if (typeof v === 'string') el.textContent = v;
+        else if (v === null || !isFinite(v)) el.textContent = '\u2014';
+        else if (kind === 'pct') el.textContent = pct(v);
+        else if (kind === 'num') el.textContent = num(v, 1);
+        else el.textContent = money(v, cur);
+      } catch (e) { el.textContent = '\u2014'; }
+    });
+  }
+
   /* ---------- the reader's own money ----------
      Country is guessed from the IP once per visit, so the desks open in the money the
      reader actually spends. No cookie is set: the choice lives in memory only, so a
@@ -286,6 +324,7 @@
   function setAll(cur, opts) {
     opts = opts || {};
     document.querySelectorAll('[data-calc]').forEach(function (card) { applyCur(cur, card); });
+    paintTeasers();
     if (opts.sticky) window.scrollTo({ top: opts.sticky, behavior: 'smooth' });
   }
 
@@ -343,13 +382,14 @@
     });
   }
 
-  var ECO = {};
+  var ECO = {}, DEFAULTS = {};
 
   /* a registry each page fills: data-calc="sip" → window.SYCalc.sip */
   window.SYCur = { changed: function (v) { LOCK = true; paintGeo(v, GEO); },
     detect: function () { detect(); }, geo: function () { return GEO; }, apply: setAll };
   var API = { F: F, money: money, moneyExact: moneyExact, pct: pct, num: num, CUR: CUR,
     CUR_ORDER: CUR_ORDER, curOf: curOf, detect: detect, setAll: setAll, geo: function () { return GEO; },
+    teasers: paintTeasers,
     def: function (name, fn) { ECO[name] = fn; },
     refreshAll: function () {
       document.querySelectorAll('[data-calc]').forEach(function (c) { runCard(c, readState(c)); });
@@ -437,6 +477,10 @@
 
   bindGlobalCur();
   detect();
+  document.querySelectorAll('[data-calc]').forEach(function (card) {
+    DEFAULTS[card.getAttribute('data-calc')] = readState(card);
+  });
+  paintTeasers();
 
   /* formulas the pages print, kept here so each page can ask for its own */
   window.SYFormulas = {};

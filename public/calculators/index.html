@@ -1041,6 +1041,7 @@ img{display:block}
 </body>
 </html>
   <script src="/assets/calc.js" defer></script>
+  <script>window.SY_DEFAULTS = {"loan-emi": {"P": 2500000, "rate": 9, "years": 15}, "loan-affordability": {"income": 80000, "share": 35, "rate": 9, "years": 20}, "prepayment": {"P": 2500000, "rate": 9, "years": 15, "extra": 5000}, "credit-card-payoff": {"B": 200000, "apr": 36, "pay": 10000}, "budget-planner": {"income": 80000, "needs": 50, "wants": 30}, "emergency-fund": {"exp": 35000, "months": 6, "saved": 0}, "savings-goal": {"target": 2000000, "years": 5, "rate": 10}, "sip": {"m": 15000, "rate": 12, "years": 20}, "lump-sum": {"P": 1000000, "rate": 12, "years": 15}, "interest-income": {"P": 500000, "rate": 7, "years": 5, "freq": 0}, "retirement": {"age": 32, "retAge": 60, "exp": 50000, "infl": 6, "preRet": 11}, "swp": {"corpus": 10000000, "w": 60000, "rate": 8, "years": 20}, "annuity": {"corpus": 5000000, "rate": 7, "years": 20}, "inflation": {"c": 100000, "rate": 6, "years": 10}, "country-rates": {"P": 1000000, "rate": 7, "years": 5}, "break-even": {"fixed": 500000, "price": 1500, "varc": 900}, "profit-margins": {"rev": 10000000, "cogs": 6000000, "opex": 2500000, "other": 0}, "markup-margin": {"cost": 1000, "markup": 40}, "burn-runway": {"cash": 5000000, "cashIn": 800000, "cashOut": 1400000}, "inventory-eoq": {"D": 24000, "O": 5000, "H": 120}, "ltv-cac": {"rev": 24000, "gm": 60, "churn": 20, "cac": 8000}, "business-loan-emi": {"P": 5000000, "rate": 11, "years": 7, "fee": 1}, "npv-irr": {"c0": 10000000, "rate": 12, "f1": 2500000, "f2": 3000000, "f3": 3500000, "f4": 3500000, "f5": 3000000}, "cagr": {"b": 10000000, "e": 25000000, "years": 5}, "roce-roe-roa": {"ebit": 2500000, "cap": 20000000, "np": 1500000, "eq": 12000000, "assets": 30000000}, "valuation": {"ebitda": 20000000, "mult": 8, "fcf": 15000000, "g": 4, "wacc": 14}, "formula-shelf": {"rev": 10000000, "cost": 6000000}};</script>
   <script>window.addEventListener('load',function(){
     var C=window.SYCalc, F=C.F; if(!F) return;
     C.def('loan-emi', function(s, card) {
@@ -1102,6 +1103,54 @@ img{display:block}
     C.def('country-rates', function(s, card) {
       var cur = s.cur; var {P,rate,years} = s;
       var m=F.interest(P,rate,years,"quarterly"); var gain=m-P; return {m:m, gain:gain, mgain:gain/(years*12), eff:(Math.pow(1+rate/400,4)-1)*100};
+    });
+    C.def('break-even', function(s, card) {
+      var cur = s.cur; var {fixed,price,varc} = s;
+      var u=F.breakeven(fixed,price,varc); return {units: isFinite(u)? Math.ceil(u)+" units / month":"never — price is below variable cost", rev: isFinite(u)? Math.ceil(u)*price:0, cm: price-varc, cmp: price? (price-varc)/price*100:0};
+    });
+    C.def('profit-margins', function(s, card) {
+      var cur = s.cur; var {rev,cogs,opex,other} = s;
+      var r=F.margins(rev,cogs,opex,other); return {gp:r.gp, op:r.op, net:r.net, nm:r.nm, gm:r.gm};
+    });
+    C.def('markup-margin', function(s, card) {
+      var cur = s.cur; var {cost,markup} = s;
+      var r=F.markup(cost,markup); return {price:r.price, margin:r.margin, profit:r.profit};
+    });
+    C.def('burn-runway', function(s, card) {
+      var cur = s.cur; var {cash,cashIn,cashOut} = s;
+      var r=F.runway(cash,cashIn,cashOut); return {burn:r.burn, months: isFinite(r.months)? r.months.toFixed(1)+" months":"cash is growing", date: r.date? r.date.toLocaleDateString("en-IN",{month:"long",year:"numeric"}) : "never, at this rate"};
+    });
+    C.def('inventory-eoq', function(s, card) {
+      var cur = s.cur; var {D,O,H} = s;
+      var r=F.eoq(D,O,H); return {q: Math.round(r.q)+" units", orders: r.orders, cost:r.cost};
+    });
+    C.def('ltv-cac', function(s, card) {
+      var cur = s.cur; var {rev,gm,churn,cac} = s;
+      var r=F.ltv(rev,gm,churn,cac); return {ltv:r.ltv, ratio: isFinite(r.ratio)? r.ratio.toFixed(2)+"×":"∞", payback: isFinite(r.payback)? r.payback.toFixed(1)+" months":"never", verdict: r.ratio>=3? "healthy: growth pays for itself": (r.ratio>=1? "marginal: growth consumes cash":"loss-making: every new customer costs money")};
+    });
+    C.def('business-loan-emi', function(s, card) {
+      var cur = s.cur; var {P,rate,years,fee} = s;
+      var e=F.emi(P,rate,years); var feeAmt=P*fee/100; var eff=((e*years*12+feeAmt-P)/P)/(years)*100; return {emi: SYCalc.moneyExact(e,cur), interest:e*years*12-P, feeAmt:feeAmt, effective:eff};
+    });
+    C.def('npv-irr', function(s, card) {
+      var cur = s.cur; var {c0,rate,f1,f2,f3,f4,f5} = s;
+      var cfs=[f1,f2,f3,f4,f5]; var npv=F.npv(c0,rate,cfs); var irr=F.irr(c0,cfs); var pb=F.payback(c0,cfs); var pv=npv+c0; return {npv:npv, irr:isFinite(irr)?irr:NaN, payback: isFinite(pb)? pb.toFixed(2)+" years":"beyond the series", pi: c0? pv/c0:0};
+    });
+    C.def('cagr', function(s, card) {
+      var cur = s.cur; var {b,e,years} = s;
+      var g=F.cagr(b,e,years); return {cagr:g, total:(e/b-1)*100, doubling: g>0? (72/g).toFixed(1)+" years":"never"};
+    });
+    C.def('roce-roe-roa', function(s, card) {
+      var cur = s.cur; var {ebit,cap,np,eq,assets} = s;
+      var r=F.ratios(ebit,cap,np,eq,assets); return {roce:r.roce, roe:r.roe, roa:r.roa, verdict: r.roce>12? "the machine earns more than it costs": "the machine may be earning less than its cost of capital"};
+    });
+    C.def('valuation', function(s, card) {
+      var cur = s.cur; var {ebitda,mult,fcf,g,wacc} = s;
+      var r=F.valuation(ebitda,mult,fcf,g,wacc); return {ev:r.ev, tv:r.tv, gap: isFinite(r.tv)? Math.abs(r.tv-r.ev)/r.ev*100:0};
+    });
+    C.def('formula-shelf', function(s, card) {
+      var cur = s.cur; var {rev,cost} = s;
+      return {gm: rev? (rev-cost)/rev*100:0, mu: cost? (rev-cost)/cost*100:0, cm: rev-cost};
     });
     C.refreshAll();
   });</script>

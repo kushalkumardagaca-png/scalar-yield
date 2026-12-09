@@ -546,3 +546,151 @@ html body:not(#syNever) a.cl-out .cl-note { margin-top: auto; }
   html body:not(#syNever) .ab-sec:has(> .cl-index2) > * { grid-column: 1; }
   html body:not(#syNever) .ab-sec > p, html body:not(#syNever) .ab-sec > .ab-lead { max-width: 84ch; }
 }
+
+/* ============================================================================
+   THE DESK PAGE, SECTION BY SECTION — four different elements, not one card grid
+   repeated four times. Each section has its own shape so the page has a rhythm.
+   ========================================================================== */
+
+/* ---- worked examples: numbered marginalia ---- */
+html body:not(#syNever) .cl-ex { width: 100%; }
+html body:not(#syNever) .cl-ex-lead {
+  margin: 0 0 18px !important; font-size: 13.6px; line-height: 1.7; color: #6B5642; max-width: 80ch;
+}
+html body:not(#syNever) .cl-ex-list {
+  margin: 0; padding: 0; list-style: none;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0;
+  border-top: 1px solid var(--line, #EADCC8);
+}
+html body:not(#syNever) .cl-ex-list li {
+  position: relative; padding: 22px clamp(16px, 2vw, 30px) 24px 0;
+  border-right: 1px dashed rgba(234, 220, 200, .95);
+}
+html body:not(#syNever) .cl-ex-list li:last-child { border-right: 0; padding-right: 0; }
+html body:not(#syNever) .cl-ex-list li + li { padding-left: clamp(16px, 2vw, 30px); }
+html body:not(#syNever) .cl-ex-n {
+  display: inline-grid; place-items: center; width: 26px; height: 26px; margin: 0 0 12px;
+  border-radius: 50%; border: 1px solid rgba(188, 91, 51, .35); background: rgba(246, 227, 211, .55);
+  font: 700 11px/1 var(--font-body, Inter, sans-serif); color: var(--accent-dark, #9C4522);
+}
+html body:not(#syNever) .cl-ex-list b {
+  display: block; font: 700 12px/1.3 var(--font-body, Inter, sans-serif);
+  letter-spacing: .1em; text-transform: uppercase; color: #8A7660; margin: 0 0 8px;
+}
+html body:not(#syNever) .cl-ex-list p {
+  margin: 0 !important; font-size: 14.6px; line-height: 1.62; color: #33241A; max-width: 40ch;
+}
+
+/* ---- the knowledge blocks: four questions, ruled like a ledger ---- */
+html body:not(#syNever) .cl-know {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(26px, 4vw, 64px); width: 100%;
+}
+html body:not(#syNever) .cl-kn { padding: 20px 0 22px; border-top: 1px solid var(--line, #EADCC8); }
+html body:not(#syNever) .cl-kn h3 {
+  margin: 0 0 12px !important; font: 700 clamp(15.5px, 1.4vw, 18px)/1.3 var(--font-display, "Playfair Display", Georgia, serif) !important;
+  color: var(--ink, #241610);
+}
+html body:not(#syNever) .cl-kn-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 7px 0; border-bottom: 1px dotted rgba(140, 116, 92, .45);
+}
+html body:not(#syNever) .cl-kn-row span { font-size: 12.8px; color: #6B5642; }
+html body:not(#syNever) .cl-kn-row b {
+  font: 700 12.8px/1.3 var(--font-body, Inter, sans-serif); color: var(--accent-dark, #9C4522);
+  text-align: right; font-variant-numeric: tabular-nums;
+}
+html body:not(#syNever) .cl-kn p {
+  margin: 12px 0 0 !important; font-size: 13px; line-height: 1.68; color: #6B5642; max-width: 52ch;
+}
+
+/* ---- the formula plate: a specimen sheet ---- */
+html body:not(#syNever) .cl-plate {
+  position: relative; width: 100%; padding: clamp(22px, 2.6vw, 34px) clamp(22px, 3vw, 44px);
+  border-radius: 18px; overflow: hidden;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(234, 220, 200, .5) 31px 32px),
+    linear-gradient(180deg, #FFFDF8, #FCF4E9);
+  border: 1px solid var(--line, #EADCC8);
+}
+html body:not(#syNever) .cl-plate::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: linear-gradient(180deg, var(--accent, #BC5B33), rgba(188, 91, 51, .12));
+}
+html body:not(#syNever) .cl-plate-lab {
+  margin: 0 0 10px !important; font: 700 9.6px/1 var(--font-body, Inter, sans-serif);
+  letter-spacing: .17em; text-transform: uppercase; color: var(--muted, #7A6A58);
+}
+html body:not(#syNever) .cl-plate-math {
+  margin: 0 0 16px !important; padding-bottom: 16px;
+  border-bottom: 1px dashed var(--line, #EADCC8);
+  font: 600 clamp(15px, 1.6vw, 19px)/1.5 var(--font-body, Inter, sans-serif);
+  color: var(--accent-dark, #9C4522); font-variant-numeric: tabular-nums; word-spacing: .06em;
+}
+html body:not(#syNever) .cl-plate-lab2 { margin-top: 16px !important; padding-top: 14px; border-top: 1px dashed var(--line, #EADCC8); }
+html body:not(#syNever) .cl-plate-words {
+  margin: 0 !important; font-size: clamp(14.5px, 1.25vw, 16.5px); line-height: 1.78;
+  color: #33241A; max-width: 92ch;
+}
+html body:not(#syNever) .cl-plate-fine {
+  margin: 16px 0 0 !important; font-size: 12px; line-height: 1.6; color: #A89478; max-width: 80ch;
+}
+
+/* ---- before you use the answer: three steps, ruled ---- */
+html body:not(#syNever) .cl-steps { width: 100%; }
+html body:not(#syNever) .cl-steps ol {
+  margin: 0; padding: 0; list-style: none; counter-reset: clst;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(20px, 3vw, 44px);
+}
+html body:not(#syNever) .cl-steps li {
+  counter-increment: clst; position: relative;
+  padding: 20px clamp(16px, 2vw, 28px) 22px 0;
+  border-top: 2px solid rgba(188, 91, 51, .28);
+}
+html body:not(#syNever) .cl-steps li:nth-child(even) { padding-left: clamp(16px, 2vw, 28px); border-left: 1px dashed rgba(234, 220, 200, .95); }
+html body:not(#syNever) .cl-steps li:nth-child(n+3) { padding-top: 22px; }
+html body:not(#syNever) .cl-steps p { max-width: 56ch; }
+html body:not(#syNever) .cl-steps li::before {
+  content: counter(clst, decimal-leading-zero);
+  display: block; margin: 0 0 10px;
+  font: 700 11px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em; color: var(--accent, #BC5B33);
+}
+html body:not(#syNever) .cl-steps b {
+  display: block; margin: 0 0 8px; font: 700 14px/1.35 var(--font-body, Inter, sans-serif); color: var(--ink, #241610);
+}
+html body:not(#syNever) .cl-steps p { margin: 0 !important; font-size: 13.4px; line-height: 1.68; color: #5A4433; max-width: 46ch; }
+
+/* ---- related desks: cards that carry a live answer ---- */
+html body:not(#syNever) .cl-relg {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: 100%;
+}
+html body:not(#syNever) .cl-relc {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 15px;
+  border-radius: 14px; text-decoration: none;
+  background: var(--surface, #FFFDF8); border: 1px solid var(--line, #EADCC8);
+  transition: transform .3s var(--ease, ease), border-color .3s, box-shadow .3s;
+}
+html body:not(#syNever) .cl-relc:hover {
+  transform: translateY(-3px); border-color: #DCC3A0;
+  box-shadow: 0 22px 44px -38px rgba(36, 22, 16, .9);
+}
+html body:not(#syNever) .cl-relc b { font: 700 14px/1.3 var(--font-body, Inter, sans-serif); color: var(--ink, #241610); }
+html body:not(#syNever) .cl-relc span { font-size: 12.2px; line-height: 1.5; color: #6B5642; }
+html body:not(#syNever) .cl-relc u {
+  margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line, #EADCC8);
+  text-decoration: none; font: 700 12.4px/1.4 var(--font-body, Inter, sans-serif);
+  color: var(--accent-dark, #9C4522); font-variant-numeric: tabular-nums;
+}
+html body:not(#syNever) .cl-relc:hover u { color: #7C3E20; }
+
+@media (max-width: 1000px) {
+  html body:not(#syNever) .cl-ex-list,
+  html body:not(#syNever) .cl-steps ol,
+  html body:not(#syNever) .cl-relg { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .cl-ex-list li,
+  html body:not(#syNever) .cl-steps li {
+    padding: 18px 0 !important; border-right: 0; border-left: 0 !important;
+    border-bottom: 1px dashed rgba(234, 220, 200, .95);
+  }
+  html body:not(#syNever) .cl-know { grid-template-columns: minmax(0, 1fr); }
+}
