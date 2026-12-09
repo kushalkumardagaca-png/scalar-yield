@@ -5,11 +5,45 @@
 (function () {
   'use strict';
 
-  /* ---------- formatting ---------- */
+  /* ---------- currencies of the world ----------
+     code: [symbol, label, grouping]  ·  grouping: 'in' (lakh/crore) or 'west' (thousand/million)
+     Nothing here is a live rate — every desk is a calculator in the reader's own money. */
   var CUR = {
-    INR: { s: '\u20B9', d: 0 }, USD: { s: '$', d: 0 }, EUR: { s: '\u20AC', d: 0 },
-    GBP: { s: '\u00A3', d: 0 }, AED: { s: 'AED ', d: 0 }, SGD: { s: 'S$', d: 0 }
+    INR:['\u20B9','Indian rupee','in'], PKR:['\u20A8','Pakistani rupee','in'], NPR:['रू','Nepalese rupee','in'],
+    BDT:['\u09F3','Bangladeshi taka','in'], LKR:['Rs','Sri Lankan rupee','in'], AFN:['\u060B','Afghan afghani','west'],
+    BTN:['Nu.','Bhutanese ngultrum','in'], MVR:['Rf','Maldivian rufiyaa','west'],
+    USD:['$','US dollar','west'], CAD:['C$','Canadian dollar','west'], MXN:['MX$','Mexican peso','west'],
+    BRL:['R$','Brazilian real','west'], ARS:['AR$','Argentine peso','west'], CLP:['CLP$','Chilean peso','west'],
+    COP:['COL$','Colombian peso','west'], PEN:['S/','Peruvian sol','west'], UYU:['$U','Uruguayan peso','west'],
+    BOB:['Bs.','Bolivian boliviano','west'], PYG:['\u20B2','Paraguayan guaran\u00ED','west'], VES:['Bs.S','Venezuelan bol\u00EDvar','west'],
+    EUR:['\u20AC','Euro','west'], GBP:['\u00A3','British pound','west'], CHF:['CHF','Swiss franc','west'],
+    NOK:['kr','Norwegian krone','west'], SEK:['kr','Swedish krona','west'], DKK:['kr','Danish krone','west'],
+    ISK:['kr','Icelandic kr\u00F3na','west'], PLN:['z\u0142','Polish z\u0142oty','west'], CZK:['K\u010D','Czech koruna','west'],
+    HUF:['Ft','Hungarian forint','west'], RON:['lei','Romanian leu','west'], BGN:['лв','Bulgarian lev','west'],
+    RSD:['дин','Serbian dinar','west'], HRK:['kn','Croatian kuna','west'], UAH:['\u20B4','Ukrainian hryvnia','west'],
+    RUB:['\u20BD','Russian rouble','west'], TRY:['\u20BA','Turkish lira','west'], GEL:['\u20BE','Georgian lari','west'],
+    AZN:['\u20BC','Azerbaijani manat','west'], AMD:['֏','Armenian dram','west'], BYN:['Br','Belarusian rouble','west'],
+    ILS:['\u20AA','Israeli shekel','west'], AED:['AED','UAE dirham','west'], SAR:['SAR','Saudi riyal','west'],
+    QAR:['QAR','Qatari riyal','west'], KWD:['KWD','Kuwaiti dinar','west'], BHD:['BHD','Bahraini dinar','west'],
+    OMR:['OMR','Omani rial','west'], JOD:['JOD','Jordanian dinar','west'], LBP:['LBP','Lebanese pound','west'],
+    IQD:['IQD','Iraqi dinar','west'], IRR:['\uFDFC','Iranian rial','west'], EGP:['E\u00A3','Egyptian pound','west'],
+    MAD:['DH','Moroccan dirham','west'], DZD:['DA','Algerian dinar','west'], TND:['DT','Tunisian dinar','west'],
+    KES:['KSh','Kenyan shilling','west'], NGN:['\u20A6','Nigerian naira','west'], GHS:['GH\u20B5','Ghanaian cedi','west'],
+    ZAR:['R','South African rand','west'], TZS:['TSh','Tanzanian shilling','west'], UGX:['USh','Ugandan shilling','west'],
+    ETB:['Br','Ethiopian birr','west'], XOF:['CFA','West African CFA franc','west'], ZMW:['ZK','Zambian kwacha','west'],
+    CNY:['\u00A5','Chinese yuan','west'], JPY:['\u00A5','Japanese yen','west'], KRW:['\u20A9','South Korean won','west'],
+    HKD:['HK$','Hong Kong dollar','west'], TWD:['NT$','New Taiwan dollar','west'], SGD:['S$','Singapore dollar','west'],
+    MYR:['RM','Malaysian ringgit','west'], IDR:['Rp','Indonesian rupiah','west'], PHP:['\u20B1','Philippine peso','west'],
+    THB:['\u0E3F','Thai baht','west'], VND:['\u20AB','Vietnamese \u0111\u1ED3ng','west'], KHR:['\u17DB','Cambodian riel','west'],
+    MMK:['K','Myanmar kyat','west'], KZT:['\u20B8','Kazakhstani tenge','west'], UZS:['so\u02BCm','Uzbekistani som','west'],
+    MNT:['\u20AE','Mongolian t\u00F6gr\u00F6g','west'], AUD:['A$','Australian dollar','west'], NZD:['NZ$','New Zealand dollar','west'],
+    FJD:['FJ$','Fijian dollar','west']
   };
+  var CUR_ORDER = ['INR','USD','EUR','GBP','AED','SGD','AUD','CAD','JPY','CNY','CHF','HKD','SAR','QAR','KWD',
+    'OMR','BHD','MYR','THB','IDR','PHP','VND','KRW','TWD','PKR','BDT','LKR','NPR','MXN','BRL','ZAR','NGN',
+    'KES','EGP','TRY','RUB','PLN','SEK','NOK','DKK','CZK','HUF','RON','ILS','ARS','CLP','COP','PEN'  ,'NZD'];
+
+  function curOf(code) { return CUR[code] || CUR.INR; }
   function inGroup(n) {
     var s = Math.round(Math.abs(n)).toString();
     if (s.length <= 3) return s;
@@ -17,19 +51,29 @@
     rest = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ',');
     return rest + ',' + last3;
   }
+  function westGroup(n) {
+    return Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  /* money, in the reader's own money: lakh/crore where that is how people count,
+     thousand/million/billion everywhere else */
   function money(n, cur) {
     if (!isFinite(n)) return '\u2014';
-    var c = CUR[cur] || CUR.INR;
+    var c = curOf(cur);
     var sign = n < 0 ? '\u2212' : '';
     var v = Math.abs(n);
-    if (v >= 1e7) return sign + c.s + (v / 1e7).toFixed(v >= 1e8 ? 0 : 2) + ' crore';
-    if (v >= 1e5) return sign + c.s + (v / 1e5).toFixed(v >= 1e6 ? 0 : 2) + ' lakh';
-    return sign + c.s + inGroup(v);
+    if (c[2] === 'in') {
+      if (v >= 1e7) return sign + c[0] + (v / 1e7).toFixed(v >= 1e8 ? 0 : 2) + ' crore';
+      if (v >= 1e5) return sign + c[0] + (v / 1e5).toFixed(v >= 1e6 ? 0 : 2) + ' lakh';
+      return sign + c[0] + inGroup(v);
+    }
+    if (v >= 1e9) return sign + c[0] + (v / 1e9).toFixed(v >= 1e10 ? 0 : 2) + ' billion';
+    if (v >= 1e6) return sign + c[0] + (v / 1e6).toFixed(v >= 1e7 ? 0 : 2) + ' million';
+    return sign + c[0] + westGroup(v);
   }
   function moneyExact(n, cur) {
     if (!isFinite(n)) return '\u2014';
-    var c = CUR[cur] || CUR.INR;
-    return (n < 0 ? '\u2212' : '') + c.s + inGroup(n);
+    var c = curOf(cur);
+    return (n < 0 ? '\u2212' : '') + c[0] + (c[2] === 'in' ? inGroup(n) : westGroup(n));
   }
   function pct(n, dp) { return (isFinite(n) ? n.toFixed(dp === undefined ? 2 : dp) : '\u2014') + '%'; }
   function num(n, dp) { return isFinite(n) ? n.toFixed(dp === undefined ? 2 : dp) : '\u2014'; }
@@ -161,8 +205,21 @@
 
   function val(el) { var v = parseFloat(el.value); return isFinite(v) ? v : 0; }
 
+  function paintLabels(card) {
+    var cur = (card.querySelector('[data-cur]') || {}).value || 'INR';
+    card.querySelectorAll('[data-in]').forEach(function (el) {
+      var lab = card.querySelector('[data-for="' + el.getAttribute('data-in') + '"]');
+      if (!lab) return;
+      var v = val(el);
+      if (el.getAttribute('data-fmt') === 'money') lab.textContent = money(v, cur);
+      else if (el.getAttribute('data-suffix')) lab.textContent = el.value + el.getAttribute('data-suffix');
+      else lab.textContent = el.value;
+    });
+  }
+
   function runCard(card, state) {
     var fn = ECO[card.getAttribute('data-calc')];
+    paintLabels(card);
     if (!fn) return;
     var out = fn(state, card);
     card.querySelectorAll('[data-out]').forEach(function (el) {
@@ -183,10 +240,116 @@
     });
   }
 
+
+  /* ---------- the reader's own money ----------
+     Country is guessed from the IP once per visit, so the desks open in the money the
+     reader actually spends. No cookie is set: the choice lives in memory only, so a
+     fresh visit asks the network again. Choosing a currency by hand always wins. */
+  var CURKEY = 'syCur', LOCK = false, CODES = Object.keys(CUR);
+
+  function byCode(c) { return CODES.indexOf(c) >= 0 ? c : 'INR'; }
+
+  /* browsers ship the market's currency in the locale; no network needed */
+  function fromLocale() {
+    try {
+      var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      var m = new Intl.Locale(l).maximize();
+      var reg = new Intl.DisplayNames(['en'], { type: 'region' });
+      return { cur: byCode(m.currency || 'INR'), region: reg.of(m.region) || m.region };
+    } catch (e) { return { cur: 'INR', region: 'India' }; }
+  }
+
+  /* one small IP lookup, with a deadline; on any failure the locale answer stands */
+  function askIP(cb) {
+    var done = false;
+    var finish = function (r) { if (!done) { done = true; cb(r); } };
+    var t = setTimeout(function () { finish(null); }, 3500);
+    var ctl = window.AbortController ? new AbortController() : null;
+    if (ctl) setTimeout(function () { try { ctl.abort(); } catch (e) {} }, 3800);
+    fetch('https://get.geojs.io/v1/ip/geo.json', ctl ? { signal: ctl.signal } : undefined)
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        clearTimeout(t);
+        finish({ code: j.country_code || '', name: j.country || '' });
+      })
+      .catch(function () { clearTimeout(t); finish(null); });
+  }
+
+  var GEO = { code: '', country: '', source: 'locale' };
+
+  function applyCur(cur, card) {
+    var sel = card.querySelector('[data-cur]');
+    if (!sel) return;
+    sel.value = byCode(cur);
+    runCard(card, readState(card));
+  }
+  function setAll(cur, opts) {
+    opts = opts || {};
+    document.querySelectorAll('[data-calc]').forEach(function (card) { applyCur(cur, card); });
+    if (opts.sticky) window.scrollTo({ top: opts.sticky, behavior: 'smooth' });
+  }
+
+  function paintGeo(cur, geo) {
+    document.querySelectorAll('[data-geo-label]').forEach(function (el) {
+      el.textContent = geo.country ? geo.country + ' \u00B7 ' + cur : cur;
+    });
+    document.querySelectorAll('[data-cur-sel]').forEach(function (sel) { sel.value = byCode(cur); });
+  }
+
+  function detect() {
+    var loc = fromLocale();
+    GEO = { code: '', country: loc.region, source: 'locale' };
+    setAll(loc.cur);
+    paintGeo(loc.cur, GEO);
+    askIP(function (r) {
+      if (!r) return;
+      GEO = { code: r.code, country: r.name || loc.region, source: 'ip' };
+      if (!LOCK) {
+        var pick = COUNTRY_CUR[r.code];
+        if (pick) { setAll(pick); paintGeo(pick, GEO); }
+      }
+    });
+  }
+
+  /* ISO country code -> the money people there actually use */
+  var COUNTRY_CUR = {
+    IN:'INR', PK:'PKR', NP:'NPR', BD:'BDT', LK:'LKR', AF:'AFN', BT:'BTN', MV:'MVR',
+    US:'USD', CA:'CAD', MX:'MXN', BR:'BRL', AR:'ARS', CL:'CLP', CO:'COP', PE:'PEN', UY:'UYU', BO:'BOB', PY:'PYG', VE:'VES', EC:'USD', CR:'USD', PA:'USD', SV:'USD', GT:'USD',
+    GB:'GBP', IE:'EUR', FR:'EUR', DE:'EUR', IT:'EUR', ES:'EUR', PT:'EUR', NL:'EUR', BE:'EUR', AT:'EUR', FI:'EUR', GR:'EUR', SK:'EUR', SI:'EUR', EE:'EUR', LV:'EUR', LT:'EUR', LU:'EUR', CY:'EUR', MT:'EUR', MC:'EUR', AD:'EUR', SM:'EUR', VA:'EUR', XK:'EUR',
+    CH:'CHF', LI:'CHF', NO:'NOK', SE:'SEK', DK:'DKK', IS:'ISK', PL:'PLN', CZ:'CZK', HU:'HUF', RO:'RON', BG:'BGN', RS:'RSD', HR:'EUR', UA:'UAH', RU:'RUB', TR:'TRY', GE:'GEL', AZ:'AZN', AM:'AMD', BY:'BYN',
+    IL:'ILS', AE:'AED', SA:'SAR', QA:'QAR', KW:'KWD', BH:'BHD', OM:'OMR', JO:'JOD', LB:'LBP', IQ:'IQD', IR:'IRR', EG:'EGP', MA:'MAD', DZ:'DZD', TN:'TND', LY:'LYD',
+    KE:'KES', NG:'NGN', GH:'GHS', ZA:'ZAR', TZ:'TZS', UG:'UGX', ET:'ETB', SN:'XOF', CI:'XOF', ML:'XOF', BF:'XOF', NE:'XOF', TG:'XOF', BJ:'XOF', CM:'XOF', ZM:'ZMW', MU:'MUR', NG2:'NGN',
+    CN:'CNY', JP:'JPY', KR:'KRW', HK:'HKD', TW:'TWD', SG:'SGD', MY:'MYR', ID:'IDR', PH:'PHP', TH:'THB', VN:'VND', KH:'KHR', MM:'MMK', KZ:'KZT', UZ:'UZS', MN:'MNT', BN:'SGD',
+    AU:'AUD', NZ:'NZD', FJ:'FJD', PG:'PGK'
+  };
+
+  /* the hub-wide picker: one control, every desk on the page */
+  function bindGlobalCur() {
+    document.querySelectorAll('[data-cur-sel]').forEach(function (sel) {
+      var name = sel.getAttribute('data-cur-sel') || 'Currency of every figure on this page';
+      sel.setAttribute('aria-label', name);
+      sel.addEventListener('change', function () {
+        LOCK = true;
+        setAll(sel.value);
+        paintGeo(sel.value, GEO);
+      });
+    });
+    document.querySelectorAll('[data-geo]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        LOCK = true;
+        var cur = (document.querySelector('[data-cur-sel]') || {}).value || 'INR';
+        setAll(cur, { sticky: window.scrollY });
+      });
+    });
+  }
+
   var ECO = {};
 
   /* a registry each page fills: data-calc="sip" → window.SYCalc.sip */
+  window.SYCur = { changed: function (v) { LOCK = true; paintGeo(v, GEO); },
+    detect: function () { detect(); }, geo: function () { return GEO; }, apply: setAll };
   var API = { F: F, money: money, moneyExact: moneyExact, pct: pct, num: num, CUR: CUR,
+    CUR_ORDER: CUR_ORDER, curOf: curOf, detect: detect, setAll: setAll, geo: function () { return GEO; },
     def: function (name, fn) { ECO[name] = fn; },
     refreshAll: function () {
       document.querySelectorAll('[data-calc]').forEach(function (c) { runCard(c, readState(c)); });
@@ -217,7 +380,11 @@
       });
     });
     var curSel = card.querySelector('[data-cur]');
-    if (curSel) curSel.addEventListener('change', function () { runCard(card, readState(card)); });
+    if (curSel) curSel.addEventListener('change', function () {
+      LOCK = true;
+      if (window.SYCur) window.SYCur.changed(curSel.value);
+      runCard(card, readState(card));
+    });
     /* first paint, with the labels filled */
     card.querySelectorAll('[data-in]').forEach(function (el) {
       var lab = card.querySelector('[data-for="' + el.getAttribute('data-in') + '"]');
@@ -267,6 +434,9 @@
       if (e.target.closest('[data-nolink], [data-copy-receipt]')) { e.preventDefault(); e.stopPropagation(); }
     });
   });
+
+  bindGlobalCur();
+  detect();
 
   /* formulas the pages print, kept here so each page can ask for its own */
   window.SYFormulas = {};

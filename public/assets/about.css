@@ -4,10 +4,16 @@
    coverage, advertising and safeguards. Every block animates in.
    ========================================================================== */
 
+/* SITE RULE: pages are full width. Sections span the viewport; only running
+   text is held to a measure, so the page reads edge to edge at every size. */
 html body:not(#syNever) .about-wrap {
-  max-width: 1240px;
+  max-width: none;
+  width: 100%;
   margin: 0 auto;
-  padding: 0 clamp(16px, 3.2vw, 56px);
+  padding: 0 clamp(16px, 3.2vw, 64px);
+}
+@media (min-width: 1440px) {
+  html body:not(#syNever) .about-wrap { padding: 0 clamp(24px, 4vw, 96px); }
 }
 
 /* ---------- section scaffolding ---------- */

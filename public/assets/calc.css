@@ -415,3 +415,134 @@ html body:not(#syNever) a.cl-out:hover .cl-out-cta {
 }
 /* the note is reading matter, not a doorway */
 html body:not(#syNever) .cl-out .cl-note { cursor: default; }
+
+/* ============================================================================
+   CURRENCY BAR — one control that owns every figure on the page, with the
+   country the visitor arrived from shown quietly beside it.
+   ========================================================================== */
+html body:not(#syNever) .cl-curbar {
+  position: relative;
+  display: grid; grid-template-columns: auto auto minmax(180px, 260px) minmax(0, 1fr);
+  align-items: center; gap: 10px 14px;
+  margin: clamp(16px, 2vw, 24px) 0 clamp(4px, .6vw, 8px);
+  padding: 13px 18px;
+  border-radius: 16px;
+  background: linear-gradient(105deg, rgba(246, 227, 211, .62), rgba(255, 253, 248, .92) 58%);
+  border: 1px solid var(--line, #EADCC8);
+  box-shadow: 0 24px 48px -50px rgba(36, 22, 16, .95);
+}
+html body:not(#syNever) .cl-curbar::after {
+  content: ""; position: absolute; left: 18px; right: 18px; top: 0; height: 2px;
+  border-radius: 2px; background: linear-gradient(90deg, rgba(188, 91, 51, .75), rgba(188, 91, 51, 0) 55%);
+}
+html body:not(#syNever) .cl-curbar-i {
+  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: #FFFDF8; border: 1px solid rgba(188, 91, 51, .28); color: var(--accent-dark, #9C4522);
+  flex: 0 0 auto;
+}
+html body:not(#syNever) .cl-curbar-i svg { width: 15px; height: 15px; }
+html body:not(#syNever) .cl-curbar-lab {
+  font: 700 9.6px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
+  text-transform: uppercase; color: var(--muted, #7A6A58); white-space: nowrap;
+}
+html body:not(#syNever) .cl-curbar-sel {
+  appearance: none; -webkit-appearance: none; width: 100%;
+  padding: 9px 32px 9px 12px; border-radius: 10px;
+  border: 1px solid rgba(188, 91, 51, .32); background-color: #FFFDF8;
+  color: var(--ink, #241610); font: 700 12.5px/1.2 var(--font-body, Inter, sans-serif);
+  cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, #9C4522 50%), linear-gradient(135deg, #9C4522 50%, transparent 50%);
+  background-position: right 15px top 50%, right 11px top 50%;
+  background-size: 4px 4px, 4px 4px; background-repeat: no-repeat;
+  transition: border-color .25s, box-shadow .25s;
+}
+html body:not(#syNever) .cl-curbar-sel:hover { border-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .cl-curbar-sel:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: 2px; }
+html body:not(#syNever) .cl-curbar-geo {
+  font: 400 11.4px/1.5 var(--font-body, Inter, sans-serif); color: #7C664F;
+  display: inline-flex; align-items: center; flex-wrap: wrap; gap: 5px;
+}
+html body:not(#syNever) .cl-curbar-geo b { color: var(--accent-dark, #9C4522); font-weight: 700; }
+html body:not(#syNever) .cl-curbar-geo button {
+  border: 0; background: none; padding: 0; cursor: pointer;
+  font: 600 11.4px/1.5 var(--font-body, Inter, sans-serif); color: #8A7660;
+  border-bottom: 1px dotted rgba(138, 118, 96, .8);
+  transition: color .25s, border-color .25s;
+}
+html body:not(#syNever) .cl-curbar-geo button:hover { color: var(--accent-dark, #9C4522); border-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .cl-curbar-note {
+  grid-column: 2 / -1; font: 400 10.8px/1.5 var(--font-body, Inter, sans-serif); color: #A89478;
+}
+@media (max-width: 1024px) {
+  html body:not(#syNever) .cl-curbar { grid-template-columns: auto auto minmax(0, 1fr); }
+  html body:not(#syNever) .cl-curbar-geo { grid-column: 2 / -1; }
+  html body:not(#syNever) .cl-curbar-note { grid-column: 2 / -1; }
+}
+@media (max-width: 640px) {
+  html body:not(#syNever) .cl-curbar {
+    grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; padding: 12px 14px;
+  }
+  html body:not(#syNever) .cl-curbar-lab { grid-column: 2; }
+  html body:not(#syNever) .cl-curbar-sel { grid-column: 1 / -1; }
+  html body:not(#syNever) .cl-curbar-geo, html body:not(#syNever) .cl-curbar-note { grid-column: 1 / -1; }
+}
+
+/* ============================================================================
+   FULL WIDTH — the desk pages are laid out edge to edge like the rest of the
+   site: sections span the page, only running text is held to a measure.
+   ========================================================================== */
+html body:not(#syNever) .about-wrap {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 clamp(16px, 3.2vw, 64px) !important;
+}
+html body:not(#syNever) .ab-sec { width: 100%; }
+html body:not(#syNever) .ab-sec > h2 { max-width: none; }
+html body:not(#syNever) .ab-sec > p, html body:not(#syNever) .ab-sec > .ab-lead { max-width: 96ch; }
+html body:not(#syNever) .ab-sec > .lg-grid,
+html body:not(#syNever) .ab-sec > .cl-index2,
+html body:not(#syNever) .ab-sec > .cl-dx { width: 100%; }
+html body:not(#syNever) .cl-hero-calc, html body:not(#syNever) .cl-curbar { width: 100%; }
+html body:not(#syNever) .cl-body { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+html body:not(#syNever) .cl-rel { width: 100%; }
+@media (min-width: 1440px) {
+  html body:not(#syNever) .about-wrap { padding: 0 clamp(24px, 4vw, 96px); }
+}
+
+/* the desk pages must span the same full width as every other page */
+html body:not(#syNever) .sy { max-width: none !important; width: 100% !important; margin: 0 !important; }
+
+/* ---------- wide screens: the card scales up, the prose becomes editorial ---------- */
+html body:not(#syNever) .cl-out { display: flex; flex-direction: column; }
+html body:not(#syNever) .cl-out .cl-note { margin-top: auto; }
+html body:not(#syNever) a.cl-out .cl-note { margin-top: auto; }
+
+@media (min-width: 1200px) {
+  html body:not(#syNever) .cl-head { padding: 16px 24px; }
+  html body:not(#syNever) .cl-in, html body:not(#syNever) .cl-out { padding: 22px 26px 26px; }
+  html body:not(#syNever) .cl-lab { font-size: 13px; }
+  html body:not(#syNever) .cl-lab b { font-size: 13.5px; }
+  html body:not(#syNever) .cl .cl-field input[type="number"] { padding: 11px 13px !important; font-size: 15px !important; }
+  html body:not(#syNever) .cl-row { font-size: 13.6px; padding: 9px 0; }
+  html body:not(#syNever) .cl-row b { font-size: 14.2px; }
+  html body:not(#syNever) .cl-row.big b { font-size: clamp(22px, 1.9vw, 30px) !important; }
+  html body:not(#syNever) .cl-note { font-size: 12.2px; }
+  html body:not(#syNever) .cl-formula { padding: 14px 24px; font-size: 12.4px; }
+
+  /* editorial two-column rhythm inside the long sections */
+  html body:not(#syNever) .ab-sec {
+    display: grid; grid-template-columns: minmax(220px, .78fr) minmax(0, 1.7fr);
+    column-gap: clamp(30px, 4vw, 80px); align-items: start;
+  }
+  html body:not(#syNever) .ab-sec > h2 { grid-column: 1; margin: 0 !important; max-width: 20ch; }
+  html body:not(#syNever) .ab-sec > *:not(h2) { grid-column: 2; }
+  html body:not(#syNever) .ab-sec:has(> .lg-grid) { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .ab-sec:has(> .lg-grid) > * { grid-column: 1; }
+  html body:not(#syNever) .ab-sec:has(> .cl-dx),
+  html body:not(#syNever) .ab-sec:has(> .cl-index2),
+  html body:not(#syNever) .ab-sec:has(> .cl-curbar) { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .ab-sec:has(> .cl-dx) > *,
+  html body:not(#syNever) .ab-sec:has(> .cl-index2) > * { grid-column: 1; }
+  html body:not(#syNever) .ab-sec > p, html body:not(#syNever) .ab-sec > .ab-lead { max-width: 84ch; }
+}
