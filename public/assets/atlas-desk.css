@@ -574,3 +574,22 @@ html body:not(#syNever) .me-atlas-ssr tbody td{font-size:13.2px!important;paddin
   html body:not(#syNever) .me-atlas-ssr{padding:18px 14px!important}
   html body:not(#syNever) .me-atlas-ssr thead th{font-size:10.4px!important;padding:9px 10px!important}
 }
+
+/* the in-card mini tables: the site's global rule forces every table to
+   table-layout:fixed with a 760px floor, which pushed the two-column figures
+   past the card's own edge. Inside a measure card the table obeys the card. */
+html body:not(#syNever) .at-mt{
+  table-layout:auto!important;min-width:0!important;width:100%!important;
+  border-collapse:collapse!important;
+}
+html body:not(#syNever) .at-mt th,
+html body:not(#syNever) .at-mt td{white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important}
+html body:not(#syNever) .at-mt td{padding:5px 2px!important}
+
+/* the board's columns are sized by their own content, not split evenly —
+   otherwise "UNEMPLOYMENT" and "LIFE EXPECTANCY" overran each other. */
+html body:not(#syNever) .at-table{table-layout:auto!important;width:auto!important;min-width:1500px!important}
+html body:not(#syNever) .at-table col,
+html body:not(#syNever) .at-table thead th{width:auto!important}
+html body:not(#syNever) .at-table tbody td:first-child,
+html body:not(#syNever) .at-table thead th:first-child{width:200px!important}
