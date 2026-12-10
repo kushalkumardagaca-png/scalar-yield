@@ -784,3 +784,42 @@ html body:not(#syNever) .cl-talk:hover { color: #7C3E20; border-color: var(--acc
   html body:not(#syNever) .cl-out { border-top: 0 !important; }
   html body:not(#syNever) .cl-receipt-lab, html body:not(#syNever) .cl-out .cl-cap { white-space: normal !important; }
 }
+
+/* ---------- the live desks on a hub: heading above, not beside ----------
+   The group section was a two-column grid (title on the left, everything else
+   on the right), which left roughly 440px of blank paper down the left of every
+   calculator on the page. The heading now sits above its desks and the cards
+   take the full width of the page. */
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t),
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t):has(> .cl-curbar){
+  display: block !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t) > *,
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t) > .lg-grid{
+  grid-column: 1 !important;
+  max-width: none !important;
+  width: 100% !important;
+}
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t) > h2{
+  max-width: none !important;
+  margin: 0 0 8px !important;
+}
+/* and the heading of each desk carries its own rule, so the eye lands on it */
+html body:not(#syNever) .cl-desk-t{
+  margin: 34px 0 4px !important;
+  padding-top: 18px;
+  border-top: 1px solid var(--line, #EADCC8);
+  font: 700 clamp(18px, 1.8vw, 22px)/1.25 'Playfair Display', Georgia, serif !important;
+}
+html body:not(#syNever) .ab-sec:has(> .cl-desk-t) > .cl-desk-t:first-of-type{
+  margin-top: 22px !important;
+  border-top: 0;
+  padding-top: 0;
+}
+html body:not(#syNever) .cl-desk-d{
+  margin: 0 0 14px !important;
+  max-width: 78ch !important;
+  font: 400 14px/1.6 Inter, Arial, sans-serif !important;
+  color: #5A4636;
+}
