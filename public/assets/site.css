@@ -1,0 +1,193 @@
+/* ============================================================================
+   SITE — the single style bundle every page loads, in this order, always.
+   New files are appended at the end as @imports so the cascade order is the
+   same on all 52 pages; nothing else is allowed to decide order per page.
+   ========================================================================== */
+@import url("/assets/me-theme.css");
+@import url("/assets/mobile.css");
+@import url("/assets/brand-tweaks.css");
+@import url("/assets/page.css");
+@import url("/assets/hero.css");
+@import url("/assets/motion.css");
+@import url("/assets/polish.css");
+@import url("/assets/about.css");
+@import url("/assets/legal.css");
+@import url("/assets/shapes.css");
+@import url("/assets/calc.css");
+@import url("/assets/atlas.css");
+@import url("/assets/atlas-desk.css");
+@import url("/assets/signoff.css");
+
+/* ============================================================================
+   THE STANDARD PAGE SHELL — one geometry for every page on the site.
+
+   .sy            the shell: full width, no centred column
+   .topbar        identical header on all pages
+   nav.kd-nav     identical three-row menu on all pages
+   section.hero   identical hero block (2-up at wide, 1-up at phone)
+   .about-wrap    the page body; one gutter, one gutter everywhere
+   .lg-marq       the sub-hero ribbon; present on every page
+   .lg-sign       the standing sign-off; identical copy and placement
+   footer.site-footer  one brown gradient footer, full width
+   ========================================================================== */
+
+/* ---------- 1. the shell ---------- */
+html body:not(#syNever) .sy,
+html body:not(#syNever) main.page {
+  display: flex !important;
+  flex-direction: column;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 17px;
+}
+html body:not(#syNever) .sy > *,
+html body:not(#syNever) main.page > * {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+html body:not(#syNever) main.page { flex: 1 0 auto; }
+
+/* the page body carries the gutter — one number, every page */
+html body:not(#syNever) .about-wrap {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 clamp(16px, 3.2vw, 56px) !important;
+  box-sizing: border-box;
+}
+html body:not(#syNever) main.page > .about-wrap { padding-top: 0 !important; }
+html body:not(#syNever) .about-wrap > section.ab-sec,
+html body:not(#syNever) .about-wrap > main,
+html body:not(#syNever) .about-wrap > .cl-curbar,
+html body:not(#syNever) .about-wrap > .cl-hero-calc,
+html body:not(#syNever) .about-wrap > .lg-sign { width: 100%; max-width: none; margin-left: 0; margin-right: 0; }
+
+/* ---------- 2. the header: identical, every page ---------- */
+html body:not(#syNever) .topbar { flex: 0 0 auto; }
+
+/* ---------- 3. the menu: three rows, identical, every page ---------- */
+html body:not(#syNever) nav.kd-nav {
+  display: block !important;
+  flex: 0 0 auto;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 12px clamp(16px, 3.2vw, 56px) 10px !important;
+  box-sizing: border-box;
+  background: transparent;
+}
+html body:not(#syNever) nav.kd-nav ul.tabs {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 8px;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  width: auto;
+  max-width: 100%;
+}
+html body:not(#syNever) nav.kd-nav ul.tabs > li { display: flex; flex: 0 0 auto; margin: 0; }
+html body:not(#syNever) nav.kd-nav ul.kd-r2,
+html body:not(#syNever) nav.kd-nav ul.kd-r3 { margin-top: 8px; }
+html body:not(#syNever) nav.kd-nav ul.kd-r3 li + li::before { content: none; }
+/* the last row is deliberately quiet: a single invitation, not a section */
+html body:not(#syNever) nav.kd-nav ul.kd-r3 a {
+  font-size: 10.5px !important;
+  letter-spacing: .16em;
+  color: var(--muted, #7A6A58) !important;
+  border-bottom-color: transparent !important;
+  opacity: .92;
+}
+html body:not(#syNever) nav.kd-nav ul.kd-r3 a:hover { color: var(--accent-dark, #9C4522) !important; }
+
+/* ---------- 4. the ribbon: present and identical on every page ---------- */
+html body:not(#syNever) .lg-marq {
+  flex: 0 0 auto;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border-top: 1px solid var(--line, #EADCC8);
+  border-bottom: 1px solid var(--line, #EADCC8);
+  background: linear-gradient(180deg, #FBF3E6, #F7EDDD);
+  overflow: hidden;
+}
+html body:not(#syNever) .lg-marq-in { padding: 11px 0; }
+html body:not(#syNever) .lg-marq ul { margin: 0; padding: 0; }
+
+/* ---------- 5. the sign-off: identical geometry, every page ---------- */
+html body:not(#syNever) .lg-sign {
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  box-sizing: border-box;
+  padding-left: 0;
+  padding-right: 0;
+}
+/* the sign-off sits on the same left edge as the sections above it, whether it
+   lives inside the page body (desks, atlas, about) or directly in main */
+html body:not(#syNever) main.page > .lg-sign,
+html body:not(#syNever) .about-wrap > .lg-sign {
+  margin: 6px 0 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- 6. the footer: one brown gradient, full width, every page ---------- */
+html body:not(#syNever) footer.site-footer {
+  flex: 0 0 auto;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* ---------- 7. the houses: identical decoration inside every hero ---------- */
+html body:not(#syNever) .hero > .glyphs { position: absolute; inset: 0; pointer-events: none; }
+html body:not(#syNever) .hero { position: relative; overflow: hidden; }
+
+/* ---------- 8. phones: the shell stacks, nothing squeezes ---------- */
+@media (max-width: 760px) {
+  html body:not(#syNever) .about-wrap { padding: 0 16px !important; }
+  html body:not(#syNever) nav.kd-nav { padding: 10px 12px 8px !important; }
+  /* the menu wraps instead of scrolling: no chip is ever cut in half on a phone */
+  html body:not(#syNever) nav.kd-nav ul.tabs {
+    flex-wrap: wrap !important;
+    justify-content: center;
+    overflow: visible;
+    gap: 5px 5px;
+  }
+  html body:not(#syNever) nav.kd-nav ul.kd-r1 > li { flex: 0 1 auto; }
+}
+
+/* ---------- 9. one section rhythm: heading above the content, never beside it
+   (calc.css carries a two-column editorial grid for wide screens; it is
+   neutralised here so every page type reads the same way — no section is
+   left with a narrow title column and blank paper next to it) ---------- */
+@media (min-width: 1200px) {
+  html body:not(#syNever) .ab-sec,
+  html body:not(#syNever) .ab-sec:has(> .cl-desk-t),
+  html body:not(#syNever) .ab-sec:has(> .lg-grid) {
+    display: block !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  html body:not(#syNever) .ab-sec > * { grid-column: auto !important; width: 100%; }
+  html body:not(#syNever) .ab-sec > h2 {
+    max-width: none !important;
+    margin: 0 0 16px !important;
+  }
+}
+/* the same rule everywhere below 1200px, without a !important war */
+html body:not(#syNever) .ab-sec > h2 { max-width: 24ch; }
+html body:not(#syNever) .ab-sec > p,
+html body:not(#syNever) .ab-sec > .ab-lead { max-width: 84ch; }

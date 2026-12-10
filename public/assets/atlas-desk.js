@@ -1506,8 +1506,16 @@
         .catch(function () {
           return fetch('https://api.frankfurter.dev/v1/latest?base=USD').then(function (r) { return r.json(); })
             .then(function (j) { fx = { rates: j.rates, date: j.date }; paintTick(); });
-        }).catch(function () {});
-    } catch (e) {}
+        }).catch(function () { paintIdle(); });
+    } catch (e) { paintIdle(); }
+  }
+  /* the FX desk is a nicety, not a promise: when both feeds are quiet the
+     ticker says so in plain words instead of waiting forever on a spinner */
+  function paintIdle() {
+    var t = d.getElementById('ka-tick');
+    if (t) { t.innerHTML = '<b>FX desk quiet</b> reference rates are on each country page'; }
+    var badge = d.getElementById('ka-live');
+    if (badge) { badge.innerHTML = 'FX DESK QUIET'; badge.className = 'at-live off'; }
   }
   function paintTick() {
     var t = d.getElementById('ka-tick'); if (!t || !fx || !fx.rates) { return; }

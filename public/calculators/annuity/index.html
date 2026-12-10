@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Annuity Calculator — Scalar Yield</title>
 <meta name="description" content="Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.">
+<link rel="canonical" href="https://scalar-yield.pages.dev/calculators/annuity/">
+<meta property="og:site_name" content="Scalar Yield">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Annuity Calculator — Scalar Yield">
+<meta property="og:description" content="Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.">
+<meta property="og:url" content="https://scalar-yield.pages.dev/calculators/annuity/">
+<meta property="og:image" content="https://scalar-yield.pages.dev/brand/03-og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F8F0E3">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <style>
@@ -30,23 +38,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
 a{color:inherit}
 img{display:block}
 </style>
-<link rel="stylesheet" href="/assets/me-theme.css">
-<link rel="stylesheet" href="/assets/mobile.css">
-<link rel="stylesheet" href="/assets/brand-tweaks.css">
-<link rel="stylesheet" href="/assets/page.css">
-<link rel="stylesheet" href="/assets/hero.css">
-<link rel="stylesheet" href="/assets/motion.css">
-<link rel="stylesheet" href="/assets/polish.css">
-<link rel="stylesheet" href="/assets/about.css">
-<link rel="stylesheet" href="/assets/legal.css">
-<link rel="stylesheet" href="/assets/calc.css">
 
-</head>
-<body>
-</head>
-<body>
-</head>
-<body>
+
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
 <div class="sy"><!-- ============================== HEADER ============================== -->
@@ -72,12 +66,12 @@ img{display:block}
   </div>
 </div>
 
-<nav class="kd-nav widget-content" aria-label="Main">
+<nav class="kd-nav widget-content" aria-label="Main" data-nav="v2">
   <h2 class="title" style="display:none">Menu Pages</h2>
   <ul class="tabs kd-r1">
     <li><a class="kd-n1" href="/news/"><span>Daily<br>News</span></a></li>
     <li><a class="kd-n1" href="/articles/"><span>Daily<br>Articles</span></a></li>
-    <li><a class="kd-n1" href="/calculators/"><span>Personal<br>Calculator</span></a></li>
+    <li><a class="kd-n1" aria-current="page" href="/calculators/"><span>Personal<br>Calculator</span></a></li>
     <li><a class="kd-n1" href="/commodities/"><span>Commodities</span></a></li>
     <li><a class="kd-n1" href="/instruments/"><span>Instruments</span></a></li>
     <li><a class="kd-n1" href="/money-atlas/"><span>Money<br>Atlas</span></a></li>
@@ -88,6 +82,9 @@ img{display:block}
     <li><a href="/disclaimer/">Financial Disclaimer</a></li>
     <li><a href="/privacy/">Privacy Policy</a></li>
     <li><a href="/terms/">Terms &amp; Conditions</a></li>
+  </ul>
+  <ul class="tabs kd-r3">
+    <li><a href="/contact/">Talk to the desk</a></li>
   </ul>
 </nav>
 
@@ -144,7 +141,7 @@ img{display:block}
   </section>
 
   <div class="lg-marq" aria-hidden="true">
-    <div class="lg-marq-in"><ul><li>Annuity</li><li>The formula printed</li><li>Nothing stored</li><li>Runs in your browser</li><li>Currency of your choice</li><li>Education, not advice</li><li>One named publisher</li></ul><ul><li>Annuity</li><li>The formula printed</li><li>Nothing stored</li><li>Runs in your browser</li><li>Currency of your choice</li><li>Education, not advice</li><li>One named publisher</li></ul></div>
+    <div class="lg-marq-in"><ul><li>why pensions sleep</li><li>Every figure dated</li><li>Every source named</li><li>Nothing stored</li><li>Education, not advice</li><li>Published when checked</li></ul><ul><li>why pensions sleep</li><li>Every figure dated</li><li>Every source named</li><li>Nothing stored</li><li>Education, not advice</li><li>Published when checked</li></ul></div>
   </div>
 <div class="about-wrap">
       <div class="cl-curbar" role="group" aria-label="Currency for every desk on this page">
@@ -298,11 +295,14 @@ img{display:block}
 
 <div id="end"></div>
 
-<script src="/assets/motion.js" defer></script>
-<script src="/assets/hero.js" defer></script>
+<script src="../../assets/motion.js" defer></script>
+<script src="../../assets/hero.js" defer></script>
+<script src="../../assets/calc.js" defer></script>
+<script src="../../assets/atlas-country.js" defer></script>
+<script src="../../assets/atlas-desk.js" defer></script>
 </body>
 </html>
-  <script src="/assets/calc.js" defer></script>
+  
   <script>window.SY_DEFAULTS = {"loan-emi": {"P": 2500000, "rate": 9, "years": 15}, "loan-affordability": {"income": 80000, "share": 35, "rate": 9, "years": 20}, "prepayment": {"P": 2500000, "rate": 9, "years": 15, "extra": 5000}, "credit-card-payoff": {"B": 200000, "apr": 36, "pay": 10000}, "budget-planner": {"income": 80000, "needs": 50, "wants": 30}, "emergency-fund": {"exp": 35000, "months": 6, "saved": 0}, "savings-goal": {"target": 2000000, "years": 5, "rate": 10}, "sip": {"m": 15000, "rate": 12, "years": 20}, "lump-sum": {"P": 1000000, "rate": 12, "years": 15}, "interest-income": {"P": 500000, "rate": 7, "years": 5, "freq": 0}, "retirement": {"age": 32, "retAge": 60, "exp": 50000, "infl": 6, "preRet": 11}, "swp": {"corpus": 10000000, "w": 60000, "rate": 8, "years": 20}, "annuity": {"corpus": 5000000, "rate": 7, "years": 20}, "inflation": {"c": 100000, "rate": 6, "years": 10}, "country-rates": {"P": 1000000, "rate": 7, "years": 5}, "break-even": {"fixed": 500000, "price": 1500, "varc": 900}, "profit-margins": {"rev": 10000000, "cogs": 6000000, "opex": 2500000, "other": 0}, "markup-margin": {"cost": 1000, "markup": 40}, "burn-runway": {"cash": 5000000, "cashIn": 800000, "cashOut": 1400000}, "inventory-eoq": {"D": 24000, "O": 5000, "H": 120}, "ltv-cac": {"rev": 24000, "gm": 60, "churn": 20, "cac": 8000}, "business-loan-emi": {"P": 5000000, "rate": 11, "years": 7, "fee": 1}, "npv-irr": {"c0": 10000000, "rate": 12, "f1": 2500000, "f2": 3000000, "f3": 3500000, "f4": 3500000, "f5": 3000000}, "cagr": {"b": 10000000, "e": 25000000, "years": 5}, "roce-roe-roa": {"ebit": 2500000, "cap": 20000000, "np": 1500000, "eq": 12000000, "assets": 30000000}, "valuation": {"ebitda": 20000000, "mult": 8, "fcf": 15000000, "g": 4, "wacc": 14}, "formula-shelf": {"rev": 10000000, "cost": 6000000}};</script>
   <script>window.addEventListener('load',function(){
     var C=window.SYCalc, F=C.F; if(!F) return;

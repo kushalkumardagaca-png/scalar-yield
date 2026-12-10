@@ -910,3 +910,9 @@ html.cp-anim .cp-flow.cp-fill .track i{width:var(--w)!important}
   .cp-flow-row .amt{font-size:12.5px}
   .cp-big b{font-size:21px}
 }
+
+/* the hub hero is now a second-level heading (one h1 per page, the shell's own),
+   so it must measure exactly like the page h1 it sits under */
+.at-h1{font-size:46.0px;line-height:1.08;letter-spacing:-.025em;font-weight:900;margin:12px 0 12px;max-width:22em}
+@media (max-width:980px){ .at-h1{font-size:clamp(28px,5.4vw,38px)} }
+.at-live.off,.at-live.off b{color:#8A6B47!important;background:#F3E7D6!important;border-color:#E3D3B3!important}
