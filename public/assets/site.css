@@ -217,3 +217,114 @@ html body:not(#syNever) .at-chart svg { max-width: 100%; }
 html body:not(#syNever) .at-mc-svg { width: 100% !important; height: auto !important; max-width: 100%; }
 html body:not(#syNever) .at-metriccard { padding: 18px 8px 14px !important; }
 html body:not(#syNever) .at-metriccard .at-mc-h { padding: 0 8px; }
+
+/* ============================================================================
+   HEADER SHEETS — the search sheet and the menu drawer behind the two round
+   buttons in the standing header. Identical on every page: same box, same
+   type, same close behaviour. Built by /assets/header-sheets.js.
+   ========================================================================== */
+html body.tb-sheet-open, html body.tb-sheet-open .sy { overflow: hidden !important; }
+
+html body:not(#syNever) .tb-sheet {
+  position: fixed !important; inset: 0; z-index: 12000;
+  width: 100vw !important; max-width: 100vw !important; margin: 0 !important;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: clamp(12px, 4vh, 60px) 0 0;
+}
+html body:not(#syNever) .tb-sheet[hidden] { display: none !important; }
+html body:not(#syNever) .tb-sheet-scrim {
+  position: absolute; inset: 0;
+  background: rgba(36, 22, 16, .46);
+  backdrop-filter: blur(2px);
+  animation: tbFade .22s ease both;
+}
+html body:not(#syNever) .tb-sheet-panel {
+  position: relative;
+  width: min(760px, calc(100vw - 24px)) !important;
+  flex: 0 0 auto;
+  max-height: calc(100% - 24px);
+  display: flex; flex-direction: column;
+  background: #FFFDF8;
+  border: 1px solid #E3D3B3;
+  border-radius: 18px;
+  box-shadow: 0 40px 80px -40px rgba(36, 22, 16, .7);
+  overflow: hidden;
+  animation: tbRise .26s cubic-bezier(.22,.7,.3,1) both;
+}
+@keyframes tbFade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes tbRise { from { opacity: 0; transform: translateY(-14px) } to { opacity: 1; transform: none } }
+
+html body:not(#syNever) .tb-sheet-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 16px clamp(16px, 2.4vw, 24px);
+  border-bottom: 1px solid #EADCC8;
+  background: linear-gradient(180deg, #FDF7EC, #FBF3E6);
+}
+html body:not(#syNever) .tb-sheet-title {
+  margin: 0; font: 700 clamp(17px, 1.8vw, 21px)/1.2 var(--font-display, "Playfair Display", Georgia, serif);
+  color: #241610;
+}
+html body:not(#syNever) .tb-sheet-x {
+  flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px;
+  border: 1px solid #E3D3B3; background: #FFFDF8; color: #9C4522;
+  display: grid; place-items: center; cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+html body:not(#syNever) .tb-sheet-x:hover { background: #9C4522; border-color: #9C4522; color: #FFF7EA; }
+html body:not(#syNever) .tb-sheet-x svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+
+html body:not(#syNever) .tb-sheet-body { overflow-y: auto; padding: clamp(16px, 2.4vw, 24px); }
+
+html body:not(#syNever) .tb-sheet-field {
+  display: flex; align-items: center; gap: 10px;
+  border: 1px solid #D9C4A4; border-radius: 12px; background: #FFFDF8;
+  padding: 10px 12px;
+}
+html body:not(#syNever) .tb-sheet-field:focus-within { border-color: #BC5B33; box-shadow: 0 0 0 3px rgba(188, 91, 51, .12); }
+html body:not(#syNever) .tb-sheet-ico { flex: 0 0 auto; color: #9C4522; display: grid; place-items: center; }
+html body:not(#syNever) .tb-sheet-ico svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
+html body:not(#syNever) .tb-sheet-input {
+  flex: 1 1 auto; min-width: 0; border: 0; background: none; outline: none;
+  font: 400 16px/1.4 var(--font-body, Inter, sans-serif); color: #241610;
+}
+html body:not(#syNever) .tb-sheet-results { margin: 12px 0 0; display: grid; gap: 2px; max-height: 46vh; overflow-y: auto; }
+html body:not(#syNever) .tb-sheet-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 10px 12px; border-radius: 10px; text-decoration: none;
+  border: 1px solid transparent;
+}
+html body:not(#syNever) .tb-sheet-row:hover,
+html body:not(#syNever) .tb-sheet-row:focus-visible { background: #FBF3E6; border-color: #EADCC8; }
+html body:not(#syNever) .tb-sheet-row b { font: 700 14.5px/1.4 var(--font-body, Inter, sans-serif); color: #241610; }
+html body:not(#syNever) .tb-sheet-row span {
+  flex: 0 0 auto; font: 600 10.5px/1.4 var(--font-body, Inter, sans-serif);
+  letter-spacing: .12em; text-transform: uppercase; color: #9C866B;
+}
+html body:not(#syNever) .tb-sheet-empty,
+html body:not(#syNever) .tb-sheet-foot {
+  margin: 12px 2px 0; font: 400 12.5px/1.6 var(--font-body, Inter, sans-serif); color: #8A7660;
+}
+html body:not(#syNever) .tb-sheet-foot { margin-top: 16px; padding-top: 12px; border-top: 1px dashed #EADCC8; }
+
+html body:not(#syNever) .tb-sheet-group + .tb-sheet-group { margin-top: 18px; padding-top: 16px; border-top: 1px dashed #EADCC8; }
+html body:not(#syNever) .tb-sheet-group h3 {
+  margin: 0 0 8px; font: 700 10.5px/1.4 var(--font-body, Inter, sans-serif);
+  letter-spacing: .18em; text-transform: uppercase; color: #9C4522;
+}
+html body:not(#syNever) .tb-sheet-group ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+html body:not(#syNever) .tb-sheet-group ul.tb-sheet-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 16px; }
+html body:not(#syNever) .tb-sheet-group a {
+  display: block; padding: 7px 10px; border-radius: 8px; text-decoration: none;
+  font: 600 14px/1.45 var(--font-body, Inter, sans-serif); color: #33241A;
+}
+html body:not(#syNever) .tb-sheet-group a:hover,
+html body:not(#syNever) .tb-sheet-group a:focus-visible { background: #FBF3E6; color: #9C4522; }
+
+@media (max-width: 700px) {
+  html body:not(#syNever) .tb-sheet { padding: 0; }
+  html body:not(#syNever) .tb-sheet-panel {
+    width: 100% !important; max-height: 100%; height: 100%; border-radius: 0; border: 0;
+  }
+  html body:not(#syNever) .tb-sheet-group ul.tb-sheet-cols { grid-template-columns: minmax(0, 1fr); }
+  html body:not(#syNever) .tb-sheet-results { max-height: none; }
+}

@@ -19,8 +19,8 @@
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<div class="sy">
-<div class="topbar" id="topbar">
+<div class="sy" role="main">
+<div class="topbar" id="topbar" role="banner">
   <div class="topbar-inner">
     <a class="tb-logo" href="/" title="SCALAR YIELD home">
       <img alt="SCALAR YIELD" height="48" src="/brand/icon-192.png" width="48">
@@ -32,7 +32,7 @@
       <span class="tb-tagline">Money decisions, settled by arithmetic — not opinion.</span>
     </div>
     <div class="tb-acts">
-      <button aria-controls="kvSearchDialog" aria-expanded="false" aria-label="Search this site" class="tb-act" id="searchToggle" type="button">
+      <button aria-expanded="false" aria-label="Search this site" class="tb-act" id="searchToggle" type="button">
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.6 16.6 4 4"></path></svg>
       </button>
       <button aria-expanded="false" aria-label="Open the menu" class="tb-act" id="drawerToggle" type="button">
@@ -164,11 +164,11 @@
 <p class="me-atlas-src">Sources: World Bank World Development Indicators, BIS and IMF Article IV publications, compiled by SCALAR YIELD. <time datetime="2026-11-05">Reviewed 5 November 2026</time>.</p>
 </section>
     </section>
-<main class="at" id="ka-root">
+<div class="at" id="ka-root" role="region" aria-label="The Money Atlas workbench">
 
 
   <!-- ============ HERO ============ -->
-  <header class="at-hero">
+  <div class="at-hero">
     <div class="at-heroin">
       <div class="at-hero-l">
         <span class="at-eyebrow">186 economies &middot; 16 measures &middot; SCALAR YIELD</span>
@@ -184,7 +184,7 @@
       <aside class="at-note" id="ka-note" aria-label="Money Atlas notes"></aside>
     </div>
     <div class="at-ticker" aria-hidden="true"><div class="at-tick-in"><span id="ka-tick"><b>LIVE FX</b> loading the desk</span></div></div>
-  </header>
+  </div>
 
 
   <!-- ============ FULL COUNTRY PAGES, RIGHT AT THE TOP ============ -->
@@ -291,7 +291,7 @@
     </div>
   </section>
 
-</main>
+</div>
     <section class="ab-sec">
       <h2>The ten economies, in full</h2>
 <p class="ab-lead">The workbench above carries every economy at a summary level. Ten of them have a page of their own — the macro frame, the full tax tariff, one salary carried to net pay, and a source with a date against every figure.</p><div class="at-more"><a href="/money-atlas/united-states/"><b>United States</b><span>3.75–4.00% · 3.7% inflation</span></a><a href="/money-atlas/china/"><b>China</b><span>3.00% · 0.7% inflation</span></a><a href="/money-atlas/germany/"><b>Germany</b><span>2.50% · 2.8% inflation</span></a><a href="/money-atlas/japan/"><b>Japan</b><span>1.25% · 2.5% inflation</span></a><a href="/money-atlas/united-kingdom/"><b>United Kingdom</b><span>4.00% · 3.6% inflation</span></a><a href="/money-atlas/india/"><b>India</b><span>5.50% · 6.1% inflation</span></a><a href="/money-atlas/france/"><b>France</b><span>2.50% · 3.4% inflation</span></a><a href="/money-atlas/russia/"><b>Russia</b><span>14.00% · 6.9% inflation</span></a><a href="/money-atlas/italy/"><b>Italy</b><span>2.50% · 5.5% inflation</span></a><a href="/money-atlas/brazil/"><b>Brazil</b><span>13.75% · 4.6% inflation</span></a></div>
@@ -374,5 +374,6 @@
 <script src="../assets/calc.js" defer></script>
 <script src="../assets/atlas-country.js" defer></script>
 <script src="../assets/atlas-desk.js" defer></script>
+<script src="../assets/header-sheets.js" defer></script>
 </body>
 </html>
