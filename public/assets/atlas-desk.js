@@ -72,8 +72,23 @@
     if (parent) parent.appendChild(e);
     return e;
   }
+  /* a chart drawn in its own units shrinks its labels with it; give the box the
+     drawing width back so every label renders at the size it was set to */
+  function fitSvg(svg, units) {
+    try {
+      var box = svg.parentNode; var want = box && box.clientWidth ? box.clientWidth : w.innerWidth || 0;
+      if (units > 0 && want >= units) { svg.style.width = units + 'px'; svg.style.height = 'auto'; svg.style.maxWidth = '100%'; }
+    } catch (err) {}
+    return svg;
+  }
+  /* one measured label size for every figure on the desk: the drawing space is
+     set from the real width, so these numbers are the pixels a reader sees */
+  var TXT = 12.5;
   function tsvg(parent, x, y, s, size, fill, anchor, weight) {
-    var t = mk('text', { x: x, y: y, 'font-size': size, fill: fill, 'text-anchor': anchor || 'start', 'font-weight': weight || '700' }, parent);
+    /* 'd' is the hard text length in the drawing space, so two bars whose
+       labels differ in length do not get two different type sizes */
+    var t = mk('text', { x: x, y: y, 'font-size': size, fill: fill, 'text-anchor': anchor || 'start', 'font-weight': weight || '700', textLength: null }, parent);
+    t.removeAttribute('textLength');
     t.textContent = s; return t;
   }
   function clear(n) { while (n && n.firstChild) { n.removeChild(n.firstChild); } }
@@ -96,9 +111,12 @@
     clear(host);
 
     var phone = (w.innerWidth || 1024) <= 760;
-    var W = phone ? 470 : 720, rowH = phone ? 46 : 44, top = 4;
+    /* the drawing space matches the room the chart actually gets, so 1 unit is
+       1 pixel and the type inside renders at the size it is set to */
+    var W = Math.max(240, Math.round(host.clientWidth || (phone ? 330 : 720)));
+    var rowH = phone ? 46 : 44, top = 4;
     var H = top + list.length * rowH + 4;
-    var svg = mk('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img' }, host);
+    var svg = fitSvg(mk('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img' }, host), W);
     svg.setAttribute('aria-label', m.label + ' for ' + list.length + ' countries');
 
     var vals = list.map(function (s) { var v = m.of(row(s.n)); return (v === null || v === undefined) ? null : v; });
@@ -109,16 +127,21 @@
     if (hi === lo) { hi = lo + 1; }
     var span = hi - lo;
 
-    var nameW = phone ? 128 : 150, valW = phone ? 62 : 70;
+    var nameW = phone ? 92 : 150, valW = phone ? 56 : 70;
     var barX = nameW, barW = W - nameW - valW;
+    var CHART_SHORT = { 'United States': 'US', 'United Kingdom': 'UK', 'Russian Federation': 'Russia', 'United Arab Emirates': 'UAE' };
 
     list.forEach(function (s, i) {
       var y = top + i * rowH;
       var v = vals[i];
-      var name = nm(s.n);
-      if (name.length > (phone ? 15 : 19)) { name = name.slice(0, phone ? 14 : 18) + '.'; }
+      var name = CHART_SHORT[s.n] || nm(s.n);
+      if (name.length > (phone ? 12 : 19)) {
+        var cut = name.lastIndexOf(' ', phone ? 12 : 19);
+        if (cut > 4) { name = name.slice(0, cut); }
+        else { name = name.slice(0, phone ? 11 : 18) + '.'; }
+      }
 
-      tsvg(svg, 0, y + 21, name, phone ? 11.5 : 12, C.ink, 'start', '800');
+      tsvg(svg, 0, y + 21, name, TXT, C.ink, 'start', '800');
 
       mk('rect', { x: barX, y: y + 11, width: barW, height: 14, rx: 7, fill: '#F4EAD8' }, svg);
       if (v !== null) {
@@ -133,15 +156,15 @@
           setTimeout(function (rr, ww) { return function () { rr.setAttribute('width', ww); }; }(r, wid), 40 + i * 70);
         }
       } else {
-        tsvg(svg, barX + 6, y + 21, 'no data', 9.5, C.faint, 'start', '600');
+        tsvg(svg, barX + 6, y + 21, 'no data', TXT - 1.5, C.faint, 'start', '600');
       }
-      tsvg(svg, W, y + 21, fmt(m, v), phone ? 11.5 : 12, v === null ? C.faint : C.ink, 'end', '800');
+      tsvg(svg, W, y + 21, fmt(m, v), TXT, v === null ? C.faint : C.ink, 'end', '800');
     });
 
     /* the scale, once per row */
     if (!phone) {
-      tsvg(svg, barX, H - 1, fmt(m, lo), 8.5, C.faint, 'start', '600');
-      tsvg(svg, barX + barW, H - 1, fmt(m, hi), 8.5, C.faint, 'end', '600');
+      tsvg(svg, barX, H - 1, fmt(m, lo), TXT - 3, C.faint, 'start', '600');
+      tsvg(svg, barX + barW, H - 1, fmt(m, hi), TXT - 3, C.faint, 'end', '600');
     }
 
     var ttl = d.getElementById('ka-mtitle'), sub = d.getElementById('ka-msub'), unit = d.getElementById('ka-munit');
@@ -662,7 +685,7 @@
     var e = d.createElementNS(NS, tag);
     for (var k in at) { e.setAttribute(k, at[k]); }
     if (parent) { parent.appendChild(e); }
-    return e;
+        return e;
   }
   function svgTxt(parent, x, y, str, size, fill, anchor, weight) {
     var t = svgEl('text', { x: x, y: y, 'font-size': size, fill: fill, 'text-anchor': anchor || 'middle',
@@ -819,7 +842,7 @@
   /* --- vertical columns, with a soft gradient and value labels --- */
   function colFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, base = H - 20, n = list.length;
+    var W = 240, H = 116, base = H - 20, n = list.length;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var mx = Math.max.apply(null, vals.map(function (v) { return v === null ? 0 : v; })) || 1;
     var gap = n > 3 ? 8 : 10, slot = (W - 12) / n, bw = Math.min(46, slot - gap);
@@ -841,7 +864,7 @@
   /* --- filled area: the world's distribution as a ridge, with a pin per country --- */
   function areaFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, pad = 8, base = H - 26;
+    var W = 240, H = 116, pad = 8, base = H - 26;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var world = worldVals(c).slice().sort(function (a, b) { return a - b; });
     var mx = world[world.length - 1] || 1;
@@ -891,7 +914,7 @@
   /* --- diverging columns around zero, for anything that can go negative --- */
   function wsignFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length;
+    var W = 240, H = 116, n = list.length;
     var anyNeg = vals.some(function (v) { return v !== null && v < 0; });
     var mid = anyNeg ? 52 : H - 26;
     var room = anyNeg ? mid - 16 : mid - 16;
@@ -931,7 +954,7 @@
   /* --- thermometer: each country inside the world's full range --- */
   function rangeFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length, x0 = 12, x1 = W - 12, g = rowsFor(n);
+    var W = 240, H = 116, n = list.length, x0 = 12, x1 = W - 12, g = rowsFor(n);
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var world = worldVals(c).filter(function (v) { return v !== null && !isNaN(v); }).sort(function (a, b) { return a - b; });
     var lo = world.length ? world[0] : 0, hi = world.length ? world[world.length - 1] : 1;
@@ -964,7 +987,7 @@
   /* --- rank ribbons: where each pick sits inside the world's whole spread --- */
   function dotFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length, x0 = 10, x1 = W - 10, g = rowsFor(n);
+    var W = 240, H = 116, n = list.length, x0 = 10, x1 = W - 10, g = rowsFor(n);
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var world = worldVals(c).filter(function (v) { return v !== null && !isNaN(v); });
     world.sort(function (x, y) { return x - y; });
@@ -995,7 +1018,7 @@
   /* --- blocks: each country drawn as a square scaled to its size --- */
   function blockFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length, slot = W / n;
+    var W = 240, H = 116, n = list.length, slot = W / n;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var mx = 1;
     vals.forEach(function (v) { if (v !== null && v > mx) { mx = v; } });
@@ -1016,7 +1039,8 @@
       } else {
         svgTxt(svg, cx, base - side - 5, mFmt(c, v), 9, '#241610', 'middle', '800');
       }
-      var lab = nm(s.n); if (lab.length > 12) { lab = lab.slice(0, 11) + '.'; }
+      var lab = ({ 'United States': 'US', 'United Kingdom': 'UK' })[s.n] || nm(s.n);
+      if (lab.length > 11) { lab = lab.slice(0, 10) + '.'; }
       svgTxt(svg, cx, H - 6, lab, 8.6, s.c, 'middle', '800');
     });
     svgEl('line', { x1: 8, x2: W - 8, y1: base + 1, y2: base + 1, stroke: '#EADCC8', 'stroke-width': 1 }, svg);
@@ -1027,23 +1051,24 @@
   /* --- gauge: a half ring per country, so a share reads at a glance --- */
   function gaugeFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length, slot = W / n, r = 39, sw = 12;
+    var W = 240, H = 116, n = list.length, slot = W / n, r = 32, sw = 11;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var len = Math.PI * r;
     list.forEach(function (s, i) {
       var v = vals[i] === null ? 0 : Math.max(0, Math.min(100, vals[i]));
-      var cx = slot * i + slot / 2, cy = 82;
+      var cx = slot * i + slot / 2, cy = 78;
       svgEl('path', { d: 'M' + (cx - r) + ' ' + cy + ' A' + r + ' ' + r + ' 0 0 1 ' + (cx + r) + ' ' + cy,
         fill: 'none', stroke: '#F4EAD8', 'stroke-width': sw, 'stroke-linecap': 'round' }, svg);
       var arc = svgEl('path', { d: 'M' + (cx - r) + ' ' + cy + ' A' + r + ' ' + r + ' 0 0 1 ' + (cx + r) + ' ' + cy,
         fill: 'none', stroke: s.c, 'stroke-width': sw, 'stroke-linecap': 'round',
         'stroke-dasharray': len, 'stroke-dashoffset': len }, svg);
       animDash(arc, len, len - len * (v / 100), i * 120);
-      svgTxt(svg, cx, cy - 10, mFmt(c, vals[i]), 13, '#241610', 'middle', '800');
-      svgTxt(svg, cx - r, cy + 14, '0', 7.4, '#C6B49A', 'middle', '600');
-      svgTxt(svg, cx + r, cy + 14, '100', 7.4, '#C6B49A', 'middle', '600');
-      var lab = nm(s.n); if (lab.length > 12) { lab = lab.slice(0, 11) + '.'; }
-      svgTxt(svg, cx, H - 4, lab, 8.4, s.c, 'middle', '800');
+      svgTxt(svg, cx, cy - 14, mFmt(c, vals[i]), 12.5, '#241610', 'middle', '800');
+      svgTxt(svg, cx - r, cy + 15, '0', 7.8, '#C6B49A', 'middle', '600');
+      svgTxt(svg, cx + r, cy + 15, '100', 7.8, '#C6B49A', 'middle', '600');
+      var lab = ({ 'United States': 'US', 'United Kingdom': 'UK' })[s.n] || nm(s.n);
+      if (lab.length > 12) { lab = lab.slice(0, 11) + '.'; }
+      svgTxt(svg, cx, H - 3, lab, 9.2, s.c, 'middle', '800');
     });
     wrap.appendChild(svg);
     return wrap;
@@ -1052,7 +1077,7 @@
   /* --- waffle: 100 dots per country, filled in proportion --- */
   function waffleFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 116, n = list.length, cell = n > 2 ? 7.6 : 9, cols = 10;
+    var W = 240, H = 116, n = list.length, cell = n > 2 ? 6.2 : 7.4, cols = 10;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var gw = cols * cell, slot = W / n;
     list.forEach(function (s, i) {
@@ -1071,7 +1096,8 @@
           k++;
         }
       }
-      var lab = nm(s.n); if (lab.length > 12) { lab = lab.slice(0, 11) + '.'; }
+      var lab = ({ 'United States': 'US', 'United Kingdom': 'UK' })[s.n] || nm(s.n);
+      if (lab.length > 11) { lab = lab.slice(0, 10) + '.'; }
       svgTxt(svg, ox + gw / 2, H - 4, lab + ' ' + mFmt(c, vals[i]), 8.2, s.c, 'middle', '800');
     });
     wrap.appendChild(svg);
@@ -1081,7 +1107,7 @@
   /* --- stacked donut bars: one ring per country, split by value --- */
   function donutFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 104, n = list.length;
+    var W = 240, H = 104, n = list.length;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var slot = W / n, r = 26;
     list.forEach(function (s, i) {
@@ -1104,7 +1130,7 @@
   /* --- progress rings with the value inside --- */
   function ringFor(c, list, vals) {
     var wrap = d.createElement('div'); wrap.className = 'at-mc-fig at-fig-big';
-    var W = 300, H = 104, n = list.length;
+    var W = 240, H = 104, n = list.length;
     var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'at-mc-svg' }, wrap);
     var loS = c.lo || 0;
     var mx = (c.hi || Math.max.apply(null, vals.map(function (v) { return v === null ? 0 : v; })) || 1);

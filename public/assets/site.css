@@ -191,3 +191,29 @@ html body:not(#syNever) .hero { position: relative; overflow: hidden; }
 html body:not(#syNever) .ab-sec > h2 { max-width: 24ch; }
 html body:not(#syNever) .ab-sec > p,
 html body:not(#syNever) .ab-sec > .ab-lead { max-width: 84ch; }
+
+/* ---------- 10. the Money Atlas workbench on a phone: the two pick columns
+   fold into one, so no label is left squeezed into a single-letter column ---- */
+@media (max-width: 900px) {
+  html body:not(#syNever) .at-sidehead {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+  html body:not(#syNever) .at-sidehead .at-pick.alt {
+    padding-left: 0 !important;
+    border-left: 0 !important;
+    padding-top: 14px;
+    border-top: 1px dashed #EADCC8;
+  }
+  html body:not(#syNever) .at-side .at-law { white-space: normal; }
+}
+
+/* ---------- 11. money-atlas charts: 1 drawing unit = 1 pixel, so no label
+   is ever shrunk below its stated size on a phone or a tablet ---------- */
+html body:not(#syNever) .at-chart svg { max-width: 100%; }
+/* the atlas mini-charts: fill the card, never shrink their own labels --------
+   1 drawing unit = 1 pixel, so the type set inside the drawing is the type the
+   reader gets. The card and the pill labels come up to meet it. */
+html body:not(#syNever) .at-mc-svg { width: 100% !important; height: auto !important; max-width: 100%; }
+html body:not(#syNever) .at-metriccard { padding: 18px 8px 14px !important; }
+html body:not(#syNever) .at-metriccard .at-mc-h { padding: 0 8px; }
