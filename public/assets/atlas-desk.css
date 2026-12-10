@@ -700,3 +700,213 @@ html body:not(#syNever) .me-atlas-ssr tbody a:hover{
 .at-switch a.on span::after{content:' · this page';color:#9C4522;font-weight:700}
 @media (max-width:1000px){.at-switch{grid-template-columns:repeat(2,minmax(0,1fr))}.at-switch a:nth-child(5n){border-right:1px solid #F0E4D2}.at-switch a:nth-child(2n){border-right:0}}
 @media (max-width:560px){.at-switch{display:block}.at-switch a{border-right:0!important}}
+
+/* the "Write to the desk" call-out, restored to the site's own shape:
+   a dashed card with the clay pill that every other page uses. */
+.ab-wrap .at-call{
+  margin:clamp(26px,3.4vw,44px) 0 0;padding:clamp(24px,3.2vw,38px);
+  border:1px dashed #DCC3A0;border-radius:18px;
+  background:linear-gradient(180deg,#FFFDF8,#FBF4E8);text-align:center;
+}
+.ab-wrap .at-call h2{
+  margin:0 0 8px;font:700 clamp(21px,2.4vw,28px)/1.2 'Playfair Display',Georgia,serif;color:#241610;
+}
+.ab-wrap .at-call p{margin:0 auto 16px;max-width:60ch;color:#4A382C;font-size:14.5px;line-height:1.7}
+.ab-wrap .at-call a{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;
+  background:#BC5B33;color:#FFF7EA!important;font:700 12.5px/1 Inter,Arial,sans-serif!important;
+  letter-spacing:.1em;text-transform:uppercase;text-decoration:none!important;
+  transition:background .25s,transform .25s,box-shadow .25s;
+}
+.ab-wrap .at-call a:hover,.ab-wrap .at-call a:focus-visible{
+  background:#9C4522;transform:translateY(-2px);box-shadow:0 18px 32px -20px rgba(156,69,34,.9);
+}
+.ab-wrap .at-call a svg{width:14px;height:14px}
+
+/* the desk card, reorganised: what you are comparing, then the way in */
+
+/* ---------- the country page ---------- */
+.cp-lede{max-width:78ch;margin:0 0 26px;font:400 clamp(15px,1.15vw,17px)/1.72 Inter,Arial,sans-serif;color:#3A2A1E}
+
+/* 01 — three figures that carry the rest of the page */
+.cp-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
+  border:1px solid #EADCC8;border-radius:16px;background:#FFFDF8;overflow:hidden}
+.cp-fig{padding:22px clamp(16px,1.6vw,26px) 20px;border-right:1px solid #F0E4D2;position:relative;min-width:0}
+.cp-fig:last-child{border-right:0}
+.cp-fig span{display:block;font:700 10px/1.4 Inter,Arial,sans-serif;letter-spacing:.15em;
+  text-transform:uppercase;color:#A2856A}
+.cp-fig b{display:block;margin:9px 0 8px;font:500 clamp(34px,3.6vw,46px)/1 'Playfair Display',Georgia,serif;
+  letter-spacing:-.02em;color:#241610;font-variant-numeric:tabular-nums}
+.cp-fig b i{font-style:normal;font-size:.52em;color:#8A6B54;margin-left:1px}
+.cp-fig u{display:block;text-decoration:none;font:400 11.5px/1.5 Inter,Arial,sans-serif;color:#8A7360}
+.cp-fig.alt b{color:#9C4522}
+.cp-fig.alt::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#BC5B33}
+
+/* 02 — the four things the two numbers mean */
+.cp-rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:26px 0 0;
+  border-top:1px solid #EADCC8}
+.cp-rules > div{padding:18px clamp(14px,1.4vw,22px) 20px;border-right:1px solid #F0E4D2;min-width:0}
+.cp-rules > div:last-child{border-right:0}
+.cp-rules b{display:block;margin:0 0 7px;font:700 10px/1.4 Inter,Arial,sans-serif;
+  letter-spacing:.15em;text-transform:uppercase;color:#A2856A}
+.cp-rules p{margin:0;font:400 14px/1.65 Inter,Arial,sans-serif;color:#33241A}
+
+/* a pull-quote for the one note that explains the number */
+.cp-pull{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(16px,2vw,34px);
+  margin:24px 0 0;padding:22px 24px;border-radius:14px;background:#FBF4E7;border:1px solid #F0E2CC}
+.cp-pull > span{font:700 10px/1.5 Inter,Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#A2673F}
+.cp-pull p{margin:0;font:400 15px/1.7 Inter,Arial,sans-serif;color:#3A2A1E}
+
+/* 03 — the tax bands, as a picture as well as a table */
+.cp-no{display:block;margin:0 0 10px;font:700 11px/1 Inter,Arial,sans-serif;letter-spacing:.2em;color:#C7AF92}
+.cp-bandhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:14px;
+  margin:0 0 4px;font:700 10.5px/1.5 Inter,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#8A6B54}
+.cp-bandhead span:last-child{color:#A2856A;font-weight:600;letter-spacing:.06em;text-transform:none;font-size:11.5px}
+.cp-bar{display:flex;height:44px;border-radius:10px;overflow:hidden;margin:10px 0 6px;border:1px solid #E9D8BE}
+.cp-bar i{display:block;height:100%;position:relative;transition:flex-grow .6s ease}
+.cp-bar i.on{background:linear-gradient(180deg,#C97A4A,#B4582C)}
+.cp-bar i.off{background:repeating-linear-gradient(135deg,#F4E8D4,#F4E8D4 7px,#EBDCC2 7px,#EBDCC2 14px)}
+.cp-bar i span{position:absolute;inset:0;display:grid;place-items:center;font:700 10.5px/1 Inter,Arial,sans-serif;color:#FFF3E4;overflow:hidden;white-space:nowrap}
+.cp-bar i.off span{color:#B29877}
+.cp-barkey{margin:0 0 22px;font:400 12px/1.5 Inter,Arial,sans-serif;color:#8A7360}
+
+/* 04 — the take-home, as a flow */
+.cp-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:22px 0 0;
+  border:1px solid #EADCC8;border-radius:16px;background:#FFFDF8;overflow:hidden}
+.cp-flow-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,150px);
+  align-items:center;gap:16px;padding:13px clamp(14px,1.6vw,22px);border-bottom:1px solid #F3E8D6}
+.cp-flow-row:last-child{border-bottom:0}
+.cp-flow-row .lab{font:500 13.5px/1.45 Inter,Arial,sans-serif;color:#33241A;min-width:0}
+.cp-flow-row .lab small{display:block;font-size:11px;color:#8A7360;margin-top:2px}
+.cp-flow-row .track{height:7px;border-radius:99px;background:#F4EAD8;overflow:hidden}
+.cp-flow-row .track i{display:block;height:100%;border-radius:99px;background:#C9974A}
+.cp-flow-row .amt{text-align:right;font:700 13.5px/1.4 Inter,Arial,sans-serif;color:#4A382C;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.cp-flow-row.sub{background:#FDF8EE}
+.cp-flow-row.sub .lab{font-weight:700}
+.cp-flow-row.sub .track i{background:#D9B98A}
+.cp-flow-row.total{background:#FBF1E2}
+.cp-flow-row.total .lab,.cp-flow-row.total .amt{font-weight:800;color:#241610}
+.cp-flow-row.total .track i{background:linear-gradient(90deg,#BC5B33,#9C4522)}
+.cp-flow-row.total2{background:#9C4522}
+.cp-flow-row.total2 .lab,.cp-flow-row.total2 .amt,.cp-flow-row.total2 .lab small{color:#FFF3E4!important}
+.cp-flow-row.total2 .track i{background:#F0C588}
+.cp-big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;
+  border-top:1px solid #EADCC8}
+.cp-big > div{padding:18px clamp(14px,1.4vw,22px);border-right:1px solid #F0E4D2}
+.cp-big > div:last-child{border-right:0}
+.cp-big span{display:block;font:700 10px/1.4 Inter,Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#A2856A}
+.cp-big b{display:block;margin-top:7px;font:500 clamp(22px,2.2vw,30px)/1.1 'Playfair Display',Georgia,serif;color:#241610}
+.cp-big > div:nth-child(3) b{color:#9C4522}
+
+/* 05 — what the page leaves out, as a two-up list with hairline rules */
+.cp-out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:6px 0 0;
+  border-top:1px solid #EADCC8;border-left:1px solid #EADCC8}
+.cp-out > div{padding:20px clamp(16px,1.6vw,24px);border-right:1px solid #EADCC8;border-bottom:1px solid #EADCC8;min-width:0}
+.cp-out b{display:block;margin:0 0 6px;font:700 14px/1.35 Inter,Arial,sans-serif;color:#241610}
+.cp-out p{margin:0;font:400 13.5px/1.65 Inter,Arial,sans-serif;color:#4A382C}
+
+/* 06 — sources, dated */
+.cp-src{margin:6px 0 0;border-top:1px solid #EADCC8}
+.cp-src > div{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr) minmax(0,170px);
+  gap:18px;padding:15px 0;border-bottom:1px solid #F0E4D2;align-items:baseline}
+.cp-src span{font:700 12px/1.5 Inter,Arial,sans-serif;color:#8A4A2A}
+.cp-src b{font:500 13.5px/1.5 Inter,Arial,sans-serif;color:#33241A}
+.cp-src u{text-decoration:none;justify-self:end;font:600 11.5px/1.5 Inter,Arial,sans-serif;color:#8A7360}
+
+@media (max-width:1000px){
+  .cp-figs{grid-template-columns:minmax(0,1fr)}
+  .cp-fig{border-right:0;border-bottom:1px solid #F0E4D2}
+  .cp-fig:last-child{border-bottom:0}
+  .cp-rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cp-rules > div:nth-child(2n){border-right:0}
+  .cp-rules > div:nth-child(-n+2){border-bottom:1px solid #F0E4D2}
+  .cp-pull{grid-template-columns:minmax(0,1fr);gap:10px}
+  .cp-big{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cp-big > div:nth-child(2n){border-right:0}
+  .cp-big > div:nth-child(-n+2){border-bottom:1px solid #F0E4D2}
+  .cp-out{grid-template-columns:minmax(0,1fr)}
+  .cp-flow-row{grid-template-columns:minmax(0,1fr) minmax(0,120px)}
+  .cp-flow-row .track{display:none}
+  .cp-src > div{grid-template-columns:minmax(0,1fr);gap:3px}
+  .cp-src u{justify-self:start}
+}
+.ab-wrap .at-morefoot2{margin:18px 0 0;font:400 13.5px/1.7 Inter,Arial,sans-serif;color:#5A4636;max-width:88ch}
+.ab-wrap .at-morefoot2 a{color:#9C4522;text-decoration:none;border-bottom:1px solid rgba(188,91,51,.4)}
+.ab-wrap .at-morefoot2 a:hover{border-bottom-color:#9C4522}
+.ab-wrap .lg-sign{margin-top:clamp(30px,3.6vw,48px)}
+
+/* Playfair draws the percent sign as a superscript; the figures read better
+   with a plain Inter percent sitting on the baseline. */
+.cp-big b,.cp-fig b{white-space:nowrap}
+/* a stray global rule makes spans inside headings block-level; the percent
+   sign has to stay inline inside the figure. */
+.cp-big b .pc,.cp-fig b i,.cp-big b span{display:inline!important;width:auto!important}
+.cp-big b .pc,.cp-fig b i{
+  font-family:Inter,Arial,sans-serif;font-style:normal;font-weight:600;
+  font-size:.46em;vertical-align:.34em;margin-left:2px;color:#8A6B54;
+}
+.cp-big > div:nth-child(3) b .pc{color:#9C4522}
+
+/* the desk card, reorganised: two labelled picks side by side, then the way in */
+html body:not(#syNever) .at-desk-solo .at-side{
+  display:block!important;padding:20px clamp(16px,2vw,26px) 20px!important;
+}
+html body:not(#syNever) .at-sidehead{display:grid!important;grid-template-columns:minmax(0,340px) minmax(0,1fr)!important;gap:0 30px;align-items:start}
+.at-sidehead .at-pick{min-width:0}
+.at-sidehead .at-pick.alt{padding-left:28px;border-left:1px solid #EFE2CE}
+.at-side #ka-sidepage{margin-top:18px!important;padding-top:16px;border-top:1px dashed #EADCC8}
+.at-side .at-law{display:block;margin:0 0 8px;font:700 10px/1.4 Inter,Arial,sans-serif;
+  letter-spacing:.16em;text-transform:uppercase;color:#A2856A}
+.at-side .at-locknote{margin:9px 0 0;font:400 12px/1.55 Inter,Arial,sans-serif;color:#8A7360;max-width:46ch}
+.at-side .at-locknote b{color:#7A4A2C;font-weight:700}
+.at-sidehead .at-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0}
+.at-side .at-sidepage-a{display:inline-flex!important;align-items:center;gap:8px;margin:0 10px 0 0;
+  padding:9px 14px!important;border-radius:99px!important;background:#FDF7EC}
+.at-side .at-sidepage-a span{float:none!important;font-size:12px}
+.at-side .at-sidepage-cap{display:inline;margin:0!important;font-size:12px;color:#8A7360}
+@media (max-width:900px){
+  .at-sidehead{grid-template-columns:minmax(0,1fr)!important}
+  .at-sidehead .at-pick.alt{padding-left:0;border-left:0;margin-top:16px;padding-top:16px;border-top:1px dashed #EADCC8}
+}
+
+/* ---------- the country page on the way in ----------
+   .cp-anim is only added when the script runs, so with scripting off every
+   block is visible from the first paint. */
+html.cp-anim .cp-figs,html.cp-anim .cp-rules > div,html.cp-anim .cp-pull,
+html.cp-anim .cp-out > div,html.cp-anim .cp-src > div,html.cp-anim .cp-big > div,
+html.cp-anim .cp-flow-row,html.cp-anim .at-switch,
+html.cp-anim .ab-wrap .ab-sec > h2,html.cp-anim .ab-wrap .cp-lede,
+html.cp-anim .ab-wrap .cp-bandhead{
+  opacity:0;transform:translateY(14px);
+  transition:opacity .62s cubic-bezier(.22,.7,.3,1),transform .62s cubic-bezier(.22,.7,.3,1);
+  transition-delay:var(--d,0ms);
+}
+html.cp-anim .cp-in{opacity:1!important;transform:none!important}
+
+/* bars grow from their own left edge the first time they are seen */
+html.cp-anim .cp-bar i{transform:scaleX(0);transform-origin:left center;
+  transition:transform .7s cubic-bezier(.22,.7,.3,1);transition-delay:var(--d,0ms)}
+html.cp-anim .cp-bar.cp-fill i{transform:scaleX(1)!important}
+html.cp-anim .cp-flow-row .track i{width:0!important;
+  transition:width .8s cubic-bezier(.22,.7,.3,1);transition-delay:var(--d,0ms)}
+html.cp-anim .cp-flow.cp-fill .track i{width:var(--w)!important}
+@media (prefers-reduced-motion:reduce){
+  html.cp-anim .cp-figs,html.cp-anim .cp-rules > div,html.cp-anim .cp-pull,
+  html.cp-anim .cp-out > div,html.cp-anim .cp-src > div,html.cp-anim .cp-big > div,
+  html.cp-anim .cp-flow-row,html.cp-anim .at-switch,html.cp-anim .ab-sec > h2,
+  html.cp-anim .cp-lede,html.cp-anim .cp-bandhead{opacity:1;transform:none}
+  html.cp-anim .cp-bar i,html.cp-anim .cp-flow-row .track i{transform:none;width:var(--w)}
+}
+
+@media (max-width:640px){
+  .cp-bandhead{display:block}
+  .cp-bandhead span:last-child{display:block;margin-top:4px}
+  .cp-bar i span{font-size:8.5px}
+  .cp-rules{grid-template-columns:minmax(0,1fr)}
+  .cp-rules > div{border-right:0;border-bottom:1px solid #F0E4D2}
+  .cp-rules > div:last-child{border-bottom:0}
+  .cp-flow-row{grid-template-columns:minmax(0,1fr) auto}
+  .cp-flow-row .amt{font-size:12.5px}
+  .cp-big b{font-size:21px}
+}
