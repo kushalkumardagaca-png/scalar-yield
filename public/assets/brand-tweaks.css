@@ -373,3 +373,40 @@ html body:not(#syNever) .site-footer {
   html body:not(#syNever) .ft-facts li b { display: block !important; font-size: 11px !important; line-height: 1.25 !important; }
   html body:not(#syNever) .ft-facts li span { display: block !important; font-size: 10px !important; line-height: 1.35 !important; }
 }
+
+/* ==========================================================================
+   FULL BLEED — v1  (2026-11-05)
+   me-theme.css ships an auto-generated "fixed layout standard" that clamps the
+   page shell to 1200px and centres it, so on a laptop every page sat in a
+   narrow column with wide empty margins. The shell now runs edge to edge; the
+   gutters live on the sections inside it, which already carry their own
+   clamp()ed padding.
+   ========================================================================== */
+html body:not(#syNever) .sy,
+html body:not(#syNever) #page_body,
+html body:not(#syNever) main {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+html body:not(#syNever) .sy > *,
+html body:not(#syNever) #page_body > * {
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* me-theme's zoom-lock also clamps every SECTION, HEADER, FOOTER and NAV to
+   --me-shell (1200px), which is what still held the atlas sections in a
+   narrow column after the shell itself was freed. Sections now span the
+   shell; their inner wrappers keep their own measured padding. */
+html body:not(#syNever) section,
+html body:not(#syNever) header,
+html body:not(#syNever) nav,
+html body:not(#syNever) aside,
+html body:not(#syNever) article {
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}

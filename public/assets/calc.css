@@ -773,3 +773,14 @@ html body:not(#syNever) .cl-talk {
   transition: color .25s, border-color .25s;
 }
 html body:not(#syNever) .cl-talk:hover { color: #7C3E20; border-color: var(--accent, #BC5B33); }
+
+/* ---------- phone: the calculator card stacks again ----------
+   A later desktop override was re-declaring the two-column card body without
+   a media guard, so on a 390px screen the inputs kept only 205px and the
+   receipt squeezed into 151px, breaking its own labels. */
+@media (max-width: 900px) {
+  html body:not(#syNever) .cl-body { grid-template-columns: minmax(0, 1fr) !important; }
+  html body:not(#syNever) .cl-in { border-right: 0 !important; border-bottom: 1px dashed var(--line, #EADCC8) !important; }
+  html body:not(#syNever) .cl-out { border-top: 0 !important; }
+  html body:not(#syNever) .cl-receipt-lab, html body:not(#syNever) .cl-out .cl-cap { white-space: normal !important; }
+}

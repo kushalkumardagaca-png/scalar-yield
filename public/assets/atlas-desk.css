@@ -475,28 +475,43 @@
   .at-table{font-size:11.4px!important}
 }
 
-/* ---------- the board reads as a board: one line per cell, the box scrolls sideways ---------- */
-.at-table{min-width:1290px!important}
-.at-table th{white-space:normal!important;min-width:70px;line-height:1.2!important;vertical-align:bottom}
-.at-table td{white-space:nowrap!important}
-.at-table th:first-child,.at-table td:first-child{min-width:182px!important;max-width:182px!important;
-  white-space:nowrap!important}
-.at-table td:first-child{overflow:hidden;text-overflow:ellipsis}
-.at-table td:nth-child(2){min-width:62px}
-@media (max-width:760px){
-  .at-table{min-width:1120px!important}
-  .at-table th:first-child,.at-table td:first-child{min-width:118px!important;max-width:118px!important}
+/* ---------- the big board: a proper header band, one line per cell ----------
+   The header is a fixed height so every column title sits on the same baseline:
+   one word, one line, in small caps, with the sort arrows in a quiet corner.
+   Names run to two lines instead of being cut off, and the whole table carries
+   a real minimum width so the box scrolls sideways rather than crushing cells. */
+.at-table{min-width:1560px!important;border-collapse:separate!important;border-spacing:0!important}
+.at-table thead th{
+  white-space:nowrap!important;min-width:0!important;vertical-align:bottom!important;
+  height:54px;font:700 10.2px/1.15 Inter,Arial,sans-serif!important;letter-spacing:.075em!important;
+  text-transform:uppercase!important;padding:0 10px 11px!important;text-align:right!important;
+  background:#2F1E15!important;color:#F6E4C4!important;overflow-wrap:normal!important;word-break:normal!important;
 }
+.at-table thead th:first-child{text-align:left!important;min-width:200px!important}
+.at-table thead th .ar{margin-left:5px;font-size:8px;opacity:.5;letter-spacing:0;vertical-align:1px}
+.at-table thead th[data-on="1"]{background:#452B1C!important;color:#FFF3DC!important}
+.at-table thead th[data-on="1"] .ar{opacity:1;color:#E8A96B}
+.at-table tbody td{
+  white-space:nowrap!important;font:500 12.2px/1.5 Inter,Arial,sans-serif!important;
+  padding:8px 10px!important;color:#4A4036!important;border-bottom:1px solid #F1E5D2!important;
+  font-variant-numeric:tabular-nums;
+}
+.at-table tbody td:first-child{min-width:200px!important;max-width:200px!important;text-align:left!important}
+.at-table tbody td:first-child .at-cn{display:flex;align-items:center;gap:7px;min-width:0;white-space:normal!important;
+  line-height:1.25;font-weight:700;color:var(--ink,#241610)}
+.at-table tbody td:first-child .at-fl{flex:0 0 20px;width:20px;height:14px;border-radius:3px;
+  display:grid;place-items:center;font:800 7.4px/1 Inter,Arial,sans-serif;letter-spacing:.02em;
+  background:#F2E4CE;color:#8D6B4A;border:1px solid #E4D2B4}
+.at-table tbody td:nth-child(2){min-width:62px}
+.at-table tbody tr:nth-child(even) td{background:#FDFAF3}
+.at-table tbody tr:hover td{background:#FBF3E4}
+.at-table tbody tr.mine td{background:#FBEBDA}
 
-/* ---------- the static table above the workbench: scroll sideways, never shred a name ---------- */
-.me-atlas-ssr{margin:0 0 26px!important;max-width:none!important}
-.me-atlas-ssr table{min-width:820px}
-.me-atlas-ssr th,.me-atlas-ssr td{white-space:nowrap}
-.me-atlas-ssr td:nth-child(2){white-space:normal;min-width:150px}
 @media (max-width:760px){
-  .me-atlas-ssr{padding:16px 14px!important;border-radius:14px!important}
-  .me-atlas-ssr h2{font-size:22px!important}
-  .me-atlas-ssr table{font-size:12.2px!important;min-width:760px}
+  .at-table{min-width:1080px!important}
+  .at-table thead th{height:48px;font-size:9.4px!important;padding:0 8px 9px!important}
+  .at-table thead th:first-child,.at-table tbody td:first-child{min-width:150px!important;max-width:150px!important}
+  .at-table tbody td{font-size:11.6px!important;padding:7px 8px!important}
 }
 
 /* ---------- the sixteen measure cards on a phone: one per row, drawn at full width ---------- */
@@ -517,3 +532,45 @@
 #ka-root,#ka-root .at-sec,#ka-root .at-boardcard,#ka-root .at-rankcard{max-width:100%;min-width:0}
 #ka-root .at-scroll,#ka-root .at-table{max-width:100%}
 #ka-root .at-scroll{overflow-x:auto}
+
+/* the "you" and "base" chips sit inside the name cell without pushing it about */
+.at-table .at-tag{flex:0 0 auto;margin-left:2px;font:800 8px/1 Inter,Arial,sans-serif!important;
+  letter-spacing:.08em;text-transform:uppercase;padding:3px 5px;border-radius:99px;
+  background:rgba(188,91,51,.16);color:#9C4522;white-space:nowrap}
+.at-table .at-tag.base{background:rgba(201,150,46,.18);color:#8A6413}
+.at-table tbody td:first-child .at-cn > *:not(.at-fl){min-width:0}
+
+/* the ten-country row under the board: five across, two clean lines, no ragged tail */
+@media (min-width:1100px){
+  .at-more{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+  .at-more a{padding:16px 16px 15px!important}
+  .at-more a b{font-size:13px!important;line-height:1.25!important;white-space:normal!important}
+  .at-more a span{font-size:11px!important;line-height:1.4!important;white-space:normal!important}
+}
+
+/* ---------- the crawlable thirty-row table ----------
+   Its header was being squeezed by the site's global table-layout:fixed, which
+   chopped labels down the middle ("ECONOM Y", "INFLATIO N"). Auto layout, one
+   line per header, and the shell itself runs the full width of the page. */
+html body:not(#syNever) .me-atlas-ssr{
+  max-width:100%!important;width:100%!important;margin:30px 0!important;
+  padding:28px clamp(18px,2.4vw,40px)!important;
+}
+html body:not(#syNever) .me-atlas-ssr table{
+  table-layout:auto!important;min-width:0!important;width:100%!important;border-collapse:collapse!important;
+}
+html body:not(#syNever) .me-atlas-ssr th,
+html body:not(#syNever) .me-atlas-ssr td{
+  white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important;
+}
+html body:not(#syNever) .me-atlas-ssr thead th{
+  font:700 11.2px/1.3 Inter,Arial,sans-serif!important;letter-spacing:.06em!important;
+  text-transform:uppercase!important;color:#6B573F!important;background:#F7EEDF!important;
+  padding:11px 12px!important;text-align:right!important;vertical-align:bottom!important;
+}
+html body:not(#syNever) .me-atlas-ssr thead th:nth-child(2){text-align:left!important}
+html body:not(#syNever) .me-atlas-ssr tbody td{font-size:13.2px!important;padding:9px 12px!important}
+@media (max-width:760px){
+  html body:not(#syNever) .me-atlas-ssr{padding:18px 14px!important}
+  html body:not(#syNever) .me-atlas-ssr thead th{font-size:10.4px!important;padding:9px 10px!important}
+}
