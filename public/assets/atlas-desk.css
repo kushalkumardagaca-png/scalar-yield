@@ -437,6 +437,17 @@
   .at-desk-solo .at-side,.at-desk-solo .at-side{display:block!important}
   .at-desk-solo .at-side .at-chips{margin-top:8px!important}
 }
+/* the two-column side card needs room: below 900px — whichever pointer is in
+   use — it stacks, so the chips and the country-page link get the full width
+   instead of being squeezed into a zero-width second column. */
+@media (max-width:900px){
+  .at-desk-solo .at-side{display:block!important}
+  .at-desk-solo .at-side>label.at-lab,
+  .at-desk-solo .at-side>span.at-lab{grid-column:auto!important;margin:0 0 6px}
+  .at-desk-solo .at-side .at-chips{margin:2px 0 0!important}
+  .at-desk-solo .at-side #ka-base{width:100%}
+  #ka-sidepage{margin-top:14px}
+}
 /* the measure tabs now crown the ranking wall */
 .at-sec .at-metricbar{margin-bottom:10px}
 .at-rankcard{margin-top:2px}
@@ -593,3 +604,99 @@ html body:not(#syNever) .at-table col,
 html body:not(#syNever) .at-table thead th{width:auto!important}
 html body:not(#syNever) .at-table tbody td:first-child,
 html body:not(#syNever) .at-table thead th:first-child{width:200px!important}
+
+/* ==========================================================================
+   ROUTES OUT OF THE WORKBENCH — v1
+   Ten economies have a full page of their own. Their names are links wherever
+   the atlas prints them (the board, the ranking wall), and the two panels that
+   frame the board list them outright, so nobody has to guess where to go next.
+   ========================================================================== */
+.at-clink{
+  color:inherit!important;text-decoration:none!important;border-bottom:1px solid rgba(188,91,51,.32);
+  transition:color .18s, border-color .18s;
+}
+.at-clink:hover,.at-clink:focus-visible{color:#9C4522!important;border-bottom-color:#9C4522}
+.at-clink-go{
+  display:inline-block;margin-left:4px;font-size:9px;line-height:1;vertical-align:2px;
+  color:#BC5B33;opacity:.6;
+}
+.at-clink:hover .at-clink-go{opacity:1}
+
+/* the board's own footer: the ten pages it can open */
+.at-boardlinks{
+  display:flex;flex-wrap:wrap;align-items:center;gap:7px;
+  margin:0;padding:14px 16px 16px;border-top:1px dashed #EADCC8;
+  font:500 12px/1.5 Inter,Arial,sans-serif;color:#6B5642;
+}
+.at-boardlinks .at-bl-lead{font-weight:700;color:#4A382A;margin-right:2px}
+.at-bl-a{
+  display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:99px;
+  border:1px solid #E4D2B4;background:#FFFDF8;color:#7A4A2C!important;
+  font:700 11.5px/1.4 Inter,Arial,sans-serif;text-decoration:none!important;
+  transition:background .18s, border-color .18s, transform .18s;
+}
+.at-bl-a:hover,.at-bl-a:focus-visible{background:#FBEEDF;border-color:#D9B78D;color:#9C4522!important;transform:translateY(-1px)}
+
+/* the side card: the page for the country you are reading */
+#ka-sidepage{margin-top:16px}
+.at-sidepage-a{
+  display:block;
+  padding:10px 13px;border-radius:11px;border:1px solid #E4D2B4;background:#FDF7EC;
+  color:#7A4A2C!important;font:600 12.5px/1.4 Inter,Arial,sans-serif;text-decoration:none!important;
+  transition:background .18s, border-color .18s;
+}
+.at-sidepage-a b{font-weight:800;color:#9C4522}
+.at-sidepage-a span{float:right;color:#BC5B33;font-size:12px;line-height:1.4}
+.at-sidepage-a:hover,.at-sidepage-a:focus-visible{background:#FBEEDF;border-color:#D9B78D}
+.at-sidepage-a + .at-sidepage-a{margin-top:8px}
+.at-sidepage-cap{margin:9px 0 0;font:400 11.5px/1.55 Inter,Arial,sans-serif;color:#8A7360}
+@media (max-width:760px){
+  .at-boardlinks{padding:12px 12px 14px;gap:6px}
+  .at-bl-a{font-size:11px;padding:5px 9px}
+}
+
+/* the country index, directly under the hero: the shortest route to a full page */
+.at-pagelinks{
+  margin:0;padding:20px clamp(16px,3vw,28px) 4px;
+  border-bottom:1px solid rgba(234,220,200,.9);
+}
+.at-pl-lab{
+  display:block;margin-bottom:10px;
+  font:700 10.5px/1.4 Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9C7B5C;
+}
+.at-pl-row{display:flex;flex-wrap:wrap;gap:8px}
+.at-pl-row a{
+  display:inline-flex;align-items:center;min-height:34px;padding:6px 14px;border-radius:99px;
+  border:1px solid #E4D2B4;background:#FFFDF8;color:#5C4030!important;
+  font:600 12.5px/1.3 Inter,Arial,sans-serif;text-decoration:none!important;
+  transition:background .18s,border-color .18s,color .18s,transform .18s;
+}
+.at-pl-row a:hover,.at-pl-row a:focus-visible{
+  background:#FBEEDF;border-color:#D9B78D;color:#9C4522!important;transform:translateY(-1px);
+}
+html body:not(#syNever) .me-atlas-ssr tbody a{
+  color:#7A4A2C!important;text-decoration:none!important;border-bottom:1px solid rgba(188,91,51,.34);
+}
+html body:not(#syNever) .me-atlas-ssr tbody a:hover{
+  color:#9C4522!important;border-bottom-color:#9C4522;
+}
+@media (max-width:760px){
+  .at-pl-row a{font-size:12px;min-height:32px;padding:6px 12px}
+}
+
+/* the ten-page switcher that closes every country page */
+.at-switch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:0;margin:22px 0 0;
+  border:1px solid #EADCC8;border-radius:14px;overflow:hidden;background:#FFFDF8}
+.at-switch a{
+  display:block;padding:15px 16px;border-right:1px solid #F0E4D2;border-bottom:1px solid #F0E4D2;
+  text-decoration:none!important;transition:background .18s;
+}
+.at-switch a:nth-child(5n){border-right:0}
+.at-switch a:hover,.at-switch a:focus-visible{background:#FBF3E4}
+.at-switch a b{display:block;font:700 13px/1.3 Inter,Arial,sans-serif;color:#241610!important}
+.at-switch a span{display:block;margin-top:3px;font:400 11.5px/1.45 Inter,Arial,sans-serif;color:#7A6450}
+.at-switch a.on{background:#FBEBDA;box-shadow:inset 3px 0 0 #BC5B33}
+.at-switch a.on b{color:#9C4522!important}
+.at-switch a.on span::after{content:' · this page';color:#9C4522;font-weight:700}
+@media (max-width:1000px){.at-switch{grid-template-columns:repeat(2,minmax(0,1fr))}.at-switch a:nth-child(5n){border-right:1px solid #F0E4D2}.at-switch a:nth-child(2n){border-right:0}}
+@media (max-width:560px){.at-switch{display:block}.at-switch a{border-right:0!important}}

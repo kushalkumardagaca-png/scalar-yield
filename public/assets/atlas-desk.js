@@ -336,6 +336,8 @@
       host.appendChild(c);
     });
 
+    sidePage();
+
     /* room for two more, chosen by the reader and nobody else */
     var slots = 2 - state.picks.length;
     for (var i = 0; i < slots; i++) {
@@ -666,6 +668,61 @@
     var t = svgEl('text', { x: x, y: y, 'font-size': size, fill: fill, 'text-anchor': anchor || 'middle',
       'font-weight': weight || '700', 'font-family': 'Inter,Arial,sans-serif' }, parent);
     t.textContent = str; return t;
+  }
+
+  /* ---------------- the ten full country pages ----------------
+     Ten economies have a page of their own under /money-atlas/<slug>/. Every
+     place in the atlas that names one of them offers that page as a link, so a
+     reader can leave the workbench without hunting for a way out. */
+  var PAGE = {
+    'India': 'india',
+    'United States': 'united-states',
+    'China': 'china',
+    'Germany': 'germany',
+    'Japan': 'japan',
+    'United Kingdom': 'united-kingdom',
+    'France': 'france',
+    'Russia': 'russia',
+    'Italy': 'italy',
+    'Brazil': 'brazil'
+  };
+  function pageUrl(n) { var sl = PAGE[n] || PAGE[nm(n)]; return sl ? '/money-atlas/' + sl + '/' : null; }
+
+  /* the side card names the page for the country you are reading beside India */
+  function sidePage() {
+    var host = d.getElementById('ka-sidepage'); if (!host) { return; }
+    clear(host);
+    var list = [];
+    if (state.base !== FIXED) { list.push(state.base); }
+    list.push(FIXED);
+    var any = false;
+    list.forEach(function (n) {
+      var u = pageUrl(n); if (!u) { return; }
+      var a = d.createElement('a');
+      a.className = 'at-sidepage-a'; a.href = u;
+      a.innerHTML = 'Read the <b>' + nm(n) + '</b> full page <span aria-hidden="true">\u2197</span>';
+      host.appendChild(a); any = true;
+    });
+    if (any) {
+      var cap = d.createElement('p'); cap.className = 'at-sidepage-cap';
+      cap.textContent = 'Policy rate, prices, the tax bands and one salary carried to net pay \u2014 each with its source and its date.';
+      host.appendChild(cap);
+    }
+  }
+  /* a country name, linked when that country has a full page */
+  function nameNode(n, cls) {
+    var t = d.createTextNode(nm(n));
+    var u = pageUrl(n);
+    if (!u) { return t; }
+    var a = d.createElement('a');
+    a.className = 'at-clink' + (cls ? ' ' + cls : '');
+    a.href = u;
+    a.title = nm(n) + ' \u2014 the full country page';
+    a.appendChild(d.createTextNode(nm(n)));
+    var g = d.createElement('span'); g.className = 'at-clink-go'; g.setAttribute('aria-hidden', 'true');
+    g.textContent = '\u2197';
+    a.appendChild(g);
+    return a;
   }
 
   /* one card per measure */
@@ -1223,7 +1280,7 @@
       var nameWrap = d.createElement('span'); nameWrap.className = 'at-rname';
       var f = d.createElement('span'); f.className = 'at-fl'; f.textContent = flag(r);
       nameWrap.appendChild(f);
-      nameWrap.appendChild(d.createTextNode(nm(x.n)));
+      nameWrap.appendChild(nameNode(x.n));
       if (x.n === state.you) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag you">you</span>'); }
       if (x.n === FIXED) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag pin">pinned</span>'); }
       if (x.n === state.base) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag base">base</span>'); }
@@ -1379,7 +1436,7 @@
           var wrap = d.createElement('div'); wrap.className = 'at-cn';
           var f = d.createElement('span'); f.className = 'at-fl'; f.textContent = flag(r);
           wrap.appendChild(f);
-          wrap.appendChild(d.createTextNode(nm(r.n)));
+          wrap.appendChild(nameNode(r.n));
           if (r.n === state.you) { wrap.insertAdjacentHTML('beforeend', '<span class="at-tag you">you</span>'); }
           if (r.n === FIXED && state.base === FIXED) { wrap.insertAdjacentHTML('beforeend', '<span class="at-tag base">base</span>'); }
           td.appendChild(wrap);
@@ -1414,6 +1471,29 @@
       note.innerHTML = '<b>' + rows.length + '</b> of ' + ORDER.length + ' economies' +
         (state.you ? ' \u00b7 your row is lit' : '') +
         ' \u00b7 scroll inside the box for the rest';
+    }
+
+    /* a name in the board is a link when that economy has a full page. A click
+       on the link navigates; a click anywhere else on the row still charts it. */
+    [].slice.call(body.querySelectorAll('a.at-clink')).forEach(function (a) {
+      a.addEventListener('click', function (e) { e.stopPropagation(); });
+    });
+
+    /* the footer under the board names the countries this table can take you to */
+    var linksHost = d.getElementById('ka-boardlinks');
+    if (linksHost) {
+      clear(linksHost);
+      var withPage = rows.filter(function (r) { return pageUrl(r.n); });
+      var lead = d.createElement('span'); lead.className = 'at-bl-lead';
+      lead.textContent = withPage.length
+        ? 'Open the full page for any of these ' + withPage.length + ':'
+        : 'No full page among these rows \u2014 clear the filter to find one.';
+      linksHost.appendChild(lead);
+      withPage.forEach(function (r) {
+        var a = d.createElement('a'); a.className = 'at-bl-a'; a.href = pageUrl(r.n);
+        a.textContent = nm(r.n);
+        linksHost.appendChild(a);
+      });
     }
   }
 
