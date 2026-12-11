@@ -916,3 +916,16 @@ html.cp-anim .cp-flow.cp-fill .track i{width:var(--w)!important}
 .at-h1{font-size:46.0px;line-height:1.08;letter-spacing:-.025em;font-weight:900;margin:12px 0 12px;max-width:22em}
 @media (max-width:980px){ .at-h1{font-size:clamp(28px,5.4vw,38px)} }
 .at-live.off,.at-live.off b{color:#8A6B47!important;background:#F3E7D6!important;border-color:#E3D3B3!important}
+
+/* ---- R102: the full atlas index on the hub and the directory ---- */
+.at-pagelinks .at-region{margin:0 0 18px}
+.at-pagelinks .at-region:last-child{margin-bottom:4px}
+.at-region-h{margin:0 0 8px;font:700 11px/1.4 Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9C4522}
+.at-region-h span{margin-left:8px;color:#8A7761;font-weight:600;letter-spacing:.06em}
+.at-pagelinks .at-pl-row{display:flex;flex-wrap:wrap;gap:6px}
+.at-pagelinks .at-pl-row a{border:1px solid #EADCC8;background:#FFFDF8;border-radius:999px;padding:6px 12px;font:600 12.5px/1.2 Inter,Arial,sans-serif;color:#33241A;text-decoration:none}
+.at-pagelinks .at-pl-row a:hover,.at-pagelinks .at-pl-row a:focus-visible{background:#FBF3E4;border-color:#DCC3A5;color:#9C4522}
+@media (max-width:700px){
+  .at-pagelinks .at-pl-row{gap:5px}
+  .at-pagelinks .at-pl-row a{padding:5px 10px;font-size:12px}
+}

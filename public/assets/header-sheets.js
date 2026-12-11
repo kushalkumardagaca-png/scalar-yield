@@ -63,22 +63,14 @@
     ['/sitemap/', 'Sitemap', 'The desk']
   ];
 
-  var ATLAS = [
-    ['/money-atlas/united-states/', 'United States'],
-    ['/money-atlas/china/', 'China'],
-    ['/money-atlas/germany/', 'Germany'],
-    ['/money-atlas/japan/', 'Japan'],
-    ['/money-atlas/united-kingdom/', 'United Kingdom'],
-    ['/money-atlas/india/', 'India'],
-    ['/money-atlas/france/', 'France'],
-    ['/money-atlas/russia/', 'Russia'],
-    ['/money-atlas/italy/', 'Italy'],
-    ['/money-atlas/brazil/', 'Brazil']
-  ];
+  var ATLAS = [];  /* filled by /assets/atlas-index.js, loaded before this file */
 
+  /* /assets/atlas-index.js publishes window.SY_INDEX before this file loads, so the
+     country list is written once, from the dataset, and never typed into a template. */
+  var COUNTRY = Array.isArray(w.SY_INDEX) ? w.SY_INDEX : [];
   var INDEX = PAGES.concat(DESKS)
     .map(function (r) { return { href: r[0], label: r[1], group: r[2] }; })
-    .concat(ATLAS.map(function (r) { return { href: r[0], label: r[1] + ' — Money Atlas', group: 'Money Atlas' }; }));
+    .concat(COUNTRY.map(function (r) { return { href: r.href, label: r.label, group: r.group }; }));
 
   function norm(s) {
     return String(s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -87,7 +79,6 @@
   function search(q) {
     var n = norm(q);
     var pool = INDEX;
-    if (Array.isArray(w.SY_INDEX) && w.SY_INDEX.length) { pool = w.SY_INDEX.concat(INDEX); }
     if (!n) { return pool.slice(0, 8); }
     var words = n.split(' ');
     var hits = pool.filter(function (r) {
@@ -204,13 +195,13 @@
       });
       var sec = el('section', 'tb-sheet-group', mPane);
       var h = el('h3', null, sec);
-      h.textContent = 'Money Atlas — ten economies in full';
+      h.textContent = 'Money Atlas — 186 countries in full';
       var ul = el('ul', 'tb-sheet-cols', sec);
-      ATLAS.forEach(function (r) {
+      COUNTRY.forEach(function (r) {
         var li = el('li', null, ul);
         var a = el('a', null, li);
-        a.href = r[0];
-        a.textContent = r[1];
+        a.href = r.href;
+        a.textContent = String(r.label).replace(' \u2014 Money Atlas', '');
       });
       var sec2 = el('section', 'tb-sheet-group', mPane);
       var h2 = el('h3', null, sec2);
