@@ -121,6 +121,11 @@
 
   /* ---------- scroll reveals ---------- */
   var targets = document.querySelectorAll('.pg-sec, .pg-hero, .ft-group, .ft-pub, .ab-sec, .lg-sign');
+  /* no IntersectionObserver, or a reader who prefers reduced motion:
+     reveal now rather than leave the page at opacity 0 */
+  if (!('IntersectionObserver' in window)) {
+    targets.forEach(function (t) { t.classList.add('rv', 'in'); });
+  }
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

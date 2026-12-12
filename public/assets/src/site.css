@@ -372,3 +372,20 @@ html body:not(#syNever) .tb-sheet-group a:focus-visible { background: #FBF3E6; c
   }
   .marquee, .sy-marquee, [class*="marquee"] { animation: none !important; transform: none !important; }
 }
+
+/* ============================================================================
+   R114 — reveal animations must never hide content.
+   1. Print: a page printed mid-animation came out blank in places
+      (.rv opacity 0 was still in the cascade). Content is always visible on paper.
+   2. No-IntersectionObserver environments: reveal everything instead of nothing.
+   ========================================================================== */
+@media print {
+  .rv, .rv.in, [class*="rv-d"] { opacity: 1 !important; transform: none !important;
+    transition: none !important; animation: none !important; }
+  * { animation-delay: 0s !important; transition-delay: 0s !important; }
+  /* second animation system (atlas pages) hides content until it scrolls into view */
+  html.cp-anim .cp-figs, html.cp-anim .cp-rules > div, html.cp-anim .cp-pull,
+  html.cp-anim .cp-out > div, html.cp-anim .cp-src > div, html.cp-anim .cp-big > div,
+  html.cp-anim .cp-flow-row, html.cp-anim .at-switch, html.cp-anim .ab-sec > h2,
+  html.cp-anim .cp-lede, html.cp-anim .cp-bandhead { opacity: 1 !important; transform: none !important; }
+}

@@ -31,7 +31,7 @@
 <body>
 <style id="sy-skip-css">.skip{position:absolute;left:-9999px;top:0;z-index:10000;background:#1B1714;color:#F8F0E3;padding:10px 16px;border-radius:0 0 8px 0;font:600 14px/1.4 system-ui,sans-serif;text-decoration:none}.skip:focus{left:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
 <a class="skip" href="#main">Skip to content</a>
-<main class="sy" id="main">
+<div class="sy">
 <div class="topbar" id="topbar" role="banner">
   <div class="topbar-inner">
     <a aria-label="SCALAR YIELD" class="tb-logo" href="/" title="SCALAR YIELD home">
@@ -73,6 +73,7 @@
     <li><a href="/terms/">Terms of Service</a></li><li><a href="/sitemap/">Index of every page</a></li>
   </ul>
 </nav>
+<main id="main">
 
   <section class="hero legal">
     <div class="hero-in">
@@ -142,7 +143,7 @@
 <div class="cp-bandhead"><span>National income tax bands, applied to taxable income after the allowance · a dash is a band this salary never reaches</span><span>3 of 5 bands reach this salary</span></div>
 <div class="cp-bar" aria-hidden="true"><i class="on" style="flex-grow:11497"><span>0%</span></i><i class="on" style="flex-grow:17818"><span>11%</span></i><i class="on" style="flex-grow:54508"><span>30%</span></i><i class="off" style="flex-grow:96471"><span>41%</span></i><i class="off" style="flex-grow:32453"><span>45%</span></i></div>
 <p class="cp-barkey">Filled bands are taxed on this sample salary; hatched bands are the rest of the national tariff.</p>
-<div class="at-tw"><table class="at-bands"><th scope="col"ead><tr><th scope="col">Band, annual</th><th scope="col" class="r">Rate</th><th scope="col" class="r">Tax from this salary</th></tr></thead><tbody><tr><td data-rate="at 0%">€0–€11,497</td><td class="r rate">0%</td><td class="r"><b>€0</b></td></tr><tr><td data-rate="at 11%">€11,497–€29,315</td><td class="r rate">11%</td><td class="r"><b>€1,960</b></td></tr><tr><td data-rate="at 30%">€29,315–€83,823</td><td class="r rate">30%</td><td class="r"><b>€4,406</b></td></tr><tr class="dim"><td data-rate="at 41%">€83,823–€180,294</td><td class="r rate">41%</td><td class="r"><i>—</i></td></tr><tr class="dim"><td data-rate="at 45%">€180,294–above</td><td class="r rate">45%</td><td class="r"><i>—</i></td></tr></tbody></table></div>
+<div class="at-tw"><table class="at-bands"><thead><tr><th scope="col">Band, annual</th><th scope="col" class="r">Rate</th><th scope="col" class="r">Tax from this salary</th></tr></thead><tbody><tr><td data-rate="at 0%">€0–€11,497</td><td class="r rate">0%</td><td class="r"><b>€0</b></td></tr><tr><td data-rate="at 11%">€11,497–€29,315</td><td class="r rate">11%</td><td class="r"><b>€1,960</b></td></tr><tr><td data-rate="at 30%">€29,315–€83,823</td><td class="r rate">30%</td><td class="r"><b>€4,406</b></td></tr><tr class="dim"><td data-rate="at 41%">€83,823–€180,294</td><td class="r rate">41%</td><td class="r"><i>—</i></td></tr><tr class="dim"><td data-rate="at 45%">€180,294–above</td><td class="r rate">45%</td><td class="r"><i>—</i></td></tr></tbody></table></div>
 <div class="dk-note"><span class="dk-note-k">The allowance</span><p>replaced by the family quotient, not modelled here</p></div><div class="dk-note"><span class="dk-note-k">The one thing to know</span><p>The quotient familial divides income by household parts before the bands apply, so a family with children pays far less than a single person on the same salary. This model assumes one part.</p></div>
 </section>
 <section class="ab-sec"><span class="cp-no">03</span><h2>The worked take-home</h2>
@@ -177,8 +178,7 @@
         </div>
       </div>
 </div>
-</div>
-
+</main>
 <footer class="site-footer">
   <div class="footer-dir">
     <div class="ft-intro">
@@ -235,7 +235,7 @@
   </div>
 </footer>
 
-<div id="end"></main>
+<div id="end"></div>
 
 <script src="../../assets/motion.js" defer></script>
 <script src="../../assets/hero.js" defer></script>
@@ -244,5 +244,5 @@
 <script src="../../assets/atlas-desk.js" defer></script>
 <script src="../../assets/atlas-index.js"></script>
 <script src="../../assets/header-sheets.js" defer></script>
-</body>
+</div></body>
 </html>

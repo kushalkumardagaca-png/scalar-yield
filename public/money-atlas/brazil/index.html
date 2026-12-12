@@ -31,7 +31,7 @@
 <body>
 <style id="sy-skip-css">.skip{position:absolute;left:-9999px;top:0;z-index:10000;background:#1B1714;color:#F8F0E3;padding:10px 16px;border-radius:0 0 8px 0;font:600 14px/1.4 system-ui,sans-serif;text-decoration:none}.skip:focus{left:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
 <a class="skip" href="#main">Skip to content</a>
-<main class="sy" id="main">
+<div class="sy">
 <div class="topbar" id="topbar" role="banner">
   <div class="topbar-inner">
     <a aria-label="SCALAR YIELD" class="tb-logo" href="/" title="SCALAR YIELD home">
@@ -73,6 +73,7 @@
     <li><a href="/terms/">Terms of Service</a></li><li><a href="/sitemap/">Index of every page</a></li>
   </ul>
 </nav>
+<main id="main">
 
   <section class="hero legal">
     <div class="hero-in">
@@ -142,7 +143,7 @@
 <div class="cp-bandhead"><span>National income tax bands, applied to taxable income after the allowance · a dash is a band this salary never reaches</span><span>5 of 5 bands reach this salary</span></div>
 <div class="cp-bar" aria-hidden="true"><i class="on" style="flex-grow:26963"><span>0%</span></i><i class="on" style="flex-grow:6957"><span>7.5%</span></i><i class="on" style="flex-grow:11093"><span>15%</span></i><i class="on" style="flex-grow:10963"><span>22.5%</span></i><i class="on" style="flex-grow:10076"><span>27.5%</span></i></div>
 <p class="cp-barkey">Filled bands are taxed on this sample salary; hatched bands are the rest of the national tariff.</p>
-<div class="at-tw"><table class="at-bands"><th scope="col"ead><tr><th scope="col">Band, annual</th><th scope="col" class="r">Rate</th><th scope="col" class="r">Tax from this salary</th></tr></thead><tbody><tr><td data-rate="at 0%">R$0–R$26,963</td><td class="r rate">0%</td><td class="r"><b>R$0</b></td></tr><tr><td data-rate="at 7.5%">R$26,963–R$33,920</td><td class="r rate">7.5%</td><td class="r"><b>R$522</b></td></tr><tr><td data-rate="at 15%">R$33,920–R$45,013</td><td class="r rate">15%</td><td class="r"><b>R$1,664</b></td></tr><tr><td data-rate="at 22.5%">R$45,013–R$55,976</td><td class="r rate">22.5%</td><td class="r"><b>R$2,467</b></td></tr><tr><td data-rate="at 27.5%">R$55,976–above</td><td class="r rate">27.5%</td><td class="r"><b>R$11,007</b></td></tr></tbody></table></div>
+<div class="at-tw"><table class="at-bands"><thead><tr><th scope="col">Band, annual</th><th scope="col" class="r">Rate</th><th scope="col" class="r">Tax from this salary</th></tr></thead><tbody><tr><td data-rate="at 0%">R$0–R$26,963</td><td class="r rate">0%</td><td class="r"><b>R$0</b></td></tr><tr><td data-rate="at 7.5%">R$26,963–R$33,920</td><td class="r rate">7.5%</td><td class="r"><b>R$522</b></td></tr><tr><td data-rate="at 15%">R$33,920–R$45,013</td><td class="r rate">15%</td><td class="r"><b>R$1,664</b></td></tr><tr><td data-rate="at 22.5%">R$45,013–R$55,976</td><td class="r rate">22.5%</td><td class="r"><b>R$2,467</b></td></tr><tr><td data-rate="at 27.5%">R$55,976–above</td><td class="r rate">27.5%</td><td class="r"><b>R$11,007</b></td></tr></tbody></table></div>
 <div class="dk-note"><span class="dk-note-k">The allowance</span><p>an annual simplified deduction of 16,754.34 is the alternative</p></div><div class="dk-note"><span class="dk-note-k">The one thing to know</span><p>Monthly bands, annualised here, from 0% to 27.5%, with a simplified deduction that most filers on this salary take instead of itemising.</p></div>
 </section>
 <section class="ab-sec"><span class="cp-no">03</span><h2>The worked take-home</h2>
@@ -177,8 +178,7 @@
         </div>
       </div>
 </div>
-</div>
-
+</main>
 <footer class="site-footer">
   <div class="footer-dir">
     <div class="ft-intro">
@@ -235,7 +235,7 @@
   </div>
 </footer>
 
-<div id="end"></main>
+<div id="end"></div>
 
 <script src="../../assets/motion.js" defer></script>
 <script src="../../assets/hero.js" defer></script>
@@ -244,5 +244,5 @@
 <script src="../../assets/atlas-desk.js" defer></script>
 <script src="../../assets/atlas-index.js"></script>
 <script src="../../assets/header-sheets.js" defer></script>
-</body>
+</div></body>
 </html>

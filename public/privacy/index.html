@@ -175,7 +175,7 @@ img{display:block}
     </section>
     <section class="ab-sec">
       <h2>What happens when you open a page</h2>
-      <p>Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision.</p>
+      <p>Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision. The one place a request leaves for another company is the live currency and country lookup on the calculators, disclosed in full further down.</p>
       <p>By using the site you accept the practices described here. If you do not accept them, the site still works — but please do not use it.</p>
 
     </section>
@@ -202,6 +202,12 @@ img{display:block}
     <section class="ab-sec">
       <h2>Measurement and advertising</h2>
       <div class="dk-not"><div class="dk-not-item"><i aria-hidden="true"></i><div><b>No analytics</b><p>No third-party analytics, no session recorder, no heatmap, no experiment platform.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>No ad network</b><p>Nothing is loaded from an advertising domain, and no remarketing tag exists.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>Counts, not profiles</b><p>Hosting-level request totals may be visible as part of running the service. They identify no one.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>Disclosure first</b><p>If advertising is ever enabled, it is disclosed here before it is written in code.</p></div></div></div>
+    </section>
+    <section class="ab-sec">
+      <h2>The two outside services the calculators call</h2>
+      <p>Two features read live data, and both make a request from your browser to a server that is not ours. If you would rather nothing left the page, they simply do not run — every calculator still works without them, on the figure you type.</p>
+      <div class="dk-cols" style="--n:2"><div class="dk-col"><h3>Your country, for the default currency</h3><p>The money desks open on the currency closest to where you are, which means the page asks <b>ipwho.is</b> — and <b>get.geojs.io</b> if that fails — for the country attached to your connection. Those services see your IP address, as any server you contact does. Neither is sent your name, and the answer is held only in memory for that visit.</p></div><div class="dk-col"><h3>Exchange rates, for the live ticker</h3><p>The rates in the ticker are pulled from <b>open.er-api.com</b>, with <b>api.frankfurter.dev</b> as a fallback. These are public rate feeds: the request carries no information about you beyond the IP address the connection already has.</p></div></div>
+      <p>Neither request is made on the articles, the Money Atlas country pages or any calculator you leave untouched. Blocking them in your browser breaks nothing but the live ticker and the pre-filled currency.</p>
     </section>
     <section class="ab-sec">
       <h2>Where the information passes through</h2>
@@ -250,9 +256,10 @@ img{display:block}
     </section>
 
   </div>
-</div>
+
 
 <!-- ============================== FOOTER ============================== -->
+</main>
 <footer class="site-footer">
   <div class="footer-dir">
     <div class="ft-intro">

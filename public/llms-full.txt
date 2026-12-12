@@ -5146,7 +5146,7 @@ In one line
 You should be able to read a financial site without being followed by it. This page lists every piece of information that exists because you visited — and the much longer list of what deliberately does not.
 There is no account, no login, no paywall and no tracker. A policy nobody reads protects nobody, so this one is written to be read.
 What happens when you open a page
-Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision.
+Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision. The one place a request leaves for another company is the live currency and country lookup on the calculators, disclosed in full further down.
 By using the site you accept the practices described here. If you do not accept them, the site still works — but please do not use it.
 What is collected
 IP address Recorded in infrastructure logs so abusive traffic and outages can be diagnosed.
@@ -5177,6 +5177,13 @@ No analytics No third-party analytics, no session recorder, no heatmap, no exper
 No ad network Nothing is loaded from an advertising domain, and no remarketing tag exists.
 Counts, not profiles Hosting-level request totals may be visible as part of running the service. They identify no one.
 Disclosure first If advertising is ever enabled, it is disclosed here before it is written in code.
+The two outside services the calculators call
+Two features read live data, and both make a request from your browser to a server that is not ours. If you would rather nothing left the page, they simply do not run — every calculator still works without them, on the figure you type.
+Your country, for the default currency
+The money desks open on the currency closest to where you are, which means the page asks ipwho.is — and get.geojs.io if that fails — for the country attached to your connection. Those services see your IP address, as any server you contact does. Neither is sent your name, and the answer is held only in memory for that visit.
+Exchange rates, for the live ticker
+The rates in the ticker are pulled from open.er-api.com , with api.frankfurter.dev as a fallback. These are public rate feeds: the request carries no information about you beyond the IP address the connection already has.
+Neither request is made on the articles, the Money Atlas country pages or any calculator you leave untouched. Blocking them in your browser breaks nothing but the live ticker and the pre-filled currency.
 Where the information passes through
 Hosting and delivery
 Pages are served from a global delivery network, which terminates every request and sees the technical data above.
