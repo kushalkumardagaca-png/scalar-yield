@@ -10,9 +10,10 @@ Source: https://scalar-yield.pages.dev · Compiled from the live pages · Englis
 
 https://scalar-yield.pages.dev/about/
 
-About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga. What it covers, how it is made, and the standards every page is held to.
+About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga.
 
 About Us — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Clarity for every money move
@@ -90,13 +91,13 @@ the working, always shown
 Clarity for every money move
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Clarity for every money move
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Why the site exists
@@ -193,6 +194,7 @@ https://scalar-yield.pages.dev/articles/
 Daily Articles at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
 Daily Articles — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Evergreen, and trending
@@ -238,13 +240,13 @@ the working, always shown
 Evergreen, and trending
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Evergreen, and trending
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 What this desk will be
@@ -280,6 +282,8 @@ https://scalar-yield.pages.dev/calculators/annuity/
 Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Annuity Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 why pensions sleep
@@ -324,13 +328,13 @@ the working, always shown
 why pensions sleep
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 why pensions sleep
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -395,9 +399,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/budget-planner/
 
-Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, and see what is left. Formula shown, currency picker, nothing stored. Education, never advice.
+Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, and see what is left. Formula shown, currency picker, nothing stored.
 
 Budget Planner — 50/30/20 — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 every rupee gets a job
@@ -442,13 +448,13 @@ the working, always shown
 every rupee gets a job
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 every rupee gets a job
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -514,9 +520,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/country-rates/
 
-Country Rates & Schemes: Policy, deposit and lending rates for all 186 economies in the atlas. Formula shown, currency picker, nothing stored. Education, never advice.
+Country Rates & Schemes: Policy, deposit and lending rates for all 186 economies in the atlas. Formula shown, currency picker, nothing stored.
 
 Country Rates & Schemes — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 your country, your rates
@@ -562,13 +570,13 @@ the working, always shown
 your country, your rates
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 your country, your rates
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -644,9 +652,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/credit-card-payoff/
 
-Credit Card Payoff Calculator: How many months a balance needs, and what the interest really costs. Formula shown, currency picker, nothing stored. Education, never advice.
+Credit Card Payoff Calculator: How many months a balance needs, and what the interest really costs. Formula shown, currency picker, nothing stored.
 
 Credit Card Payoff Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 stop feeding the card
@@ -691,13 +701,13 @@ the working, always shown
 stop feeding the card
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 stop feeding the card
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -763,9 +773,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/emergency-fund/
 
-Emergency Fund Calculator: The size of the buffer that keeps a bad month from becoming debt. Formula shown, currency picker, nothing stored. Education, never advice.
+Emergency Fund Calculator: The size of the buffer that keeps a bad month from becoming debt. Formula shown, currency picker, nothing stored.
 
 Emergency Fund Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 sleep-at-night money
@@ -810,13 +822,13 @@ the working, always shown
 sleep-at-night money
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 sleep-at-night money
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -881,9 +893,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/
 
-Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place. Ev Formula shown, currency picker, nothing stored.
+Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place.
 
 Personal Calculators — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Free · no sign-up · no storage
@@ -927,13 +941,13 @@ the working, always shown
 Free · no sign-up · no storage
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Free · no sign-up · no storage
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Every figure in
@@ -1235,7 +1249,7 @@ Textbook formulas
 The same formulas printed in CFA, CA and banking literature — nothing hidden, nothing invented.
 Your currency
 Each desk carries its own currency picker, so every number speaks your money's language.
-Nothing stored
+No data sold
 No account, no upload, no analytics on inputs. Every calculation runs inside your browser.
 Correctable
 If a desk is wrong, a correction is dated and published on the page itself.
@@ -1252,9 +1266,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/inflation/
 
-Inflation Calculator: What something will cost later, and what today’s money will buy then. Formula shown, currency picker, nothing stored. Education, never advice.
+Inflation Calculator: What something will cost later, and what today’s money will buy then. Formula shown, currency picker, nothing stored.
 
 Inflation Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 the silent thief
@@ -1299,13 +1315,13 @@ the working, always shown
 the silent thief
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 the silent thief
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1379,9 +1395,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/interest-income/
 
-Interest Income Calculator: Maturity value of a deposit under any compounding frequency. Formula shown, currency picker, nothing stored. Education, never advice.
+Interest Income Calculator: Maturity value of a deposit under any compounding frequency. Formula shown, currency picker, nothing stored.
 
 Interest Income Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 ask about compounding
@@ -1426,13 +1444,13 @@ the working, always shown
 ask about compounding
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 ask about compounding
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1494,9 +1512,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/loan-affordability/
 
-How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly payment can carry. Formula shown, currency picker, nothing stored. Education, never advice.
+How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly payment can carry. Formula shown, currency picker, nothing stored.
 
 How Much Can I Borrow? — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 know your ceiling
@@ -1541,13 +1561,13 @@ the working, always shown
 know your ceiling
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 know your ceiling
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1613,9 +1633,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/loan-emi/
 
-Loan EMI Calculator: Monthly instalment, total interest and the exact date the loan ends. Formula shown, currency picker, nothing stored. Education, never advice.
+Loan EMI Calculator: Monthly instalment, total interest and the exact date the loan ends. Formula shown, currency picker, nothing stored.
 
 Loan EMI Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 every loan type
@@ -1659,13 +1681,13 @@ the working, always shown
 every loan type
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 every loan type
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1733,6 +1755,8 @@ https://scalar-yield.pages.dev/calculators/lump-sum/
 Lump Sum Calculator: What one deposit becomes when it is left alone for years. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Lump Sum Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 patience, compounded
@@ -1777,13 +1801,13 @@ the working, always shown
 patience, compounded
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 patience, compounded
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1849,9 +1873,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/prepayment/
 
-Loan Prepayment Calculator: What one extra payment a month does to the interest and the finish date. Formula shown, currency picker, nothing stored. Education, never advice.
+Loan Prepayment Calculator: What one extra payment a month does to the interest and the finish date. Formula shown, currency picker, nothing stored.
 
 Loan Prepayment Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 small extra, huge save
@@ -1896,13 +1922,13 @@ the working, always shown
 small extra, huge save
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 small extra, huge save
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -1969,9 +1995,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/retirement/
 
-Retirement Corpus Calculator: The corpus you need, and the monthly SIP that builds it. Formula shown, currency picker, nothing stored. Education, never advice.
+Retirement Corpus Calculator: The corpus you need, and the monthly SIP that builds it. Formula shown, currency picker, nothing stored.
 
 Retirement Corpus Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 future you says thanks
@@ -2016,13 +2044,13 @@ the working, always shown
 future you says thanks
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 future you says thanks
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2090,9 +2118,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/savings-goal/
 
-Savings Goal Calculator: The exact monthly amount that lands a target by a given date. Formula shown, currency picker, nothing stored. Education, never advice.
+Savings Goal Calculator: The exact monthly amount that lands a target by a given date. Formula shown, currency picker, nothing stored.
 
 Savings Goal Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 work backwards
@@ -2137,13 +2167,13 @@ the working, always shown
 work backwards
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 work backwards
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2208,9 +2238,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/calculators/sip/
 
-SIP Calculator: What a fixed monthly investment becomes, and how much of it is growth. Formula shown, currency picker, nothing stored. Education, never advice.
+SIP Calculator: What a fixed monthly investment becomes, and how much of it is growth. Formula shown, currency picker, nothing stored.
 
 SIP Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 the quiet wealth machine
@@ -2255,13 +2287,13 @@ the working, always shown
 the quiet wealth machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 the quiet wealth machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2329,6 +2361,8 @@ https://scalar-yield.pages.dev/calculators/swp/
 SWP Calculator: What survives when you withdraw a fixed amount every month. Formula shown, currency picker, nothing stored. Education, never advice.
 
 SWP Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 a salary from your corpus
@@ -2373,13 +2407,13 @@ the working, always shown
 a salary from your corpus
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 a salary from your corpus
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2449,6 +2483,7 @@ https://scalar-yield.pages.dev/commodities/
 Commodities at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
 Commodities — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 One hundred and eighteen series
@@ -2494,13 +2529,13 @@ the working, always shown
 One hundred and eighteen series
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 One hundred and eighteen series
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 What this desk will be
@@ -2537,9 +2572,10 @@ Write to the desk
 
 https://scalar-yield.pages.dev/contact/
 
-Contact Scalar Yield and its publisher: questions, corrections, calculator issues, privacy requests and press. One inbox — scalaryield.official@gmail.com — no forms, no sales desk.
+Contact Scalar Yield and its publisher: questions, corrections, calculator issues, privacy requests and press.
 
 Contact Us — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Corrections jump the queue
@@ -2591,13 +2627,13 @@ the working, always shown
 Corrections jump the queue
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Corrections jump the queue
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 About Us Financial Disclaimer Privacy Policy Terms & Conditions
@@ -2670,9 +2706,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/corporate-calculators/break-even/
 
-Break-Even Calculator: Units and revenue needed before the business stops losing money. Formula shown, currency picker, nothing stored. Education, never advice.
+Break-Even Calculator: Units and revenue needed before the business stops losing money. Formula shown, currency picker, nothing stored.
 
 Break-Even Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 where losses end
@@ -2717,13 +2755,13 @@ the working, always shown
 where losses end
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 where losses end
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2792,6 +2830,8 @@ https://scalar-yield.pages.dev/corporate-calculators/burn-runway/
 Burn Rate & Runway Calculator: Months of cash left, and the month it reaches zero. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Burn Rate & Runway Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 startup oxygen
@@ -2836,13 +2876,13 @@ the working, always shown
 startup oxygen
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 startup oxygen
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -2907,9 +2947,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/corporate-calculators/business-loan-emi/
 
-Business Loan EMI Calculator: EMI, interest and the true cost once the processing fee is counted. Formula shown, currency picker, nothing stored. Education, never advice.
+Business Loan EMI Calculator: EMI, interest and the true cost once the processing fee is counted. Formula shown, currency picker, nothing stored.
 
 Business Loan EMI Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 fund the machine
@@ -2954,13 +2996,13 @@ the working, always shown
 fund the machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 fund the machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3030,6 +3072,8 @@ https://scalar-yield.pages.dev/corporate-calculators/cagr/
 CAGR Calculator: The single annual rate that turns a start value into an end value. Formula shown, currency picker, nothing stored. Education, never advice.
 
 CAGR Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 growth, decanted
@@ -3074,13 +3118,13 @@ the working, always shown
 growth, decanted
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 growth, decanted
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3148,6 +3192,8 @@ https://scalar-yield.pages.dev/corporate-calculators/formula-shelf/
 The Formula Shelf: Every formula on this desk, printed on one page. Formula shown, currency picker, nothing stored. Education, never advice.
 
 The Formula Shelf — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 every desk’s maths
@@ -3192,13 +3238,13 @@ the working, always shown
 every desk’s maths
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 every desk’s maths
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3262,9 +3308,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/corporate-calculators/
 
-Twelve free corporate-finance calculators, with the working shown. Twelve desks cover the numbers a business keeps getting asked about: break-even, ma Formula shown, currency picker, nothing stored.
+Twelve free corporate-finance calculators, with the working shown. Twelve desks cover the numbers a business keeps getting asked about: break-even.
 
 For Corporates — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Free · no sign-up · no storage
@@ -3309,13 +3357,13 @@ the working, always shown
 Free · no sign-up · no storage
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Free · no sign-up · no storage
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Every figure in
@@ -3560,7 +3608,7 @@ Textbook formulas
 The same formulas printed in CFA, CA and banking literature — nothing hidden, nothing invented.
 Your currency
 Each desk carries its own currency picker, so every number speaks your money's language.
-Nothing stored
+No data sold
 No account, no upload, no analytics on inputs. Every calculation runs inside your browser.
 Correctable
 If a desk is wrong, a correction is dated and published on the page itself.
@@ -3577,9 +3625,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/corporate-calculators/inventory-eoq/
 
-Inventory & EOQ Calculator: The order quantity that minimises ordering plus holding cost. Formula shown, currency picker, nothing stored. Education, never advice.
+Inventory & EOQ Calculator: The order quantity that minimises ordering plus holding cost. Formula shown, currency picker, nothing stored.
 
 Inventory & EOQ Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 order just right
@@ -3624,13 +3674,13 @@ the working, always shown
 order just right
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 order just right
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3698,6 +3748,8 @@ https://scalar-yield.pages.dev/corporate-calculators/ltv-cac/
 LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire. Formula shown, currency picker, nothing stored. Education, never advice.
 
 LTV : CAC Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 unit economics
@@ -3742,13 +3794,13 @@ the working, always shown
 unit economics
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 unit economics
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3813,6 +3865,8 @@ https://scalar-yield.pages.dev/corporate-calculators/markup-margin/
 Markup ↔ Margin Converter: Convert a markup into the margin it actually represents. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Markup ↔ Margin Converter — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 price with intent
@@ -3857,13 +3911,13 @@ the working, always shown
 price with intent
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 price with intent
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -3927,9 +3981,11 @@ Write to the desk
 
 https://scalar-yield.pages.dev/corporate-calculators/npv-irr/
 
-NPV, IRR & Payback Calculator: Three answers to one capital decision: worth, return and speed. Formula shown, currency picker, nothing stored. Education, never advice.
+NPV, IRR & Payback Calculator: Three answers to one capital decision: worth, return and speed. Formula shown, currency picker, nothing stored.
 
 NPV, IRR & Payback Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 the analyst’s yardstick
@@ -3974,13 +4030,13 @@ the working, always shown
 the analyst’s yardstick
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 the analyst’s yardstick
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -4053,6 +4109,8 @@ https://scalar-yield.pages.dev/corporate-calculators/profit-margins/
 Profit & Margin Calculator: Gross, operating and net margin from one set of numbers. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Profit & Margin Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 the health report
@@ -4097,13 +4155,13 @@ the working, always shown
 the health report
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 the health report
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -4173,6 +4231,8 @@ https://scalar-yield.pages.dev/corporate-calculators/roce-roe-roa/
 ROCE, ROE & ROA Calculator: Three lenses on whether the business earns its keep. Formula shown, currency picker, nothing stored. Education, never advice.
 
 ROCE, ROE & ROA Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 return on the machine
@@ -4217,13 +4277,13 @@ the working, always shown
 return on the machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 return on the machine
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -4294,6 +4354,8 @@ https://scalar-yield.pages.dev/corporate-calculators/valuation/
 Business Valuation Calculator: Two defensible methods, priced side by side. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Business Valuation Calculator — Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 what is it worth?
@@ -4338,13 +4400,13 @@ the working, always shown
 what is it worth?
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 what is it worth?
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Your money
@@ -4414,6 +4476,7 @@ https://scalar-yield.pages.dev/disclaimer/
 Financial disclaimer for Scalar Yield: education, not advice. Scope, illustrations, risk, sources, corrections, independence and the limits of liability.
 
 Financial Disclaimer — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Read before you act
@@ -4464,13 +4527,13 @@ the working, always shown
 Read before you act
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Read before you act
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Before anything else
@@ -4566,6 +4629,8 @@ https://scalar-yield.pages.dev/
 Scalar Yield — the complete financial hub: instruments, prices, news and calculators.
 
 Scalar Yield
+This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Clarity for every money move
@@ -4643,13 +4708,13 @@ the working, always shown
 Clarity for every money move
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Clarity for every money move
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Where to go next
@@ -4695,6 +4760,7 @@ https://scalar-yield.pages.dev/instruments/
 Instruments at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
 Instruments — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 One hundred and eighty-seven thousand
@@ -4741,13 +4807,13 @@ the working, always shown
 One hundred and eighty-seven thousand
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 One hundred and eighty-seven thousand
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 What this desk will be
@@ -4780,13 +4846,14 @@ Write to the desk
 
 ---
 
-## Money Atlas — 186 economies, 16 measures, policy rate to take-home · Scalar Yield
+## Money Atlas — 186 economies, 16 measures · Scalar Yield
 
 https://scalar-yield.pages.dev/money-atlas/
 
-The Country Money Atlas at Scalar Yield: 186 economies compared on 16 measures — policy rate, inflation, deposit and lending rates, real return, bond yields, GDP per head, growth, unemployment and more. Pick your country, keep India beside it.
+The Country Money Atlas at Scalar Yield: 186 economies compared on 16 measures — policy rate, inflation, deposit and lending rates, real return, bond yields.
 
-Money Atlas — 186 economies, 16 measures, policy rate to take-home · Scalar Yield
+Money Atlas — 186 economies, 16 measures · Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Money Atlas
@@ -4833,13 +4900,13 @@ the working, always shown
 Money Atlas
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Money Atlas
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Thirty largest economies, side by side
@@ -4917,6 +4984,7 @@ https://scalar-yield.pages.dev/news/
 Daily News at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
 Daily News — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 The daily file
@@ -4964,13 +5032,13 @@ the working, always shown
 The daily file
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 The daily file
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 What this desk will be
@@ -5007,9 +5075,10 @@ Write to the desk
 
 https://scalar-yield.pages.dev/privacy/
 
-Scalar Yield privacy policy: no account, no login, no tracking. What little is logged, why it exists, who processes it, how long it is kept, and how to have it deleted.
+Scalar Yield privacy policy: no account, no login, no tracking. What little is logged, why it exists, who processes it, how long it is kept.
 
 Privacy Policy — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Plain language, no small print
@@ -5019,7 +5088,7 @@ Applies to every page
 Stance education, not advice
 Reviewed 5 November 2026
 Governed by Indian law
-Cookies none for tracking
+Cookies none unless you allow analytics
 Data sold never
 Nothing to sign up for
 Nothing to delete on request
@@ -5064,13 +5133,13 @@ the working, always shown
 Plain language, no small print
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Plain language, no small print
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 In one line
@@ -5101,7 +5170,7 @@ Store calculator inputs anywhere
 Email you because you visited
 If a page ever asks for a bank credential, a one-time code or a payment, it is not part of Scalar Yield — close it and, if you can, report it to the address at the end of this page.
 Cookies and local storage
-Scalar Yield sets no advertising cookies, no analytics cookies and no tracking cookies , and writes nothing to your browser's storage to remember you between visits. That is why there is no cookie-consent wall: there is nothing to consent to.
+Scalar Yield sets no advertising cookies and no tracking cookies . There is one optional measurement tool, Google Analytics, and it only loads if you press “Allow analytics” on the banner. If you press “No thanks”, nothing is loaded at all — no cookie, no script, no ping. You can change your mind any time with the Privacy choices link in the footer, which reopens the same banner.
 One exception sits outside this publication's control. The hosting and content-delivery network may set a short-lived security cookie that helps distinguish real browsers from automated attacks. It is functional, contains no browsing history and is not readable by any other site. A privacy extension that blocks it may make a page refuse to load — that is the security check doing its job.
 Measurement and advertising
 No analytics No third-party analytics, no session recorder, no heatmap, no experiment platform.
@@ -5152,9 +5221,10 @@ Write to the desk
 
 https://scalar-yield.pages.dev/terms/
 
-Terms and conditions for Scalar Yield: free to read, licensed not transferred. Acceptable use, intellectual property, calculators, liability and governing law.
+Terms and conditions for Scalar Yield: free to read, licensed not transferred. Acceptable use, intellectual property, calculators.
 
 Terms & Conditions — Scalar Yield
+Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 Short by design
@@ -5207,13 +5277,13 @@ the working, always shown
 Short by design
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 Short by design
 Every figure dated
 Every source named
-Nothing stored
+No data sold
 Education, not advice
 Published when checked
 The agreement
@@ -5283,190 +5353,190 @@ Write to the desk
 
 187 country pages. Each row: country, URL, headline figures as printed.
 
-- **Afghanistan** — https://scalar-yield.pages.dev/money-atlas/afghanistan/ — Afghanistan in the Money Atlas: policy rate 4.60%, inflation -6.6%, lending at 14.8% and output per head of $417. Sourced, dated, and shown beside the other 185 economies.
-- **Albania** — https://scalar-yield.pages.dev/money-atlas/albania/ — Albania in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 6.4% and output per head of $12,998. Sourced, dated, and shown beside the other 185 economies.
-- **Algeria** — https://scalar-yield.pages.dev/money-atlas/algeria/ — Algeria in the Money Atlas: policy rate 4.60%, inflation 1.4%, lending at 8.0% and output per head of $6,051. Sourced, dated, and shown beside the other 185 economies.
-- **Angola** — https://scalar-yield.pages.dev/money-atlas/angola/ — Angola in the Money Atlas: policy rate 8.38%, inflation 20.2%, lending at 19.4% and output per head of $3,129. Sourced, dated, and shown beside the other 185 economies.
-- **Antigua and Barbuda** — https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/ — Antigua and Barbuda in the Money Atlas: policy rate 8.38%, inflation 1.4%, lending at 6.4% and output per head of $24,819. Sourced, dated, and shown beside the other 185 economies.
-- **Argentina** — https://scalar-yield.pages.dev/money-atlas/argentina/ — Argentina in the Money Atlas: policy rate 35.00%, inflation 219.9%, lending at 46.0% and output per head of $14,898. Sourced, dated, and shown beside the other 185 economies.
-- **Armenia** — https://scalar-yield.pages.dev/money-atlas/armenia/ — Armenia in the Money Atlas: policy rate 2.75%, inflation 3.3%, lending at 13.8% and output per head of $9,474. Sourced, dated, and shown beside the other 185 economies.
-- **Aruba** — https://scalar-yield.pages.dev/money-atlas/aruba/ — Aruba in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 5.8% and output per head of $38,591. Sourced, dated, and shown beside the other 185 economies.
-- **Australia** — https://scalar-yield.pages.dev/money-atlas/australia/ — Australia in the Money Atlas: policy rate 3.60%, inflation 2.9%, lending at 5.1% and output per head of $65,130. Sourced, dated, and shown beside the other 185 economies.
-- **Austria** — https://scalar-yield.pages.dev/money-atlas/austria/ — Austria in the Money Atlas: policy rate 3.00%, inflation 3.5%, lending at 6.7% and output per head of $62,930. Sourced, dated, and shown beside the other 185 economies.
-- **Azerbaijan** — https://scalar-yield.pages.dev/money-atlas/azerbaijan/ — Azerbaijan in the Money Atlas: policy rate 2.75%, inflation 5.6%, lending at 15.3% and output per head of $7,411. Sourced, dated, and shown beside the other 185 economies.
-- **Bahrain** — https://scalar-yield.pages.dev/money-atlas/bahrain/ — Bahrain in the Money Atlas: policy rate 4.75%, inflation -0.1%, lending at 5.2% and output per head of $30,597. Sourced, dated, and shown beside the other 185 economies.
-- **Bangladesh** — https://scalar-yield.pages.dev/money-atlas/bangladesh/ — Bangladesh in the Money Atlas: policy rate 10.00%, inflation 8.8%, lending at 8.6% and output per head of $2,597. Sourced, dated, and shown beside the other 185 economies.
-- **Barbados** — https://scalar-yield.pages.dev/money-atlas/barbados/ — Barbados in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 8.1% and output per head of $28,365. Sourced, dated, and shown beside the other 185 economies.
-- **Belarus** — https://scalar-yield.pages.dev/money-atlas/belarus/ — Belarus in the Money Atlas: policy rate 2.75%, inflation 6.6%, lending at 10.9% and output per head of $10,279. Sourced, dated, and shown beside the other 185 economies.
-- **Belgium** — https://scalar-yield.pages.dev/money-atlas/belgium/ — Belgium in the Money Atlas: policy rate 2.65%, inflation 2.5%, lending at 6.7% and output per head of $60,750. Sourced, dated, and shown beside the other 185 economies.
-- **Belize** — https://scalar-yield.pages.dev/money-atlas/belize/ — Belize in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 8.5% and output per head of $7,865. Sourced, dated, and shown beside the other 185 economies.
-- **Benin** — https://scalar-yield.pages.dev/money-atlas/benin/ — Benin in the Money Atlas: policy rate 3.50%, inflation 1.1%, lending at 6.2% and output per head of $1,658. Sourced, dated, and shown beside the other 185 economies.
-- **Bhutan** — https://scalar-yield.pages.dev/money-atlas/bhutan/ — Bhutan in the Money Atlas: policy rate 6.75%, inflation 3.6%, lending at 11.8% and output per head of $4,493. Sourced, dated, and shown beside the other 185 economies.
-- **Bolivia** — https://scalar-yield.pages.dev/money-atlas/bolivia/ — Bolivia in the Money Atlas: policy rate 8.38%, inflation 19.5%, lending at 10.2% and output per head of $5,148. Sourced, dated, and shown beside the other 185 economies.
-- **Bosnia and Herzegovina** — https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/ — Bosnia and Herzegovina in the Money Atlas: policy rate 2.75%, inflation 4.0%, lending at 4.1% and output per head of $10,382. Sourced, dated, and shown beside the other 185 economies.
-- **Botswana** — https://scalar-yield.pages.dev/money-atlas/botswana/ — Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778. Sourced, dated, and shown beside the other 185 economies.
-- **Brazil** — https://scalar-yield.pages.dev/money-atlas/brazil/ — Money Atlas: Brazil. Policy rate 13.75%, inflation 4.6% for October 2026, national tax bands and a worked take-home on a salary of R$96,000. Every figure dated and sourced.
-- **Brunei Darussalam** — https://scalar-yield.pages.dev/money-atlas/brunei/ — Brunei Darussalam in the Money Atlas: policy rate 3.00%, inflation -0.3%, lending at 5.5% and output per head of $32,235. Sourced, dated, and shown beside the other 185 economies.
-- **Bulgaria** — https://scalar-yield.pages.dev/money-atlas/bulgaria/ — Bulgaria in the Money Atlas: policy rate 1.81%, inflation 4.6%, lending at 4.2% and output per head of $20,328. Sourced, dated, and shown beside the other 185 economies.
-- **Burkina Faso** — https://scalar-yield.pages.dev/money-atlas/burkina-faso/ — Burkina Faso in the Money Atlas: policy rate 3.50%, inflation -0.6%, lending at 6.2% and output per head of $1,148. Sourced, dated, and shown beside the other 185 economies.
-- **Burundi** — https://scalar-yield.pages.dev/money-atlas/burundi/ — Burundi in the Money Atlas: policy rate 8.38%, inflation 34.1%, lending at 12.4% and output per head of $234. Sourced, dated, and shown beside the other 185 economies.
-- **Cabo Verde** — https://scalar-yield.pages.dev/money-atlas/cabo-verde/ — Cabo Verde in the Money Atlas: policy rate 8.38%, inflation 2.3%, lending at 7.7% and output per head of $5,796. Sourced, dated, and shown beside the other 185 economies.
-- **Cambodia** — https://scalar-yield.pages.dev/money-atlas/cambodia/ — Cambodia in the Money Atlas: policy rate 3.00%, inflation 2.4%, lending at 5.5% and output per head of $2,872. Sourced, dated, and shown beside the other 185 economies.
-- **Cameroon** — https://scalar-yield.pages.dev/money-atlas/cameroon/ — Cameroon in the Money Atlas: policy rate 4.50%, inflation 3.4%, lending at 11.8% and output per head of $1,972. Sourced, dated, and shown beside the other 185 economies.
-- **Canada** — https://scalar-yield.pages.dev/money-atlas/canada/ — Canada in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 2.7% and output per head of $55,698. Sourced, dated, and shown beside the other 185 economies.
-- **Central African Republic** — https://scalar-yield.pages.dev/money-atlas/central-african-republic/ — Central African Republic in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 11.8% and output per head of $556. Sourced, dated, and shown beside the other 185 economies.
-- **Chad** — https://scalar-yield.pages.dev/money-atlas/chad/ — Chad in the Money Atlas: policy rate 4.50%, inflation -3.9%, lending at 11.8% and output per head of $1,022. Sourced, dated, and shown beside the other 185 economies.
-- **Chile** — https://scalar-yield.pages.dev/money-atlas/chile/ — Chile in the Money Atlas: policy rate 4.75%, inflation 4.2%, lending at 4.2% and output per head of $17,995. Sourced, dated, and shown beside the other 185 economies.
-- **China** — https://scalar-yield.pages.dev/money-atlas/china/ — Money Atlas: China. Policy rate 3.00%, inflation 0.7% for October 2026, national tax bands and a worked take-home on a salary of ¥180,000. Every figure dated and sourced.
-- **Colombia** — https://scalar-yield.pages.dev/money-atlas/colombia/ — Colombia in the Money Atlas: policy rate 9.25%, inflation 5.1%, lending at 14.3% and output per head of $8,562. Sourced, dated, and shown beside the other 185 economies.
-- **Comoros** — https://scalar-yield.pages.dev/money-atlas/comoros/ — Comoros in the Money Atlas: policy rate 8.38%, inflation 3.2%, lending at 8.0% and output per head of $2,056. Sourced, dated, and shown beside the other 185 economies.
-- **Costa Rica** — https://scalar-yield.pages.dev/money-atlas/costa-rica/ — Costa Rica in the Money Atlas: policy rate 8.38%, inflation -0.1%, lending at 6.9% and output per head of $19,970. Sourced, dated, and shown beside the other 185 economies.
-- **Cote d'Ivoire** — https://scalar-yield.pages.dev/money-atlas/cote-divoire/ — Cote d'Ivoire in the Money Atlas: policy rate 3.50%, inflation 0.1%, lending at 5.3% and output per head of $3,050. Sourced, dated, and shown beside the other 185 economies.
-- **Croatia** — https://scalar-yield.pages.dev/money-atlas/croatia/ — Croatia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 8.6% and output per head of $27,104. Sourced, dated, and shown beside the other 185 economies.
-- **Curacao** — https://scalar-yield.pages.dev/money-atlas/curacao/ — Curacao in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 8.6% and output per head of $22,833. Sourced, dated, and shown beside the other 185 economies.
-- **Cyprus** — https://scalar-yield.pages.dev/money-atlas/cyprus/ — Cyprus in the Money Atlas: policy rate 2.65%, inflation 0.1%, lending at 6.7% and output per head of $41,783. Sourced, dated, and shown beside the other 185 economies.
-- **Czechia** — https://scalar-yield.pages.dev/money-atlas/czechia/ — Czechia in the Money Atlas: policy rate 3.50%, inflation 2.5%, lending at 4.7% and output per head of $35,917. Sourced, dated, and shown beside the other 185 economies.
-- **Denmark** — https://scalar-yield.pages.dev/money-atlas/denmark/ — Denmark in the Money Atlas: policy rate 1.60%, inflation 1.9%, lending at 6.7% and output per head of $76,970. Sourced, dated, and shown beside the other 185 economies.
+- **Afghanistan** — https://scalar-yield.pages.dev/money-atlas/afghanistan/ — Afghanistan in the Money Atlas: policy rate 4.60%, inflation -6.6%, lending at 14.8% and output per head of $417.
+- **Albania** — https://scalar-yield.pages.dev/money-atlas/albania/ — Albania in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 6.4% and output per head of $12,998.
+- **Algeria** — https://scalar-yield.pages.dev/money-atlas/algeria/ — Algeria in the Money Atlas: policy rate 4.60%, inflation 1.4%, lending at 8.0% and output per head of $6,051.
+- **Angola** — https://scalar-yield.pages.dev/money-atlas/angola/ — Angola in the Money Atlas: policy rate 8.38%, inflation 20.2%, lending at 19.4% and output per head of $3,129.
+- **Antigua and Barbuda** — https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/ — Antigua and Barbuda in the Money Atlas: policy rate 8.38%, inflation 1.4%, lending at 6.4% and output per head of $24,819.
+- **Argentina** — https://scalar-yield.pages.dev/money-atlas/argentina/ — Argentina in the Money Atlas: policy rate 35.00%, inflation 219.9%, lending at 46.0% and output per head of $14,898.
+- **Armenia** — https://scalar-yield.pages.dev/money-atlas/armenia/ — Armenia in the Money Atlas: policy rate 2.75%, inflation 3.3%, lending at 13.8% and output per head of $9,474.
+- **Aruba** — https://scalar-yield.pages.dev/money-atlas/aruba/ — Aruba in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 5.8% and output per head of $38,591.
+- **Australia** — https://scalar-yield.pages.dev/money-atlas/australia/ — Australia in the Money Atlas: policy rate 3.60%, inflation 2.9%, lending at 5.1% and output per head of $65,130.
+- **Austria** — https://scalar-yield.pages.dev/money-atlas/austria/ — Austria in the Money Atlas: policy rate 3.00%, inflation 3.5%, lending at 6.7% and output per head of $62,930.
+- **Azerbaijan** — https://scalar-yield.pages.dev/money-atlas/azerbaijan/ — Azerbaijan in the Money Atlas: policy rate 2.75%, inflation 5.6%, lending at 15.3% and output per head of $7,411.
+- **Bahrain** — https://scalar-yield.pages.dev/money-atlas/bahrain/ — Bahrain in the Money Atlas: policy rate 4.75%, inflation -0.1%, lending at 5.2% and output per head of $30,597.
+- **Bangladesh** — https://scalar-yield.pages.dev/money-atlas/bangladesh/ — Bangladesh in the Money Atlas: policy rate 10.00%, inflation 8.8%, lending at 8.6% and output per head of $2,597.
+- **Barbados** — https://scalar-yield.pages.dev/money-atlas/barbados/ — Barbados in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 8.1% and output per head of $28,365.
+- **Belarus** — https://scalar-yield.pages.dev/money-atlas/belarus/ — Belarus in the Money Atlas: policy rate 2.75%, inflation 6.6%, lending at 10.9% and output per head of $10,279.
+- **Belgium** — https://scalar-yield.pages.dev/money-atlas/belgium/ — Belgium in the Money Atlas: policy rate 2.65%, inflation 2.5%, lending at 6.7% and output per head of $60,750.
+- **Belize** — https://scalar-yield.pages.dev/money-atlas/belize/ — Belize in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 8.5% and output per head of $7,865.
+- **Benin** — https://scalar-yield.pages.dev/money-atlas/benin/ — Benin in the Money Atlas: policy rate 3.50%, inflation 1.1%, lending at 6.2% and output per head of $1,658.
+- **Bhutan** — https://scalar-yield.pages.dev/money-atlas/bhutan/ — Bhutan in the Money Atlas: policy rate 6.75%, inflation 3.6%, lending at 11.8% and output per head of $4,493.
+- **Bolivia** — https://scalar-yield.pages.dev/money-atlas/bolivia/ — Bolivia in the Money Atlas: policy rate 8.38%, inflation 19.5%, lending at 10.2% and output per head of $5,148.
+- **Bosnia and Herzegovina** — https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/ — Bosnia and Herzegovina in the Money Atlas: policy rate 2.75%, inflation 4.0%, lending at 4.1% and output per head of $10,382.
+- **Botswana** — https://scalar-yield.pages.dev/money-atlas/botswana/ — Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778.
+- **Brazil** — https://scalar-yield.pages.dev/money-atlas/brazil/ — Money Atlas: Brazil. Policy rate 13.75%, inflation 4.6% for October 2026, national tax bands and a worked take-home on a salary of R$96,000.
+- **Brunei Darussalam** — https://scalar-yield.pages.dev/money-atlas/brunei/ — Brunei Darussalam in the Money Atlas: policy rate 3.00%, inflation -0.3%, lending at 5.5% and output per head of $32,235.
+- **Bulgaria** — https://scalar-yield.pages.dev/money-atlas/bulgaria/ — Bulgaria in the Money Atlas: policy rate 1.81%, inflation 4.6%, lending at 4.2% and output per head of $20,328.
+- **Burkina Faso** — https://scalar-yield.pages.dev/money-atlas/burkina-faso/ — Burkina Faso in the Money Atlas: policy rate 3.50%, inflation -0.6%, lending at 6.2% and output per head of $1,148.
+- **Burundi** — https://scalar-yield.pages.dev/money-atlas/burundi/ — Burundi in the Money Atlas: policy rate 8.38%, inflation 34.1%, lending at 12.4% and output per head of $234.
+- **Cabo Verde** — https://scalar-yield.pages.dev/money-atlas/cabo-verde/ — Cabo Verde in the Money Atlas: policy rate 8.38%, inflation 2.3%, lending at 7.7% and output per head of $5,796.
+- **Cambodia** — https://scalar-yield.pages.dev/money-atlas/cambodia/ — Cambodia in the Money Atlas: policy rate 3.00%, inflation 2.4%, lending at 5.5% and output per head of $2,872.
+- **Cameroon** — https://scalar-yield.pages.dev/money-atlas/cameroon/ — Cameroon in the Money Atlas: policy rate 4.50%, inflation 3.4%, lending at 11.8% and output per head of $1,972.
+- **Canada** — https://scalar-yield.pages.dev/money-atlas/canada/ — Canada in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 2.7% and output per head of $55,698.
+- **Central African Republic** — https://scalar-yield.pages.dev/money-atlas/central-african-republic/ — Central African Republic in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 11.8% and output per head of $556.
+- **Chad** — https://scalar-yield.pages.dev/money-atlas/chad/ — Chad in the Money Atlas: policy rate 4.50%, inflation -3.9%, lending at 11.8% and output per head of $1,022.
+- **Chile** — https://scalar-yield.pages.dev/money-atlas/chile/ — Chile in the Money Atlas: policy rate 4.75%, inflation 4.2%, lending at 4.2% and output per head of $17,995.
+- **China** — https://scalar-yield.pages.dev/money-atlas/china/ — Money Atlas: China. Policy rate 3.00%, inflation 0.7% for October 2026, national tax bands and a worked take-home on a salary of ¥180,000.
+- **Colombia** — https://scalar-yield.pages.dev/money-atlas/colombia/ — Colombia in the Money Atlas: policy rate 9.25%, inflation 5.1%, lending at 14.3% and output per head of $8,562.
+- **Comoros** — https://scalar-yield.pages.dev/money-atlas/comoros/ — Comoros in the Money Atlas: policy rate 8.38%, inflation 3.2%, lending at 8.0% and output per head of $2,056.
+- **Costa Rica** — https://scalar-yield.pages.dev/money-atlas/costa-rica/ — Costa Rica in the Money Atlas: policy rate 8.38%, inflation -0.1%, lending at 6.9% and output per head of $19,970.
+- **Cote d'Ivoire** — https://scalar-yield.pages.dev/money-atlas/cote-divoire/ — Cote d'Ivoire in the Money Atlas: policy rate 3.50%, inflation 0.1%, lending at 5.3% and output per head of $3,050.
+- **Croatia** — https://scalar-yield.pages.dev/money-atlas/croatia/ — Croatia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 8.6% and output per head of $27,104.
+- **Curacao** — https://scalar-yield.pages.dev/money-atlas/curacao/ — Curacao in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 8.6% and output per head of $22,833.
+- **Cyprus** — https://scalar-yield.pages.dev/money-atlas/cyprus/ — Cyprus in the Money Atlas: policy rate 2.65%, inflation 0.1%, lending at 6.7% and output per head of $41,783.
+- **Czechia** — https://scalar-yield.pages.dev/money-atlas/czechia/ — Czechia in the Money Atlas: policy rate 3.50%, inflation 2.5%, lending at 4.7% and output per head of $35,917.
+- **Denmark** — https://scalar-yield.pages.dev/money-atlas/denmark/ — Denmark in the Money Atlas: policy rate 1.60%, inflation 1.9%, lending at 6.7% and output per head of $76,970.
 - **Every country in the Money Atlas** — https://scalar-yield.pages.dev/money-atlas/directory/ — All 186 economies in the Money Atlas, in one list: policy rate, inflation, lending rate, GDP per head and a link to each country's own page.
-- **Djibouti** — https://scalar-yield.pages.dev/money-atlas/djibouti/ — Djibouti in the Money Atlas: policy rate 4.60%, inflation -0.3%, lending at 7.0% and output per head of $3,906. Sourced, dated, and shown beside the other 185 economies.
-- **Dominica** — https://scalar-yield.pages.dev/money-atlas/dominica/ — Dominica in the Money Atlas: policy rate 8.38%, inflation 2.5%, lending at 5.8% and output per head of $10,989. Sourced, dated, and shown beside the other 185 economies.
-- **Dominican Republic** — https://scalar-yield.pages.dev/money-atlas/dominican-republic/ — Dominican Republic in the Money Atlas: policy rate 8.38%, inflation 3.9%, lending at 15.3% and output per head of $11,059. Sourced, dated, and shown beside the other 185 economies.
-- **DR Congo** — https://scalar-yield.pages.dev/money-atlas/dr-congo/ — DR Congo in the Money Atlas: policy rate 8.38%, inflation 3.5%, lending at 24.1% and output per head of $807. Sourced, dated, and shown beside the other 185 economies.
-- **Ecuador** — https://scalar-yield.pages.dev/money-atlas/ecuador/ — Ecuador in the Money Atlas: policy rate 4.00%, inflation 0.7%, lending at 8.6% and output per head of $7,125. Sourced, dated, and shown beside the other 185 economies.
-- **Egypt** — https://scalar-yield.pages.dev/money-atlas/egypt/ — Egypt in the Money Atlas: policy rate 21.50%, inflation 14.1%, lending at 24.3% and output per head of $3,086. Sourced, dated, and shown beside the other 185 economies.
-- **El Salvador** — https://scalar-yield.pages.dev/money-atlas/el-salvador/ — El Salvador in the Money Atlas: policy rate 4.00%, inflation 0.3%, lending at 8.6% and output per head of $5,767. Sourced, dated, and shown beside the other 185 economies.
-- **Equatorial Guinea** — https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ — Equatorial Guinea in the Money Atlas: policy rate 4.50%, inflation 2.9%, lending at 11.8% and output per head of $6,615. Sourced, dated, and shown beside the other 185 economies.
-- **Estonia** — https://scalar-yield.pages.dev/money-atlas/estonia/ — Estonia in the Money Atlas: policy rate 2.65%, inflation 4.8%, lending at 6.7% and output per head of $34,418. Sourced, dated, and shown beside the other 185 economies.
-- **Eswatini** — https://scalar-yield.pages.dev/money-atlas/eswatini/ — Eswatini in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 10.9% and output per head of $4,108. Sourced, dated, and shown beside the other 185 economies.
-- **Ethiopia** — https://scalar-yield.pages.dev/money-atlas/ethiopia/ — Ethiopia in the Money Atlas: policy rate 8.38%, inflation 13.2%, lending at 8.0% and output per head of $933. Sourced, dated, and shown beside the other 185 economies.
-- **Fiji** — https://scalar-yield.pages.dev/money-atlas/fiji/ — Fiji in the Money Atlas: policy rate 3.00%, inflation -1.4%, lending at 4.6% and output per head of $6,642. Sourced, dated, and shown beside the other 185 economies.
-- **Finland** — https://scalar-yield.pages.dev/money-atlas/finland/ — Finland in the Money Atlas: policy rate 2.65%, inflation 0.3%, lending at 6.7% and output per head of $56,149. Sourced, dated, and shown beside the other 185 economies.
-- **France** — https://scalar-yield.pages.dev/money-atlas/france/ — Money Atlas: France. Policy rate 2.50%, inflation 3.4% for October 2026, national tax bands and a worked take-home on a salary of €44,000. Every figure dated and sourced.
-- **Gabon** — https://scalar-yield.pages.dev/money-atlas/gabon/ — Gabon in the Money Atlas: policy rate 4.50%, inflation 1.8%, lending at 11.8% and output per head of $8,263. Sourced, dated, and shown beside the other 185 economies.
-- **Georgia** — https://scalar-yield.pages.dev/money-atlas/georgia/ — Georgia in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 15.9% and output per head of $9,692. Sourced, dated, and shown beside the other 185 economies.
-- **Germany** — https://scalar-yield.pages.dev/money-atlas/germany/ — Money Atlas: Germany. Policy rate 2.50%, inflation 2.8% for October 2026, national tax bands and a worked take-home on a salary of €62,000. Every figure dated and sourced.
-- **Ghana** — https://scalar-yield.pages.dev/money-atlas/ghana/ — Ghana in the Money Atlas: policy rate 8.38%, inflation 14.2%, lending at 11.8% and output per head of $3,257. Sourced, dated, and shown beside the other 185 economies.
-- **Greece** — https://scalar-yield.pages.dev/money-atlas/greece/ — Greece in the Money Atlas: policy rate 3.75%, inflation 2.5%, lending at 6.7% and output per head of $26,948. Sourced, dated, and shown beside the other 185 economies.
-- **Grenada** — https://scalar-yield.pages.dev/money-atlas/grenada/ — Grenada in the Money Atlas: policy rate 8.38%, inflation 0.6%, lending at 6.9% and output per head of $12,107. Sourced, dated, and shown beside the other 185 economies.
-- **Guatemala** — https://scalar-yield.pages.dev/money-atlas/guatemala/ — Guatemala in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 12.9% and output per head of $6,598. Sourced, dated, and shown beside the other 185 economies.
-- **Guinea-Bissau** — https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ — Guinea-Bissau in the Money Atlas: policy rate 3.50%, inflation 0.9%, lending at 5.3% and output per head of $1,124. Sourced, dated, and shown beside the other 185 economies.
-- **Guinea** — https://scalar-yield.pages.dev/money-atlas/guinea/ — Guinea in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 12.9% and output per head of $1,877. Sourced, dated, and shown beside the other 185 economies.
-- **Guyana** — https://scalar-yield.pages.dev/money-atlas/guyana/ — Guyana in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 8.2% and output per head of $32,414. Sourced, dated, and shown beside the other 185 economies.
-- **Haiti** — https://scalar-yield.pages.dev/money-atlas/haiti/ — Haiti in the Money Atlas: policy rate 8.38%, inflation 28.6%, lending at 13.0% and output per head of $2,694. Sourced, dated, and shown beside the other 185 economies.
-- **Honduras** — https://scalar-yield.pages.dev/money-atlas/honduras/ — Honduras in the Money Atlas: policy rate 8.38%, inflation 4.6%, lending at 18.6% and output per head of $3,598. Sourced, dated, and shown beside the other 185 economies.
-- **Hong Kong** — https://scalar-yield.pages.dev/money-atlas/hong-kong/ — Hong Kong in the Money Atlas: policy rate 4.25%, inflation 1.4%, lending at 5.2% and output per head of $56,983. Sourced, dated, and shown beside the other 185 economies.
-- **Hungary** — https://scalar-yield.pages.dev/money-atlas/hungary/ — Hungary in the Money Atlas: policy rate 6.50%, inflation 4.4%, lending at 8.0% and output per head of $25,907. Sourced, dated, and shown beside the other 185 economies.
-- **Iceland** — https://scalar-yield.pages.dev/money-atlas/iceland/ — Iceland in the Money Atlas: policy rate 8.00%, inflation 4.1%, lending at 11.0% and output per head of $98,323. Sourced, dated, and shown beside the other 185 economies.
-- **India** — https://scalar-yield.pages.dev/money-atlas/india/ — Money Atlas: India. Policy rate 5.50%, inflation 6.1% for October 2026, national tax bands and a worked take-home on a salary of ₹12,00,000. Every figure dated and sourced.
-- **Indonesia** — https://scalar-yield.pages.dev/money-atlas/indonesia/ — Indonesia in the Money Atlas: policy rate 5.75%, inflation 1.9%, lending at 8.5% and output per head of $5,060. Sourced, dated, and shown beside the other 185 economies.
-- **Iran** — https://scalar-yield.pages.dev/money-atlas/iran/ — Iran in the Money Atlas: policy rate 4.60%, inflation 42.2%, lending at 18.0% and output per head of $3,924. Sourced, dated, and shown beside the other 185 economies.
-- **Iraq** — https://scalar-yield.pages.dev/money-atlas/iraq/ — Iraq in the Money Atlas: policy rate 4.60%, inflation 0.3%, lending at 12.3% and output per head of $5,410. Sourced, dated, and shown beside the other 185 economies.
-- **Ireland** — https://scalar-yield.pages.dev/money-atlas/ireland/ — Ireland in the Money Atlas: policy rate 2.65%, inflation 2.2%, lending at 6.7% and output per head of $131,592. Sourced, dated, and shown beside the other 185 economies.
-- **Israel** — https://scalar-yield.pages.dev/money-atlas/israel/ — Israel in the Money Atlas: policy rate 4.50%, inflation 3.0%, lending at 3.0% and output per head of $60,337. Sourced, dated, and shown beside the other 185 economies.
-- **Italy** — https://scalar-yield.pages.dev/money-atlas/italy/ — Money Atlas: Italy. Policy rate 2.50%, inflation 5.5% for October 2026, national tax bands and a worked take-home on a salary of €42,000. Every figure dated and sourced.
-- **Jamaica** — https://scalar-yield.pages.dev/money-atlas/jamaica/ — Jamaica in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.1% and output per head of $8,003. Sourced, dated, and shown beside the other 185 economies.
-- **Japan** — https://scalar-yield.pages.dev/money-atlas/japan/ — Money Atlas: Japan. Policy rate 1.25%, inflation 2.5% for October 2026, national tax bands and a worked take-home on a salary of ¥6,000,000. Every figure dated and sourced.
-- **Jordan** — https://scalar-yield.pages.dev/money-atlas/jordan/ — Jordan in the Money Atlas: policy rate 6.00%, inflation 1.8%, lending at 8.1% and output per head of $5,348. Sourced, dated, and shown beside the other 185 economies.
-- **Kazakhstan** — https://scalar-yield.pages.dev/money-atlas/kazakhstan/ — Kazakhstan in the Money Atlas: policy rate 15.75%, inflation 11.4%, lending at 6.7% and output per head of $14,692. Sourced, dated, and shown beside the other 185 economies.
-- **Kenya** — https://scalar-yield.pages.dev/money-atlas/kenya/ — Kenya in the Money Atlas: policy rate 9.75%, inflation 4.1%, lending at 16.6% and output per head of $2,363. Sourced, dated, and shown beside the other 185 economies.
-- **Kiribati** — https://scalar-yield.pages.dev/money-atlas/kiribati/ — Kiribati in the Money Atlas: policy rate 3.00%, inflation 6.5%, lending at 5.5% and output per head of $2,559. Sourced, dated, and shown beside the other 185 economies.
-- **Kosovo** — https://scalar-yield.pages.dev/money-atlas/kosovo/ — Kosovo in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.7% and output per head of $7,899. Sourced, dated, and shown beside the other 185 economies.
-- **Kuwait** — https://scalar-yield.pages.dev/money-atlas/kuwait/ — Kuwait in the Money Atlas: policy rate 3.50%, inflation 2.4%, lending at 5.0% and output per head of $32,312. Sourced, dated, and shown beside the other 185 economies.
-- **Kyrgyzstan** — https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ — Kyrgyzstan in the Money Atlas: policy rate 2.75%, inflation 8.2%, lending at 19.8% and output per head of $3,081. Sourced, dated, and shown beside the other 185 economies.
-- **Laos** — https://scalar-yield.pages.dev/money-atlas/laos/ — Laos in the Money Atlas: policy rate 3.00%, inflation 7.7%, lending at 22.6% and output per head of $2,325. Sourced, dated, and shown beside the other 185 economies.
-- **Latvia** — https://scalar-yield.pages.dev/money-atlas/latvia/ — Latvia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 6.7% and output per head of $26,312. Sourced, dated, and shown beside the other 185 economies.
-- **Lebanon** — https://scalar-yield.pages.dev/money-atlas/lebanon/ — Lebanon in the Money Atlas: policy rate 4.60%, inflation 14.6%, lending at 10.5% and output per head of $4,473. Sourced, dated, and shown beside the other 185 economies.
-- **Lesotho** — https://scalar-yield.pages.dev/money-atlas/lesotho/ — Lesotho in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 11.2% and output per head of $1,089. Sourced, dated, and shown beside the other 185 economies.
-- **Liberia** — https://scalar-yield.pages.dev/money-atlas/liberia/ — Liberia in the Money Atlas: policy rate 8.38%, inflation 8.3%, lending at 13.0% and output per head of $915. Sourced, dated, and shown beside the other 185 economies.
-- **Libya** — https://scalar-yield.pages.dev/money-atlas/libya/ — Libya in the Money Atlas: policy rate 4.60%, inflation 1.8%, lending at 6.0% and output per head of $6,449. Sourced, dated, and shown beside the other 185 economies.
-- **Lithuania** — https://scalar-yield.pages.dev/money-atlas/lithuania/ — Lithuania in the Money Atlas: policy rate 2.65%, inflation 3.8%, lending at 6.7% and output per head of $32,959. Sourced, dated, and shown beside the other 185 economies.
-- **Luxembourg** — https://scalar-yield.pages.dev/money-atlas/luxembourg/ — Luxembourg in the Money Atlas: policy rate 2.65%, inflation 2.3%, lending at 6.7% and output per head of $147,252. Sourced, dated, and shown beside the other 185 economies.
-- **Macao** — https://scalar-yield.pages.dev/money-atlas/macao/ — Macao in the Money Atlas: policy rate 4.25%, inflation 0.3%, lending at 5.5% and output per head of $75,902. Sourced, dated, and shown beside the other 185 economies.
-- **Madagascar** — https://scalar-yield.pages.dev/money-atlas/madagascar/ — Madagascar in the Money Atlas: policy rate 8.38%, inflation 8.1%, lending at 60.0% and output per head of $599. Sourced, dated, and shown beside the other 185 economies.
-- **Malawi** — https://scalar-yield.pages.dev/money-atlas/malawi/ — Malawi in the Money Atlas: policy rate 8.38%, inflation 28.4%, lending at 37.1% and output per head of $672. Sourced, dated, and shown beside the other 185 economies.
-- **Malaysia** — https://scalar-yield.pages.dev/money-atlas/malaysia/ — Malaysia in the Money Atlas: policy rate 2.75%, inflation 1.4%, lending at 4.8% and output per head of $13,125. Sourced, dated, and shown beside the other 185 economies.
-- **Maldives** — https://scalar-yield.pages.dev/money-atlas/maldives/ — Maldives in the Money Atlas: policy rate 6.75%, inflation 4.0%, lending at 11.6% and output per head of $14,615. Sourced, dated, and shown beside the other 185 economies.
-- **Mali** — https://scalar-yield.pages.dev/money-atlas/mali/ — Mali in the Money Atlas: policy rate 3.50%, inflation 3.3%, lending at 5.3% and output per head of $1,193. Sourced, dated, and shown beside the other 185 economies.
-- **Malta** — https://scalar-yield.pages.dev/money-atlas/malta/ — Malta in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 4.7% and output per head of $47,907. Sourced, dated, and shown beside the other 185 economies.
-- **Mauritania** — https://scalar-yield.pages.dev/money-atlas/mauritania/ — Mauritania in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 17.0% and output per head of $2,198. Sourced, dated, and shown beside the other 185 economies.
-- **Mauritius** — https://scalar-yield.pages.dev/money-atlas/mauritius/ — Mauritius in the Money Atlas: policy rate 5.00%, inflation 3.7%, lending at 9.0% and output per head of $12,991. Sourced, dated, and shown beside the other 185 economies.
-- **Mexico** — https://scalar-yield.pages.dev/money-atlas/mexico/ — Mexico in the Money Atlas: policy rate 7.50%, inflation 3.8%, lending at 8.8% and output per head of $13,889. Sourced, dated, and shown beside the other 185 economies.
-- **Micronesia** — https://scalar-yield.pages.dev/money-atlas/micronesia/ — Micronesia in the Money Atlas: policy rate 4.00%, inflation 5.4%, lending at 12.6% and output per head of $4,414. Sourced, dated, and shown beside the other 185 economies.
-- **Moldova** — https://scalar-yield.pages.dev/money-atlas/moldova/ — Moldova in the Money Atlas: policy rate 2.75%, inflation 7.8%, lending at 9.0% and output per head of $8,622. Sourced, dated, and shown beside the other 185 economies.
-- **Mongolia** — https://scalar-yield.pages.dev/money-atlas/mongolia/ — Mongolia in the Money Atlas: policy rate 3.00%, inflation 8.6%, lending at 16.0% and output per head of $7,108. Sourced, dated, and shown beside the other 185 economies.
-- **Montenegro** — https://scalar-yield.pages.dev/money-atlas/montenegro/ — Montenegro in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.3% and output per head of $14,817. Sourced, dated, and shown beside the other 185 economies.
-- **Morocco** — https://scalar-yield.pages.dev/money-atlas/morocco/ — Morocco in the Money Atlas: policy rate 2.25%, inflation 0.7%, lending at 7.0% and output per head of $4,672. Sourced, dated, and shown beside the other 185 economies.
-- **Mozambique** — https://scalar-yield.pages.dev/money-atlas/mozambique/ — Mozambique in the Money Atlas: policy rate 8.38%, inflation 4.4%, lending at 17.5% and output per head of $627. Sourced, dated, and shown beside the other 185 economies.
-- **Myanmar** — https://scalar-yield.pages.dev/money-atlas/myanmar/ — Myanmar in the Money Atlas: policy rate 3.00%, inflation 8.8%, lending at 14.8% and output per head of $1,489. Sourced, dated, and shown beside the other 185 economies.
-- **Namibia** — https://scalar-yield.pages.dev/money-atlas/namibia/ — Namibia in the Money Atlas: policy rate 7.00%, inflation 3.5%, lending at 11.0% and output per head of $4,876. Sourced, dated, and shown beside the other 185 economies.
-- **Nepal** — https://scalar-yield.pages.dev/money-atlas/nepal/ — Nepal in the Money Atlas: policy rate 5.00%, inflation 2.7%, lending at 11.2% and output per head of $1,536. Sourced, dated, and shown beside the other 185 economies.
-- **Netherlands** — https://scalar-yield.pages.dev/money-atlas/netherlands/ — Netherlands in the Money Atlas: policy rate 2.75%, inflation 3.2%, lending at 1.5% and output per head of $73,684. Sourced, dated, and shown beside the other 185 economies.
-- **New Zealand** — https://scalar-yield.pages.dev/money-atlas/new-zealand/ — New Zealand in the Money Atlas: policy rate 3.00%, inflation 2.8%, lending at 0.0% and output per head of $49,591. Sourced, dated, and shown beside the other 185 economies.
-- **Nicaragua** — https://scalar-yield.pages.dev/money-atlas/nicaragua/ — Nicaragua in the Money Atlas: policy rate 8.38%, inflation 2.1%, lending at 9.2% and output per head of $3,173. Sourced, dated, and shown beside the other 185 economies.
-- **Niger** — https://scalar-yield.pages.dev/money-atlas/niger/ — Niger in the Money Atlas: policy rate 3.50%, inflation -4.5%, lending at 5.3% and output per head of $775. Sourced, dated, and shown beside the other 185 economies.
-- **Nigeria** — https://scalar-yield.pages.dev/money-atlas/nigeria/ — Nigeria in the Money Atlas: policy rate 27.50%, inflation 23.0%, lending at 18.5% and output per head of $1,224. Sourced, dated, and shown beside the other 185 economies.
-- **North Macedonia** — https://scalar-yield.pages.dev/money-atlas/north-macedonia/ — North Macedonia in the Money Atlas: policy rate 4.25%, inflation 4.1%, lending at 5.4% and output per head of $10,490. Sourced, dated, and shown beside the other 185 economies.
-- **Norway** — https://scalar-yield.pages.dev/money-atlas/norway/ — Norway in the Money Atlas: policy rate 4.25%, inflation 3.0%, lending at 5.9% and output per head of $94,594. Sourced, dated, and shown beside the other 185 economies.
-- **Oman** — https://scalar-yield.pages.dev/money-atlas/oman/ — Oman in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 5.5% and output per head of $19,947. Sourced, dated, and shown beside the other 185 economies.
-- **Pakistan** — https://scalar-yield.pages.dev/money-atlas/pakistan/ — Pakistan in the Money Atlas: policy rate 11.00%, inflation 3.5%, lending at 8.7% and output per head of $1,596. Sourced, dated, and shown beside the other 185 economies.
-- **Palau** — https://scalar-yield.pages.dev/money-atlas/palau/ — Palau in the Money Atlas: policy rate 4.00%, inflation -0.4%, lending at 5.5% and output per head of $19,532. Sourced, dated, and shown beside the other 185 economies.
-- **Palestine** — https://scalar-yield.pages.dev/money-atlas/palestine/ — Palestine in the Money Atlas: policy rate 4.60%, inflation 9.8%, lending at 5.6% and output per head of $3,171. Sourced, dated, and shown beside the other 185 economies.
-- **Panama** — https://scalar-yield.pages.dev/money-atlas/panama/ — Panama in the Money Atlas: policy rate 4.00%, inflation -0.2%, lending at 6.9% and output per head of $19,790. Sourced, dated, and shown beside the other 185 economies.
-- **Papua New Guinea** — https://scalar-yield.pages.dev/money-atlas/papua-new-guinea/ — Papua New Guinea in the Money Atlas: policy rate 3.00%, inflation 4.4%, lending at 8.3% and output per head of $3,020. Sourced, dated, and shown beside the other 185 economies.
-- **Paraguay** — https://scalar-yield.pages.dev/money-atlas/paraguay/ — Paraguay in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.5% and output per head of $7,027. Sourced, dated, and shown beside the other 185 economies.
-- **Peru** — https://scalar-yield.pages.dev/money-atlas/peru/ — Peru in the Money Atlas: policy rate 4.25%, inflation 1.5%, lending at 12.6% and output per head of $9,684. Sourced, dated, and shown beside the other 185 economies.
-- **Philippines** — https://scalar-yield.pages.dev/money-atlas/philippines/ — Philippines in the Money Atlas: policy rate 5.25%, inflation 1.7%, lending at 7.1% and output per head of $4,171. Sourced, dated, and shown beside the other 185 economies.
-- **Poland** — https://scalar-yield.pages.dev/money-atlas/poland/ — Poland in the Money Atlas: policy rate 4.75%, inflation 3.8%, lending at 6.7% and output per head of $28,420. Sourced, dated, and shown beside the other 185 economies.
-- **Portugal** — https://scalar-yield.pages.dev/money-atlas/portugal/ — Portugal in the Money Atlas: policy rate 3.25%, inflation 2.3%, lending at 6.7% and output per head of $32,082. Sourced, dated, and shown beside the other 185 economies.
-- **Qatar** — https://scalar-yield.pages.dev/money-atlas/qatar/ — Qatar in the Money Atlas: policy rate 4.60%, inflation 1.3%, lending at 4.8% and output per head of $72,525. Sourced, dated, and shown beside the other 185 economies.
-- **Republic of the Congo** — https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ — Republic of the Congo in the Money Atlas: policy rate 4.50%, inflation 2.4%, lending at 11.8% and output per head of $2,515. Sourced, dated, and shown beside the other 185 economies.
-- **Romania** — https://scalar-yield.pages.dev/money-atlas/romania/ — Romania in the Money Atlas: policy rate 6.50%, inflation 7.2%, lending at 8.5% and output per head of $22,538. Sourced, dated, and shown beside the other 185 economies.
-- **Russia** — https://scalar-yield.pages.dev/money-atlas/russia/ — Money Atlas: Russia. Policy rate 14.00%, inflation 6.9% for October 2026, national tax bands and a worked take-home on a salary of ₽1,800,000. Every figure dated and sourced.
-- **Rwanda** — https://scalar-yield.pages.dev/money-atlas/rwanda/ — Rwanda in the Money Atlas: policy rate 8.38%, inflation 5.9%, lending at 16.0% and output per head of $1,124. Sourced, dated, and shown beside the other 185 economies.
-- **Saint Kitts and Nevis** — https://scalar-yield.pages.dev/money-atlas/saint-kitts-and-nevis/ — Saint Kitts and Nevis in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 6.5% and output per head of $25,223. Sourced, dated, and shown beside the other 185 economies.
-- **Saint Lucia** — https://scalar-yield.pages.dev/money-atlas/saint-lucia/ — Saint Lucia in the Money Atlas: policy rate 8.38%, inflation 2.0%, lending at 6.3% and output per head of $14,746. Sourced, dated, and shown beside the other 185 economies.
-- **Saint Vincent and the Grenadines** — https://scalar-yield.pages.dev/money-atlas/saint-vincent-and-the-grenadines/ — Saint Vincent and the Grenadines in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 7.1% and output per head of $12,562. Sourced, dated, and shown beside the other 185 economies.
-- **Samoa** — https://scalar-yield.pages.dev/money-atlas/samoa/ — Samoa in the Money Atlas: policy rate 3.00%, inflation 2.2%, lending at 8.4% and output per head of $5,873. Sourced, dated, and shown beside the other 185 economies.
-- **San Marino** — https://scalar-yield.pages.dev/money-atlas/san-marino/ — San Marino in the Money Atlas: policy rate 2.75%, inflation 2.3%, lending at 4.6% and output per head of $59,871. Sourced, dated, and shown beside the other 185 economies.
-- **Sao Tome and Principe** — https://scalar-yield.pages.dev/money-atlas/sao-tome-and-principe/ — Sao Tome and Principe in the Money Atlas: policy rate 8.38%, inflation 11.0%, lending at 17.7% and output per head of $4,084. Sourced, dated, and shown beside the other 185 economies.
-- **Saudi Arabia** — https://scalar-yield.pages.dev/money-atlas/saudi-arabia/ — Saudi Arabia in the Money Atlas: policy rate 5.00%, inflation 2.0%, lending at 7.0% and output per head of $34,537. Sourced, dated, and shown beside the other 185 economies.
-- **Senegal** — https://scalar-yield.pages.dev/money-atlas/senegal/ — Senegal in the Money Atlas: policy rate 3.50%, inflation 1.5%, lending at 5.3% and output per head of $1,955. Sourced, dated, and shown beside the other 185 economies.
-- **Serbia** — https://scalar-yield.pages.dev/money-atlas/serbia/ — Serbia in the Money Atlas: policy rate 5.75%, inflation 3.9%, lending at 4.8% and output per head of $15,262. Sourced, dated, and shown beside the other 185 economies.
-- **Seychelles** — https://scalar-yield.pages.dev/money-atlas/seychelles/ — Seychelles in the Money Atlas: policy rate 8.38%, inflation 0.3%, lending at 9.9% and output per head of $19,449. Sourced, dated, and shown beside the other 185 economies.
-- **Sierra Leone** — https://scalar-yield.pages.dev/money-atlas/sierra-leone/ — Sierra Leone in the Money Atlas: policy rate 8.38%, inflation 7.5%, lending at 21.4% and output per head of $846. Sourced, dated, and shown beside the other 185 economies.
-- **Singapore** — https://scalar-yield.pages.dev/money-atlas/singapore/ — Singapore in the Money Atlas: policy rate 2.00%, inflation 0.9%, lending at 5.2% and output per head of $98,814. Sourced, dated, and shown beside the other 185 economies.
-- **Slovakia** — https://scalar-yield.pages.dev/money-atlas/slovakia/ — Slovakia in the Money Atlas: policy rate 2.65%, inflation 4.0%, lending at 6.7% and output per head of $28,544. Sourced, dated, and shown beside the other 185 economies.
-- **Slovenia** — https://scalar-yield.pages.dev/money-atlas/slovenia/ — Slovenia in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 6.7% and output per head of $37,376. Sourced, dated, and shown beside the other 185 economies.
-- **Solomon Islands** — https://scalar-yield.pages.dev/money-atlas/solomon-islands/ — Solomon Islands in the Money Atlas: policy rate 3.00%, inflation 3.4%, lending at 5.2% and output per head of $2,086. Sourced, dated, and shown beside the other 185 economies.
-- **South Africa** — https://scalar-yield.pages.dev/money-atlas/south-africa/ — South Africa in the Money Atlas: policy rate 7.00%, inflation 3.2%, lending at 10.7% and output per head of $6,598. Sourced, dated, and shown beside the other 185 economies.
-- **South Korea** — https://scalar-yield.pages.dev/money-atlas/south-korea/ — South Korea in the Money Atlas: policy rate 2.50%, inflation 2.1%, lending at 4.2% and output per head of $36,227. Sourced, dated, and shown beside the other 185 economies.
-- **South Sudan** — https://scalar-yield.pages.dev/money-atlas/south-sudan/ — South Sudan in the Money Atlas: policy rate 8.38%, inflation 91.4%, lending at 14.3% and output per head of $1,384. Sourced, dated, and shown beside the other 185 economies.
-- **Spain** — https://scalar-yield.pages.dev/money-atlas/spain/ — Spain in the Money Atlas: policy rate 2.00%, inflation 2.7%, lending at 6.7% and output per head of $38,627. Sourced, dated, and shown beside the other 185 economies.
-- **Sri Lanka** — https://scalar-yield.pages.dev/money-atlas/sri-lanka/ — Sri Lanka in the Money Atlas: policy rate 8.00%, inflation -4.8%, lending at 11.2% and output per head of $5,002. Sourced, dated, and shown beside the other 185 economies.
-- **Sudan** — https://scalar-yield.pages.dev/money-atlas/sudan/ — Sudan in the Money Atlas: policy rate 8.38%, inflation 138.8%, lending at 11.8% and output per head of $1,165. Sourced, dated, and shown beside the other 185 economies.
-- **Suriname** — https://scalar-yield.pages.dev/money-atlas/suriname/ — Suriname in the Money Atlas: policy rate 8.38%, inflation 9.2%, lending at 14.5% and output per head of $7,070. Sourced, dated, and shown beside the other 185 economies.
-- **Sweden** — https://scalar-yield.pages.dev/money-atlas/sweden/ — Sweden in the Money Atlas: policy rate 1.75%, inflation 0.7%, lending at 3.7% and output per head of $63,133. Sourced, dated, and shown beside the other 185 economies.
-- **Switzerland** — https://scalar-yield.pages.dev/money-atlas/switzerland/ — Switzerland in the Money Atlas: policy rate 0.00%, inflation 0.2%, lending at 2.8% and output per head of $114,769. Sourced, dated, and shown beside the other 185 economies.
-- **Syria** — https://scalar-yield.pages.dev/money-atlas/syria/ — Syria in the Money Atlas: policy rate 4.60%, inflation 13.4%, lending at 7.0% and output per head of $1,057. Sourced, dated, and shown beside the other 185 economies.
-- **Tajikistan** — https://scalar-yield.pages.dev/money-atlas/tajikistan/ — Tajikistan in the Money Atlas: policy rate 2.75%, inflation 3.4%, lending at 23.5% and output per head of $1,637. Sourced, dated, and shown beside the other 185 economies.
-- **Tanzania** — https://scalar-yield.pages.dev/money-atlas/tanzania/ — Tanzania in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 16.7% and output per head of $1,319. Sourced, dated, and shown beside the other 185 economies.
-- **Thailand** — https://scalar-yield.pages.dev/money-atlas/thailand/ — Thailand in the Money Atlas: policy rate 1.50%, inflation -0.1%, lending at 5.0% and output per head of $8,057. Sourced, dated, and shown beside the other 185 economies.
-- **The Bahamas** — https://scalar-yield.pages.dev/money-atlas/the-bahamas/ — The Bahamas in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 4.2% and output per head of $39,455. Sourced, dated, and shown beside the other 185 economies.
-- **The Gambia** — https://scalar-yield.pages.dev/money-atlas/the-gambia/ — The Gambia in the Money Atlas: policy rate 8.38%, inflation 11.6%, lending at 22.0% and output per head of $919. Sourced, dated, and shown beside the other 185 economies.
-- **Timor-Leste** — https://scalar-yield.pages.dev/money-atlas/timor-leste/ — Timor-Leste in the Money Atlas: policy rate 4.00%, inflation 0.4%, lending at 10.4% and output per head of $1,341. Sourced, dated, and shown beside the other 185 economies.
-- **Togo** — https://scalar-yield.pages.dev/money-atlas/togo/ — Togo in the Money Atlas: policy rate 3.50%, inflation 0.4%, lending at 5.3% and output per head of $1,384. Sourced, dated, and shown beside the other 185 economies.
-- **Tonga** — https://scalar-yield.pages.dev/money-atlas/tonga/ — Tonga in the Money Atlas: policy rate 3.00%, inflation 5.6%, lending at 7.6% and output per head of $6,547. Sourced, dated, and shown beside the other 185 economies.
-- **Trinidad and Tobago** — https://scalar-yield.pages.dev/money-atlas/trinidad-and-tobago/ — Trinidad and Tobago in the Money Atlas: policy rate 8.38%, inflation 1.0%, lending at 7.5% and output per head of $18,967. Sourced, dated, and shown beside the other 185 economies.
-- **Tunisia** — https://scalar-yield.pages.dev/money-atlas/tunisia/ — Tunisia in the Money Atlas: policy rate 4.60%, inflation 5.2%, lending at 7.0% and output per head of $4,657. Sourced, dated, and shown beside the other 185 economies.
-- **Turkiye** — https://scalar-yield.pages.dev/money-atlas/turkiye/ — Turkiye in the Money Atlas: policy rate 39.50%, inflation 34.9%, lending at 6.7% and output per head of $18,599. Sourced, dated, and shown beside the other 185 economies.
-- **Uganda** — https://scalar-yield.pages.dev/money-atlas/uganda/ — Uganda in the Money Atlas: policy rate 12.00%, inflation 3.6%, lending at 19.8% and output per head of $1,206. Sourced, dated, and shown beside the other 185 economies.
-- **Ukraine** — https://scalar-yield.pages.dev/money-atlas/ukraine/ — Ukraine in the Money Atlas: policy rate 15.50%, inflation 12.7%, lending at 19.7% and output per head of $5,866. Sourced, dated, and shown beside the other 185 economies.
-- **United Arab Emirates** — https://scalar-yield.pages.dev/money-atlas/united-arab-emirates/ — United Arab Emirates in the Money Atlas: policy rate 4.40%, inflation 1.3%, lending at 7.0% and output per head of $50,274. Sourced, dated, and shown beside the other 185 economies.
-- **United Kingdom** — https://scalar-yield.pages.dev/money-atlas/united-kingdom/ — Money Atlas: United Kingdom. Policy rate 4.00%, inflation 3.6% for October 2026, national tax bands and a worked take-home on a salary of £42,000. Every figure dated and sourced.
-- **United States** — https://scalar-yield.pages.dev/money-atlas/united-states/ — Money Atlas: United States. Policy rate 3.75–4.00%, inflation 3.7% for September 2026, national tax bands and a worked take-home on a salary of $72,000. Every figure dated and sourced.
-- **Uruguay** — https://scalar-yield.pages.dev/money-atlas/uruguay/ — Uruguay in the Money Atlas: policy rate 8.38%, inflation 4.7%, lending at 10.1% and output per head of $25,216. Sourced, dated, and shown beside the other 185 economies.
-- **Uzbekistan** — https://scalar-yield.pages.dev/money-atlas/uzbekistan/ — Uzbekistan in the Money Atlas: policy rate 2.75%, inflation 8.8%, lending at 23.1% and output per head of $3,968. Sourced, dated, and shown beside the other 185 economies.
-- **Vanuatu** — https://scalar-yield.pages.dev/money-atlas/vanuatu/ — Vanuatu in the Money Atlas: policy rate 3.00%, inflation 0.7%, lending at 8.4% and output per head of $4,039. Sourced, dated, and shown beside the other 185 economies.
-- **Vietnam** — https://scalar-yield.pages.dev/money-atlas/vietnam/ — Vietnam in the Money Atlas: policy rate 4.50%, inflation 3.3%, lending at 9.3% and output per head of $5,066. Sourced, dated, and shown beside the other 185 economies.
-- **Zambia** — https://scalar-yield.pages.dev/money-atlas/zambia/ — Zambia in the Money Atlas: policy rate 10.75%, inflation 13.9%, lending at 9.5% and output per head of $1,318. Sourced, dated, and shown beside the other 185 economies.
-- **Zimbabwe** — https://scalar-yield.pages.dev/money-atlas/zimbabwe/ — Zimbabwe in the Money Atlas: policy rate 4.00%, inflation 104.7%, lending at 46.4% and output per head of $3,021. Sourced, dated, and shown beside the other 185 economies.
+- **Djibouti** — https://scalar-yield.pages.dev/money-atlas/djibouti/ — Djibouti in the Money Atlas: policy rate 4.60%, inflation -0.3%, lending at 7.0% and output per head of $3,906.
+- **Dominica** — https://scalar-yield.pages.dev/money-atlas/dominica/ — Dominica in the Money Atlas: policy rate 8.38%, inflation 2.5%, lending at 5.8% and output per head of $10,989.
+- **Dominican Republic** — https://scalar-yield.pages.dev/money-atlas/dominican-republic/ — Dominican Republic in the Money Atlas: policy rate 8.38%, inflation 3.9%, lending at 15.3% and output per head of $11,059.
+- **DR Congo** — https://scalar-yield.pages.dev/money-atlas/dr-congo/ — DR Congo in the Money Atlas: policy rate 8.38%, inflation 3.5%, lending at 24.1% and output per head of $807.
+- **Ecuador** — https://scalar-yield.pages.dev/money-atlas/ecuador/ — Ecuador in the Money Atlas: policy rate 4.00%, inflation 0.7%, lending at 8.6% and output per head of $7,125.
+- **Egypt** — https://scalar-yield.pages.dev/money-atlas/egypt/ — Egypt in the Money Atlas: policy rate 21.50%, inflation 14.1%, lending at 24.3% and output per head of $3,086.
+- **El Salvador** — https://scalar-yield.pages.dev/money-atlas/el-salvador/ — El Salvador in the Money Atlas: policy rate 4.00%, inflation 0.3%, lending at 8.6% and output per head of $5,767.
+- **Equatorial Guinea** — https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ — Equatorial Guinea in the Money Atlas: policy rate 4.50%, inflation 2.9%, lending at 11.8% and output per head of $6,615.
+- **Estonia** — https://scalar-yield.pages.dev/money-atlas/estonia/ — Estonia in the Money Atlas: policy rate 2.65%, inflation 4.8%, lending at 6.7% and output per head of $34,418.
+- **Eswatini** — https://scalar-yield.pages.dev/money-atlas/eswatini/ — Eswatini in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 10.9% and output per head of $4,108.
+- **Ethiopia** — https://scalar-yield.pages.dev/money-atlas/ethiopia/ — Ethiopia in the Money Atlas: policy rate 8.38%, inflation 13.2%, lending at 8.0% and output per head of $933.
+- **Fiji** — https://scalar-yield.pages.dev/money-atlas/fiji/ — Fiji in the Money Atlas: policy rate 3.00%, inflation -1.4%, lending at 4.6% and output per head of $6,642.
+- **Finland** — https://scalar-yield.pages.dev/money-atlas/finland/ — Finland in the Money Atlas: policy rate 2.65%, inflation 0.3%, lending at 6.7% and output per head of $56,149.
+- **France** — https://scalar-yield.pages.dev/money-atlas/france/ — Money Atlas: France. Policy rate 2.50%, inflation 3.4% for October 2026, national tax bands and a worked take-home on a salary of €44,000.
+- **Gabon** — https://scalar-yield.pages.dev/money-atlas/gabon/ — Gabon in the Money Atlas: policy rate 4.50%, inflation 1.8%, lending at 11.8% and output per head of $8,263.
+- **Georgia** — https://scalar-yield.pages.dev/money-atlas/georgia/ — Georgia in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 15.9% and output per head of $9,692.
+- **Germany** — https://scalar-yield.pages.dev/money-atlas/germany/ — Money Atlas: Germany. Policy rate 2.50%, inflation 2.8% for October 2026, national tax bands and a worked take-home on a salary of €62,000.
+- **Ghana** — https://scalar-yield.pages.dev/money-atlas/ghana/ — Ghana in the Money Atlas: policy rate 8.38%, inflation 14.2%, lending at 11.8% and output per head of $3,257.
+- **Greece** — https://scalar-yield.pages.dev/money-atlas/greece/ — Greece in the Money Atlas: policy rate 3.75%, inflation 2.5%, lending at 6.7% and output per head of $26,948.
+- **Grenada** — https://scalar-yield.pages.dev/money-atlas/grenada/ — Grenada in the Money Atlas: policy rate 8.38%, inflation 0.6%, lending at 6.9% and output per head of $12,107.
+- **Guatemala** — https://scalar-yield.pages.dev/money-atlas/guatemala/ — Guatemala in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 12.9% and output per head of $6,598.
+- **Guinea-Bissau** — https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ — Guinea-Bissau in the Money Atlas: policy rate 3.50%, inflation 0.9%, lending at 5.3% and output per head of $1,124.
+- **Guinea** — https://scalar-yield.pages.dev/money-atlas/guinea/ — Guinea in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 12.9% and output per head of $1,877.
+- **Guyana** — https://scalar-yield.pages.dev/money-atlas/guyana/ — Guyana in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 8.2% and output per head of $32,414.
+- **Haiti** — https://scalar-yield.pages.dev/money-atlas/haiti/ — Haiti in the Money Atlas: policy rate 8.38%, inflation 28.6%, lending at 13.0% and output per head of $2,694.
+- **Honduras** — https://scalar-yield.pages.dev/money-atlas/honduras/ — Honduras in the Money Atlas: policy rate 8.38%, inflation 4.6%, lending at 18.6% and output per head of $3,598.
+- **Hong Kong** — https://scalar-yield.pages.dev/money-atlas/hong-kong/ — Hong Kong in the Money Atlas: policy rate 4.25%, inflation 1.4%, lending at 5.2% and output per head of $56,983.
+- **Hungary** — https://scalar-yield.pages.dev/money-atlas/hungary/ — Hungary in the Money Atlas: policy rate 6.50%, inflation 4.4%, lending at 8.0% and output per head of $25,907.
+- **Iceland** — https://scalar-yield.pages.dev/money-atlas/iceland/ — Iceland in the Money Atlas: policy rate 8.00%, inflation 4.1%, lending at 11.0% and output per head of $98,323.
+- **India** — https://scalar-yield.pages.dev/money-atlas/india/ — Money Atlas: India. Policy rate 5.50%, inflation 6.1% for October 2026, national tax bands and a worked take-home on a salary of ₹12,00,000.
+- **Indonesia** — https://scalar-yield.pages.dev/money-atlas/indonesia/ — Indonesia in the Money Atlas: policy rate 5.75%, inflation 1.9%, lending at 8.5% and output per head of $5,060.
+- **Iran** — https://scalar-yield.pages.dev/money-atlas/iran/ — Iran in the Money Atlas: policy rate 4.60%, inflation 42.2%, lending at 18.0% and output per head of $3,924.
+- **Iraq** — https://scalar-yield.pages.dev/money-atlas/iraq/ — Iraq in the Money Atlas: policy rate 4.60%, inflation 0.3%, lending at 12.3% and output per head of $5,410.
+- **Ireland** — https://scalar-yield.pages.dev/money-atlas/ireland/ — Ireland in the Money Atlas: policy rate 2.65%, inflation 2.2%, lending at 6.7% and output per head of $131,592.
+- **Israel** — https://scalar-yield.pages.dev/money-atlas/israel/ — Israel in the Money Atlas: policy rate 4.50%, inflation 3.0%, lending at 3.0% and output per head of $60,337.
+- **Italy** — https://scalar-yield.pages.dev/money-atlas/italy/ — Money Atlas: Italy. Policy rate 2.50%, inflation 5.5% for October 2026, national tax bands and a worked take-home on a salary of €42,000.
+- **Jamaica** — https://scalar-yield.pages.dev/money-atlas/jamaica/ — Jamaica in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.1% and output per head of $8,003.
+- **Japan** — https://scalar-yield.pages.dev/money-atlas/japan/ — Money Atlas: Japan. Policy rate 1.25%, inflation 2.5% for October 2026, national tax bands and a worked take-home on a salary of ¥6,000,000.
+- **Jordan** — https://scalar-yield.pages.dev/money-atlas/jordan/ — Jordan in the Money Atlas: policy rate 6.00%, inflation 1.8%, lending at 8.1% and output per head of $5,348.
+- **Kazakhstan** — https://scalar-yield.pages.dev/money-atlas/kazakhstan/ — Kazakhstan in the Money Atlas: policy rate 15.75%, inflation 11.4%, lending at 6.7% and output per head of $14,692.
+- **Kenya** — https://scalar-yield.pages.dev/money-atlas/kenya/ — Kenya in the Money Atlas: policy rate 9.75%, inflation 4.1%, lending at 16.6% and output per head of $2,363.
+- **Kiribati** — https://scalar-yield.pages.dev/money-atlas/kiribati/ — Kiribati in the Money Atlas: policy rate 3.00%, inflation 6.5%, lending at 5.5% and output per head of $2,559.
+- **Kosovo** — https://scalar-yield.pages.dev/money-atlas/kosovo/ — Kosovo in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.7% and output per head of $7,899.
+- **Kuwait** — https://scalar-yield.pages.dev/money-atlas/kuwait/ — Kuwait in the Money Atlas: policy rate 3.50%, inflation 2.4%, lending at 5.0% and output per head of $32,312.
+- **Kyrgyzstan** — https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ — Kyrgyzstan in the Money Atlas: policy rate 2.75%, inflation 8.2%, lending at 19.8% and output per head of $3,081.
+- **Laos** — https://scalar-yield.pages.dev/money-atlas/laos/ — Laos in the Money Atlas: policy rate 3.00%, inflation 7.7%, lending at 22.6% and output per head of $2,325.
+- **Latvia** — https://scalar-yield.pages.dev/money-atlas/latvia/ — Latvia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 6.7% and output per head of $26,312.
+- **Lebanon** — https://scalar-yield.pages.dev/money-atlas/lebanon/ — Lebanon in the Money Atlas: policy rate 4.60%, inflation 14.6%, lending at 10.5% and output per head of $4,473.
+- **Lesotho** — https://scalar-yield.pages.dev/money-atlas/lesotho/ — Lesotho in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 11.2% and output per head of $1,089.
+- **Liberia** — https://scalar-yield.pages.dev/money-atlas/liberia/ — Liberia in the Money Atlas: policy rate 8.38%, inflation 8.3%, lending at 13.0% and output per head of $915.
+- **Libya** — https://scalar-yield.pages.dev/money-atlas/libya/ — Libya in the Money Atlas: policy rate 4.60%, inflation 1.8%, lending at 6.0% and output per head of $6,449.
+- **Lithuania** — https://scalar-yield.pages.dev/money-atlas/lithuania/ — Lithuania in the Money Atlas: policy rate 2.65%, inflation 3.8%, lending at 6.7% and output per head of $32,959.
+- **Luxembourg** — https://scalar-yield.pages.dev/money-atlas/luxembourg/ — Luxembourg in the Money Atlas: policy rate 2.65%, inflation 2.3%, lending at 6.7% and output per head of $147,252.
+- **Macao** — https://scalar-yield.pages.dev/money-atlas/macao/ — Macao in the Money Atlas: policy rate 4.25%, inflation 0.3%, lending at 5.5% and output per head of $75,902.
+- **Madagascar** — https://scalar-yield.pages.dev/money-atlas/madagascar/ — Madagascar in the Money Atlas: policy rate 8.38%, inflation 8.1%, lending at 60.0% and output per head of $599.
+- **Malawi** — https://scalar-yield.pages.dev/money-atlas/malawi/ — Malawi in the Money Atlas: policy rate 8.38%, inflation 28.4%, lending at 37.1% and output per head of $672.
+- **Malaysia** — https://scalar-yield.pages.dev/money-atlas/malaysia/ — Malaysia in the Money Atlas: policy rate 2.75%, inflation 1.4%, lending at 4.8% and output per head of $13,125.
+- **Maldives** — https://scalar-yield.pages.dev/money-atlas/maldives/ — Maldives in the Money Atlas: policy rate 6.75%, inflation 4.0%, lending at 11.6% and output per head of $14,615.
+- **Mali** — https://scalar-yield.pages.dev/money-atlas/mali/ — Mali in the Money Atlas: policy rate 3.50%, inflation 3.3%, lending at 5.3% and output per head of $1,193.
+- **Malta** — https://scalar-yield.pages.dev/money-atlas/malta/ — Malta in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 4.7% and output per head of $47,907.
+- **Mauritania** — https://scalar-yield.pages.dev/money-atlas/mauritania/ — Mauritania in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 17.0% and output per head of $2,198.
+- **Mauritius** — https://scalar-yield.pages.dev/money-atlas/mauritius/ — Mauritius in the Money Atlas: policy rate 5.00%, inflation 3.7%, lending at 9.0% and output per head of $12,991.
+- **Mexico** — https://scalar-yield.pages.dev/money-atlas/mexico/ — Mexico in the Money Atlas: policy rate 7.50%, inflation 3.8%, lending at 8.8% and output per head of $13,889.
+- **Micronesia** — https://scalar-yield.pages.dev/money-atlas/micronesia/ — Micronesia in the Money Atlas: policy rate 4.00%, inflation 5.4%, lending at 12.6% and output per head of $4,414.
+- **Moldova** — https://scalar-yield.pages.dev/money-atlas/moldova/ — Moldova in the Money Atlas: policy rate 2.75%, inflation 7.8%, lending at 9.0% and output per head of $8,622.
+- **Mongolia** — https://scalar-yield.pages.dev/money-atlas/mongolia/ — Mongolia in the Money Atlas: policy rate 3.00%, inflation 8.6%, lending at 16.0% and output per head of $7,108.
+- **Montenegro** — https://scalar-yield.pages.dev/money-atlas/montenegro/ — Montenegro in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.3% and output per head of $14,817.
+- **Morocco** — https://scalar-yield.pages.dev/money-atlas/morocco/ — Morocco in the Money Atlas: policy rate 2.25%, inflation 0.7%, lending at 7.0% and output per head of $4,672.
+- **Mozambique** — https://scalar-yield.pages.dev/money-atlas/mozambique/ — Mozambique in the Money Atlas: policy rate 8.38%, inflation 4.4%, lending at 17.5% and output per head of $627.
+- **Myanmar** — https://scalar-yield.pages.dev/money-atlas/myanmar/ — Myanmar in the Money Atlas: policy rate 3.00%, inflation 8.8%, lending at 14.8% and output per head of $1,489.
+- **Namibia** — https://scalar-yield.pages.dev/money-atlas/namibia/ — Namibia in the Money Atlas: policy rate 7.00%, inflation 3.5%, lending at 11.0% and output per head of $4,876.
+- **Nepal** — https://scalar-yield.pages.dev/money-atlas/nepal/ — Nepal in the Money Atlas: policy rate 5.00%, inflation 2.7%, lending at 11.2% and output per head of $1,536.
+- **Netherlands** — https://scalar-yield.pages.dev/money-atlas/netherlands/ — Netherlands in the Money Atlas: policy rate 2.75%, inflation 3.2%, lending at 1.5% and output per head of $73,684.
+- **New Zealand** — https://scalar-yield.pages.dev/money-atlas/new-zealand/ — New Zealand in the Money Atlas: policy rate 3.00%, inflation 2.8%, lending at 0.0% and output per head of $49,591.
+- **Nicaragua** — https://scalar-yield.pages.dev/money-atlas/nicaragua/ — Nicaragua in the Money Atlas: policy rate 8.38%, inflation 2.1%, lending at 9.2% and output per head of $3,173.
+- **Niger** — https://scalar-yield.pages.dev/money-atlas/niger/ — Niger in the Money Atlas: policy rate 3.50%, inflation -4.5%, lending at 5.3% and output per head of $775.
+- **Nigeria** — https://scalar-yield.pages.dev/money-atlas/nigeria/ — Nigeria in the Money Atlas: policy rate 27.50%, inflation 23.0%, lending at 18.5% and output per head of $1,224.
+- **North Macedonia** — https://scalar-yield.pages.dev/money-atlas/north-macedonia/ — North Macedonia in the Money Atlas: policy rate 4.25%, inflation 4.1%, lending at 5.4% and output per head of $10,490.
+- **Norway** — https://scalar-yield.pages.dev/money-atlas/norway/ — Norway in the Money Atlas: policy rate 4.25%, inflation 3.0%, lending at 5.9% and output per head of $94,594.
+- **Oman** — https://scalar-yield.pages.dev/money-atlas/oman/ — Oman in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 5.5% and output per head of $19,947.
+- **Pakistan** — https://scalar-yield.pages.dev/money-atlas/pakistan/ — Pakistan in the Money Atlas: policy rate 11.00%, inflation 3.5%, lending at 8.7% and output per head of $1,596.
+- **Palau** — https://scalar-yield.pages.dev/money-atlas/palau/ — Palau in the Money Atlas: policy rate 4.00%, inflation -0.4%, lending at 5.5% and output per head of $19,532.
+- **Palestine** — https://scalar-yield.pages.dev/money-atlas/palestine/ — Palestine in the Money Atlas: policy rate 4.60%, inflation 9.8%, lending at 5.6% and output per head of $3,171.
+- **Panama** — https://scalar-yield.pages.dev/money-atlas/panama/ — Panama in the Money Atlas: policy rate 4.00%, inflation -0.2%, lending at 6.9% and output per head of $19,790.
+- **Papua New Guinea** — https://scalar-yield.pages.dev/money-atlas/papua-new-guinea/ — Papua New Guinea in the Money Atlas: policy rate 3.00%, inflation 4.4%, lending at 8.3% and output per head of $3,020.
+- **Paraguay** — https://scalar-yield.pages.dev/money-atlas/paraguay/ — Paraguay in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.5% and output per head of $7,027.
+- **Peru** — https://scalar-yield.pages.dev/money-atlas/peru/ — Peru in the Money Atlas: policy rate 4.25%, inflation 1.5%, lending at 12.6% and output per head of $9,684.
+- **Philippines** — https://scalar-yield.pages.dev/money-atlas/philippines/ — Philippines in the Money Atlas: policy rate 5.25%, inflation 1.7%, lending at 7.1% and output per head of $4,171.
+- **Poland** — https://scalar-yield.pages.dev/money-atlas/poland/ — Poland in the Money Atlas: policy rate 4.75%, inflation 3.8%, lending at 6.7% and output per head of $28,420.
+- **Portugal** — https://scalar-yield.pages.dev/money-atlas/portugal/ — Portugal in the Money Atlas: policy rate 3.25%, inflation 2.3%, lending at 6.7% and output per head of $32,082.
+- **Qatar** — https://scalar-yield.pages.dev/money-atlas/qatar/ — Qatar in the Money Atlas: policy rate 4.60%, inflation 1.3%, lending at 4.8% and output per head of $72,525.
+- **Republic of the Congo** — https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ — Republic of the Congo in the Money Atlas: policy rate 4.50%, inflation 2.4%, lending at 11.8% and output per head of $2,515.
+- **Romania** — https://scalar-yield.pages.dev/money-atlas/romania/ — Romania in the Money Atlas: policy rate 6.50%, inflation 7.2%, lending at 8.5% and output per head of $22,538.
+- **Russia** — https://scalar-yield.pages.dev/money-atlas/russia/ — Money Atlas: Russia. Policy rate 14.00%, inflation 6.9% for October 2026, national tax bands and a worked take-home on a salary of ₽1,800,000.
+- **Rwanda** — https://scalar-yield.pages.dev/money-atlas/rwanda/ — Rwanda in the Money Atlas: policy rate 8.38%, inflation 5.9%, lending at 16.0% and output per head of $1,124.
+- **Saint Kitts and Nevis** — https://scalar-yield.pages.dev/money-atlas/saint-kitts-and-nevis/ — Saint Kitts and Nevis in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 6.5% and output per head of $25,223.
+- **Saint Lucia** — https://scalar-yield.pages.dev/money-atlas/saint-lucia/ — Saint Lucia in the Money Atlas: policy rate 8.38%, inflation 2.0%, lending at 6.3% and output per head of $14,746.
+- **Saint Vincent and the Grenadines** — https://scalar-yield.pages.dev/money-atlas/saint-vincent-and-the-grenadines/ — Saint Vincent and the Grenadines in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 7.1% and output per head of $12,562.
+- **Samoa** — https://scalar-yield.pages.dev/money-atlas/samoa/ — Samoa in the Money Atlas: policy rate 3.00%, inflation 2.2%, lending at 8.4% and output per head of $5,873.
+- **San Marino** — https://scalar-yield.pages.dev/money-atlas/san-marino/ — San Marino in the Money Atlas: policy rate 2.75%, inflation 2.3%, lending at 4.6% and output per head of $59,871.
+- **Sao Tome and Principe** — https://scalar-yield.pages.dev/money-atlas/sao-tome-and-principe/ — Sao Tome and Principe in the Money Atlas: policy rate 8.38%, inflation 11.0%, lending at 17.7% and output per head of $4,084.
+- **Saudi Arabia** — https://scalar-yield.pages.dev/money-atlas/saudi-arabia/ — Saudi Arabia in the Money Atlas: policy rate 5.00%, inflation 2.0%, lending at 7.0% and output per head of $34,537.
+- **Senegal** — https://scalar-yield.pages.dev/money-atlas/senegal/ — Senegal in the Money Atlas: policy rate 3.50%, inflation 1.5%, lending at 5.3% and output per head of $1,955.
+- **Serbia** — https://scalar-yield.pages.dev/money-atlas/serbia/ — Serbia in the Money Atlas: policy rate 5.75%, inflation 3.9%, lending at 4.8% and output per head of $15,262.
+- **Seychelles** — https://scalar-yield.pages.dev/money-atlas/seychelles/ — Seychelles in the Money Atlas: policy rate 8.38%, inflation 0.3%, lending at 9.9% and output per head of $19,449.
+- **Sierra Leone** — https://scalar-yield.pages.dev/money-atlas/sierra-leone/ — Sierra Leone in the Money Atlas: policy rate 8.38%, inflation 7.5%, lending at 21.4% and output per head of $846.
+- **Singapore** — https://scalar-yield.pages.dev/money-atlas/singapore/ — Singapore in the Money Atlas: policy rate 2.00%, inflation 0.9%, lending at 5.2% and output per head of $98,814.
+- **Slovakia** — https://scalar-yield.pages.dev/money-atlas/slovakia/ — Slovakia in the Money Atlas: policy rate 2.65%, inflation 4.0%, lending at 6.7% and output per head of $28,544.
+- **Slovenia** — https://scalar-yield.pages.dev/money-atlas/slovenia/ — Slovenia in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 6.7% and output per head of $37,376.
+- **Solomon Islands** — https://scalar-yield.pages.dev/money-atlas/solomon-islands/ — Solomon Islands in the Money Atlas: policy rate 3.00%, inflation 3.4%, lending at 5.2% and output per head of $2,086.
+- **South Africa** — https://scalar-yield.pages.dev/money-atlas/south-africa/ — South Africa in the Money Atlas: policy rate 7.00%, inflation 3.2%, lending at 10.7% and output per head of $6,598.
+- **South Korea** — https://scalar-yield.pages.dev/money-atlas/south-korea/ — South Korea in the Money Atlas: policy rate 2.50%, inflation 2.1%, lending at 4.2% and output per head of $36,227.
+- **South Sudan** — https://scalar-yield.pages.dev/money-atlas/south-sudan/ — South Sudan in the Money Atlas: policy rate 8.38%, inflation 91.4%, lending at 14.3% and output per head of $1,384.
+- **Spain** — https://scalar-yield.pages.dev/money-atlas/spain/ — Spain in the Money Atlas: policy rate 2.00%, inflation 2.7%, lending at 6.7% and output per head of $38,627.
+- **Sri Lanka** — https://scalar-yield.pages.dev/money-atlas/sri-lanka/ — Sri Lanka in the Money Atlas: policy rate 8.00%, inflation -4.8%, lending at 11.2% and output per head of $5,002.
+- **Sudan** — https://scalar-yield.pages.dev/money-atlas/sudan/ — Sudan in the Money Atlas: policy rate 8.38%, inflation 138.8%, lending at 11.8% and output per head of $1,165.
+- **Suriname** — https://scalar-yield.pages.dev/money-atlas/suriname/ — Suriname in the Money Atlas: policy rate 8.38%, inflation 9.2%, lending at 14.5% and output per head of $7,070.
+- **Sweden** — https://scalar-yield.pages.dev/money-atlas/sweden/ — Sweden in the Money Atlas: policy rate 1.75%, inflation 0.7%, lending at 3.7% and output per head of $63,133.
+- **Switzerland** — https://scalar-yield.pages.dev/money-atlas/switzerland/ — Switzerland in the Money Atlas: policy rate 0.00%, inflation 0.2%, lending at 2.8% and output per head of $114,769.
+- **Syria** — https://scalar-yield.pages.dev/money-atlas/syria/ — Syria in the Money Atlas: policy rate 4.60%, inflation 13.4%, lending at 7.0% and output per head of $1,057.
+- **Tajikistan** — https://scalar-yield.pages.dev/money-atlas/tajikistan/ — Tajikistan in the Money Atlas: policy rate 2.75%, inflation 3.4%, lending at 23.5% and output per head of $1,637.
+- **Tanzania** — https://scalar-yield.pages.dev/money-atlas/tanzania/ — Tanzania in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 16.7% and output per head of $1,319.
+- **Thailand** — https://scalar-yield.pages.dev/money-atlas/thailand/ — Thailand in the Money Atlas: policy rate 1.50%, inflation -0.1%, lending at 5.0% and output per head of $8,057.
+- **The Bahamas** — https://scalar-yield.pages.dev/money-atlas/the-bahamas/ — The Bahamas in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 4.2% and output per head of $39,455.
+- **The Gambia** — https://scalar-yield.pages.dev/money-atlas/the-gambia/ — The Gambia in the Money Atlas: policy rate 8.38%, inflation 11.6%, lending at 22.0% and output per head of $919.
+- **Timor-Leste** — https://scalar-yield.pages.dev/money-atlas/timor-leste/ — Timor-Leste in the Money Atlas: policy rate 4.00%, inflation 0.4%, lending at 10.4% and output per head of $1,341.
+- **Togo** — https://scalar-yield.pages.dev/money-atlas/togo/ — Togo in the Money Atlas: policy rate 3.50%, inflation 0.4%, lending at 5.3% and output per head of $1,384.
+- **Tonga** — https://scalar-yield.pages.dev/money-atlas/tonga/ — Tonga in the Money Atlas: policy rate 3.00%, inflation 5.6%, lending at 7.6% and output per head of $6,547.
+- **Trinidad and Tobago** — https://scalar-yield.pages.dev/money-atlas/trinidad-and-tobago/ — Trinidad and Tobago in the Money Atlas: policy rate 8.38%, inflation 1.0%, lending at 7.5% and output per head of $18,967.
+- **Tunisia** — https://scalar-yield.pages.dev/money-atlas/tunisia/ — Tunisia in the Money Atlas: policy rate 4.60%, inflation 5.2%, lending at 7.0% and output per head of $4,657.
+- **Turkiye** — https://scalar-yield.pages.dev/money-atlas/turkiye/ — Turkiye in the Money Atlas: policy rate 39.50%, inflation 34.9%, lending at 6.7% and output per head of $18,599.
+- **Uganda** — https://scalar-yield.pages.dev/money-atlas/uganda/ — Uganda in the Money Atlas: policy rate 12.00%, inflation 3.6%, lending at 19.8% and output per head of $1,206.
+- **Ukraine** — https://scalar-yield.pages.dev/money-atlas/ukraine/ — Ukraine in the Money Atlas: policy rate 15.50%, inflation 12.7%, lending at 19.7% and output per head of $5,866.
+- **United Arab Emirates** — https://scalar-yield.pages.dev/money-atlas/united-arab-emirates/ — United Arab Emirates in the Money Atlas: policy rate 4.40%, inflation 1.3%, lending at 7.0% and output per head of $50,274.
+- **United Kingdom** — https://scalar-yield.pages.dev/money-atlas/united-kingdom/ — Money Atlas: United Kingdom. Policy rate 4.00%, inflation 3.6% for October 2026, national tax bands and a worked take-home on a salary of £42,000.
+- **United States** — https://scalar-yield.pages.dev/money-atlas/united-states/ — Money Atlas: United States. Policy rate 3.75–4.00%, inflation 3.7% for September 2026, national tax bands and a worked take-home on a salary of $72,000.
+- **Uruguay** — https://scalar-yield.pages.dev/money-atlas/uruguay/ — Uruguay in the Money Atlas: policy rate 8.38%, inflation 4.7%, lending at 10.1% and output per head of $25,216.
+- **Uzbekistan** — https://scalar-yield.pages.dev/money-atlas/uzbekistan/ — Uzbekistan in the Money Atlas: policy rate 2.75%, inflation 8.8%, lending at 23.1% and output per head of $3,968.
+- **Vanuatu** — https://scalar-yield.pages.dev/money-atlas/vanuatu/ — Vanuatu in the Money Atlas: policy rate 3.00%, inflation 0.7%, lending at 8.4% and output per head of $4,039.
+- **Vietnam** — https://scalar-yield.pages.dev/money-atlas/vietnam/ — Vietnam in the Money Atlas: policy rate 4.50%, inflation 3.3%, lending at 9.3% and output per head of $5,066.
+- **Zambia** — https://scalar-yield.pages.dev/money-atlas/zambia/ — Zambia in the Money Atlas: policy rate 10.75%, inflation 13.9%, lending at 9.5% and output per head of $1,318.
+- **Zimbabwe** — https://scalar-yield.pages.dev/money-atlas/zimbabwe/ — Zimbabwe in the Money Atlas: policy rate 4.00%, inflation 104.7%, lending at 46.4% and output per head of $3,021.

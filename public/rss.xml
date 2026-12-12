@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Scalar Yield</title>
+  <subtitle>An independent finance desk: 27 calculators, 1,87,807 named instruments, a 186-country Money Atlas and a daily news desk. Every formula shown, every source dated. Education, never stock tips.</subtitle>
+  <link href="https://scalar-yield.pages.dev/rss.xml" rel="self"/>
+  <link href="https://scalar-yield.pages.dev/"/>
+  <id>https://scalar-yield.pages.dev/</id>
+  <updated>2026-11-05T09:00:00Z</updated>
+  <author><name>Kushal Kumar Daga</name></author>
+  <rights>Education, never advice. © 2026 Scalar Yield.</rights>
+  <entry>
+    <title>Daily Articles — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/articles/"/>
+    <id>https://scalar-yield.pages.dev/articles/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Daily Articles at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.</summary>
+  </entry>
+  <entry>
+    <title>Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/"/>
+    <id>https://scalar-yield.pages.dev/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Scalar Yield — the complete financial hub: instruments, prices, news and calculators.</summary>
+  </entry>
+  <entry>
+    <title>Daily News — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/news/"/>
+    <id>https://scalar-yield.pages.dev/news/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Daily News at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.</summary>
+  </entry>
+  <entry>
+    <title>About Us — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/about/"/>
+    <id>https://scalar-yield.pages.dev/about/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga.</summary>
+  </entry>
+  <entry>
+    <title>Annuity Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/annuity/"/>
+    <id>https://scalar-yield.pages.dev/calculators/annuity/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Budget Planner — 50/30/20 — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/budget-planner/"/>
+    <id>https://scalar-yield.pages.dev/calculators/budget-planner/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, and see what is left. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Country Rates &amp; Schemes — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/country-rates/"/>
+    <id>https://scalar-yield.pages.dev/calculators/country-rates/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Country Rates &amp; Schemes: Policy, deposit and lending rates for all 186 economies in the atlas. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Credit Card Payoff Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/credit-card-payoff/"/>
+    <id>https://scalar-yield.pages.dev/calculators/credit-card-payoff/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Credit Card Payoff Calculator: How many months a balance needs, and what the interest really costs. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Emergency Fund Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/emergency-fund/"/>
+    <id>https://scalar-yield.pages.dev/calculators/emergency-fund/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Emergency Fund Calculator: The size of the buffer that keeps a bad month from becoming debt. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Personal Calculators — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/"/>
+    <id>https://scalar-yield.pages.dev/calculators/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place.</summary>
+  </entry>
+  <entry>
+    <title>Inflation Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/inflation/"/>
+    <id>https://scalar-yield.pages.dev/calculators/inflation/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Inflation Calculator: What something will cost later, and what today’s money will buy then. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Interest Income Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/interest-income/"/>
+    <id>https://scalar-yield.pages.dev/calculators/interest-income/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Interest Income Calculator: Maturity value of a deposit under any compounding frequency. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>How Much Can I Borrow? — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/loan-affordability/"/>
+    <id>https://scalar-yield.pages.dev/calculators/loan-affordability/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly payment can carry. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Loan EMI Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/loan-emi/"/>
+    <id>https://scalar-yield.pages.dev/calculators/loan-emi/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Loan EMI Calculator: Monthly instalment, total interest and the exact date the loan ends. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Lump Sum Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/lump-sum/"/>
+    <id>https://scalar-yield.pages.dev/calculators/lump-sum/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Lump Sum Calculator: What one deposit becomes when it is left alone for years. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Loan Prepayment Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/prepayment/"/>
+    <id>https://scalar-yield.pages.dev/calculators/prepayment/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Loan Prepayment Calculator: What one extra payment a month does to the interest and the finish date. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Retirement Corpus Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/retirement/"/>
+    <id>https://scalar-yield.pages.dev/calculators/retirement/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Retirement Corpus Calculator: The corpus you need, and the monthly SIP that builds it. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Savings Goal Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/savings-goal/"/>
+    <id>https://scalar-yield.pages.dev/calculators/savings-goal/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Savings Goal Calculator: The exact monthly amount that lands a target by a given date. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>SIP Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/sip/"/>
+    <id>https://scalar-yield.pages.dev/calculators/sip/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>SIP Calculator: What a fixed monthly investment becomes, and how much of it is growth. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>SWP Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/calculators/swp/"/>
+    <id>https://scalar-yield.pages.dev/calculators/swp/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>SWP Calculator: What survives when you withdraw a fixed amount every month. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Commodities — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/commodities/"/>
+    <id>https://scalar-yield.pages.dev/commodities/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Commodities at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.</summary>
+  </entry>
+  <entry>
+    <title>Contact Us — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/contact/"/>
+    <id>https://scalar-yield.pages.dev/contact/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Contact Scalar Yield and its publisher: questions, corrections, calculator issues, privacy requests and press.</summary>
+  </entry>
+  <entry>
+    <title>Break-Even Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/break-even/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/break-even/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Break-Even Calculator: Units and revenue needed before the business stops losing money. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Burn Rate &amp; Runway Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/burn-runway/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/burn-runway/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Burn Rate &amp; Runway Calculator: Months of cash left, and the month it reaches zero. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Business Loan EMI Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/business-loan-emi/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/business-loan-emi/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Business Loan EMI Calculator: EMI, interest and the true cost once the processing fee is counted. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>CAGR Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/cagr/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/cagr/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>CAGR Calculator: The single annual rate that turns a start value into an end value. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>The Formula Shelf — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/formula-shelf/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/formula-shelf/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>The Formula Shelf: Every formula on this desk, printed on one page. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>For Corporates — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Twelve free corporate-finance calculators, with the working shown. Twelve desks cover the numbers a business keeps getting asked about: break-even.</summary>
+  </entry>
+  <entry>
+    <title>Inventory &amp; EOQ Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/inventory-eoq/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/inventory-eoq/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Inventory &amp; EOQ Calculator: The order quantity that minimises ordering plus holding cost. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>LTV : CAC Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/ltv-cac/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/ltv-cac/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Markup ↔ Margin Converter — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/markup-margin/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/markup-margin/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Markup ↔ Margin Converter: Convert a markup into the margin it actually represents. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>NPV, IRR &amp; Payback Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/npv-irr/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/npv-irr/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>NPV, IRR &amp; Payback Calculator: Three answers to one capital decision: worth, return and speed. Formula shown, currency picker, nothing stored.</summary>
+  </entry>
+  <entry>
+    <title>Profit &amp; Margin Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/profit-margins/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/profit-margins/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Profit &amp; Margin Calculator: Gross, operating and net margin from one set of numbers. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>ROCE, ROE &amp; ROA Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/roce-roe-roa/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/roce-roe-roa/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>ROCE, ROE &amp; ROA Calculator: Three lenses on whether the business earns its keep. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Business Valuation Calculator — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/corporate-calculators/valuation/"/>
+    <id>https://scalar-yield.pages.dev/corporate-calculators/valuation/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Business Valuation Calculator: Two defensible methods, priced side by side. Formula shown, currency picker, nothing stored. Education, never advice.</summary>
+  </entry>
+  <entry>
+    <title>Financial Disclaimer — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/disclaimer/"/>
+    <id>https://scalar-yield.pages.dev/disclaimer/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Financial disclaimer for Scalar Yield: education, not advice. Scope, illustrations, risk, sources, corrections, independence and the limits of liability.</summary>
+  </entry>
+  <entry>
+    <title>Instruments — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/instruments/"/>
+    <id>https://scalar-yield.pages.dev/instruments/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Instruments at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.</summary>
+  </entry>
+  <entry>
+    <title>Afghanistan — policy rate, inflation and the · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/afghanistan/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/afghanistan/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Afghanistan in the Money Atlas: policy rate 4.60%, inflation -6.6%, lending at 14.8% and output per head of $417.</summary>
+  </entry>
+  <entry>
+    <title>Albania — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/albania/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/albania/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Albania in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 6.4% and output per head of $12,998.</summary>
+  </entry>
+  <entry>
+    <title>Algeria — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/algeria/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/algeria/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Algeria in the Money Atlas: policy rate 4.60%, inflation 1.4%, lending at 8.0% and output per head of $6,051.</summary>
+  </entry>
+  <entry>
+    <title>Angola — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/angola/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/angola/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Angola in the Money Atlas: policy rate 8.38%, inflation 20.2%, lending at 19.4% and output per head of $3,129.</summary>
+  </entry>
+  <entry>
+    <title>Antigua and Barbuda — policy rate, inflation · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Antigua and Barbuda in the Money Atlas: policy rate 8.38%, inflation 1.4%, lending at 6.4% and output per head of $24,819.</summary>
+  </entry>
+  <entry>
+    <title>Argentina — policy rate, inflation and the · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/argentina/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/argentina/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Argentina in the Money Atlas: policy rate 35.00%, inflation 219.9%, lending at 46.0% and output per head of $14,898.</summary>
+  </entry>
+  <entry>
+    <title>Armenia — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/armenia/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/armenia/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Armenia in the Money Atlas: policy rate 2.75%, inflation 3.3%, lending at 13.8% and output per head of $9,474.</summary>
+  </entry>
+  <entry>
+    <title>Aruba — policy rate, inflation and the cost of · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/aruba/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/aruba/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Aruba in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 5.8% and output per head of $38,591.</summary>
+  </entry>
+  <entry>
+    <title>Australia — policy rate, inflation and the · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/australia/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/australia/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Australia in the Money Atlas: policy rate 3.60%, inflation 2.9%, lending at 5.1% and output per head of $65,130.</summary>
+  </entry>
+  <entry>
+    <title>Austria — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/austria/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/austria/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Austria in the Money Atlas: policy rate 3.00%, inflation 3.5%, lending at 6.7% and output per head of $62,930.</summary>
+  </entry>
+  <entry>
+    <title>Azerbaijan — policy rate, inflation and the · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/azerbaijan/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/azerbaijan/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Azerbaijan in the Money Atlas: policy rate 2.75%, inflation 5.6%, lending at 15.3% and output per head of $7,411.</summary>
+  </entry>
+  <entry>
+    <title>Bahrain — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/bahrain/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/bahrain/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Bahrain in the Money Atlas: policy rate 4.75%, inflation -0.1%, lending at 5.2% and output per head of $30,597.</summary>
+  </entry>
+  <entry>
+    <title>Bangladesh — policy rate, inflation and the · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/bangladesh/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/bangladesh/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Bangladesh in the Money Atlas: policy rate 10.00%, inflation 8.8%, lending at 8.6% and output per head of $2,597.</summary>
+  </entry>
+  <entry>
+    <title>Barbados — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/barbados/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/barbados/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Barbados in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 8.1% and output per head of $28,365.</summary>
+  </entry>
+  <entry>
+    <title>Belarus — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/belarus/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/belarus/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Belarus in the Money Atlas: policy rate 2.75%, inflation 6.6%, lending at 10.9% and output per head of $10,279.</summary>
+  </entry>
+  <entry>
+    <title>Belgium — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/belgium/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/belgium/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Belgium in the Money Atlas: policy rate 2.65%, inflation 2.5%, lending at 6.7% and output per head of $60,750.</summary>
+  </entry>
+  <entry>
+    <title>Belize — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/belize/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/belize/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Belize in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 8.5% and output per head of $7,865.</summary>
+  </entry>
+  <entry>
+    <title>Benin — policy rate, inflation and the cost of · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/benin/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/benin/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Benin in the Money Atlas: policy rate 3.50%, inflation 1.1%, lending at 6.2% and output per head of $1,658.</summary>
+  </entry>
+  <entry>
+    <title>Bhutan — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/bhutan/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/bhutan/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Bhutan in the Money Atlas: policy rate 6.75%, inflation 3.6%, lending at 11.8% and output per head of $4,493.</summary>
+  </entry>
+  <entry>
+    <title>Bolivia — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/bolivia/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/bolivia/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Bolivia in the Money Atlas: policy rate 8.38%, inflation 19.5%, lending at 10.2% and output per head of $5,148.</summary>
+  </entry>
+  <entry>
+    <title>Bosnia and Herzegovina — policy rate · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Bosnia and Herzegovina in the Money Atlas: policy rate 2.75%, inflation 4.0%, lending at 4.1% and output per head of $10,382.</summary>
+  </entry>
+  <entry>
+    <title>Botswana — policy rate, inflation and the cost · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/botswana/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/botswana/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778.</summary>
+  </entry>
+  <entry>
+    <title>Brazil — policy rate, inflation, tax and · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/money-atlas/brazil/"/>
+    <id>https://scalar-yield.pages.dev/money-atlas/brazil/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Money Atlas: Brazil. Policy rate 13.75%, inflation 4.6% for October 2026, national tax bands and a worked take-home on a salary of R$96,000.</summary>
+  </entry>
+</feed>
