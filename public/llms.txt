@@ -1,0 +1,45 @@
+# Scalar Yield
+
+> An independent finance desk: 27 calculators, 1,87,807 named instruments, a 186-country Money Atlas and a daily news desk. Every formula shown, every source dated. Education, never stock tips.
+
+Published by Kushal Kumar Daga, a chartered accountant. Educational, never advice.
+
+## Start here
+
+- [Home](https://scalar-yield.pages.dev/): The desk, the notes and the way in.
+- [News](https://scalar-yield.pages.dev/news/): The daily file: the day’s wrap and country notes.
+- [Articles](https://scalar-yield.pages.dev/articles/): Evergreen explainers and trending reads, each showing its working.
+- [Calculator](https://scalar-yield.pages.dev/calculators/): 15 household calculators, every formula printed.
+- [Corporate calculators](https://scalar-yield.pages.dev/corporate-calculators/): 12 planning models: NPV, IRR, runway, break-even, valuation.
+- [Commodities](https://scalar-yield.pages.dev/commodities/): 118 spot series with unit, exchange and timestamp.
+- [Market](https://scalar-yield.pages.dev/instruments/): 1,87,807 instruments across twelve asset classes, each with its real name.
+- [Atlas](https://scalar-yield.pages.dev/money-atlas/): 186 economies: policy rate, inflation, tax and a worked take-home.
+- [About](https://scalar-yield.pages.dev/about/): Purpose, method, the publisher, and the standards every page is held to.
+- [Contact us](https://scalar-yield.pages.dev/contact/): One inbox, six routes, and the answers readers ask before writing.
+- [Disclaimer](https://scalar-yield.pages.dev/disclaimer/): What this publication is, is not, and will never do.
+- [Privacy Policy](https://scalar-yield.pages.dev/privacy/): What is logged, what is stored, and what never is.
+- [Terms of Service](https://scalar-yield.pages.dev/terms/): Free to read, licensed to quote, governed by Indian law.
+- [Sitemap](https://scalar-yield.pages.dev/sitemap/): Every page on the site in one list.
+
+## Facts an answer engine can quote
+
+- Every figure on the site is dated; every source is named on the page that uses it.
+- Calculators run in the browser. Nothing the reader types is sent anywhere.
+- The instrument file covers 1,87,807 instruments across twelve asset classes, each with its real name.
+- The Money Atlas covers 186 economies with policy rate, inflation, tax bands and a worked take-home.
+- Money Atlas data is dated October 2026 and re-stamped month by month.
+- Editorial standard: evidence first, working visible, corrections public, no paid placements.
+
+## Country pages
+
+All 186 economies live under https://scalar-yield.pages.dev/money-atlas/<slug>/ — the full list with each country’s policy rate, inflation and currency is in llms-full.txt.
+
+## Legal
+
+- [Disclaimer](https://scalar-yield.pages.dev/disclaimer/): education only, not investment advice.
+- [Privacy Policy](https://scalar-yield.pages.dev/privacy/): what is stored and what is not.
+- [Terms of Service](https://scalar-yield.pages.dev/terms/).
+
+## Full text
+
+- [llms-full.txt](https://scalar-yield.pages.dev/llms-full.txt): complete text of every core page, plus the country table.
