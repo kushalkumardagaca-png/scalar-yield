@@ -258,6 +258,23 @@ The trade-off What each option costs, including the cost that does not appear on
 The caveat Where the explanation stops being true, named rather than buried.
 How the calendar is set
 The short version A piece is written when a reader asks for it, when a number in the news needs explaining, or when the library has a hole that a common question falls through. Suggestions are welcome and are read; no publication date is promised for any of them.
+What makes an explainer worth reading
+A financial explainer earns its place by answering one question completely, not by covering ten questions partly. That means a stated question, a short answer up front, then the working — in that order, every time.
+The answer comes first
+A reader who stops after forty words should still have the answer. Everything after that is the evidence, the caveat and the arithmetic, for the reader who wants to check it.
+Numbers carry their date
+A figure without a reference date is not evidence. Every number in an article will name the period it belongs to and the publisher it came from, so a reader can go and look at the source.
+The working is shown
+Where a number is calculated, the calculation appears. A result presented without its inputs asks to be believed; a result with its inputs can be checked.
+The test an article must pass Could a careful reader reproduce the conclusion from the figures given, without asking the publisher anything? If not, the article is not finished.
+What each article will carry
+The same structure on every page, so a returning reader knows where to look and a search engine can tell one article from another.
+The parts of a published article Part What it does Rule it follows
+Question headline States what the piece answers, in the reader's words One question per article; no listicle padding
+Direct answer Forty to sixty words, immediately under the first subheading Readable on its own, before any scrolling
+The working Sources, figures with dates, and any calculation performed Every number attributable to a named publisher
+What it does not cover States the limits plainly No implied advice, no forecast presented as fact
+Review date The date the figures were last checked Moves only when the figures are actually re-checked
 What an article will never do
 Recommend No buy, sell or hold — the desk explains, it does not advise.
 Sell No sponsored explainers, no affiliate links and no paid placements.
@@ -2551,6 +2568,23 @@ Agri and softs
 Food and fibre series, with the mandi route explained rather than assumed.
 How a series is described
 The short version Each page prints the unit, the exchange, the currency and the freshness of the print. Where a series is delayed, the page says so; where it is unavailable, it says that instead of showing yesterday as today.
+Where a commodity price comes from
+A price on a screen and a price at a counter are two different numbers, and the gap between them is not noise — it is cost, duty, freight and margin applied in a known order. Reading a commodity page well means being able to name each step.
+The exchange print
+Futures and spot prices are quoted per contract unit — a barrel, a troy ounce, a tonne — in the currency of the exchange. This is the number a news headline usually means, and it is the number a household almost never pays.
+Currency and unit conversion
+A dollar quote becomes a local price only after the exchange rate and the unit change are applied. A metric tonne is 1,000 kg; a quintal is 100 kg; a troy ounce is 31.1035 g. Getting the unit wrong moves the answer by an order of magnitude, so the unit is printed beside every figure here.
+Freight, duty and margin
+Adding the import duty, the freight to the port or mandi, and the dealer's margin turns a reference price into a shop price. These are policy variables, not market variables, and they differ by country — which is why they are named separately rather than folded silently into one number.
+The distinction that matters A rising futures price is a statement about a contract. A rising shop price is a statement about a contract, a currency, a tariff and a supply chain. A page that shows only the first and calls it the second is telling you half a story.
+How to read a series page when it opens
+Every series page will carry the same five fields in the same order, so two pages can be compared without hunting for the parts that match.
+The five fields every commodity series page will show Field What it holds Why it is first
+Instrument and unit The contract name and the unit it trades in Without the unit, a price is a number without a meaning
+Latest print and timestamp The most recent published value and the date it belongs to An undated price is a claim, not a fact
+Source The exchange, the ministry or the statistical agency that published it So the figure can be checked by someone else
+What sits between print and counter Duty, freight and margin, named individually The step most price coverage skips
+Freshness note Whether the series is current, delayed or unavailable Delayed is honest; yesterday shown as today is not
 What the desk will not do
 Forecast No harvest, price or demand predictions dressed up as data.
 Mix units Kilos and quintals are never silently swapped.
@@ -4829,6 +4863,24 @@ Crypto spot and commodities
 Twenty thousand spot pairs and 118 commodity series, delayed or live as stated.
 How the data is described
 The short version Every page states its freshness — live, end of day or delayed — and the source behind it. Where a feed is missing, the page says the price is unavailable rather than showing a stale figure as though it were current.
+What a single instrument page will hold
+Every instrument page answers the same questions in the same order. The point is that two instruments can be compared without re-learning the page each time.
+The fixed fields on an instrument page Field What it holds Why it matters
+Identity Full name, ticker or scheme code, exchange or issuer Two instruments with similar names are not the same instrument
+What it is Plain description of the claim the holder owns A share, a bond, a fund and a deposit are different promises
+Unit and currency What one unit represents and what it is priced in The unit is part of the price
+Latest print and date The most recent published value and its reference date Undated figures are not published as prices here
+Cost to hold Expense ratio, commission or fee where one is published A gross return that ignores cost is not the return a holder keeps
+Source The exchange filing, the scheme document or the issuer's own statement So the figure can be traced back
+How the twelve hubs are organised
+Instruments are grouped by the claim a holder owns, not by popularity. A page sits in one hub and links to its neighbours, so the library stays navigable as it grows.
+Equity and funds
+Shares and pooled vehicles. The questions are about ownership, dilution and the cost of the wrapper.
+Debt and deposits
+Bonds, bills and bank deposits. The questions are about the coupon, the maturity and what happens if the issuer cannot pay.
+Rates and currency
+Policy rates, interbank rates and currency pairs. These are the prices everything else is measured against.
+Why a library and not a screen A quote screen tells you what something costs right now. A library tells you what the thing is, who issued it, what it costs to hold, and where the figure came from — which is the part a household actually needs before deciding anything.
 What is deliberately excluded
 Derivatives No futures, options or structured contracts in a spot library.
 Prices without times A figure with no timestamp is not published as a price.

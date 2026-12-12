@@ -389,3 +389,49 @@ html body:not(#syNever) .tb-sheet-group a:focus-visible { background: #FBF3E6; c
   html.cp-anim .cp-flow-row, html.cp-anim .at-switch, html.cp-anim .ab-sec > h2,
   html.cp-anim .cp-lede, html.cp-anim .cp-bandhead { opacity: 1 !important; transform: none !important; }
 }
+
+/* ---- print: a calculator receipt printed on paper must be complete and legible ----
+   Round 119: forms and sliders are useless on paper, but the figures a reader came for
+   are not. Hide the controls, keep every result row, force black on white, and print
+   the label for the copy button away. */
+@media print {
+  .cl-card input, .cl-card input[type="range"], .cl-card select,
+  .cl-card .cl-copy, .cl-card .cl-tabs, .cl-card .cl-chips,
+  .cl-eco, .cl-eco-acts, .cl-eco-note, [data-copy-receipt],
+  .note-ctl, .cl-toggle { display: none !important; }
+
+  .cl-out, .cl-receipt { display: block !important; break-inside: avoid; page-break-inside: avoid; }
+
+  .cl-out .cl-row { display: flex !important; justify-content: space-between !important;
+    gap: 12px !important; padding: 3px 0 !important; border-bottom: 1px dotted #999 !important;
+    color: #000 !important; background: #fff !important; }
+
+  .cl-out .cl-row span, .cl-out .cl-row b, .cl-out .cl-note, .cl-receipt-lab {
+    color: #000 !important; background: #fff !important; }
+
+  .cl-out .cl-row.big b { font-size: 13pt !important; font-weight: 700 !important; }
+
+  /* the calculator's own result must never be clipped by a scroll container on paper */
+  .cl-card, .cl-out { overflow: visible !important; max-height: none !important; }
+}
+
+/* ---- editorial article body ----
+   The article template uses <article> for the body, one <h2> per question, and a
+   `.bluf` paragraph that answers it in 40-60 words. Styling it here means the
+   structure is already designed before page one of the news desk exists. */
+article.ed-body { max-width: 72ch; margin: 0 auto; }
+article.ed-body > h2 { margin-top: 2.2em; margin-bottom: .55em; font-family: var(--font-display, Georgia, serif); line-height: 1.22; }
+article.ed-body > h2:first-child { margin-top: 0; }
+article.ed-body p { margin: 0 0 1.05em; }
+article.ed-body p.bluf {
+  font-size: 1.075em; line-height: 1.62; color: var(--ink, #241610);
+  border-left: 3px solid var(--accent, #BC5B33); padding: .1em 0 .1em 14px; margin-bottom: 1.5em;
+}
+article.ed-body ul, article.ed-body ol { padding-left: 1.35em; margin: 0 0 1.15em; }
+article.ed-body li { margin-bottom: .4em; }
+article.ed-body table { width: 100%; border-collapse: collapse; margin: 1.4em 0; font-size: .94em; }
+article.ed-body caption { caption-side: top; text-align: left; font-weight: 700; padding-bottom: .5em; }
+article.ed-body th, article.ed-body td { border-bottom: 1px solid var(--line, #EADCC8); padding: .55em .6em; text-align: left; vertical-align: top; }
+article.ed-body thead th { border-bottom: 2px solid var(--line, #EADCC8); }
+article.ed-body .src-line { font-size: .86em; color: var(--muted, #7A6A58); border-top: 1px solid var(--line, #EADCC8); padding-top: .8em; margin-top: 2em; }
+@media print { article.ed-body p.bluf { border-left: 2px solid #000; } }

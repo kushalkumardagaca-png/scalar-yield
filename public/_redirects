@@ -1,0 +1,9 @@
+# Cloudflare Pages redirect rules.
+# Convention: a page that moves keeps its old path here as a 301 to the new one,
+# so a link earned before the move never 404s. Nothing is redirected today —
+# every URL in the sitemap returns 200 directly. Add one line per moved URL:
+#
+#   /old-path/   /new-path/   301
+#
+# Never redirect to a page that is itself redirected: chains and loops are what
+# break crawl budgets. One hop, always.

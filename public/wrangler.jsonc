@@ -1,0 +1,12 @@
+{
+  // Cloudflare Pages project config. `not_found_handling: "404-page"` means a missing
+  // URL serves /404.html WITH a real 404 status — never a soft 200. A soft 404 is the
+  // single most common indexing failure, and this is the line that prevents it.
+  "name": "scalar-yield",
+  "pages_build_output_dir": "public",
+  "compatibility_date": "2026-11-05",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "not_found_handling": "404-page"
+  }
+}
