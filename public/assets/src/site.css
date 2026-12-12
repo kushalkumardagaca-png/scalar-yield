@@ -338,3 +338,37 @@ html body:not(#syNever) .tb-sheet-group a:focus-visible { background: #FBF3E6; c
   html body:not(#syNever) .tb-sheet-group ul.tb-sheet-cols { grid-template-columns: minmax(0, 1fr); }
   html body:not(#syNever) .tb-sheet-results { max-height: none; }
 }
+
+/* ============================================================================
+   R111 quality pass — appended last so it wins the cascade.
+   Print: the page is the content, not the furniture.
+   Reduced motion: 106 animations were still running under
+   prefers-reduced-motion before this block.
+   ========================================================================== */
+@media print {
+  html body:not(#syNever) nav.kd-nav, html body:not(#syNever) .kd-nav,
+  #topbar, .topbar, html body .site-footer,
+  html body footer.site-footer, html body footer,
+  .fd-soc, .ft-groups, .marquee, .sy-marquee, .skip, #syConsent,
+  .note-ctl, .hero-actions, .toc, .share { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  main, .page, .sy { margin: 0 !important; padding: 0 !important; }
+  a[href^="/"]::after { content: " (" attr(href) ")"; font-size: 90%; color: #444; }
+  h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
+  table, figure, .cp-card, .calc-out { break-inside: avoid; page-break-inside: avoid; }
+}
+
+/* the nav is a flex child of body; hiding only the <ul>s left the shell visible */
+@media print {
+  html body:not(#syNever) nav.kd-nav { display: none !important; visibility: hidden !important; height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee, .sy-marquee, [class*="marquee"] { animation: none !important; transform: none !important; }
+}
