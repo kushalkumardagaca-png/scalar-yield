@@ -187,13 +187,13 @@ Write to the desk
 
 ---
 
-## Daily Articles — Scalar Yield
+## Articles — explained once, properly · Scalar Yield
 
 https://scalar-yield.pages.dev/articles/
 
 Daily Articles at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
-Daily Articles — Scalar Yield
+Articles — explained once, properly · Scalar Yield
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -4622,13 +4622,13 @@ Write to the desk
 
 ---
 
-## Scalar Yield
+## Scalar Yield — money decisions, settled by arithmetic
 
 https://scalar-yield.pages.dev/
 
 Scalar Yield — the complete financial hub: instruments, prices, news and calculators.
 
-Scalar Yield
+Scalar Yield — money decisions, settled by arithmetic
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4977,13 +4977,13 @@ Write to the desk
 
 ---
 
-## Daily News — Scalar Yield
+## News — the daily money file · Scalar Yield
 
 https://scalar-yield.pages.dev/news/
 
 Daily News at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
 
-Daily News — Scalar Yield
+News — the daily money file · Scalar Yield
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -5351,192 +5351,194 @@ Write to the desk
 
 ## Money Atlas — every economy
 
-187 country pages. Each row: country, URL, headline figures as printed.
+187 country pages. One row each: country, URL, policy rate and inflation exactly as printed on the page. Regenerate with `python3 tools/build_discovery.py` after each data refresh.
 
-- **Afghanistan** — https://scalar-yield.pages.dev/money-atlas/afghanistan/ — Afghanistan in the Money Atlas: policy rate 4.60%, inflation -6.6%, lending at 14.8% and output per head of $417.
-- **Albania** — https://scalar-yield.pages.dev/money-atlas/albania/ — Albania in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 6.4% and output per head of $12,998.
-- **Algeria** — https://scalar-yield.pages.dev/money-atlas/algeria/ — Algeria in the Money Atlas: policy rate 4.60%, inflation 1.4%, lending at 8.0% and output per head of $6,051.
-- **Angola** — https://scalar-yield.pages.dev/money-atlas/angola/ — Angola in the Money Atlas: policy rate 8.38%, inflation 20.2%, lending at 19.4% and output per head of $3,129.
-- **Antigua and Barbuda** — https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/ — Antigua and Barbuda in the Money Atlas: policy rate 8.38%, inflation 1.4%, lending at 6.4% and output per head of $24,819.
-- **Argentina** — https://scalar-yield.pages.dev/money-atlas/argentina/ — Argentina in the Money Atlas: policy rate 35.00%, inflation 219.9%, lending at 46.0% and output per head of $14,898.
-- **Armenia** — https://scalar-yield.pages.dev/money-atlas/armenia/ — Armenia in the Money Atlas: policy rate 2.75%, inflation 3.3%, lending at 13.8% and output per head of $9,474.
-- **Aruba** — https://scalar-yield.pages.dev/money-atlas/aruba/ — Aruba in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 5.8% and output per head of $38,591.
-- **Australia** — https://scalar-yield.pages.dev/money-atlas/australia/ — Australia in the Money Atlas: policy rate 3.60%, inflation 2.9%, lending at 5.1% and output per head of $65,130.
-- **Austria** — https://scalar-yield.pages.dev/money-atlas/austria/ — Austria in the Money Atlas: policy rate 3.00%, inflation 3.5%, lending at 6.7% and output per head of $62,930.
-- **Azerbaijan** — https://scalar-yield.pages.dev/money-atlas/azerbaijan/ — Azerbaijan in the Money Atlas: policy rate 2.75%, inflation 5.6%, lending at 15.3% and output per head of $7,411.
-- **Bahrain** — https://scalar-yield.pages.dev/money-atlas/bahrain/ — Bahrain in the Money Atlas: policy rate 4.75%, inflation -0.1%, lending at 5.2% and output per head of $30,597.
-- **Bangladesh** — https://scalar-yield.pages.dev/money-atlas/bangladesh/ — Bangladesh in the Money Atlas: policy rate 10.00%, inflation 8.8%, lending at 8.6% and output per head of $2,597.
-- **Barbados** — https://scalar-yield.pages.dev/money-atlas/barbados/ — Barbados in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 8.1% and output per head of $28,365.
-- **Belarus** — https://scalar-yield.pages.dev/money-atlas/belarus/ — Belarus in the Money Atlas: policy rate 2.75%, inflation 6.6%, lending at 10.9% and output per head of $10,279.
-- **Belgium** — https://scalar-yield.pages.dev/money-atlas/belgium/ — Belgium in the Money Atlas: policy rate 2.65%, inflation 2.5%, lending at 6.7% and output per head of $60,750.
-- **Belize** — https://scalar-yield.pages.dev/money-atlas/belize/ — Belize in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 8.5% and output per head of $7,865.
-- **Benin** — https://scalar-yield.pages.dev/money-atlas/benin/ — Benin in the Money Atlas: policy rate 3.50%, inflation 1.1%, lending at 6.2% and output per head of $1,658.
-- **Bhutan** — https://scalar-yield.pages.dev/money-atlas/bhutan/ — Bhutan in the Money Atlas: policy rate 6.75%, inflation 3.6%, lending at 11.8% and output per head of $4,493.
-- **Bolivia** — https://scalar-yield.pages.dev/money-atlas/bolivia/ — Bolivia in the Money Atlas: policy rate 8.38%, inflation 19.5%, lending at 10.2% and output per head of $5,148.
-- **Bosnia and Herzegovina** — https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/ — Bosnia and Herzegovina in the Money Atlas: policy rate 2.75%, inflation 4.0%, lending at 4.1% and output per head of $10,382.
-- **Botswana** — https://scalar-yield.pages.dev/money-atlas/botswana/ — Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778.
-- **Brazil** — https://scalar-yield.pages.dev/money-atlas/brazil/ — Money Atlas: Brazil. Policy rate 13.75%, inflation 4.6% for October 2026, national tax bands and a worked take-home on a salary of R$96,000.
-- **Brunei Darussalam** — https://scalar-yield.pages.dev/money-atlas/brunei/ — Brunei Darussalam in the Money Atlas: policy rate 3.00%, inflation -0.3%, lending at 5.5% and output per head of $32,235.
-- **Bulgaria** — https://scalar-yield.pages.dev/money-atlas/bulgaria/ — Bulgaria in the Money Atlas: policy rate 1.81%, inflation 4.6%, lending at 4.2% and output per head of $20,328.
-- **Burkina Faso** — https://scalar-yield.pages.dev/money-atlas/burkina-faso/ — Burkina Faso in the Money Atlas: policy rate 3.50%, inflation -0.6%, lending at 6.2% and output per head of $1,148.
-- **Burundi** — https://scalar-yield.pages.dev/money-atlas/burundi/ — Burundi in the Money Atlas: policy rate 8.38%, inflation 34.1%, lending at 12.4% and output per head of $234.
-- **Cabo Verde** — https://scalar-yield.pages.dev/money-atlas/cabo-verde/ — Cabo Verde in the Money Atlas: policy rate 8.38%, inflation 2.3%, lending at 7.7% and output per head of $5,796.
-- **Cambodia** — https://scalar-yield.pages.dev/money-atlas/cambodia/ — Cambodia in the Money Atlas: policy rate 3.00%, inflation 2.4%, lending at 5.5% and output per head of $2,872.
-- **Cameroon** — https://scalar-yield.pages.dev/money-atlas/cameroon/ — Cameroon in the Money Atlas: policy rate 4.50%, inflation 3.4%, lending at 11.8% and output per head of $1,972.
-- **Canada** — https://scalar-yield.pages.dev/money-atlas/canada/ — Canada in the Money Atlas: policy rate 2.75%, inflation 2.1%, lending at 2.7% and output per head of $55,698.
-- **Central African Republic** — https://scalar-yield.pages.dev/money-atlas/central-african-republic/ — Central African Republic in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 11.8% and output per head of $556.
-- **Chad** — https://scalar-yield.pages.dev/money-atlas/chad/ — Chad in the Money Atlas: policy rate 4.50%, inflation -3.9%, lending at 11.8% and output per head of $1,022.
-- **Chile** — https://scalar-yield.pages.dev/money-atlas/chile/ — Chile in the Money Atlas: policy rate 4.75%, inflation 4.2%, lending at 4.2% and output per head of $17,995.
-- **China** — https://scalar-yield.pages.dev/money-atlas/china/ — Money Atlas: China. Policy rate 3.00%, inflation 0.7% for October 2026, national tax bands and a worked take-home on a salary of ¥180,000.
-- **Colombia** — https://scalar-yield.pages.dev/money-atlas/colombia/ — Colombia in the Money Atlas: policy rate 9.25%, inflation 5.1%, lending at 14.3% and output per head of $8,562.
-- **Comoros** — https://scalar-yield.pages.dev/money-atlas/comoros/ — Comoros in the Money Atlas: policy rate 8.38%, inflation 3.2%, lending at 8.0% and output per head of $2,056.
-- **Costa Rica** — https://scalar-yield.pages.dev/money-atlas/costa-rica/ — Costa Rica in the Money Atlas: policy rate 8.38%, inflation -0.1%, lending at 6.9% and output per head of $19,970.
-- **Cote d'Ivoire** — https://scalar-yield.pages.dev/money-atlas/cote-divoire/ — Cote d'Ivoire in the Money Atlas: policy rate 3.50%, inflation 0.1%, lending at 5.3% and output per head of $3,050.
-- **Croatia** — https://scalar-yield.pages.dev/money-atlas/croatia/ — Croatia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 8.6% and output per head of $27,104.
-- **Curacao** — https://scalar-yield.pages.dev/money-atlas/curacao/ — Curacao in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 8.6% and output per head of $22,833.
-- **Cyprus** — https://scalar-yield.pages.dev/money-atlas/cyprus/ — Cyprus in the Money Atlas: policy rate 2.65%, inflation 0.1%, lending at 6.7% and output per head of $41,783.
-- **Czechia** — https://scalar-yield.pages.dev/money-atlas/czechia/ — Czechia in the Money Atlas: policy rate 3.50%, inflation 2.5%, lending at 4.7% and output per head of $35,917.
-- **Denmark** — https://scalar-yield.pages.dev/money-atlas/denmark/ — Denmark in the Money Atlas: policy rate 1.60%, inflation 1.9%, lending at 6.7% and output per head of $76,970.
-- **Every country in the Money Atlas** — https://scalar-yield.pages.dev/money-atlas/directory/ — All 186 economies in the Money Atlas, in one list: policy rate, inflation, lending rate, GDP per head and a link to each country's own page.
-- **Djibouti** — https://scalar-yield.pages.dev/money-atlas/djibouti/ — Djibouti in the Money Atlas: policy rate 4.60%, inflation -0.3%, lending at 7.0% and output per head of $3,906.
-- **Dominica** — https://scalar-yield.pages.dev/money-atlas/dominica/ — Dominica in the Money Atlas: policy rate 8.38%, inflation 2.5%, lending at 5.8% and output per head of $10,989.
-- **Dominican Republic** — https://scalar-yield.pages.dev/money-atlas/dominican-republic/ — Dominican Republic in the Money Atlas: policy rate 8.38%, inflation 3.9%, lending at 15.3% and output per head of $11,059.
-- **DR Congo** — https://scalar-yield.pages.dev/money-atlas/dr-congo/ — DR Congo in the Money Atlas: policy rate 8.38%, inflation 3.5%, lending at 24.1% and output per head of $807.
-- **Ecuador** — https://scalar-yield.pages.dev/money-atlas/ecuador/ — Ecuador in the Money Atlas: policy rate 4.00%, inflation 0.7%, lending at 8.6% and output per head of $7,125.
-- **Egypt** — https://scalar-yield.pages.dev/money-atlas/egypt/ — Egypt in the Money Atlas: policy rate 21.50%, inflation 14.1%, lending at 24.3% and output per head of $3,086.
-- **El Salvador** — https://scalar-yield.pages.dev/money-atlas/el-salvador/ — El Salvador in the Money Atlas: policy rate 4.00%, inflation 0.3%, lending at 8.6% and output per head of $5,767.
-- **Equatorial Guinea** — https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ — Equatorial Guinea in the Money Atlas: policy rate 4.50%, inflation 2.9%, lending at 11.8% and output per head of $6,615.
-- **Estonia** — https://scalar-yield.pages.dev/money-atlas/estonia/ — Estonia in the Money Atlas: policy rate 2.65%, inflation 4.8%, lending at 6.7% and output per head of $34,418.
-- **Eswatini** — https://scalar-yield.pages.dev/money-atlas/eswatini/ — Eswatini in the Money Atlas: policy rate 8.38%, inflation 2.6%, lending at 10.9% and output per head of $4,108.
-- **Ethiopia** — https://scalar-yield.pages.dev/money-atlas/ethiopia/ — Ethiopia in the Money Atlas: policy rate 8.38%, inflation 13.2%, lending at 8.0% and output per head of $933.
-- **Fiji** — https://scalar-yield.pages.dev/money-atlas/fiji/ — Fiji in the Money Atlas: policy rate 3.00%, inflation -1.4%, lending at 4.6% and output per head of $6,642.
-- **Finland** — https://scalar-yield.pages.dev/money-atlas/finland/ — Finland in the Money Atlas: policy rate 2.65%, inflation 0.3%, lending at 6.7% and output per head of $56,149.
-- **France** — https://scalar-yield.pages.dev/money-atlas/france/ — Money Atlas: France. Policy rate 2.50%, inflation 3.4% for October 2026, national tax bands and a worked take-home on a salary of €44,000.
-- **Gabon** — https://scalar-yield.pages.dev/money-atlas/gabon/ — Gabon in the Money Atlas: policy rate 4.50%, inflation 1.8%, lending at 11.8% and output per head of $8,263.
-- **Georgia** — https://scalar-yield.pages.dev/money-atlas/georgia/ — Georgia in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 15.9% and output per head of $9,692.
-- **Germany** — https://scalar-yield.pages.dev/money-atlas/germany/ — Money Atlas: Germany. Policy rate 2.50%, inflation 2.8% for October 2026, national tax bands and a worked take-home on a salary of €62,000.
-- **Ghana** — https://scalar-yield.pages.dev/money-atlas/ghana/ — Ghana in the Money Atlas: policy rate 8.38%, inflation 14.2%, lending at 11.8% and output per head of $3,257.
-- **Greece** — https://scalar-yield.pages.dev/money-atlas/greece/ — Greece in the Money Atlas: policy rate 3.75%, inflation 2.5%, lending at 6.7% and output per head of $26,948.
-- **Grenada** — https://scalar-yield.pages.dev/money-atlas/grenada/ — Grenada in the Money Atlas: policy rate 8.38%, inflation 0.6%, lending at 6.9% and output per head of $12,107.
-- **Guatemala** — https://scalar-yield.pages.dev/money-atlas/guatemala/ — Guatemala in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 12.9% and output per head of $6,598.
-- **Guinea-Bissau** — https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ — Guinea-Bissau in the Money Atlas: policy rate 3.50%, inflation 0.9%, lending at 5.3% and output per head of $1,124.
-- **Guinea** — https://scalar-yield.pages.dev/money-atlas/guinea/ — Guinea in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 12.9% and output per head of $1,877.
-- **Guyana** — https://scalar-yield.pages.dev/money-atlas/guyana/ — Guyana in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 8.2% and output per head of $32,414.
-- **Haiti** — https://scalar-yield.pages.dev/money-atlas/haiti/ — Haiti in the Money Atlas: policy rate 8.38%, inflation 28.6%, lending at 13.0% and output per head of $2,694.
-- **Honduras** — https://scalar-yield.pages.dev/money-atlas/honduras/ — Honduras in the Money Atlas: policy rate 8.38%, inflation 4.6%, lending at 18.6% and output per head of $3,598.
-- **Hong Kong** — https://scalar-yield.pages.dev/money-atlas/hong-kong/ — Hong Kong in the Money Atlas: policy rate 4.25%, inflation 1.4%, lending at 5.2% and output per head of $56,983.
-- **Hungary** — https://scalar-yield.pages.dev/money-atlas/hungary/ — Hungary in the Money Atlas: policy rate 6.50%, inflation 4.4%, lending at 8.0% and output per head of $25,907.
-- **Iceland** — https://scalar-yield.pages.dev/money-atlas/iceland/ — Iceland in the Money Atlas: policy rate 8.00%, inflation 4.1%, lending at 11.0% and output per head of $98,323.
-- **India** — https://scalar-yield.pages.dev/money-atlas/india/ — Money Atlas: India. Policy rate 5.50%, inflation 6.1% for October 2026, national tax bands and a worked take-home on a salary of ₹12,00,000.
-- **Indonesia** — https://scalar-yield.pages.dev/money-atlas/indonesia/ — Indonesia in the Money Atlas: policy rate 5.75%, inflation 1.9%, lending at 8.5% and output per head of $5,060.
-- **Iran** — https://scalar-yield.pages.dev/money-atlas/iran/ — Iran in the Money Atlas: policy rate 4.60%, inflation 42.2%, lending at 18.0% and output per head of $3,924.
-- **Iraq** — https://scalar-yield.pages.dev/money-atlas/iraq/ — Iraq in the Money Atlas: policy rate 4.60%, inflation 0.3%, lending at 12.3% and output per head of $5,410.
-- **Ireland** — https://scalar-yield.pages.dev/money-atlas/ireland/ — Ireland in the Money Atlas: policy rate 2.65%, inflation 2.2%, lending at 6.7% and output per head of $131,592.
-- **Israel** — https://scalar-yield.pages.dev/money-atlas/israel/ — Israel in the Money Atlas: policy rate 4.50%, inflation 3.0%, lending at 3.0% and output per head of $60,337.
-- **Italy** — https://scalar-yield.pages.dev/money-atlas/italy/ — Money Atlas: Italy. Policy rate 2.50%, inflation 5.5% for October 2026, national tax bands and a worked take-home on a salary of €42,000.
-- **Jamaica** — https://scalar-yield.pages.dev/money-atlas/jamaica/ — Jamaica in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.1% and output per head of $8,003.
-- **Japan** — https://scalar-yield.pages.dev/money-atlas/japan/ — Money Atlas: Japan. Policy rate 1.25%, inflation 2.5% for October 2026, national tax bands and a worked take-home on a salary of ¥6,000,000.
-- **Jordan** — https://scalar-yield.pages.dev/money-atlas/jordan/ — Jordan in the Money Atlas: policy rate 6.00%, inflation 1.8%, lending at 8.1% and output per head of $5,348.
-- **Kazakhstan** — https://scalar-yield.pages.dev/money-atlas/kazakhstan/ — Kazakhstan in the Money Atlas: policy rate 15.75%, inflation 11.4%, lending at 6.7% and output per head of $14,692.
-- **Kenya** — https://scalar-yield.pages.dev/money-atlas/kenya/ — Kenya in the Money Atlas: policy rate 9.75%, inflation 4.1%, lending at 16.6% and output per head of $2,363.
-- **Kiribati** — https://scalar-yield.pages.dev/money-atlas/kiribati/ — Kiribati in the Money Atlas: policy rate 3.00%, inflation 6.5%, lending at 5.5% and output per head of $2,559.
-- **Kosovo** — https://scalar-yield.pages.dev/money-atlas/kosovo/ — Kosovo in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.7% and output per head of $7,899.
-- **Kuwait** — https://scalar-yield.pages.dev/money-atlas/kuwait/ — Kuwait in the Money Atlas: policy rate 3.50%, inflation 2.4%, lending at 5.0% and output per head of $32,312.
-- **Kyrgyzstan** — https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ — Kyrgyzstan in the Money Atlas: policy rate 2.75%, inflation 8.2%, lending at 19.8% and output per head of $3,081.
-- **Laos** — https://scalar-yield.pages.dev/money-atlas/laos/ — Laos in the Money Atlas: policy rate 3.00%, inflation 7.7%, lending at 22.6% and output per head of $2,325.
-- **Latvia** — https://scalar-yield.pages.dev/money-atlas/latvia/ — Latvia in the Money Atlas: policy rate 2.65%, inflation 3.7%, lending at 6.7% and output per head of $26,312.
-- **Lebanon** — https://scalar-yield.pages.dev/money-atlas/lebanon/ — Lebanon in the Money Atlas: policy rate 4.60%, inflation 14.6%, lending at 10.5% and output per head of $4,473.
-- **Lesotho** — https://scalar-yield.pages.dev/money-atlas/lesotho/ — Lesotho in the Money Atlas: policy rate 8.38%, inflation 4.3%, lending at 11.2% and output per head of $1,089.
-- **Liberia** — https://scalar-yield.pages.dev/money-atlas/liberia/ — Liberia in the Money Atlas: policy rate 8.38%, inflation 8.3%, lending at 13.0% and output per head of $915.
-- **Libya** — https://scalar-yield.pages.dev/money-atlas/libya/ — Libya in the Money Atlas: policy rate 4.60%, inflation 1.8%, lending at 6.0% and output per head of $6,449.
-- **Lithuania** — https://scalar-yield.pages.dev/money-atlas/lithuania/ — Lithuania in the Money Atlas: policy rate 2.65%, inflation 3.8%, lending at 6.7% and output per head of $32,959.
-- **Luxembourg** — https://scalar-yield.pages.dev/money-atlas/luxembourg/ — Luxembourg in the Money Atlas: policy rate 2.65%, inflation 2.3%, lending at 6.7% and output per head of $147,252.
-- **Macao** — https://scalar-yield.pages.dev/money-atlas/macao/ — Macao in the Money Atlas: policy rate 4.25%, inflation 0.3%, lending at 5.5% and output per head of $75,902.
-- **Madagascar** — https://scalar-yield.pages.dev/money-atlas/madagascar/ — Madagascar in the Money Atlas: policy rate 8.38%, inflation 8.1%, lending at 60.0% and output per head of $599.
-- **Malawi** — https://scalar-yield.pages.dev/money-atlas/malawi/ — Malawi in the Money Atlas: policy rate 8.38%, inflation 28.4%, lending at 37.1% and output per head of $672.
-- **Malaysia** — https://scalar-yield.pages.dev/money-atlas/malaysia/ — Malaysia in the Money Atlas: policy rate 2.75%, inflation 1.4%, lending at 4.8% and output per head of $13,125.
-- **Maldives** — https://scalar-yield.pages.dev/money-atlas/maldives/ — Maldives in the Money Atlas: policy rate 6.75%, inflation 4.0%, lending at 11.6% and output per head of $14,615.
-- **Mali** — https://scalar-yield.pages.dev/money-atlas/mali/ — Mali in the Money Atlas: policy rate 3.50%, inflation 3.3%, lending at 5.3% and output per head of $1,193.
-- **Malta** — https://scalar-yield.pages.dev/money-atlas/malta/ — Malta in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 4.7% and output per head of $47,907.
-- **Mauritania** — https://scalar-yield.pages.dev/money-atlas/mauritania/ — Mauritania in the Money Atlas: policy rate 8.38%, inflation 1.5%, lending at 17.0% and output per head of $2,198.
-- **Mauritius** — https://scalar-yield.pages.dev/money-atlas/mauritius/ — Mauritius in the Money Atlas: policy rate 5.00%, inflation 3.7%, lending at 9.0% and output per head of $12,991.
-- **Mexico** — https://scalar-yield.pages.dev/money-atlas/mexico/ — Mexico in the Money Atlas: policy rate 7.50%, inflation 3.8%, lending at 8.8% and output per head of $13,889.
-- **Micronesia** — https://scalar-yield.pages.dev/money-atlas/micronesia/ — Micronesia in the Money Atlas: policy rate 4.00%, inflation 5.4%, lending at 12.6% and output per head of $4,414.
-- **Moldova** — https://scalar-yield.pages.dev/money-atlas/moldova/ — Moldova in the Money Atlas: policy rate 2.75%, inflation 7.8%, lending at 9.0% and output per head of $8,622.
-- **Mongolia** — https://scalar-yield.pages.dev/money-atlas/mongolia/ — Mongolia in the Money Atlas: policy rate 3.00%, inflation 8.6%, lending at 16.0% and output per head of $7,108.
-- **Montenegro** — https://scalar-yield.pages.dev/money-atlas/montenegro/ — Montenegro in the Money Atlas: policy rate 2.75%, inflation 3.9%, lending at 6.3% and output per head of $14,817.
-- **Morocco** — https://scalar-yield.pages.dev/money-atlas/morocco/ — Morocco in the Money Atlas: policy rate 2.25%, inflation 0.7%, lending at 7.0% and output per head of $4,672.
-- **Mozambique** — https://scalar-yield.pages.dev/money-atlas/mozambique/ — Mozambique in the Money Atlas: policy rate 8.38%, inflation 4.4%, lending at 17.5% and output per head of $627.
-- **Myanmar** — https://scalar-yield.pages.dev/money-atlas/myanmar/ — Myanmar in the Money Atlas: policy rate 3.00%, inflation 8.8%, lending at 14.8% and output per head of $1,489.
-- **Namibia** — https://scalar-yield.pages.dev/money-atlas/namibia/ — Namibia in the Money Atlas: policy rate 7.00%, inflation 3.5%, lending at 11.0% and output per head of $4,876.
-- **Nepal** — https://scalar-yield.pages.dev/money-atlas/nepal/ — Nepal in the Money Atlas: policy rate 5.00%, inflation 2.7%, lending at 11.2% and output per head of $1,536.
-- **Netherlands** — https://scalar-yield.pages.dev/money-atlas/netherlands/ — Netherlands in the Money Atlas: policy rate 2.75%, inflation 3.2%, lending at 1.5% and output per head of $73,684.
-- **New Zealand** — https://scalar-yield.pages.dev/money-atlas/new-zealand/ — New Zealand in the Money Atlas: policy rate 3.00%, inflation 2.8%, lending at 0.0% and output per head of $49,591.
-- **Nicaragua** — https://scalar-yield.pages.dev/money-atlas/nicaragua/ — Nicaragua in the Money Atlas: policy rate 8.38%, inflation 2.1%, lending at 9.2% and output per head of $3,173.
-- **Niger** — https://scalar-yield.pages.dev/money-atlas/niger/ — Niger in the Money Atlas: policy rate 3.50%, inflation -4.5%, lending at 5.3% and output per head of $775.
-- **Nigeria** — https://scalar-yield.pages.dev/money-atlas/nigeria/ — Nigeria in the Money Atlas: policy rate 27.50%, inflation 23.0%, lending at 18.5% and output per head of $1,224.
-- **North Macedonia** — https://scalar-yield.pages.dev/money-atlas/north-macedonia/ — North Macedonia in the Money Atlas: policy rate 4.25%, inflation 4.1%, lending at 5.4% and output per head of $10,490.
-- **Norway** — https://scalar-yield.pages.dev/money-atlas/norway/ — Norway in the Money Atlas: policy rate 4.25%, inflation 3.0%, lending at 5.9% and output per head of $94,594.
-- **Oman** — https://scalar-yield.pages.dev/money-atlas/oman/ — Oman in the Money Atlas: policy rate 4.50%, inflation 1.0%, lending at 5.5% and output per head of $19,947.
-- **Pakistan** — https://scalar-yield.pages.dev/money-atlas/pakistan/ — Pakistan in the Money Atlas: policy rate 11.00%, inflation 3.5%, lending at 8.7% and output per head of $1,596.
-- **Palau** — https://scalar-yield.pages.dev/money-atlas/palau/ — Palau in the Money Atlas: policy rate 4.00%, inflation -0.4%, lending at 5.5% and output per head of $19,532.
-- **Palestine** — https://scalar-yield.pages.dev/money-atlas/palestine/ — Palestine in the Money Atlas: policy rate 4.60%, inflation 9.8%, lending at 5.6% and output per head of $3,171.
-- **Panama** — https://scalar-yield.pages.dev/money-atlas/panama/ — Panama in the Money Atlas: policy rate 4.00%, inflation -0.2%, lending at 6.9% and output per head of $19,790.
-- **Papua New Guinea** — https://scalar-yield.pages.dev/money-atlas/papua-new-guinea/ — Papua New Guinea in the Money Atlas: policy rate 3.00%, inflation 4.4%, lending at 8.3% and output per head of $3,020.
-- **Paraguay** — https://scalar-yield.pages.dev/money-atlas/paraguay/ — Paraguay in the Money Atlas: policy rate 8.38%, inflation 4.0%, lending at 12.5% and output per head of $7,027.
-- **Peru** — https://scalar-yield.pages.dev/money-atlas/peru/ — Peru in the Money Atlas: policy rate 4.25%, inflation 1.5%, lending at 12.6% and output per head of $9,684.
-- **Philippines** — https://scalar-yield.pages.dev/money-atlas/philippines/ — Philippines in the Money Atlas: policy rate 5.25%, inflation 1.7%, lending at 7.1% and output per head of $4,171.
-- **Poland** — https://scalar-yield.pages.dev/money-atlas/poland/ — Poland in the Money Atlas: policy rate 4.75%, inflation 3.8%, lending at 6.7% and output per head of $28,420.
-- **Portugal** — https://scalar-yield.pages.dev/money-atlas/portugal/ — Portugal in the Money Atlas: policy rate 3.25%, inflation 2.3%, lending at 6.7% and output per head of $32,082.
-- **Qatar** — https://scalar-yield.pages.dev/money-atlas/qatar/ — Qatar in the Money Atlas: policy rate 4.60%, inflation 1.3%, lending at 4.8% and output per head of $72,525.
-- **Republic of the Congo** — https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ — Republic of the Congo in the Money Atlas: policy rate 4.50%, inflation 2.4%, lending at 11.8% and output per head of $2,515.
-- **Romania** — https://scalar-yield.pages.dev/money-atlas/romania/ — Romania in the Money Atlas: policy rate 6.50%, inflation 7.2%, lending at 8.5% and output per head of $22,538.
-- **Russia** — https://scalar-yield.pages.dev/money-atlas/russia/ — Money Atlas: Russia. Policy rate 14.00%, inflation 6.9% for October 2026, national tax bands and a worked take-home on a salary of ₽1,800,000.
-- **Rwanda** — https://scalar-yield.pages.dev/money-atlas/rwanda/ — Rwanda in the Money Atlas: policy rate 8.38%, inflation 5.9%, lending at 16.0% and output per head of $1,124.
-- **Saint Kitts and Nevis** — https://scalar-yield.pages.dev/money-atlas/saint-kitts-and-nevis/ — Saint Kitts and Nevis in the Money Atlas: policy rate 8.38%, inflation 3.6%, lending at 6.5% and output per head of $25,223.
-- **Saint Lucia** — https://scalar-yield.pages.dev/money-atlas/saint-lucia/ — Saint Lucia in the Money Atlas: policy rate 8.38%, inflation 2.0%, lending at 6.3% and output per head of $14,746.
-- **Saint Vincent and the Grenadines** — https://scalar-yield.pages.dev/money-atlas/saint-vincent-and-the-grenadines/ — Saint Vincent and the Grenadines in the Money Atlas: policy rate 8.38%, inflation 0.8%, lending at 7.1% and output per head of $12,562.
-- **Samoa** — https://scalar-yield.pages.dev/money-atlas/samoa/ — Samoa in the Money Atlas: policy rate 3.00%, inflation 2.2%, lending at 8.4% and output per head of $5,873.
-- **San Marino** — https://scalar-yield.pages.dev/money-atlas/san-marino/ — San Marino in the Money Atlas: policy rate 2.75%, inflation 2.3%, lending at 4.6% and output per head of $59,871.
-- **Sao Tome and Principe** — https://scalar-yield.pages.dev/money-atlas/sao-tome-and-principe/ — Sao Tome and Principe in the Money Atlas: policy rate 8.38%, inflation 11.0%, lending at 17.7% and output per head of $4,084.
-- **Saudi Arabia** — https://scalar-yield.pages.dev/money-atlas/saudi-arabia/ — Saudi Arabia in the Money Atlas: policy rate 5.00%, inflation 2.0%, lending at 7.0% and output per head of $34,537.
-- **Senegal** — https://scalar-yield.pages.dev/money-atlas/senegal/ — Senegal in the Money Atlas: policy rate 3.50%, inflation 1.5%, lending at 5.3% and output per head of $1,955.
-- **Serbia** — https://scalar-yield.pages.dev/money-atlas/serbia/ — Serbia in the Money Atlas: policy rate 5.75%, inflation 3.9%, lending at 4.8% and output per head of $15,262.
-- **Seychelles** — https://scalar-yield.pages.dev/money-atlas/seychelles/ — Seychelles in the Money Atlas: policy rate 8.38%, inflation 0.3%, lending at 9.9% and output per head of $19,449.
-- **Sierra Leone** — https://scalar-yield.pages.dev/money-atlas/sierra-leone/ — Sierra Leone in the Money Atlas: policy rate 8.38%, inflation 7.5%, lending at 21.4% and output per head of $846.
-- **Singapore** — https://scalar-yield.pages.dev/money-atlas/singapore/ — Singapore in the Money Atlas: policy rate 2.00%, inflation 0.9%, lending at 5.2% and output per head of $98,814.
-- **Slovakia** — https://scalar-yield.pages.dev/money-atlas/slovakia/ — Slovakia in the Money Atlas: policy rate 2.65%, inflation 4.0%, lending at 6.7% and output per head of $28,544.
-- **Slovenia** — https://scalar-yield.pages.dev/money-atlas/slovenia/ — Slovenia in the Money Atlas: policy rate 2.65%, inflation 2.4%, lending at 6.7% and output per head of $37,376.
-- **Solomon Islands** — https://scalar-yield.pages.dev/money-atlas/solomon-islands/ — Solomon Islands in the Money Atlas: policy rate 3.00%, inflation 3.4%, lending at 5.2% and output per head of $2,086.
-- **South Africa** — https://scalar-yield.pages.dev/money-atlas/south-africa/ — South Africa in the Money Atlas: policy rate 7.00%, inflation 3.2%, lending at 10.7% and output per head of $6,598.
-- **South Korea** — https://scalar-yield.pages.dev/money-atlas/south-korea/ — South Korea in the Money Atlas: policy rate 2.50%, inflation 2.1%, lending at 4.2% and output per head of $36,227.
-- **South Sudan** — https://scalar-yield.pages.dev/money-atlas/south-sudan/ — South Sudan in the Money Atlas: policy rate 8.38%, inflation 91.4%, lending at 14.3% and output per head of $1,384.
-- **Spain** — https://scalar-yield.pages.dev/money-atlas/spain/ — Spain in the Money Atlas: policy rate 2.00%, inflation 2.7%, lending at 6.7% and output per head of $38,627.
-- **Sri Lanka** — https://scalar-yield.pages.dev/money-atlas/sri-lanka/ — Sri Lanka in the Money Atlas: policy rate 8.00%, inflation -4.8%, lending at 11.2% and output per head of $5,002.
-- **Sudan** — https://scalar-yield.pages.dev/money-atlas/sudan/ — Sudan in the Money Atlas: policy rate 8.38%, inflation 138.8%, lending at 11.8% and output per head of $1,165.
-- **Suriname** — https://scalar-yield.pages.dev/money-atlas/suriname/ — Suriname in the Money Atlas: policy rate 8.38%, inflation 9.2%, lending at 14.5% and output per head of $7,070.
-- **Sweden** — https://scalar-yield.pages.dev/money-atlas/sweden/ — Sweden in the Money Atlas: policy rate 1.75%, inflation 0.7%, lending at 3.7% and output per head of $63,133.
-- **Switzerland** — https://scalar-yield.pages.dev/money-atlas/switzerland/ — Switzerland in the Money Atlas: policy rate 0.00%, inflation 0.2%, lending at 2.8% and output per head of $114,769.
-- **Syria** — https://scalar-yield.pages.dev/money-atlas/syria/ — Syria in the Money Atlas: policy rate 4.60%, inflation 13.4%, lending at 7.0% and output per head of $1,057.
-- **Tajikistan** — https://scalar-yield.pages.dev/money-atlas/tajikistan/ — Tajikistan in the Money Atlas: policy rate 2.75%, inflation 3.4%, lending at 23.5% and output per head of $1,637.
-- **Tanzania** — https://scalar-yield.pages.dev/money-atlas/tanzania/ — Tanzania in the Money Atlas: policy rate 8.38%, inflation 3.3%, lending at 16.7% and output per head of $1,319.
-- **Thailand** — https://scalar-yield.pages.dev/money-atlas/thailand/ — Thailand in the Money Atlas: policy rate 1.50%, inflation -0.1%, lending at 5.0% and output per head of $8,057.
-- **The Bahamas** — https://scalar-yield.pages.dev/money-atlas/the-bahamas/ — The Bahamas in the Money Atlas: policy rate 8.38%, inflation 1.1%, lending at 4.2% and output per head of $39,455.
-- **The Gambia** — https://scalar-yield.pages.dev/money-atlas/the-gambia/ — The Gambia in the Money Atlas: policy rate 8.38%, inflation 11.6%, lending at 22.0% and output per head of $919.
-- **Timor-Leste** — https://scalar-yield.pages.dev/money-atlas/timor-leste/ — Timor-Leste in the Money Atlas: policy rate 4.00%, inflation 0.4%, lending at 10.4% and output per head of $1,341.
-- **Togo** — https://scalar-yield.pages.dev/money-atlas/togo/ — Togo in the Money Atlas: policy rate 3.50%, inflation 0.4%, lending at 5.3% and output per head of $1,384.
-- **Tonga** — https://scalar-yield.pages.dev/money-atlas/tonga/ — Tonga in the Money Atlas: policy rate 3.00%, inflation 5.6%, lending at 7.6% and output per head of $6,547.
-- **Trinidad and Tobago** — https://scalar-yield.pages.dev/money-atlas/trinidad-and-tobago/ — Trinidad and Tobago in the Money Atlas: policy rate 8.38%, inflation 1.0%, lending at 7.5% and output per head of $18,967.
-- **Tunisia** — https://scalar-yield.pages.dev/money-atlas/tunisia/ — Tunisia in the Money Atlas: policy rate 4.60%, inflation 5.2%, lending at 7.0% and output per head of $4,657.
-- **Turkiye** — https://scalar-yield.pages.dev/money-atlas/turkiye/ — Turkiye in the Money Atlas: policy rate 39.50%, inflation 34.9%, lending at 6.7% and output per head of $18,599.
-- **Uganda** — https://scalar-yield.pages.dev/money-atlas/uganda/ — Uganda in the Money Atlas: policy rate 12.00%, inflation 3.6%, lending at 19.8% and output per head of $1,206.
-- **Ukraine** — https://scalar-yield.pages.dev/money-atlas/ukraine/ — Ukraine in the Money Atlas: policy rate 15.50%, inflation 12.7%, lending at 19.7% and output per head of $5,866.
-- **United Arab Emirates** — https://scalar-yield.pages.dev/money-atlas/united-arab-emirates/ — United Arab Emirates in the Money Atlas: policy rate 4.40%, inflation 1.3%, lending at 7.0% and output per head of $50,274.
-- **United Kingdom** — https://scalar-yield.pages.dev/money-atlas/united-kingdom/ — Money Atlas: United Kingdom. Policy rate 4.00%, inflation 3.6% for October 2026, national tax bands and a worked take-home on a salary of £42,000.
-- **United States** — https://scalar-yield.pages.dev/money-atlas/united-states/ — Money Atlas: United States. Policy rate 3.75–4.00%, inflation 3.7% for September 2026, national tax bands and a worked take-home on a salary of $72,000.
-- **Uruguay** — https://scalar-yield.pages.dev/money-atlas/uruguay/ — Uruguay in the Money Atlas: policy rate 8.38%, inflation 4.7%, lending at 10.1% and output per head of $25,216.
-- **Uzbekistan** — https://scalar-yield.pages.dev/money-atlas/uzbekistan/ — Uzbekistan in the Money Atlas: policy rate 2.75%, inflation 8.8%, lending at 23.1% and output per head of $3,968.
-- **Vanuatu** — https://scalar-yield.pages.dev/money-atlas/vanuatu/ — Vanuatu in the Money Atlas: policy rate 3.00%, inflation 0.7%, lending at 8.4% and output per head of $4,039.
-- **Vietnam** — https://scalar-yield.pages.dev/money-atlas/vietnam/ — Vietnam in the Money Atlas: policy rate 4.50%, inflation 3.3%, lending at 9.3% and output per head of $5,066.
-- **Zambia** — https://scalar-yield.pages.dev/money-atlas/zambia/ — Zambia in the Money Atlas: policy rate 10.75%, inflation 13.9%, lending at 9.5% and output per head of $1,318.
-- **Zimbabwe** — https://scalar-yield.pages.dev/money-atlas/zimbabwe/ — Zimbabwe in the Money Atlas: policy rate 4.00%, inflation 104.7%, lending at 46.4% and output per head of $3,021.
+| Country | Page | Policy rate | Inflation |
+|---|---|---|---|
+| Afghanistan | https://scalar-yield.pages.dev/money-atlas/afghanistan/ | 4.60% | 6.6% |
+| Albania | https://scalar-yield.pages.dev/money-atlas/albania/ | 2.75% | 2.1% |
+| Algeria | https://scalar-yield.pages.dev/money-atlas/algeria/ | 4.60% | 1.4% |
+| Angola | https://scalar-yield.pages.dev/money-atlas/angola/ | 8.38% | 20.2% |
+| Antigua and Barbuda | https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/ | 8.38% | 1.4% |
+| Argentina | https://scalar-yield.pages.dev/money-atlas/argentina/ | 35.00% | 219.9% |
+| Armenia | https://scalar-yield.pages.dev/money-atlas/armenia/ | 2.75% | 3.3% |
+| Aruba | https://scalar-yield.pages.dev/money-atlas/aruba/ | 8.38% | 4.3% |
+| Australia | https://scalar-yield.pages.dev/money-atlas/australia/ | 3.60% | 2.9% |
+| Austria | https://scalar-yield.pages.dev/money-atlas/austria/ | 3.00% | 3.5% |
+| Azerbaijan | https://scalar-yield.pages.dev/money-atlas/azerbaijan/ | 2.75% | 5.6% |
+| Bahrain | https://scalar-yield.pages.dev/money-atlas/bahrain/ | 4.75% | 0.1% |
+| Bangladesh | https://scalar-yield.pages.dev/money-atlas/bangladesh/ | 10.00% | 8.8% |
+| Barbados | https://scalar-yield.pages.dev/money-atlas/barbados/ | 8.38% | 0.8% |
+| Belarus | https://scalar-yield.pages.dev/money-atlas/belarus/ | 2.75% | 6.6% |
+| Belgium | https://scalar-yield.pages.dev/money-atlas/belgium/ | 2.65% | 2.5% |
+| Belize | https://scalar-yield.pages.dev/money-atlas/belize/ | 8.38% | 1.1% |
+| Benin | https://scalar-yield.pages.dev/money-atlas/benin/ | 3.50% | 1.1% |
+| Bhutan | https://scalar-yield.pages.dev/money-atlas/bhutan/ | 6.75% | 3.6% |
+| Bolivia | https://scalar-yield.pages.dev/money-atlas/bolivia/ | 8.38% | 19.5% |
+| Bosnia and Herzegovina | https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/ | 2.75% | 4.0% |
+| Botswana | https://scalar-yield.pages.dev/money-atlas/botswana/ | 5.50% | 2.7% |
+| Brazil | https://scalar-yield.pages.dev/money-atlas/brazil/ | 13.75% | 4.6% |
+| Brunei Darussalam | https://scalar-yield.pages.dev/money-atlas/brunei/ | 3.00% | 0.3% |
+| Bulgaria | https://scalar-yield.pages.dev/money-atlas/bulgaria/ | 1.81% | 4.6% |
+| Burkina Faso | https://scalar-yield.pages.dev/money-atlas/burkina-faso/ | 3.50% | 0.6% |
+| Burundi | https://scalar-yield.pages.dev/money-atlas/burundi/ | 8.38% | 34.1% |
+| Cabo Verde | https://scalar-yield.pages.dev/money-atlas/cabo-verde/ | 8.38% | 2.3% |
+| Cambodia | https://scalar-yield.pages.dev/money-atlas/cambodia/ | 3.00% | 2.4% |
+| Cameroon | https://scalar-yield.pages.dev/money-atlas/cameroon/ | 4.50% | 3.4% |
+| Canada | https://scalar-yield.pages.dev/money-atlas/canada/ | 2.75% | 2.1% |
+| Central African Republic | https://scalar-yield.pages.dev/money-atlas/central-african-republic/ | 4.50% | 1.0% |
+| Chad | https://scalar-yield.pages.dev/money-atlas/chad/ | 4.50% | 3.9% |
+| Chile | https://scalar-yield.pages.dev/money-atlas/chile/ | 4.75% | 4.2% |
+| China | https://scalar-yield.pages.dev/money-atlas/china/ | 3.00% | 0.7% |
+| Colombia | https://scalar-yield.pages.dev/money-atlas/colombia/ | 9.25% | 5.1% |
+| Comoros | https://scalar-yield.pages.dev/money-atlas/comoros/ | 8.38% | 3.2% |
+| Costa Rica | https://scalar-yield.pages.dev/money-atlas/costa-rica/ | 8.38% | 0.1% |
+| Cote d'Ivoire | https://scalar-yield.pages.dev/money-atlas/cote-divoire/ | 3.50% | 0.1% |
+| Croatia | https://scalar-yield.pages.dev/money-atlas/croatia/ | 2.65% | 3.7% |
+| Curacao | https://scalar-yield.pages.dev/money-atlas/curacao/ | 8.38% | 2.6% |
+| Cyprus | https://scalar-yield.pages.dev/money-atlas/cyprus/ | 2.65% | 0.1% |
+| Czechia | https://scalar-yield.pages.dev/money-atlas/czechia/ | 3.50% | 2.5% |
+| Denmark | https://scalar-yield.pages.dev/money-atlas/denmark/ | 1.60% | 1.9% |
+| Every country in the Money Atlas | https://scalar-yield.pages.dev/money-atlas/directory/ | — | — |
+| Djibouti | https://scalar-yield.pages.dev/money-atlas/djibouti/ | 4.60% | 0.3% |
+| Dominica | https://scalar-yield.pages.dev/money-atlas/dominica/ | 8.38% | 2.5% |
+| Dominican Republic | https://scalar-yield.pages.dev/money-atlas/dominican-republic/ | 8.38% | 3.9% |
+| DR Congo | https://scalar-yield.pages.dev/money-atlas/dr-congo/ | 8.38% | 3.5% |
+| Ecuador | https://scalar-yield.pages.dev/money-atlas/ecuador/ | 4.00% | 0.7% |
+| Egypt | https://scalar-yield.pages.dev/money-atlas/egypt/ | 21.50% | 14.1% |
+| El Salvador | https://scalar-yield.pages.dev/money-atlas/el-salvador/ | 4.00% | 0.3% |
+| Equatorial Guinea | https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ | 4.50% | 2.9% |
+| Estonia | https://scalar-yield.pages.dev/money-atlas/estonia/ | 2.65% | 4.8% |
+| Eswatini | https://scalar-yield.pages.dev/money-atlas/eswatini/ | 8.38% | 2.6% |
+| Ethiopia | https://scalar-yield.pages.dev/money-atlas/ethiopia/ | 8.38% | 13.2% |
+| Fiji | https://scalar-yield.pages.dev/money-atlas/fiji/ | 3.00% | 1.4% |
+| Finland | https://scalar-yield.pages.dev/money-atlas/finland/ | 2.65% | 0.3% |
+| France | https://scalar-yield.pages.dev/money-atlas/france/ | 2.50% | 3.4% |
+| Gabon | https://scalar-yield.pages.dev/money-atlas/gabon/ | 4.50% | 1.8% |
+| Georgia | https://scalar-yield.pages.dev/money-atlas/georgia/ | 2.75% | 3.9% |
+| Germany | https://scalar-yield.pages.dev/money-atlas/germany/ | 2.50% | 2.8% |
+| Ghana | https://scalar-yield.pages.dev/money-atlas/ghana/ | 8.38% | 14.2% |
+| Greece | https://scalar-yield.pages.dev/money-atlas/greece/ | 3.75% | 2.5% |
+| Grenada | https://scalar-yield.pages.dev/money-atlas/grenada/ | 8.38% | 0.6% |
+| Guatemala | https://scalar-yield.pages.dev/money-atlas/guatemala/ | 8.38% | 1.5% |
+| Guinea-Bissau | https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ | 3.50% | 0.9% |
+| Guinea | https://scalar-yield.pages.dev/money-atlas/guinea/ | 8.38% | 3.6% |
+| Guyana | https://scalar-yield.pages.dev/money-atlas/guyana/ | 8.38% | 3.3% |
+| Haiti | https://scalar-yield.pages.dev/money-atlas/haiti/ | 8.38% | 28.6% |
+| Honduras | https://scalar-yield.pages.dev/money-atlas/honduras/ | 8.38% | 4.6% |
+| Hong Kong | https://scalar-yield.pages.dev/money-atlas/hong-kong/ | 4.25% | 1.4% |
+| Hungary | https://scalar-yield.pages.dev/money-atlas/hungary/ | 6.50% | 4.4% |
+| Iceland | https://scalar-yield.pages.dev/money-atlas/iceland/ | 8.00% | 4.1% |
+| India | https://scalar-yield.pages.dev/money-atlas/india/ | 5.50% | 6.1% |
+| Indonesia | https://scalar-yield.pages.dev/money-atlas/indonesia/ | 5.75% | 1.9% |
+| Iran | https://scalar-yield.pages.dev/money-atlas/iran/ | 4.60% | 42.2% |
+| Iraq | https://scalar-yield.pages.dev/money-atlas/iraq/ | 4.60% | 0.3% |
+| Ireland | https://scalar-yield.pages.dev/money-atlas/ireland/ | 2.65% | 2.2% |
+| Israel | https://scalar-yield.pages.dev/money-atlas/israel/ | 4.50% | 3.0% |
+| Italy | https://scalar-yield.pages.dev/money-atlas/italy/ | 2.50% | 5.5% |
+| Jamaica | https://scalar-yield.pages.dev/money-atlas/jamaica/ | 8.38% | 4.0% |
+| Japan | https://scalar-yield.pages.dev/money-atlas/japan/ | 1.25% | 2.5% |
+| Jordan | https://scalar-yield.pages.dev/money-atlas/jordan/ | 6.00% | 1.8% |
+| Kazakhstan | https://scalar-yield.pages.dev/money-atlas/kazakhstan/ | 15.75% | 11.4% |
+| Kenya | https://scalar-yield.pages.dev/money-atlas/kenya/ | 9.75% | 4.1% |
+| Kiribati | https://scalar-yield.pages.dev/money-atlas/kiribati/ | 3.00% | 6.5% |
+| Kosovo | https://scalar-yield.pages.dev/money-atlas/kosovo/ | 2.75% | 3.9% |
+| Kuwait | https://scalar-yield.pages.dev/money-atlas/kuwait/ | 3.50% | 2.4% |
+| Kyrgyzstan | https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ | 2.75% | 8.2% |
+| Laos | https://scalar-yield.pages.dev/money-atlas/laos/ | 3.00% | 7.7% |
+| Latvia | https://scalar-yield.pages.dev/money-atlas/latvia/ | 2.65% | 3.7% |
+| Lebanon | https://scalar-yield.pages.dev/money-atlas/lebanon/ | 4.60% | 14.6% |
+| Lesotho | https://scalar-yield.pages.dev/money-atlas/lesotho/ | 8.38% | 4.3% |
+| Liberia | https://scalar-yield.pages.dev/money-atlas/liberia/ | 8.38% | 8.3% |
+| Libya | https://scalar-yield.pages.dev/money-atlas/libya/ | 4.60% | 1.8% |
+| Lithuania | https://scalar-yield.pages.dev/money-atlas/lithuania/ | 2.65% | 3.8% |
+| Luxembourg | https://scalar-yield.pages.dev/money-atlas/luxembourg/ | 2.65% | 2.3% |
+| Macao | https://scalar-yield.pages.dev/money-atlas/macao/ | 4.25% | 0.3% |
+| Madagascar | https://scalar-yield.pages.dev/money-atlas/madagascar/ | 8.38% | 8.1% |
+| Malawi | https://scalar-yield.pages.dev/money-atlas/malawi/ | 8.38% | 28.4% |
+| Malaysia | https://scalar-yield.pages.dev/money-atlas/malaysia/ | 2.75% | 1.4% |
+| Maldives | https://scalar-yield.pages.dev/money-atlas/maldives/ | 6.75% | 4.0% |
+| Mali | https://scalar-yield.pages.dev/money-atlas/mali/ | 3.50% | 3.3% |
+| Malta | https://scalar-yield.pages.dev/money-atlas/malta/ | 2.65% | 2.4% |
+| Mauritania | https://scalar-yield.pages.dev/money-atlas/mauritania/ | 8.38% | 1.5% |
+| Mauritius | https://scalar-yield.pages.dev/money-atlas/mauritius/ | 5.00% | 3.7% |
+| Mexico | https://scalar-yield.pages.dev/money-atlas/mexico/ | 7.50% | 3.8% |
+| Micronesia | https://scalar-yield.pages.dev/money-atlas/micronesia/ | 4.00% | 5.4% |
+| Moldova | https://scalar-yield.pages.dev/money-atlas/moldova/ | 2.75% | 7.8% |
+| Mongolia | https://scalar-yield.pages.dev/money-atlas/mongolia/ | 3.00% | 8.6% |
+| Montenegro | https://scalar-yield.pages.dev/money-atlas/montenegro/ | 2.75% | 3.9% |
+| Morocco | https://scalar-yield.pages.dev/money-atlas/morocco/ | 2.25% | 0.7% |
+| Mozambique | https://scalar-yield.pages.dev/money-atlas/mozambique/ | 8.38% | 4.4% |
+| Myanmar | https://scalar-yield.pages.dev/money-atlas/myanmar/ | 3.00% | 8.8% |
+| Namibia | https://scalar-yield.pages.dev/money-atlas/namibia/ | 7.00% | 3.5% |
+| Nepal | https://scalar-yield.pages.dev/money-atlas/nepal/ | 5.00% | 2.7% |
+| Netherlands | https://scalar-yield.pages.dev/money-atlas/netherlands/ | 2.75% | 3.2% |
+| New Zealand | https://scalar-yield.pages.dev/money-atlas/new-zealand/ | 3.00% | 2.8% |
+| Nicaragua | https://scalar-yield.pages.dev/money-atlas/nicaragua/ | 8.38% | 2.1% |
+| Niger | https://scalar-yield.pages.dev/money-atlas/niger/ | 3.50% | 4.5% |
+| Nigeria | https://scalar-yield.pages.dev/money-atlas/nigeria/ | 27.50% | 23.0% |
+| North Macedonia | https://scalar-yield.pages.dev/money-atlas/north-macedonia/ | 4.25% | 4.1% |
+| Norway | https://scalar-yield.pages.dev/money-atlas/norway/ | 4.25% | 3.0% |
+| Oman | https://scalar-yield.pages.dev/money-atlas/oman/ | 4.50% | 1.0% |
+| Pakistan | https://scalar-yield.pages.dev/money-atlas/pakistan/ | 11.00% | 3.5% |
+| Palau | https://scalar-yield.pages.dev/money-atlas/palau/ | 4.00% | 0.4% |
+| Palestine | https://scalar-yield.pages.dev/money-atlas/palestine/ | 4.60% | 9.8% |
+| Panama | https://scalar-yield.pages.dev/money-atlas/panama/ | 4.00% | 0.2% |
+| Papua New Guinea | https://scalar-yield.pages.dev/money-atlas/papua-new-guinea/ | 3.00% | 4.4% |
+| Paraguay | https://scalar-yield.pages.dev/money-atlas/paraguay/ | 8.38% | 4.0% |
+| Peru | https://scalar-yield.pages.dev/money-atlas/peru/ | 4.25% | 1.5% |
+| Philippines | https://scalar-yield.pages.dev/money-atlas/philippines/ | 5.25% | 1.7% |
+| Poland | https://scalar-yield.pages.dev/money-atlas/poland/ | 4.75% | 3.8% |
+| Portugal | https://scalar-yield.pages.dev/money-atlas/portugal/ | 3.25% | 2.3% |
+| Qatar | https://scalar-yield.pages.dev/money-atlas/qatar/ | 4.60% | 1.3% |
+| Republic of the Congo | https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ | 4.50% | 2.4% |
+| Romania | https://scalar-yield.pages.dev/money-atlas/romania/ | 6.50% | 7.2% |
+| Russia | https://scalar-yield.pages.dev/money-atlas/russia/ | 14.00% | 6.9% |
+| Rwanda | https://scalar-yield.pages.dev/money-atlas/rwanda/ | 8.38% | 5.9% |
+| Saint Kitts and Nevis | https://scalar-yield.pages.dev/money-atlas/saint-kitts-and-nevis/ | 8.38% | 3.6% |
+| Saint Lucia | https://scalar-yield.pages.dev/money-atlas/saint-lucia/ | 8.38% | 2.0% |
+| Saint Vincent and the Grenadines | https://scalar-yield.pages.dev/money-atlas/saint-vincent-and-the-grenadines/ | 8.38% | 0.8% |
+| Samoa | https://scalar-yield.pages.dev/money-atlas/samoa/ | 3.00% | 2.2% |
+| San Marino | https://scalar-yield.pages.dev/money-atlas/san-marino/ | 2.75% | 2.3% |
+| Sao Tome and Principe | https://scalar-yield.pages.dev/money-atlas/sao-tome-and-principe/ | 8.38% | 11.0% |
+| Saudi Arabia | https://scalar-yield.pages.dev/money-atlas/saudi-arabia/ | 5.00% | 2.0% |
+| Senegal | https://scalar-yield.pages.dev/money-atlas/senegal/ | 3.50% | 1.5% |
+| Serbia | https://scalar-yield.pages.dev/money-atlas/serbia/ | 5.75% | 3.9% |
+| Seychelles | https://scalar-yield.pages.dev/money-atlas/seychelles/ | 8.38% | 0.3% |
+| Sierra Leone | https://scalar-yield.pages.dev/money-atlas/sierra-leone/ | 8.38% | 7.5% |
+| Singapore | https://scalar-yield.pages.dev/money-atlas/singapore/ | 2.00% | 0.9% |
+| Slovakia | https://scalar-yield.pages.dev/money-atlas/slovakia/ | 2.65% | 4.0% |
+| Slovenia | https://scalar-yield.pages.dev/money-atlas/slovenia/ | 2.65% | 2.4% |
+| Solomon Islands | https://scalar-yield.pages.dev/money-atlas/solomon-islands/ | 3.00% | 3.4% |
+| South Africa | https://scalar-yield.pages.dev/money-atlas/south-africa/ | 7.00% | 3.2% |
+| South Korea | https://scalar-yield.pages.dev/money-atlas/south-korea/ | 2.50% | 2.1% |
+| South Sudan | https://scalar-yield.pages.dev/money-atlas/south-sudan/ | 8.38% | 91.4% |
+| Spain | https://scalar-yield.pages.dev/money-atlas/spain/ | 2.00% | 2.7% |
+| Sri Lanka | https://scalar-yield.pages.dev/money-atlas/sri-lanka/ | 8.00% | 4.8% |
+| Sudan | https://scalar-yield.pages.dev/money-atlas/sudan/ | 8.38% | 138.8% |
+| Suriname | https://scalar-yield.pages.dev/money-atlas/suriname/ | 8.38% | 9.2% |
+| Sweden | https://scalar-yield.pages.dev/money-atlas/sweden/ | 1.75% | 0.7% |
+| Switzerland | https://scalar-yield.pages.dev/money-atlas/switzerland/ | 0.00% | 0.2% |
+| Syria | https://scalar-yield.pages.dev/money-atlas/syria/ | 4.60% | 13.4% |
+| Tajikistan | https://scalar-yield.pages.dev/money-atlas/tajikistan/ | 2.75% | 3.4% |
+| Tanzania | https://scalar-yield.pages.dev/money-atlas/tanzania/ | 8.38% | 3.3% |
+| Thailand | https://scalar-yield.pages.dev/money-atlas/thailand/ | 1.50% | 0.1% |
+| The Bahamas | https://scalar-yield.pages.dev/money-atlas/the-bahamas/ | 8.38% | 1.1% |
+| The Gambia | https://scalar-yield.pages.dev/money-atlas/the-gambia/ | 8.38% | 11.6% |
+| Timor-Leste | https://scalar-yield.pages.dev/money-atlas/timor-leste/ | 4.00% | 0.4% |
+| Togo | https://scalar-yield.pages.dev/money-atlas/togo/ | 3.50% | 0.4% |
+| Tonga | https://scalar-yield.pages.dev/money-atlas/tonga/ | 3.00% | 5.6% |
+| Trinidad and Tobago | https://scalar-yield.pages.dev/money-atlas/trinidad-and-tobago/ | 8.38% | 1.0% |
+| Tunisia | https://scalar-yield.pages.dev/money-atlas/tunisia/ | 4.60% | 5.2% |
+| Turkiye | https://scalar-yield.pages.dev/money-atlas/turkiye/ | 39.50% | 34.9% |
+| Uganda | https://scalar-yield.pages.dev/money-atlas/uganda/ | 12.00% | 3.6% |
+| Ukraine | https://scalar-yield.pages.dev/money-atlas/ukraine/ | 15.50% | 12.7% |
+| United Arab Emirates | https://scalar-yield.pages.dev/money-atlas/united-arab-emirates/ | 4.40% | 1.3% |
+| United Kingdom | https://scalar-yield.pages.dev/money-atlas/united-kingdom/ | 4.00% | 3.6% |
+| United States | https://scalar-yield.pages.dev/money-atlas/united-states/ | — | 3.7% |
+| Uruguay | https://scalar-yield.pages.dev/money-atlas/uruguay/ | 8.38% | 4.7% |
+| Uzbekistan | https://scalar-yield.pages.dev/money-atlas/uzbekistan/ | 2.75% | 8.8% |
+| Vanuatu | https://scalar-yield.pages.dev/money-atlas/vanuatu/ | 3.00% | 0.7% |
+| Vietnam | https://scalar-yield.pages.dev/money-atlas/vietnam/ | 4.50% | 3.3% |
+| Zambia | https://scalar-yield.pages.dev/money-atlas/zambia/ | 10.75% | 13.9% |
+| Zimbabwe | https://scalar-yield.pages.dev/money-atlas/zimbabwe/ | 4.00% | 104.7% |
