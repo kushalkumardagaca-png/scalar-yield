@@ -12,7 +12,7 @@
   0%,100% { transform: rotate(-3deg) scale(1.06) translateY(0); }
   50%     { transform: rotate(-2deg) scale(1.06) translateY(-12px); }
 }
-@keyframes syShine { 0%, 62% { left: -45%; } 88%, 100% { left: 118%; } }
+@keyframes syShine { 0%, 62% { transform: skewX(-18deg) translateX(0); } 88%, 100% { transform: skewX(-18deg) translateX(480%); } }
 @keyframes syBar   { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes syGlow  { 0%,100% { box-shadow: 0 0 0 0 rgba(188,91,51,0); } 45% { box-shadow: 0 0 0 6px rgba(188,91,51,.09); } }
 @keyframes syDash  { to { stroke-dashoffset: 0; } }
@@ -90,9 +90,12 @@ html body:not(#syNever) .note-shine {
   position: absolute;
   top: -30%; bottom: -30%; width: 34%; left: -45%;
   background: linear-gradient(100deg, transparent, rgba(255, 248, 235, .85), transparent);
-  transform: skewX(-18deg);
+  /* animates transform, never `left`: a moving `left` relayouts the note card on
+     every frame (0.033 CLS). A transform is compositor-only — same sweep, no layout. */
+  transform: skewX(-18deg) translateX(0);
   animation: syShine 7s ease-in-out infinite;
   pointer-events: none;
+  will-change: transform;
 }
 html body:not(#syNever) .note-stage { position: relative; }
 

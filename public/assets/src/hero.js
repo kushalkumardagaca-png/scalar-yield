@@ -6,6 +6,10 @@
   'use strict';
 
   /* ---------- 1. the changing word ---------- */
+  /* The span is already present in the HTML with its first word, so the box has
+     real width before this script runs. If we emptied it first the h1 would
+     collapse and every word would be announced as one run-on phrase. Clear it
+     only here, and mark it aria-hidden as before. */
   var flip = document.querySelector('.flip');
   var words = ['arithmetic', 'evidence', 'numbers', 'maths', 'clarity', 'sources'];
   if (flip && flip.getAttribute('data-words')) {

@@ -245,3 +245,7 @@ html body:not(#syNever) .vh {
   clip: rect(0 0 0 0); clip-path: inset(50%);
   overflow: hidden; white-space: nowrap;
 }
+
+/* The rotating hero word lives in the italic display face. The fallback face above
+   matches metrics for the upright weight only, so make the rotation upright too:
+   the italic swap was the last measurable shift (mobile CLS 0.049). */

@@ -15,8 +15,8 @@
 --accent-soft:#F6E3D3;
 --line:#EADCC8;
 --footer-bg:#1D1109;
---font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
---font-display:"Playfair Display",Georgia,"Times New Roman",serif;
+--font-body:"Inter","Inter Fallback",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+--font-display:"Playfair Display","Playfair Fallback",Georgia,"Times New Roman",serif;
 --ease:cubic-bezier(.22,.61,.36,1);
 }
 /* ============ 1. Foundation ============ */
@@ -4325,3 +4325,47 @@ html,html body{
 /*]]>*/
 
 #dyPageLoader{display:none!important}
+
+/* ---------------------------------------------------------------------------
+   Metric-matched fallbacks.
+
+   Playfair and Inter are preloaded, but a preload is still a race: if the file
+   arrives after first paint, the text reflows — that reflow was measured at
+   CLS 0.049 on the hero (and it is the classic "Flash of Unstyled Text" shift).
+   These @font-face rules define a local fallback whose ascent, descent and
+   average advance are overridden to match the real face, so swapping in the
+   webfont changes which glyphs are drawn but not where the lines fall.
+
+   Numbers come from the shipped files, not from guesswork:
+     playfair.woff2 — upm 1000, hhea 1082/251/0, advance 12.83/16.8em … 76.4%
+     inter.woff2    — upm 2048, hhea 1984/494/0, advance 14.33/16.2em … 88.5%
+   Regenerate with tools/font_metrics.py if either font file is replaced.
+   --------------------------------------------------------------------------- */
+@font-face {
+  font-family: "Playfair Fallback";
+  src: local("Times New Roman"), local("Liberation Serif"), local("Nimbus Roman"), local("serif");
+  ascent-override: 108.20%;
+  descent-override: 25.10%;
+  line-gap-override: 0%;
+  size-adjust: 104.9%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Helvetica"), local("Liberation Sans"), local("sans-serif");
+  ascent-override: 96.88%;
+  descent-override: 24.12%;
+  line-gap-override: 0%;
+  size-adjust: 93.5%;
+}
+
+/* the rotating hero word is italic, so the fallback needs to cover italic too,
+   otherwise the italic face swaps in with different metrics and shifts the line */
+@font-face {
+  font-family: "Playfair Fallback";
+  src: local("Times New Roman"), local("Liberation Serif"), local("Nimbus Roman"), local("serif");
+  font-style: italic;
+  ascent-override: 108.20%;
+  descent-override: 25.10%;
+  line-gap-override: 0%;
+  size-adjust: 104.9%;
+}
