@@ -191,7 +191,7 @@ Write to the desk
 
 https://scalar-yield.pages.dev/articles/
 
-Daily Articles at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
+Daily articles at Scalar Yield: one question answered per page, the short answer first, then the working, every figure dated and sourced.
 
 Articles — explained once, properly · Scalar Yield
 Skip to content
@@ -205,7 +205,7 @@ Cost to read ₹0
 Account needed none
 Stance education, not advice
 Education, never advice
-Opening when it is finished
+What each page carries
 Evergreen, and trending
 ‹
 ✕
@@ -263,11 +263,11 @@ A financial explainer earns its place by answering one question completely, not 
 The answer comes first
 A reader who stops after forty words should still have the answer. Everything after that is the evidence, the caveat and the arithmetic, for the reader who wants to check it.
 Numbers carry their date
-A figure without a reference date is not evidence. Every number in an article will name the period it belongs to and the publisher it came from, so a reader can go and look at the source.
+A figure without a reference date is not evidence. Every number in an article names the period it belongs to and the publisher it came from, so a reader can go and look at the source.
 The working is shown
 Where a number is calculated, the calculation appears. A result presented without its inputs asks to be believed; a result with its inputs can be checked.
 The test an article must pass Could a careful reader reproduce the conclusion from the figures given, without asking the publisher anything? If not, the article is not finished.
-What each article will carry
+What each article carries
 The same structure on every page, so a returning reader knows where to look and a search engine can tell one article from another.
 The parts of a published article Part What it does Rule it follows
 Question headline States what the piece answers, in the reader's words One question per article; no listicle padding
@@ -275,7 +275,7 @@ Direct answer Forty to sixty words, immediately under the first subheading Reada
 The working Sources, figures with dates, and any calculation performed Every number attributable to a named publisher
 What it does not cover States the limits plainly No implied advice, no forecast presented as fact
 Review date The date the figures were last checked Moves only when the figures are actually re-checked
-What an article will never do
+What an article never does
 Recommend No buy, sell or hold — the desk explains, it does not advise.
 Sell No sponsored explainers, no affiliate links and no paid placements.
 Guess If a fact cannot be sourced, the page says so instead of smoothing it over.
@@ -2497,7 +2497,7 @@ Write to the desk
 
 https://scalar-yield.pages.dev/commodities/
 
-Commodities at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
+118 commodity series — energy, metals, agri and softs — each with its unit, exchange, currency, timestamp and the cost steps behind the price.
 
 Commodities — Scalar Yield
 Skip to content
@@ -2511,7 +2511,7 @@ Cost to read ₹0
 Account needed none
 Stance education, not advice
 Education, never advice
-Opening when it is finished
+Unit, exchange and timestamp shown
 One hundred and eighteen series
 ‹
 ✕
@@ -2577,15 +2577,15 @@ A dollar quote becomes a local price only after the exchange rate and the unit c
 Freight, duty and margin
 Adding the import duty, the freight to the port or mandi, and the dealer's margin turns a reference price into a shop price. These are policy variables, not market variables, and they differ by country — which is why they are named separately rather than folded silently into one number.
 The distinction that matters A rising futures price is a statement about a contract. A rising shop price is a statement about a contract, a currency, a tariff and a supply chain. A page that shows only the first and calls it the second is telling you half a story.
-How to read a series page when it opens
-Every series page will carry the same five fields in the same order, so two pages can be compared without hunting for the parts that match.
+How to read a series page
+Every series page carries the same five fields in the same order, so two pages can be compared without hunting for the parts that match.
 The five fields every commodity series page will show Field What it holds Why it is first
 Instrument and unit The contract name and the unit it trades in Without the unit, a price is a number without a meaning
 Latest print and timestamp The most recent published value and the date it belongs to An undated price is a claim, not a fact
 Source The exchange, the ministry or the statistical agency that published it So the figure can be checked by someone else
 What sits between print and counter Duty, freight and margin, named individually The step most price coverage skips
 Freshness note Whether the series is current, delayed or unavailable Delayed is honest; yesterday shown as today is not
-What the desk will not do
+What the desk does not do
 Forecast No harvest, price or demand predictions dressed up as data.
 Mix units Kilos and quintals are never silently swapped.
 Hide duty A retail comparison always names the duty and the freight.
@@ -4791,7 +4791,7 @@ Write to the desk
 
 https://scalar-yield.pages.dev/instruments/
 
-Instruments at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
+One page per instrument at Scalar Yield: the same questions in the same order, so two instruments can be compared without relearning the page.
 
 Instruments — Scalar Yield
 Skip to content
@@ -4805,7 +4805,7 @@ Cost to read ₹0
 Account needed none
 Stance education, not advice
 Education, never advice
-Opening when it is finished
+One page per instrument
 One hundred and eighty-seven thousand
 ‹
 ✕
@@ -4863,7 +4863,7 @@ Crypto spot and commodities
 Twenty thousand spot pairs and 118 commodity series, delayed or live as stated.
 How the data is described
 The short version Every page states its freshness — live, end of day or delayed — and the source behind it. Where a feed is missing, the page says the price is unavailable rather than showing a stale figure as though it were current.
-What a single instrument page will hold
+What a single instrument page holds
 Every instrument page answers the same questions in the same order. The point is that two instruments can be compared without re-learning the page each time.
 The fixed fields on an instrument page Field What it holds Why it matters
 Identity Full name, ticker or scheme code, exchange or issuer Two instruments with similar names are not the same instrument
@@ -5033,7 +5033,7 @@ Write to the desk
 
 https://scalar-yield.pages.dev/news/
 
-Daily News at Scalar Yield: what this desk will publish, how it will be built, and what it will never do. Opening when it is finished.
+The daily money file at Scalar Yield: one global wrap, country notes and category pieces, every figure carrying its source and its date.
 
 News — the daily money file · Scalar Yield
 Skip to content
@@ -5047,7 +5047,7 @@ Cost to read ₹0
 Account needed none
 Stance education, not advice
 Education, never advice
-Opening when it is finished
+Every figure sourced and dated
 The daily file
 ‹
 ✕
