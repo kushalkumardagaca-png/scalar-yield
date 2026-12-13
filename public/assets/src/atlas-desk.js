@@ -424,25 +424,25 @@
     return out.slice(0, count).map(function (x) { return x.n; });
   }
 
+  /* The atlas shows every reader the same 186 rows in the same order. It used to
+     call ipwho.is and get.geojs.io to guess the reader's country and tag that row
+     "you" — three third-party requests, and a wrong label whenever the guess was
+     wrong. Removed on 5 November 2026 by decision: no guessing, no geolocation on
+     this page. countryHint() reads the one thing the browser already tells us,
+     which is the regional spelling in navigator.language, and never leaves the tab. */
+  function countryHint() {
+    var lang = '';
+    try { lang = (navigator.languages && navigator.languages[0]) || navigator.language || ''; } catch (e) {}
+    var m = /[-_]([A-Za-z]{2})$/.exec(lang || '');
+    return m ? (ISO2TO[m[1].toUpperCase()] || null) : null;
+  }
+
   function detect() {
-    var done = false;
-    function finish(code) {
-      if (done) { return; }
-      done = true;
-      var n = ISO2TO[String(code || '').toUpperCase()];
-      if (!n) { paintGeo('We could not place your connection \u2014 pick your country in the box above.'); return; }
-      state.you = n;
-      paintGeo(); buildNote();
-      drawRank(); drawBoard();
-    }
-    try {
-      fetch('https://ipwho.is/').then(function (r) { return r.json(); })
-        .then(function (j) { if (j && j.success && j.country_code) { finish(j.country_code); } else { throw 0; } })
-        .catch(function () {
-          return fetch('https://get.geojs.io/v1/ip/country.json').then(function (r) { return r.json(); })
-            .then(function (j) { finish(j.country); });
-        }).catch(function () { finish(null); });
-    } catch (e) { finish(null); }
+    var n = countryHint();
+    // a hint only, never a claim: it lights the row, it never reorders the table
+    if (n) { state.you = n; }
+    paintGeo(); buildNote();
+    drawRank(); drawBoard();
   }
 
   function paintGeo(msg) {
@@ -451,11 +451,10 @@
     host.classList.toggle('off', !state.you);
     if (msg) { text.innerHTML = msg; return; }
     var you = state.you;
-    if (!you) { text.innerHTML = 'We could not place your connection \u2014 that changes nothing here. Your row stays lit if you pick it.'; return; }
+    if (!you) { text.innerHTML = 'No country is assumed here. Every reader sees the same 186 rows in the same order \u2014 pick yours above and it stays lit.'; return; }
     var onWall = you === FIXED || you === state.base || state.picks.indexOf(you) >= 0;
-    text.innerHTML = 'You are reading from <b>' + nm(you) + '</b>. ' +
-      (onWall ? 'It is on the wall.' : 'It is not on the wall \u2014 add it above if you want to compare it.') +
-      ' Your own row stays lit in the ranking and the board.';
+    text.innerHTML = 'Your browser\u2019s language setting suggests <b>' + nm(you) + '</b>, so that row is lit \u2014 nothing was sent anywhere to guess it, and the table order never changes. ' +
+      (onWall ? 'It is on the wall.' : 'It is not on the wall \u2014 add it above if you want to compare it.');
   }
 
   /* ---------------- the sticky note in the hero ---------------- */
@@ -1307,7 +1306,7 @@
       var f = d.createElement('span'); f.className = 'at-fl'; f.textContent = flag(r);
       nameWrap.appendChild(f);
       nameWrap.appendChild(nameNode(x.n));
-      if (x.n === state.you) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag you">you</span>'); }
+      if (x.n === state.you) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag you">suggested</span>'); }
       if (x.n === FIXED) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag pin">pinned</span>'); }
       if (x.n === state.base) { nameWrap.insertAdjacentHTML('beforeend', '<span class="at-rtag base">base</span>'); }
       var barWrap = d.createElement('span'); barWrap.className = 'at-rbar';
@@ -1441,7 +1440,9 @@
     }).map(function (n) { return DATA[n]; });
     rows.sort(function (a, b) {
       if (boardSort.k === 'n') {
-        var pri = function (r) { return r.n === state.you ? 0 : (r.n === FIXED ? 1 : 2); };
+        // the suggested row is lit, never floated: the order must be the same
+        // for every reader, which is the whole point of the decision behind it
+        var pri = function (r) { return r.n === FIXED ? 0 : 1; };
         var d0 = pri(a) - pri(b);
         if (d0) { return d0; }
         return boardSort.dir * (nm(a.n) < nm(b.n) ? -1 : 1);
@@ -1479,7 +1480,7 @@
           var f = d.createElement('span'); f.className = 'at-fl'; f.textContent = flag(r);
           wrap.appendChild(f);
           wrap.appendChild(nameNode(r.n));
-          if (r.n === state.you) { wrap.insertAdjacentHTML('beforeend', '<span class="at-tag you">you</span>'); }
+          if (r.n === state.you) { wrap.insertAdjacentHTML('beforeend', '<span class="at-tag you">suggested</span>'); }
           if (r.n === FIXED && state.base === FIXED) { wrap.insertAdjacentHTML('beforeend', '<span class="at-tag base">base</span>'); }
           td.appendChild(wrap);
         } else {

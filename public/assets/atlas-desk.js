@@ -61,15 +61,15 @@ function nearest(n,count){var t=DATA[n];if(!t){return[];}
 function z(v,lo,hi){if(v===null||v===undefined){return null;}return Math.max(0,Math.min(1,(v-lo)/(hi-lo)));}
 var tg=Math.log10(Math.max(200,t.gdp||200));var out=[];ORDER.forEach(function(o){if(o===n||o===FIXED){return;}
 var r=DATA[o];var d1=Math.abs(Math.log10(Math.max(200,r.gdp||200))-tg);var d2=(r.inf===null||t.inf===null)?1:Math.min(3,Math.abs(r.inf-t.inf)/12);var d3=(r.life===null||t.life===null)?1:Math.min(3,Math.abs(r.life-t.life)/12);out.push({n:o,s:d1*1.6+d2+d3});});out.sort(function(a,b){return a.s-b.s;});return out.slice(0,count).map(function(x){return x.n;});}
-function detect(){var done=false;function finish(code){if(done){return;}
-done=true;var n=ISO2TO[String(code||'').toUpperCase()];if(!n){paintGeo('We could not place your connection \u2014 pick your country in the box above.');return;}
-state.you=n;paintGeo();buildNote();drawRank();drawBoard();}
-try{fetch('https://ipwho.is/').then(function(r){return r.json();}).then(function(j){if(j&&j.success&&j.country_code){finish(j.country_code);}else{throw 0;}}).catch(function(){return fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){finish(j.country);});}).catch(function(){finish(null);});}catch(e){finish(null);}}
+function countryHint(){var lang='';try{lang=(navigator.languages&&navigator.languages[0])||navigator.language||'';}catch(e){}
+var m=/[-_]([A-Za-z]{2})$/.exec(lang||'');return m?(ISO2TO[m[1].toUpperCase()]||null):null;}
+function detect(){var n=countryHint();if(n){state.you=n;}
+paintGeo();buildNote();drawRank();drawBoard();}
 function paintGeo(msg){var host=d.getElementById('ka-geo'),text=d.getElementById('ka-geotext');if(!host||!text){return;}
 host.classList.toggle('off',!state.you);if(msg){text.innerHTML=msg;return;}
-var you=state.you;if(!you){text.innerHTML='We could not place your connection \u2014 that changes nothing here. Your row stays lit if you pick it.';return;}
-var onWall=you===FIXED||you===state.base||state.picks.indexOf(you)>=0;text.innerHTML='You are reading from <b>'+nm(you)+'</b>. '+
-(onWall?'It is on the wall.':'It is not on the wall \u2014 add it above if you want to compare it.')+' Your own row stays lit in the ranking and the board.';}
+var you=state.you;if(!you){text.innerHTML='No country is assumed here. Every reader sees the same 186 rows in the same order \u2014 pick yours above and it stays lit.';return;}
+var onWall=you===FIXED||you===state.base||state.picks.indexOf(you)>=0;text.innerHTML='Your browser\u2019s language setting suggests <b>'+nm(you)+'</b>, so that row is lit \u2014 nothing was sent anywhere to guess it, and the table order never changes. '+
+(onWall?'It is on the wall.':'It is not on the wall \u2014 add it above if you want to compare it.');}
 var noteGo=null,noteIdx=0;function buildNote(){var host=d.getElementById('ka-note');if(!host){return;}
 clear(host);function slide(build){var s=d.createElement('div');s.className='at-sl';build(s);return s;}
 function head(s,b,cav){var h=d.createElement('div');h.className='at-note-head';var t=d.createElement('b');t.textContent=b;h.appendChild(t);if(cav){var c=d.createElement('span');c.className='at-note-cav';c.textContent=cav;h.appendChild(c);}
@@ -205,7 +205,7 @@ state.picks.forEach(function(p){if(out.indexOf(p)<0){out.push(p);}});TOP10.forEa
 function ranked(){var m=metric();var arr=wallList().map(function(n){return{n:n,v:m.of(DATA[n])};}).filter(function(x){return x.v!==null&&x.v!==undefined;});arr.sort(function(a,b){return state.sortDir*(a.v-b.v)*-1;});return arr;}
 function drawRank(){var host=d.getElementById('ka-rank');if(!host){return;}
 var m=metric(),arr=ranked();var all=ORDER.map(function(n){return m.of(DATA[n]);}).filter(function(v){return v!==null&&v!==undefined&&isFinite(v);});all.sort(function(a,b){return b-a;});var lo=Math.min.apply(null,all),hi=Math.max.apply(null,all);var span=(hi-lo)||1;var shown=arr;clear(host);shown.forEach(function(x,i){var r=DATA[x.n];var rowEl=d.createElement('div');rowEl.className='at-rrow'+(x.n===state.you?' mine':'')+(x.n===FIXED?' pin':'');rowEl.setAttribute('data-n',x.n);rowEl.setAttribute('title','Chart '+nm(x.n));var pos=d.createElement('span');pos.className='at-rpos';var wr=1;for(var q=0;q<all.length;q++){if(all[q]>x.v){wr++;}}
-pos.textContent=wr;var nameWrap=d.createElement('span');nameWrap.className='at-rname';var f=d.createElement('span');f.className='at-fl';f.textContent=flag(r);nameWrap.appendChild(f);nameWrap.appendChild(nameNode(x.n));if(x.n===state.you){nameWrap.insertAdjacentHTML('beforeend','<span class="at-rtag you">you</span>');}
+pos.textContent=wr;var nameWrap=d.createElement('span');nameWrap.className='at-rname';var f=d.createElement('span');f.className='at-fl';f.textContent=flag(r);nameWrap.appendChild(f);nameWrap.appendChild(nameNode(x.n));if(x.n===state.you){nameWrap.insertAdjacentHTML('beforeend','<span class="at-rtag you">suggested</span>');}
 if(x.n===FIXED){nameWrap.insertAdjacentHTML('beforeend','<span class="at-rtag pin">pinned</span>');}
 if(x.n===state.base){nameWrap.insertAdjacentHTML('beforeend','<span class="at-rtag base">base</span>');}
 var barWrap=d.createElement('span');barWrap.className='at-rbar';var bar=d.createElement('i');var frac=(x.v-lo)/span;bar.style.width=(3+frac*97).toFixed(1)+'%';bar.style.background=x.n===FIXED?C.fixed:(x.n===state.base?C.base:(x.n===state.you?'#B3352A':'rgba(188,91,51,.45)'));bar.style.animationDelay=(i*22)+'ms';barWrap.appendChild(bar);var val=d.createElement('span');val.className='at-rval';val.textContent=fmt(m,x.v);rowEl.appendChild(pos);rowEl.appendChild(nameWrap);rowEl.appendChild(barWrap);rowEl.appendChild(val);rowEl.addEventListener('click',function(){setBase(x.n);var desk=d.getElementById('atlas-desk');if(desk){w.scrollTo({top:desk.getBoundingClientRect().top+w.pageYOffset-20,behavior:reduce?'auto':'smooth'});}});host.appendChild(rowEl);});var foot=d.getElementById('ka-rankfoot');if(foot){clear(foot);var note=d.createElement('span');note.innerHTML='<b>'+shown.length+'</b> economies: India, '+
@@ -234,13 +234,13 @@ else{boardSort.k=c.k;boardSort.dir=c.k==='n'||c.k==='cur'?1:1;}
 drawBoard();});tr.appendChild(th);});head.appendChild(tr);}
 function drawBoard(){var body=d.getElementById('ka-body');if(!body){return;}
 var q=norm((d.getElementById('ka-search')||{}).value||'');var c=null;for(var i=0;i<COLS.length;i++){if(COLS[i].k===boardSort.k){c=COLS[i];}}
-var rows=ORDER.filter(function(n){return!q||norm(n).indexOf(q)>=0||norm(nm(n)).indexOf(q)>=0;}).map(function(n){return DATA[n];});rows.sort(function(a,b){if(boardSort.k==='n'){var pri=function(r){return r.n===state.you?0:(r.n===FIXED?1:2);};var d0=pri(a)-pri(b);if(d0){return d0;}
+var rows=ORDER.filter(function(n){return!q||norm(n).indexOf(q)>=0||norm(nm(n)).indexOf(q)>=0;}).map(function(n){return DATA[n];});rows.sort(function(a,b){if(boardSort.k==='n'){var pri=function(r){return r.n===FIXED?0:1;};var d0=pri(a)-pri(b);if(d0){return d0;}
 return boardSort.dir*(nm(a.n)<nm(b.n)?-1:1);}
 if(boardSort.k==='cur'){var ac=a.cur||'\uffff',bc=b.cur||'\uffff';return boardSort.dir*(ac<bc?-1:ac>bc?1:0);}
 var av=a[boardSort.k],bv=b[boardSort.k];if(av===null||av===undefined){return 1;}
 if(bv===null||bv===undefined){return-1;}
 return boardSort.dir*(av-bv)*-1;});[].slice.call(d.querySelectorAll('#ka-thead th')).forEach(function(th){var on=th.getAttribute('data-k')===boardSort.k;th.setAttribute('data-on',on?'1':'0');var ar=th.querySelector('.ar');if(ar){var asc=boardSort.k==='n'||boardSort.k==='cur';ar.textContent=on?((boardSort.dir===1)===asc?'\u25b4':'\u25be'):'\u25b4\u25be';}});clear(body);var frag=d.createDocumentFragment();rows.forEach(function(r,i){var tr=d.createElement('tr');if(r.n===state.you){tr.className='mine';}
-COLS.forEach(function(col){var td=d.createElement('td');if(col.k==='n'){var wrap=d.createElement('div');wrap.className='at-cn';var f=d.createElement('span');f.className='at-fl';f.textContent=flag(r);wrap.appendChild(f);wrap.appendChild(nameNode(r.n));if(r.n===state.you){wrap.insertAdjacentHTML('beforeend','<span class="at-tag you">you</span>');}
+COLS.forEach(function(col){var td=d.createElement('td');if(col.k==='n'){var wrap=d.createElement('div');wrap.className='at-cn';var f=d.createElement('span');f.className='at-fl';f.textContent=flag(r);wrap.appendChild(f);wrap.appendChild(nameNode(r.n));if(r.n===state.you){wrap.insertAdjacentHTML('beforeend','<span class="at-tag you">suggested</span>');}
 if(r.n===FIXED&&state.base===FIXED){wrap.insertAdjacentHTML('beforeend','<span class="at-tag base">base</span>');}
 td.appendChild(wrap);}else{var v=r[col.k];if(v===null||v===undefined||(col.k==='cur'&&!v)){td.className='nd';}
 td.textContent=cellText(col,r);if((r.px||'').split(',').indexOf(col.k)>=0){td.className='px';td.setAttribute('title',col.label+' for '+nm(r.n)+': no direct print, so this is the regional median (World Bank / central-bank data)');}}
