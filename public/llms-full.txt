@@ -13,6 +13,12 @@ https://scalar-yield.pages.dev/about/
 About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga.
 
 About Us — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -194,6 +200,12 @@ https://scalar-yield.pages.dev/articles/
 Daily articles at Scalar Yield: one question answered per page, the short answer first, then the working, every figure dated and sourced.
 
 Articles — explained once, properly · Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -299,6 +311,12 @@ https://scalar-yield.pages.dev/author/
 Kushal Kumar Daga, chartered accountant, writes and publishes Scalar Yield. What he checks, what he will not write, and how to reach him.
 
 Kushal Kumar Daga — the writer and publisher · Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -424,6 +442,12 @@ https://scalar-yield.pages.dev/calculators/annuity/
 Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Annuity Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -544,6 +568,12 @@ https://scalar-yield.pages.dev/calculators/budget-planner/
 Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, and see what is left. Formula shown, currency picker, nothing stored.
 
 Budget Planner — 50/30/20 — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -665,6 +695,12 @@ https://scalar-yield.pages.dev/calculators/country-rates/
 Country Rates & Schemes: Policy, deposit and lending rates for all 186 economies in the atlas. Formula shown, currency picker, nothing stored.
 
 Country Rates & Schemes — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -797,6 +833,12 @@ https://scalar-yield.pages.dev/calculators/credit-card-payoff/
 Credit Card Payoff Calculator: How many months a balance needs, and what the interest really costs. Formula shown, currency picker, nothing stored.
 
 Credit Card Payoff Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -918,6 +960,12 @@ https://scalar-yield.pages.dev/calculators/emergency-fund/
 Emergency Fund Calculator: The size of the buffer that keeps a bad month from becoming debt. Formula shown, currency picker, nothing stored.
 
 Emergency Fund Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1038,6 +1086,12 @@ https://scalar-yield.pages.dev/calculators/
 Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place.
 
 Personal Calculators — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1411,6 +1465,12 @@ https://scalar-yield.pages.dev/calculators/inflation/
 Inflation Calculator: What something will cost later, and what today’s money will buy then. Formula shown, currency picker, nothing stored.
 
 Inflation Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1540,6 +1600,12 @@ https://scalar-yield.pages.dev/calculators/interest-income/
 Interest Income Calculator: Maturity value of a deposit under any compounding frequency. Formula shown, currency picker, nothing stored.
 
 Interest Income Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1657,6 +1723,12 @@ https://scalar-yield.pages.dev/calculators/loan-affordability/
 How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly payment can carry. Formula shown, currency picker, nothing stored.
 
 How Much Can I Borrow? — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1778,6 +1850,12 @@ https://scalar-yield.pages.dev/calculators/loan-emi/
 Loan EMI Calculator: Monthly instalment, total interest and the exact date the loan ends. Formula shown, currency picker, nothing stored.
 
 Loan EMI Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -1897,6 +1975,12 @@ https://scalar-yield.pages.dev/calculators/lump-sum/
 Lump Sum Calculator: What one deposit becomes when it is left alone for years. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Lump Sum Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2018,6 +2102,12 @@ https://scalar-yield.pages.dev/calculators/prepayment/
 Loan Prepayment Calculator: What one extra payment a month does to the interest and the finish date. Formula shown, currency picker, nothing stored.
 
 Loan Prepayment Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2140,6 +2230,12 @@ https://scalar-yield.pages.dev/calculators/retirement/
 Retirement Corpus Calculator: The corpus you need, and the monthly SIP that builds it. Formula shown, currency picker, nothing stored.
 
 Retirement Corpus Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2263,6 +2359,12 @@ https://scalar-yield.pages.dev/calculators/savings-goal/
 Savings Goal Calculator: The exact monthly amount that lands a target by a given date. Formula shown, currency picker, nothing stored.
 
 Savings Goal Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2383,6 +2485,12 @@ https://scalar-yield.pages.dev/calculators/sip/
 SIP Calculator: What a fixed monthly investment becomes, and how much of it is growth. Formula shown, currency picker, nothing stored.
 
 SIP Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2503,6 +2611,12 @@ https://scalar-yield.pages.dev/calculators/swp/
 SWP Calculator: What survives when you withdraw a fixed amount every month. Formula shown, currency picker, nothing stored. Education, never advice.
 
 SWP Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2625,6 +2739,12 @@ https://scalar-yield.pages.dev/commodities/
 118 commodity series — energy, metals, agri and softs — each with its unit, exchange, currency, timestamp and the cost steps behind the price.
 
 Commodities — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -2734,6 +2854,12 @@ https://scalar-yield.pages.dev/contact/
 Contact Scalar Yield and its publisher: questions, corrections, calculator issues, privacy requests and press.
 
 Contact Us — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -2868,6 +2994,12 @@ https://scalar-yield.pages.dev/corporate-calculators/break-even/
 Break-Even Calculator: Units and revenue needed before the business stops losing money. Formula shown, currency picker, nothing stored.
 
 Break-Even Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -2989,6 +3121,12 @@ https://scalar-yield.pages.dev/corporate-calculators/burn-runway/
 Burn Rate & Runway Calculator: Months of cash left, and the month it reaches zero. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Burn Rate & Runway Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3109,6 +3247,12 @@ https://scalar-yield.pages.dev/corporate-calculators/business-loan-emi/
 Business Loan EMI Calculator: EMI, interest and the true cost once the processing fee is counted. Formula shown, currency picker, nothing stored.
 
 Business Loan EMI Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3231,6 +3375,12 @@ https://scalar-yield.pages.dev/corporate-calculators/cagr/
 CAGR Calculator: The single annual rate that turns a start value into an end value. Formula shown, currency picker, nothing stored. Education, never advice.
 
 CAGR Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3351,6 +3501,12 @@ https://scalar-yield.pages.dev/corporate-calculators/formula-shelf/
 The Formula Shelf: Every formula on this desk, printed on one page. Formula shown, currency picker, nothing stored. Education, never advice.
 
 The Formula Shelf — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3470,6 +3626,12 @@ https://scalar-yield.pages.dev/corporate-calculators/
 Twelve free corporate-finance calculators, with the working shown. Twelve desks cover the numbers a business keeps getting asked about: break-even.
 
 For Corporates — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3787,6 +3949,12 @@ https://scalar-yield.pages.dev/corporate-calculators/inventory-eoq/
 Inventory & EOQ Calculator: The order quantity that minimises ordering plus holding cost. Formula shown, currency picker, nothing stored.
 
 Inventory & EOQ Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -3907,6 +4075,12 @@ https://scalar-yield.pages.dev/corporate-calculators/ltv-cac/
 LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire. Formula shown, currency picker, nothing stored. Education, never advice.
 
 LTV : CAC Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4024,6 +4198,12 @@ https://scalar-yield.pages.dev/corporate-calculators/markup-margin/
 Markup ↔ Margin Converter: Convert a markup into the margin it actually represents. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Markup ↔ Margin Converter — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4143,6 +4323,12 @@ https://scalar-yield.pages.dev/corporate-calculators/npv-irr/
 NPV, IRR & Payback Calculator: Three answers to one capital decision: worth, return and speed. Formula shown, currency picker, nothing stored.
 
 NPV, IRR & Payback Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4268,6 +4454,12 @@ https://scalar-yield.pages.dev/corporate-calculators/profit-margins/
 Profit & Margin Calculator: Gross, operating and net margin from one set of numbers. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Profit & Margin Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4390,6 +4582,12 @@ https://scalar-yield.pages.dev/corporate-calculators/roce-roe-roa/
 ROCE, ROE & ROA Calculator: Three lenses on whether the business earns its keep. Formula shown, currency picker, nothing stored. Education, never advice.
 
 ROCE, ROE & ROA Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4513,6 +4711,12 @@ https://scalar-yield.pages.dev/corporate-calculators/valuation/
 Business Valuation Calculator: Two defensible methods, priced side by side. Formula shown, currency picker, nothing stored. Education, never advice.
 
 Business Valuation Calculator — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -4635,6 +4839,12 @@ https://scalar-yield.pages.dev/disclaimer/
 Financial disclaimer for Scalar Yield: education, not advice. Scope, illustrations, risk, sources, corrections, independence and the limits of liability.
 
 Financial Disclaimer — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -4788,6 +4998,12 @@ https://scalar-yield.pages.dev/editorial-standards/
 Scalar Yield editorial standards: the five rules every page passes, who checks each figure, how corrections and dates work, and where automation stops.
 
 Editorial Standards & Fact-Checking — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -4904,6 +5120,12 @@ https://scalar-yield.pages.dev/
 Scalar Yield — the complete financial hub: instruments, prices, news and calculators.
 
 Scalar Yield — money decisions, settled by arithmetic
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 This calculator runs in your browser and needs JavaScript. Nothing you type leaves the page — why that matters .
 Skip to content
 SCALAR YIELD
@@ -5035,6 +5257,12 @@ https://scalar-yield.pages.dev/instruments/
 One page per instrument at Scalar Yield: the same questions in the same order, so two instruments can be compared without relearning the page.
 
 Instruments — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -5146,6 +5374,12 @@ https://scalar-yield.pages.dev/money-atlas/
 The Country Money Atlas at Scalar Yield: 186 economies compared on 16 measures — policy rate, inflation, deposit and lending rates, real return, bond yields.
 
 Money Atlas — 186 economies, 16 measures · Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -5277,6 +5511,12 @@ https://scalar-yield.pages.dev/news/
 The daily money file at Scalar Yield: one global wrap, country notes and category pieces, every figure carrying its source and its date.
 
 News — the daily money file · Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -5371,6 +5611,12 @@ https://scalar-yield.pages.dev/privacy/
 Scalar Yield privacy policy: no account, no login, no tracking. What little is logged, why it exists, who processes it, how long it is kept.
 
 Privacy Policy — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
@@ -5552,6 +5798,12 @@ https://scalar-yield.pages.dev/terms/
 Terms and conditions for Scalar Yield: free to read, licensed not transferred. Acceptable use, intellectual property, calculators.
 
 Terms & Conditions — Scalar Yield
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
 Skip to content
 SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
