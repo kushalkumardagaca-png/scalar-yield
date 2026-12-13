@@ -1,6 +1,6 @@
 # Scalar Yield
 
-> An independent finance desk: 27 calculators, 1,87,807 named instruments, a 186-country Money Atlas and a daily news desk. Every formula shown, every source dated. Education, never stock tips.
+> An independent finance desk: 15 calculators, a 186-country Money Atlas and every formula printed. Every figure dated, every source named.
 
 Published by Kushal Kumar Daga, a chartered accountant. Educational, never advice.
 
@@ -12,7 +12,7 @@ Published by Kushal Kumar Daga, a chartered accountant. Educational, never advic
 - [Calculator](https://scalar-yield.pages.dev/calculators/): 15 household calculators, every formula printed.
 - [Corporate calculators](https://scalar-yield.pages.dev/corporate-calculators/): 12 planning models: NPV, IRR, runway, break-even, valuation.
 - [Commodities](https://scalar-yield.pages.dev/commodities/): 118 spot series with unit, exchange and timestamp.
-- [Market](https://scalar-yield.pages.dev/instruments/): 1,87,807 instruments across twelve asset classes, each with its real name.
+- [Market](https://scalar-yield.pages.dev/instruments/): Twelve asset classes, each with its own naming rules and price conventions.
 - [Atlas](https://scalar-yield.pages.dev/money-atlas/): 186 economies: policy rate, inflation, tax and a worked take-home.
 - [About](https://scalar-yield.pages.dev/about/): Purpose, method, the publisher, and the standards every page is held to.
 - [Contact us](https://scalar-yield.pages.dev/contact/): One inbox, six routes, and the answers readers ask before writing.
@@ -25,7 +25,7 @@ Published by Kushal Kumar Daga, a chartered accountant. Educational, never advic
 
 - Every figure on the site is dated; every source is named on the page that uses it.
 - Calculators run in the browser. Nothing the reader types is sent anywhere.
-- The instrument file covers 1,87,807 instruments across twelve asset classes, each with its real name.
+- The instrument file covers twelve asset classes, each with its own naming rules.
 - The Money Atlas covers 186 economies with policy rate, inflation, tax bands and a worked take-home.
 - Money Atlas data is dated October 2026 and re-stamped month by month.
 - Editorial standard: evidence first, working visible, corrections public, no paid placements.
