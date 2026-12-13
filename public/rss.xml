@@ -37,6 +37,13 @@
     <summary>About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga.</summary>
   </entry>
   <entry>
+    <title>Kushal Kumar Daga — the writer and publisher · Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/author/"/>
+    <id>https://scalar-yield.pages.dev/author/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Kushal Kumar Daga, chartered accountant, writes and publishes Scalar Yield. What he checks, what he will not write, and how to reach him.</summary>
+  </entry>
+  <entry>
     <title>Annuity Calculator — Scalar Yield</title>
     <link href="https://scalar-yield.pages.dev/calculators/annuity/"/>
     <id>https://scalar-yield.pages.dev/calculators/annuity/</id>
@@ -420,12 +427,5 @@
     <id>https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/</id>
     <updated>2026-11-05T09:00:00Z</updated>
     <summary>Bosnia and Herzegovina in the Money Atlas: policy rate 2.75%, inflation 4.0%, lending at 4.1% and output per head of $10,382.</summary>
-  </entry>
-  <entry>
-    <title>Botswana — policy rate, inflation and the cost · Scalar Yield</title>
-    <link href="https://scalar-yield.pages.dev/money-atlas/botswana/"/>
-    <id>https://scalar-yield.pages.dev/money-atlas/botswana/</id>
-    <updated>2026-11-05T09:00:00Z</updated>
-    <summary>Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778.</summary>
   </entry>
 </feed>
