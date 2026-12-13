@@ -16,7 +16,7 @@ html body:not(#syNever) .dk-plate {
 }
 html body:not(#syNever) .dk-plate::before {
   content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
-  background: linear-gradient(180deg, var(--accent, #BC5B33), rgba(188, 91, 51, .1));
+  background: linear-gradient(180deg, var(--accent, #a34c26), rgba(188, 91, 51, .1));
 }
 html body:not(#syNever) .dk-plate p {
   margin: 0 !important; font-size: clamp(15px, 1.35vw, 17.5px); line-height: 1.78;
@@ -25,7 +25,7 @@ html body:not(#syNever) .dk-plate p {
 html body:not(#syNever) .dk-plate .dk-plate-k {
   display: block; margin: 0 0 12px !important;
   font: 700 9.6px/1 var(--font-body, Inter, sans-serif); letter-spacing: .17em;
-  text-transform: uppercase; color: var(--muted, #7A6A58);
+  text-transform: uppercase; color: var(--muted, #706251);
 }
 
 /* ---------- 2. columns: short label over a bold value ---------- */
@@ -48,7 +48,7 @@ html body:not(#syNever) .dk-steps li { counter-increment: dks; padding: 18px 18p
 html body:not(#syNever) .dk-steps li + li { padding-left: 18px; border-left: 1px dashed rgba(234, 220, 200, .95); }
 html body:not(#syNever) .dk-steps li::before {
   content: counter(dks, decimal-leading-zero); display: block; margin: 0 0 10px;
-  font: 700 11px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em; color: var(--accent, #BC5B33);
+  font: 700 11px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em; color: var(--accent, #a34c26);
 }
 html body:not(#syNever) .dk-steps b { display: block; margin: 0 0 7px; font: 700 14px/1.35 var(--font-body, Inter, sans-serif); color: var(--ink, #241610); }
 html body:not(#syNever) .dk-steps p { margin: 0 !important; font-size: 13.2px; line-height: 1.66; color: #5A4433; max-width: 40ch; }
@@ -91,7 +91,7 @@ html body:not(#syNever) .dk-note {
 }
 html body:not(#syNever) .dk-note-k {
   font: 700 9.6px/1.5 var(--font-body, Inter, sans-serif); letter-spacing: .17em;
-  text-transform: uppercase; color: var(--muted, #7A6A58);
+  text-transform: uppercase; color: var(--muted, #706251);
 }
 html body:not(#syNever) .dk-note p { margin: 0 !important; font-size: clamp(14.5px, 1.2vw, 16px); line-height: 1.78; color: #33241A; max-width: 92ch; }
 

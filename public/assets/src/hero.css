@@ -36,7 +36,7 @@ html body:not(#syNever) .hero-badge {
 }
 html body:not(#syNever) .hero-badge i {
   width: 6px; height: 6px; border-radius: 50%;
-  background: var(--accent, #BC5B33);
+  background: var(--accent, #a34c26);
   animation: syPulse 2.4s ease-in-out infinite;
 }
 @keyframes syPulse { 0%,100%{opacity:.45; transform:scale(.85)} 50%{opacity:1; transform:scale(1)} }
@@ -82,12 +82,12 @@ html body:not(#syNever) .hero-lede strong { color: var(--ink, #241610); }
 html body:not(#syNever) .hero-trust {
   display: flex; flex-wrap: wrap; gap: 8px 22px;
   font: 600 12.5px/1.4 var(--font-body, Inter, sans-serif);
-  color: var(--muted, #7A6A58);
+  color: var(--muted, #706251);
   margin: 0; padding: 0; list-style: none;
 }
 html body:not(#syNever) .hero-trust li { display: flex; align-items: center; gap: 7px; }
 html body:not(#syNever) .hero-trust li::before {
-  content: "✓"; color: var(--accent, #BC5B33); font-weight: 700; font-size: 12px;
+  content: "✓"; color: var(--accent, #a34c26); font-weight: 700; font-size: 12px;
 }
 
 /* ---------- right column: the note card ---------- */
@@ -136,14 +136,14 @@ html body:not(#syNever) .note-top {
 html body:not(#syNever) .note-kick {
   font: 700 9.5px/1 var(--font-body, Inter, sans-serif);
   letter-spacing: .16em; text-transform: uppercase;
-  color: var(--muted, #7A6A58);
+  color: var(--muted, #706251);
 }
 html body:not(#syNever) .note-ctl { display: flex; align-items: center; gap: 4px; }
 html body:not(#syNever) .note-ctl button {
   display: grid; place-items: center;
   width: 22px; height: 22px; padding: 0;
   border: 0; border-radius: 6px;
-  background: transparent; color: var(--muted, #7A6A58);
+  background: transparent; color: var(--muted, #706251);
   cursor: pointer; font: 700 13px/1 var(--font-body, Inter, sans-serif);
   transition: background .15s, color .15s;
 }
@@ -151,7 +151,7 @@ html body:not(#syNever) .note-ctl button:hover {
   background: var(--accent-soft, #F6E3D3); color: var(--accent-dark, #9C4522);
 }
 html body:not(#syNever) .note-ctl button:focus-visible {
-  outline: 2px solid var(--accent, #BC5B33); outline-offset: 1px;
+  outline: 2px solid var(--accent, #a34c26); outline-offset: 1px;
 }
 
 html body:not(#syNever) .note-stage {
@@ -195,7 +195,7 @@ html body:not(#syNever) .note-row.total.neg b { color: #A03A22; }
 html body:not(#syNever) .note-fine {
   margin: 8px 0 0;
   font: 400 11.5px/1.5 var(--font-body, Inter, sans-serif);
-  color: #A89478;
+  color: #6e5b47;
 }
 html body:not(#syNever) .note-foot {
   position: relative; z-index: 1;
@@ -203,7 +203,7 @@ html body:not(#syNever) .note-foot {
   margin: 10px 0 0; padding: 10px 0 0;
   border-top: 1px dashed var(--line, #EADCC8);
   font: italic 600 13px/1 var(--font-display, "Playfair Display", Georgia, serif);
-  color: var(--muted, #7A6A58);
+  color: var(--muted, #706251);
 }
 html body:not(#syNever) .note-dots { display: flex; gap: 4px; }
 html body:not(#syNever) .note-dots i {
@@ -212,7 +212,7 @@ html body:not(#syNever) .note-dots i {
   transition: background .2s, width .2s;
 }
 html body:not(#syNever) .note-dots i.on {
-  background: var(--accent, #BC5B33); width: 14px; border-radius: 99px;
+  background: var(--accent, #a34c26); width: 14px; border-radius: 99px;
 }
 
 /* ---------- responsive ---------- */

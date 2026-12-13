@@ -109,7 +109,7 @@ html body:not(#syNever) .pg-steps { position: relative; }
 html body:not(#syNever) .pg-steps::before {
   content: "";
   position: absolute; left: -2px; top: 0; bottom: 0; width: 2px;
-  background: linear-gradient(180deg, var(--accent, #BC5B33), rgba(188, 91, 51, .1));
+  background: linear-gradient(180deg, var(--accent, #a34c26), rgba(188, 91, 51, .1));
   transform: scaleY(0); transform-origin: top;
   transition: transform 1.1s var(--ease, ease) .2s;
 }
@@ -157,7 +157,7 @@ html body:not(#syNever) .pg-card::after {
   content: "";
   position: absolute; inset: 0 auto auto 0;
   width: 100%; height: 3px;
-  background: linear-gradient(90deg, var(--accent, #BC5B33), #E0A05F);
+  background: linear-gradient(90deg, var(--accent, #a34c26), #E0A05F);
   transform: scaleX(0); transform-origin: left;
   transition: transform .5s var(--ease, ease);
 }

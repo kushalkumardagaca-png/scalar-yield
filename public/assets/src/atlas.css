@@ -27,7 +27,7 @@ html body:not(#syNever) .at-row {
 }
 html body:not(#syNever) .at-row:hover {
   background: rgba(255, 253, 248, .92);
-  box-shadow: inset 3px 0 0 var(--accent, #BC5B33);
+  box-shadow: inset 3px 0 0 var(--accent, #a34c26);
 }
 html body:not(#syNever) .at-name { display: flex; align-items: center; gap: 11px; min-width: 0; }
 html body:not(#syNever) .at-name .at-mono {
@@ -41,7 +41,7 @@ html body:not(#syNever) .at-name b {
 }
 html body:not(#syNever) .at-name u {
   display: block; text-decoration: none; font: 500 10.4px/1.4 var(--font-body, Inter, sans-serif);
-  letter-spacing: .04em; color: var(--muted, #7A6A58); white-space: nowrap;
+  letter-spacing: .04em; color: var(--muted, #706251); white-space: nowrap;
   overflow: hidden; text-overflow: ellipsis;
 }
 html body:not(#syNever) .at-v { padding-right: 10px; min-width: 0; }
@@ -51,7 +51,7 @@ html body:not(#syNever) .at-v b {
 }
 html body:not(#syNever) .at-v u {
   display: block; text-decoration: none; font: 400 10.4px/1.4 var(--font-body, Inter, sans-serif);
-  color: var(--muted, #7A6A58); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  color: var(--muted, #706251); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 html body:not(#syNever) .at-v.pos b { color: #5C7040; }
 html body:not(#syNever) .at-v.neg b { color: var(--accent-dark, #9C4522); }
@@ -62,7 +62,7 @@ html body:not(#syNever) .at-legend a.at-legend-a {
   color: var(--accent-dark, #9C4522); text-decoration: none; border-bottom: 1px solid rgba(188, 91, 51, .4);
   white-space: nowrap;
 }
-html body:not(#syNever) .at-legend a.at-legend-a:hover { border-bottom-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .at-legend a.at-legend-a:hover { border-bottom-color: var(--accent, #a34c26); }
 
 /* ---------- the macro frame: three figures, one rule above them ---------- */
 html body:not(#syNever) .at-frame {
@@ -75,7 +75,7 @@ html body:not(#syNever) .at-fig:last-child { border-right: 0; }
 html body:not(#syNever) .at-fig span {
   display: block; margin-bottom: 8px;
   font: 700 9.6px/1.3 var(--font-body, Inter, sans-serif); letter-spacing: .17em;
-  text-transform: uppercase; color: var(--muted, #7A6A58);
+  text-transform: uppercase; color: var(--muted, #706251);
 }
 html body:not(#syNever) .at-fig b {
   display: block; font: 700 clamp(28px, 3.1vw, 42px)/1 var(--font-display, "Playfair Display", serif);
@@ -97,7 +97,7 @@ html body:not(#syNever) .at-tw table {
 html body:not(#syNever) .at-cap {
   margin: 16px 0 8px !important;
   font: 700 9.6px/1.4 var(--font-body, Inter, sans-serif) !important; letter-spacing: .16em;
-  text-transform: uppercase; color: var(--muted, #7A6A58) !important;
+  text-transform: uppercase; color: var(--muted, #706251) !important;
 }
 html body:not(#syNever) .at-tw th {
   text-align: left; padding: 9px 12px 9px 0;
@@ -134,7 +134,7 @@ html body:not(#syNever) .at-read > div:last-child { border-right: 0; }
 html body:not(#syNever) .at-read span {
   display: block; margin-bottom: 6px;
   font: 700 9.4px/1.3 var(--font-body, Inter, sans-serif); letter-spacing: .15em; text-transform: uppercase;
-  color: var(--muted, #7A6A58);
+  color: var(--muted, #706251);
 }
 html body:not(#syNever) .at-read b {
   display: block; font: 700 17px/1.3 var(--font-body, Inter, sans-serif); color: var(--ink, #241610);
@@ -153,7 +153,7 @@ html body:not(#syNever) .at-src li span {
 }
 html body:not(#syNever) .at-src li b { font: 600 13.6px/1.5 var(--font-body, Inter, sans-serif); color: var(--ink, #241610); }
 html body:not(#syNever) .at-src li u {
-  text-decoration: none; font: 400 11.8px/1.5 var(--font-body, Inter, sans-serif); color: var(--muted, #7A6A58);
+  text-decoration: none; font: 400 11.8px/1.5 var(--font-body, Inter, sans-serif); color: var(--muted, #706251);
   text-align: right;
 }
 
@@ -175,11 +175,11 @@ html body:not(#syNever) .at-more b {
 }
 html body:not(#syNever) .at-more a:hover b { color: var(--accent-dark, #9C4522); }
 html body:not(#syNever) .at-more span {
-  display: block; margin-top: 3px; font: 400 11.4px/1.45 var(--font-body, Inter, sans-serif); color: var(--muted, #7A6A58);
+  display: block; margin-top: 3px; font: 400 11.4px/1.45 var(--font-body, Inter, sans-serif); color: var(--muted, #706251);
 }
 html body:not(#syNever) .at-morefoot { margin: 0 !important; font-size: 13px; line-height: 1.72; color: #6B5642; max-width: 92ch; }
 html body:not(#syNever) .at-morefoot a { color: var(--accent-dark, #9C4522); text-decoration: none; border-bottom: 1px solid rgba(188, 91, 51, .38); }
-html body:not(#syNever) .at-morefoot a:hover { border-bottom-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .at-morefoot a:hover { border-bottom-color: var(--accent, #a34c26); }
 
 /* ---------- 980 px: the board folds into two columns of label/value pairs ---------- */
 @media (max-width: 980px) {
@@ -192,7 +192,7 @@ html body:not(#syNever) .at-morefoot a:hover { border-bottom-color: var(--accent
   html body:not(#syNever) .at-v::before {
     content: attr(data-k); display: block; margin-bottom: 3px;
     font: 700 9px/1.3 var(--font-body, Inter, sans-serif); letter-spacing: .15em; text-transform: uppercase;
-    color: var(--muted, #7A6A58);
+    color: var(--muted, #706251);
   }
   html body:not(#syNever) .at-v u { white-space: normal; }
   html body:not(#syNever) .at-read { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -230,14 +230,14 @@ html body:not(#syNever) .at-morefoot a:hover { border-bottom-color: var(--accent
 }
 
 /* a band the sample salary never reaches */
-html body:not(#syNever) .at-tw tr.dim td { color: #9A8874; }
+html body:not(#syNever) .at-tw tr.dim td { color: #6F6254; }
 html body:not(#syNever) .at-tw tr.dim i { font-style: normal; font-size: 12px; letter-spacing: .02em; }
-html body:not(#syNever) .at-tw tr.dim td b { color: #9A8874; }
+html body:not(#syNever) .at-tw tr.dim td b { color: #6F6254; }
 
 /* the percent sign on a big figure sits quieter than the number */
 html body:not(#syNever) .at-fig b .at-pc {
   font: 600 .46em/1 var(--font-body, Inter, sans-serif); letter-spacing: 0;
-  margin-left: .08em; color: var(--muted, #7A6A58); font-style: normal;
+  margin-left: .08em; color: var(--muted, #706251); font-style: normal;
 }
 
 @media (max-width: 640px) {
@@ -245,7 +245,7 @@ html body:not(#syNever) .at-fig b .at-pc {
      folded underneath its label, so a phone shows a full table and not a crop */
   html body:not(#syNever) .at-ledger td:nth-child(2) {
     display: block; width: 100% !important; padding: 0 0 7px !important; border: 0 !important;
-    font: 400 10.9px/1.4 var(--font-body, Inter, sans-serif); color: var(--muted, #7A6A58);
+    font: 400 10.9px/1.4 var(--font-body, Inter, sans-serif); color: var(--muted, #706251);
   }
   html body:not(#syNever) .at-ledger td:nth-child(2):empty { display: none; }
   html body:not(#syNever) .at-ledger td:nth-child(1) { display: block; width: 100% !important; padding-bottom: 2px !important; border: 0 !important; }

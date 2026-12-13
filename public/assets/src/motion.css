@@ -67,7 +67,7 @@ html body:not(#syNever) .squig {
 }
 html body:not(#syNever) .squig path {
   fill: none;
-  stroke: var(--accent, #BC5B33);
+  stroke: var(--accent, #a34c26);
   stroke-width: 3.6;
   stroke-linecap: round;
   stroke-dasharray: 240;
@@ -122,7 +122,7 @@ html body:not(#syNever) .note-prog i {
   height: 100%;
   width: 0;
   border-radius: 99px;
-  background: linear-gradient(90deg, #BC5B33, #E0A05F);
+  background: linear-gradient(90deg, #a34c26, #E0A05F);
 }
 html body:not(#syNever) .note-prog i.run {
   animation: syProg var(--note-ms, 3200ms) linear forwards;
@@ -166,7 +166,7 @@ html body:not(#syNever) .pg-sec > h2::after {
   content: "";
   position: absolute; left: 0; bottom: 0;
   width: 64px; height: 2.5px; border-radius: 2px;
-  background: var(--accent, #BC5B33);
+  background: var(--accent, #a34c26);
   transform: scaleX(0); transform-origin: left;
   transition: transform .7s var(--ease, ease) .15s;
 }
@@ -190,7 +190,7 @@ html body:not(#syNever) .readbar {
 html body:not(#syNever) .readbar i {
   display: block; height: 100%; width: 100%;
   transform: scaleX(0); transform-origin: left;
-  background: linear-gradient(90deg, #BC5B33, #E0A05F);
+  background: linear-gradient(90deg, #a34c26, #E0A05F);
   transition: transform .1s linear;
 }
 

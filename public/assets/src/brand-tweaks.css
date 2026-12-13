@@ -118,7 +118,7 @@ html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1::before {
   height: 6px !important;
   min-width: 6px !important;
   border-radius: 50% !important;
-  background: var(--accent, #BC5B33) !important;
+  background: var(--accent, #a34c26) !important;
   transition: background .18s var(--ease, ease) !important;
 }
 
@@ -138,8 +138,8 @@ html body:not(#syNever) .kd-nav .kd-r1 .kd-n1 span {
 /* hover / focus: fills with the accent, text flips to cream */
 html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1:hover,
 html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1:focus-visible {
-  background: var(--accent, #BC5B33) !important;
-  border-color: var(--accent, #BC5B33) !important;
+  background: var(--accent, #a34c26) !important;
+  border-color: var(--accent, #a34c26) !important;
   color: #FFF8EC !important;
   transform: translateY(-1px) !important;
 }
@@ -150,8 +150,8 @@ html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1:focus-visible::before {
 
 /* the page you are on */
 html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1[aria-current="page"] {
-  background: var(--accent, #BC5B33) !important;
-  border-color: var(--accent, #BC5B33) !important;
+  background: var(--accent, #a34c26) !important;
+  border-color: var(--accent, #a34c26) !important;
   color: #FFF8EC !important;
 }
 html body:not(#syNever) .kd-nav .kd-r1 a.kd-n1[aria-current="page"]::before {

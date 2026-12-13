@@ -13,7 +13,7 @@
 }
 .lg-sign::before{
   content:"";position:absolute;left:0;top:-1px;width:74px;height:3px;border-radius:0 0 3px 3px;
-  background:linear-gradient(90deg,#BC5B33,rgba(188,91,51,.15));
+  background:linear-gradient(90deg,#a34c26,rgba(188,91,51,.15));
 }
 .lg-sign > *{position:relative}
 .lg-sign h2{
@@ -26,12 +26,12 @@
 }
 .lg-sign .lg-sig-name span{
   display:block;font:600 10px/1.5 Inter,Arial,sans-serif;font-style:normal;
-  letter-spacing:.14em;text-transform:uppercase;color:#8A7660;margin-top:5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#685644;margin-top:5px;
 }
 .lg-sign .lg-sig-acts{display:flex;flex-direction:column;gap:9px;align-items:flex-end}
 .lg-sign a.lg-btn{
   display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;
-  background:linear-gradient(135deg,#BC5B33,#9C4522);color:#FFF7EA!important;
+  background:linear-gradient(135deg,#a34c26,#9C4522);color:#FFF7EA!important;
   border:1px solid transparent;box-shadow:0 18px 34px -22px rgba(156,69,34,.95);
   font:700 11.5px/1 Inter,Arial,sans-serif!important;letter-spacing:.1em;text-transform:uppercase;
   text-decoration:none!important;white-space:nowrap;

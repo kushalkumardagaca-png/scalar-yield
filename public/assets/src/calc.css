@@ -19,7 +19,7 @@ html body:not(#syNever) .cl-head {
 }
 html body:not(#syNever) .cl-kick {
   font: 700 9.5px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .16em; text-transform: uppercase; color: var(--muted, #7A6A58);
+  letter-spacing: .16em; text-transform: uppercase; color: var(--muted, #706251);
 }
 html body:not(#syNever) .cl-cur { display: flex; align-items: center; gap: 6px; }
 html body:not(#syNever) .cl-cur select {
@@ -32,7 +32,7 @@ html body:not(#syNever) .cl-cur select {
   transition: border-color .25s, box-shadow .25s;
 }
 html body:not(#syNever) .cl-cur select:hover { border-color: rgba(188, 91, 51, .45); }
-html body:not(#syNever) .cl-cur select:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: 2px; }
+html body:not(#syNever) .cl-cur select:focus-visible { outline: 2px solid var(--accent, #a34c26); outline-offset: 2px; }
 
 html body:not(#syNever) .cl-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
 html body:not(#syNever) .cl-in { padding: 16px 18px 18px; border-right: 1px dashed var(--line, #EADCC8); }
@@ -54,7 +54,7 @@ html body:not(#syNever) .cl-field input[type="number"] {
   transition: border-color .25s, box-shadow .25s, background .25s;
 }
 html body:not(#syNever) .cl-field input[type="number"]:focus {
-  outline: none; border-color: var(--accent, #BC5B33); background: #FFFBF3;
+  outline: none; border-color: var(--accent, #a34c26); background: #FFFBF3;
   box-shadow: 0 0 0 3px rgba(188, 91, 51, .13);
 }
 html body:not(#syNever) .cl-field input[type="range"] {
@@ -63,20 +63,20 @@ html body:not(#syNever) .cl-field input[type="range"] {
 }
 html body:not(#syNever) .cl-field input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%;
-  background: #FFFDF8; border: 2.5px solid var(--accent, #BC5B33);
+  background: #FFFDF8; border: 2.5px solid var(--accent, #a34c26);
   box-shadow: 0 2px 6px rgba(36, 22, 16, .25);
   transition: transform .2s var(--ease, ease), background .2s;
 }
 html body:not(#syNever) .cl-field input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.15); background: #F6E3D3; }
 html body:not(#syNever) .cl-field input[type="range"]::-moz-range-thumb {
   width: 14px; height: 14px; border-radius: 50%; background: #FFFDF8;
-  border: 2.5px solid var(--accent, #BC5B33);
+  border: 2.5px solid var(--accent, #a34c26);
 }
 
 /* receipt */
 html body:not(#syNever) .cl-receipt-lab {
   font: 700 9.5px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
-  text-transform: uppercase; color: var(--muted, #7A6A58); margin: 0 0 11px;
+  text-transform: uppercase; color: var(--muted, #706251); margin: 0 0 11px;
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
 }
 html body:not(#syNever) .cl-copy {
@@ -105,17 +105,17 @@ html body:not(#syNever) .cl-row.good b { color: #4C6B3C; }
 html body:not(#syNever) .cl-row.bad b { color: #A03A22; }
 html body:not(#syNever) .cl-split-lab {
   margin: 12px 0 5px; font: 600 10.5px/1.3 var(--font-body, Inter, sans-serif);
-  letter-spacing: .06em; color: var(--muted, #7A6A58); text-transform: uppercase;
+  letter-spacing: .06em; color: var(--muted, #706251); text-transform: uppercase;
 }
 html body:not(#syNever) .cl-bar {
   display: flex; height: 9px; border-radius: 99px; overflow: hidden;
   background: rgba(188, 91, 51, .12);
 }
 html body:not(#syNever) .cl-bar i { display: block; transition: width .7s var(--ease, ease); }
-html body:not(#syNever) .cl-bar i.you { background: linear-gradient(90deg, #BC5B33, #D98A5A); }
+html body:not(#syNever) .cl-bar i.you { background: linear-gradient(90deg, #a34c26, #D98A5A); }
 html body:not(#syNever) .cl-bar i.growth { background: linear-gradient(90deg, #7C4E2E, #C79A63); }
 html body:not(#syNever) .cl-note {
-  margin: 12px 0 0; font: 400 11.2px/1.55 var(--font-body, Inter, sans-serif); color: #A89478;
+  margin: 12px 0 0; font: 400 11.2px/1.55 var(--font-body, Inter, sans-serif); color: #6e5b47;
 }
 
 /* formula strip */
@@ -128,7 +128,7 @@ html body:not(#syNever) .cl-formula {
 }
 html body:not(#syNever) .cl-formula span.lab {
   font: 700 9px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
-  text-transform: uppercase; color: var(--muted, #7A6A58);
+  text-transform: uppercase; color: var(--muted, #706251);
   border-right: 1px solid rgba(188, 91, 51, .3); padding-right: 10px;
 }
 
@@ -234,7 +234,7 @@ html body:not(#syNever) .cl .cl-field input[type="range"] {
 }
 html body:not(#syNever) .cl .cl-field input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%;
-  background: #FFFDF8; border: 2.5px solid var(--accent, #BC5B33);
+  background: #FFFDF8; border: 2.5px solid var(--accent, #a34c26);
   box-shadow: 0 2px 6px rgba(36, 22, 16, .25);
 }
 html body:not(#syNever) .cl .cl-inputwrap select {
@@ -289,10 +289,10 @@ html body:not(#syNever) .cl-dx-title {
 }
 html body:not(#syNever) .cl-dx-title::before {
   content: ""; width: 7px; height: 7px; border-radius: 50%;
-  background: var(--accent, #BC5B33); box-shadow: 0 0 0 4px rgba(188, 91, 51, .14);
+  background: var(--accent, #a34c26); box-shadow: 0 0 0 4px rgba(188, 91, 51, .14);
 }
 html body:not(#syNever) .cl-dx-sub {
-  font: 400 11.2px/1.4 var(--font-body, Inter, sans-serif); color: #8A7660; text-align: right;
+  font: 400 11.2px/1.4 var(--font-body, Inter, sans-serif); color: #685644; text-align: right;
 }
 
 /* two columns of groups, split at the middle of the list */
@@ -334,7 +334,7 @@ html body:not(#syNever) .cl-dx-t {
 }
 html body:not(#syNever) .cl-dx-a {
   flex: 0 0 auto; align-self: center; width: 17px; height: 17px; border-radius: 50%;
-  display: grid; place-items: center; color: var(--accent, #BC5B33);
+  display: grid; place-items: center; color: var(--accent, #a34c26);
   background: rgba(188, 91, 51, .1); opacity: 0; transform: translateY(-3px);
   transition: opacity .26s, transform .26s var(--ease, ease);
 }
@@ -344,11 +344,11 @@ html body:not(#syNever) .cl-dx-row:hover .cl-dx-n { color: var(--accent-dark, #9
 html body:not(#syNever) .cl-dx-row:hover .cl-dx-lead { opacity: 1; }
 html body:not(#syNever) .cl-dx-row:hover .cl-dx-a,
 html body:not(#syNever) .cl-dx-row:focus-visible .cl-dx-a { opacity: 1; transform: translateY(0); }
-html body:not(#syNever) .cl-dx-row:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: 1px; }
+html body:not(#syNever) .cl-dx-row:focus-visible { outline: 2px solid var(--accent, #a34c26); outline-offset: 1px; }
 
 html body:not(#syNever) .cl-dx-foot {
   margin: 0; padding: 13px 22px 16px; border-top: 1px dashed rgba(234, 220, 200, .95);
-  font: 400 11.4px/1.6 var(--font-body, Inter, sans-serif); color: #8A7660;
+  font: 400 11.4px/1.6 var(--font-body, Inter, sans-serif); color: #685644;
 }
 
 @media (max-width: 860px) {
@@ -400,7 +400,7 @@ html body:not(#syNever) a.cl-out:hover {
   box-shadow: inset 3px 0 0 rgba(188, 91, 51, .55);
 }
 html body:not(#syNever) a.cl-out:hover .cl-row b { color: var(--accent-dark, #9C4522); }
-html body:not(#syNever) a.cl-out:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: -3px; }
+html body:not(#syNever) a.cl-out:focus-visible { outline: 2px solid var(--accent, #a34c26); outline-offset: -3px; }
 html body:not(#syNever) .cl-out-cta {
   display: inline-flex; align-items: center; gap: 6px; margin: 14px 0 0;
   padding: 8px 13px; border-radius: 999px;
@@ -443,7 +443,7 @@ html body:not(#syNever) .cl-curbar-i {
 html body:not(#syNever) .cl-curbar-i svg { width: 15px; height: 15px; }
 html body:not(#syNever) .cl-curbar-lab {
   font: 700 9.6px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em;
-  text-transform: uppercase; color: var(--muted, #7A6A58); white-space: nowrap;
+  text-transform: uppercase; color: var(--muted, #706251); white-space: nowrap;
 }
 html body:not(#syNever) .cl-curbar-sel {
   appearance: none; -webkit-appearance: none; width: 100%;
@@ -456,8 +456,8 @@ html body:not(#syNever) .cl-curbar-sel {
   background-size: 4px 4px, 4px 4px; background-repeat: no-repeat;
   transition: border-color .25s, box-shadow .25s;
 }
-html body:not(#syNever) .cl-curbar-sel:hover { border-color: var(--accent, #BC5B33); }
-html body:not(#syNever) .cl-curbar-sel:focus-visible { outline: 2px solid var(--accent, #BC5B33); outline-offset: 2px; }
+html body:not(#syNever) .cl-curbar-sel:hover { border-color: var(--accent, #a34c26); }
+html body:not(#syNever) .cl-curbar-sel:focus-visible { outline: 2px solid var(--accent, #a34c26); outline-offset: 2px; }
 html body:not(#syNever) .cl-curbar-geo {
   font: 400 11.4px/1.5 var(--font-body, Inter, sans-serif); color: #7C664F;
   display: inline-flex; align-items: center; flex-wrap: wrap; gap: 5px;
@@ -465,13 +465,13 @@ html body:not(#syNever) .cl-curbar-geo {
 html body:not(#syNever) .cl-curbar-geo b { color: var(--accent-dark, #9C4522); font-weight: 700; }
 html body:not(#syNever) .cl-curbar-geo button {
   border: 0; background: none; padding: 0; cursor: pointer;
-  font: 600 11.4px/1.5 var(--font-body, Inter, sans-serif); color: #8A7660;
+  font: 600 11.4px/1.5 var(--font-body, Inter, sans-serif); color: #685644;
   border-bottom: 1px dotted rgba(138, 118, 96, .8);
   transition: color .25s, border-color .25s;
 }
-html body:not(#syNever) .cl-curbar-geo button:hover { color: var(--accent-dark, #9C4522); border-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .cl-curbar-geo button:hover { color: var(--accent-dark, #9C4522); border-color: var(--accent, #a34c26); }
 html body:not(#syNever) .cl-curbar-note {
-  grid-column: 2 / -1; font: 400 10.8px/1.5 var(--font-body, Inter, sans-serif); color: #A89478;
+  grid-column: 2 / -1; font: 400 10.8px/1.5 var(--font-body, Inter, sans-serif); color: #6e5b47;
 }
 @media (max-width: 1024px) {
   html body:not(#syNever) .cl-curbar { grid-template-columns: auto auto minmax(0, 1fr); }
@@ -575,7 +575,7 @@ html body:not(#syNever) .cl-ex-n {
 }
 html body:not(#syNever) .cl-ex-list b {
   display: block; font: 700 12px/1.3 var(--font-body, Inter, sans-serif);
-  letter-spacing: .1em; text-transform: uppercase; color: #8A7660; margin: 0 0 8px;
+  letter-spacing: .1em; text-transform: uppercase; color: #685644; margin: 0 0 8px;
 }
 html body:not(#syNever) .cl-ex-list p {
   margin: 0 !important; font-size: 14.6px; line-height: 1.62; color: #33241A; max-width: 40ch;
@@ -620,11 +620,11 @@ html body:not(#syNever) .cl-plate {
 }
 html body:not(#syNever) .cl-plate::before {
   content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
-  background: linear-gradient(180deg, var(--accent, #BC5B33), rgba(188, 91, 51, .12));
+  background: linear-gradient(180deg, var(--accent, #a34c26), rgba(188, 91, 51, .12));
 }
 html body:not(#syNever) .cl-plate-lab {
   margin: 0 0 10px !important; font: 700 9.6px/1 var(--font-body, Inter, sans-serif);
-  letter-spacing: .17em; text-transform: uppercase; color: var(--muted, #7A6A58);
+  letter-spacing: .17em; text-transform: uppercase; color: var(--muted, #706251);
 }
 html body:not(#syNever) .cl-plate-math {
   margin: 0 0 16px !important; padding-bottom: 16px;
@@ -638,7 +638,7 @@ html body:not(#syNever) .cl-plate-words {
   color: #33241A; max-width: 92ch;
 }
 html body:not(#syNever) .cl-plate-fine {
-  margin: 16px 0 0 !important; font-size: 12px; line-height: 1.6; color: #A89478; max-width: 80ch;
+  margin: 16px 0 0 !important; font-size: 12px; line-height: 1.6; color: #6e5b47; max-width: 80ch;
 }
 
 /* ---- before you use the answer: three steps, ruled ---- */
@@ -658,7 +658,7 @@ html body:not(#syNever) .cl-steps p { max-width: 56ch; }
 html body:not(#syNever) .cl-steps li::before {
   content: counter(clst, decimal-leading-zero);
   display: block; margin: 0 0 10px;
-  font: 700 11px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em; color: var(--accent, #BC5B33);
+  font: 700 11px/1 var(--font-body, Inter, sans-serif); letter-spacing: .16em; color: var(--accent, #a34c26);
 }
 html body:not(#syNever) .cl-steps b {
   display: block; margin: 0 0 8px; font: 700 14px/1.35 var(--font-body, Inter, sans-serif); color: var(--ink, #241610);
@@ -713,7 +713,7 @@ html body:not(#syNever) .kb-col:last-child { border-right: 0; }
 html body:not(#syNever) .kb-col + .kb-col { padding-left: 14px; }
 html body:not(#syNever) .kb-col span {
   display: block; font: 700 8.8px/1.3 var(--font-body, Inter, sans-serif);
-  letter-spacing: .13em; text-transform: uppercase; color: #A89478; margin: 0 0 6px;
+  letter-spacing: .13em; text-transform: uppercase; color: #6e5b47; margin: 0 0 6px;
 }
 html body:not(#syNever) .kb-col b {
   display: block; font: 700 clamp(13px, 1.15vw, 16.5px)/1.25 var(--font-display, "Playfair Display", Georgia, serif);
@@ -743,7 +743,7 @@ html body:not(#syNever) .kb-dot {
   padding: 8px 11px; border-radius: 9px; background: rgba(246, 227, 211, .45);
 }
 html body:not(#syNever) .kb-dot i {
-  width: 6px; height: 6px; border-radius: 50%; background: var(--accent, #BC5B33); flex: 0 0 auto;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent, #a34c26); flex: 0 0 auto;
   align-self: center; box-shadow: 0 0 0 3px rgba(188, 91, 51, .12);
 }
 html body:not(#syNever) .kb-dot span { font-size: 12.7px; color: #5A4433; flex: 1; }
@@ -765,14 +765,14 @@ html body:not(#syNever) .lg-sign.no-acts { grid-template-columns: minmax(0, 1fr)
 
 /* ---------- the one quiet link left in the sign-off ---------- */
 html body:not(#syNever) .cl-talk-p {
-  margin: 18px 0 0 !important; font: 400 12.6px/1.6 var(--font-body, Inter, sans-serif); color: #8A7660;
+  margin: 18px 0 0 !important; font: 400 12.6px/1.6 var(--font-body, Inter, sans-serif); color: #685644;
 }
 html body:not(#syNever) .cl-talk {
   color: var(--accent-dark, #9C4522); text-decoration: none; font-weight: 700;
   border-bottom: 1px solid rgba(188, 91, 51, .38); padding-bottom: 1px;
   transition: color .25s, border-color .25s;
 }
-html body:not(#syNever) .cl-talk:hover { color: #7C3E20; border-color: var(--accent, #BC5B33); }
+html body:not(#syNever) .cl-talk:hover { color: #7C3E20; border-color: var(--accent, #a34c26); }
 
 /* ---------- phone: the calculator card stacks again ----------
    A later desktop override was re-declaring the two-column card body without
