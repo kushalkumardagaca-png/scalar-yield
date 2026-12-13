@@ -5176,11 +5176,11 @@ Your inputs in the tab
 Sent to a server no
 Kept after you close no
 Type a salary into a tool, then refresh: it is gone. There is nothing to store it in.
-If advertising ever arrives
+Advertising, as it runs here
 Labelled as advertising yes
-Reader data sold never
+Reader data sold by us never
 Consent asked first yes
-No ads run today. If that changes, it is written here before it is written in code.
+Google AdSense serves the advertisements and sets its own cookies. That is described in full above, before a single advertisement was switched on.
 the working, always shown
 Plain language, no small print
 Every figure dated
@@ -5222,13 +5222,15 @@ Store calculator inputs anywhere
 Email you because you visited
 If a page ever asks for a bank credential, a one-time code or a payment, it is not part of Scalar Yield — close it and, if you can, report it to the address at the end of this page.
 Cookies and local storage
-Scalar Yield sets no advertising cookies and no tracking cookies . There is one optional measurement tool, Google Analytics, and it only loads if you press “Allow analytics” on the banner. If you press “No thanks”, nothing is loaded at all — no cookie, no script, no ping. You can change your mind any time with the Privacy choices link in the footer, which reopens the same banner.
+Advertising is served by Google AdSense once it is switched on, and Google sets its own advertising and measurement cookies on this site. Those cookies are set by Google, not by Scalar Yield: they may record that a browser has seen a page, which advertisements it has been shown, and whether it interacted with one. Google describes what it collects and why in its own policies. Scalar Yield does not read those cookies, does not receive the identity behind them, and does not combine them with anything else.
+This paragraph is deliberately in the present tense: the disclosure exists before the first advertisement is served, so nothing about the arrangement is discovered after the fact.
+The one optional measurement tool is Google Analytics, and it only loads if you press “Allow analytics” on the banner. If you press “No thanks”, nothing is loaded at all — no cookie, no script, no ping. You can change your mind any time with the Privacy choices link in the footer, which reopens the same banner.
 One exception sits outside this publication's control. The hosting and content-delivery network may set a short-lived security cookie that helps distinguish real browsers from automated attacks. It is functional, contains no browsing history and is not readable by any other site. A privacy extension that blocks it may make a page refuse to load — that is the security check doing its job.
 Measurement and advertising
-No analytics No third-party analytics, no session recorder, no heatmap, no experiment platform.
-No ad network Nothing is loaded from an advertising domain, and no remarketing tag exists.
-Counts, not profiles Hosting-level request totals may be visible as part of running the service. They identify no one.
-Disclosure first If advertising is ever enabled, it is disclosed here before it is written in code.
+One measurer, on request Google Analytics is the only measurement tool, and it loads only after you press “Allow analytics”. No session recorder, no heatmap, no experiment platform.
+One ad partner: Google AdSense is the only advertising system. No other network, no ad exchange arbitrage, no pop-ups, no interstitials.
+Counts, not profiles Scalar Yield keeps no reader profile, holds no login and builds no behavioural record of its own.
+Disclosure first Advertising is described here in the present tense, before any advertisement is switched on.
 The two outside services the calculators call
 Two features read live data, and both make a request from your browser to a server that is not ours. If you would rather nothing left the page, they simply do not run — every calculator still works without them, on the figure you type.
 Your country, for the default currency
@@ -5266,6 +5268,32 @@ Pay to exercise a right
 Explain yourself to get access
 Wait weeks for an answer
 In practice this site holds almost nothing that identifies you. If you have emailed the desk, that message is the only record, and a one-line request will get it deleted. Requests are read and answered by the publisher himself.
+How advertising works here
+Scalar Yield is supported by advertising served by Google AdSense. This section states plainly what that means, because a financial publisher that hides its advertising arrangement is asking for trust it has not earned.
+Google serves the advertisements Advertisements are chosen and delivered by Google, not sold by hand to individual advertisers.
+Google uses cookies to serve them Google and its partners use cookies to serve advertisements based on a visit to this site and other sites.
+Personalised by default, controllable You can switch personalised advertising off, and you can opt out of third-party vendor cookies entirely.
+Never mixed with the content Each advertisement carries an “Advertisement” label and sits apart from the writing. Paid placement is never disguised as a result.
+Third-party vendors, including Google, use cookies to serve advertisements based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve advertisements to you based on your visit to this site and other sites on the internet. You may opt out of personalised advertising by visiting Google Ads Settings , and you may opt out of third-party vendors' use of cookies for personalised advertising at aboutads.info . Google explains its own handling of data in the Google Privacy & Terms pages.
+The calculators, the atlas and every figure are written, checked and published without regard to who advertises here. No advertiser has ever seen a page before publication, and none can have one changed.
+Consent, and readers in the EEA, UK and Switzerland
+Readers in the European Economic Area, the United Kingdom and Switzerland see a consent message from Google's certified consent management platform before any advertising cookie is set, and can refuse personalised advertising there without losing access to any page.
+Under the GDPR and the UK GDPR, the legal bases are: consent for analytics cookies and for personalised advertising; legitimate interest for the security cookie the hosting network sets and for aggregate request counts. Consent for analytics is asked for separately from consent for advertising, and refusing one does not block the other. Withdrawing consent is as easy as giving it: the Privacy choices link in the footer reopens the banner, and the Google consent message can be reopened from its own tab.
+Where a reader is in India, the Digital Personal Data Protection Act 2023 applies. Personal data is processed only for the purposes named on this page, the notice is given before collection, and the rights below are honoured on request.
+Your rights, and how to exercise them
+Write to the address in the footer with the words “privacy request” in the subject line. Nothing needs to be bought, subscribed to or proven to make a request. Requests are answered within thirty days, and if a request cannot be met the reason is given in writing.
+To know What is held about you, where it came from, and who it has been shared with.
+To correct Anything wrong is corrected, and you are told what changed.
+To delete Anything held about you is deleted, except records the host must keep for security or law.
+To object or complain Processing can be objected to, and a complaint can be taken to the data-protection authority where you live.
+Two practical limits, stated so the promise is not wider than the power: Scalar Yield cannot delete a log line that has already rotated out of existence, and it cannot reach inside Google's own systems. For those, use the Google and aboutads links above, or write to Google directly.
+Children
+This site is written for adults making financial decisions and is not directed at children. Scalar Yield does not knowingly collect data from anyone under 18 and does not serve personalised advertising to anyone it knows to be a child. If you believe a child has sent personal data to the desk, write to the address in the footer and it is deleted.
+Changes to this policy, and the date of this version
+This page changes when a practice changes, not on a schedule. Each substantive change is listed below with its date, so a reader can see what moved rather than being told a policy “has been updated”. The current version is dated 5 November 2026 .
+5 November 2026 Advertising disclosure added in the present tense: Google AdSense, its cookies, personalisation and opt-outs; consent bases for the EEA, UK and Switzerland; rights procedure stated with a thirty-day answer.
+Earlier versions Before this date the policy described a site with analytics only, and said so accurately at the time.
+What does not change No advertising cookie, no login and no reader profile of Scalar Yield's own making. That holds in every version.
 Children, changes and contact
 The site is written for adults making financial decisions and is not directed at children. No information is knowingly collected from anyone under eighteen, and because there is no registration there is nothing to delete — but if a child has sent personal details by email, write in and they will be removed.
 This policy changes when the site changes — when a tool is added, a provider replaced, or the law moves. The review date in the hero is updated with every revision so you can see at a glance whether you are reading the current one. Material changes are summarised in plain language rather than buried in a diff.
