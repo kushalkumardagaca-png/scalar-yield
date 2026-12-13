@@ -4656,6 +4656,122 @@ Write to the desk
 
 ---
 
+## Editorial Standards & Fact-Checking — Scalar Yield
+
+https://scalar-yield.pages.dev/editorial-standards/
+
+Scalar Yield editorial standards: the five rules every page passes, who checks each figure, how corrections and dates work, and where automation stops.
+
+Editorial Standards & Fact-Checking — Scalar Yield
+Skip to content
+SCALAR YIELD
+Money decisions, settled by arithmetic — not opinion.
+Read before you act
+Nothing here is advice. Everything here is arithmetic .
+Scalar Yield explains how money works. It does not tell you what to do with yours — and this page says so in writing, because a publication that never states its limits is asking you to guess them.
+Applies to every page
+Stance education, not advice
+Reviewed 5 November 2026
+Governed by Indian law
+General information, not personal advice
+No commission, no product, no client
+Read before you act
+‹
+✕
+›
+Is anything here advice?
+What this is education
+What it is not advice
+Who it is for anyone
+What it costs ₹0
+The long form runs down this page. The short form is this card.
+An illustration is not a forecast
+A 12% example an assumption
+What the sum gives a number
+What the market gives unknown
+A projection is arithmetic performed on a guess. It shows what happens if the guess holds.
+Two readers, one calculator
+Same tool same formula
+Different income different answer
+Different nerve different choice
+No tool can know your tax slab, your job security or your stomach for a drawdown. You can.
+A price is a photograph
+Live feed seconds behind
+End of day yesterday
+Delayed a badge, always
+Every price carries its timestamp. A number without a time is a rumour, not a quote.
+What last year's 14% means
+It happened a fact
+It repeats not implied
+It is guaranteed never
+Past performance is a description of the past, not a promise about the future.
+Before you act on a number
+Read the assumptions on the page
+Check the date on every source
+Then decide with someone qualified
+If a page cannot show how a figure was built, treat it as an opinion wearing a suit.
+the working, always shown
+Read before you act
+Every figure dated
+Every source named
+No data sold
+Education, not advice
+Published when checked
+Read before you act
+Every figure dated
+Every source named
+No data sold
+Education, not advice
+Published when checked
+What this page is for
+A reader cannot check a number they cannot see the working for. This page states, in advance and in public, how a figure reaches a Scalar Yield page, who touched it before you read it, and what happens when it turns out to be wrong. It is a rule book the desk is held to, not a marketing summary.
+Every rule below is machine-checked where it can be and stated where it cannot — because a standard nobody verifies is a preference.
+The five rules every page must pass
+No page is published until it clears all five. These are enforced by a check that runs before every deploy, so a page that fails cannot reach the live site even if someone forgets to look.
+Every figure carries a date A number without the period it belongs to is not a fact, it is an ornament. The date states when the value was true.
+Every figure carries a source The publisher, the release and, where it exists, a link a reader can follow to check the same value themselves.
+Every formula is printed Calculators show the arithmetic they ran, in symbols and in words, so the answer can be argued with rather than believed.
+Every assumption is stated Fixed rate, monthly rests, no fees, gross of tax — whatever the sum silently uses is named on the page next to the result.
+Every limitation is admitted What the tool cannot know is written down beside what it can, because the boundary of an answer is part of the answer.
+How a figure is checked before publication
+Four steps, in this order. A number that fails any one of them does not publish — it does not get a caveat, it gets held back.
+1. Source of record Figures come from the primary publisher: a central bank, a statistics office, an exchange, a regulator or the company's own filing. Not a news summary of them.
+2. Two-way arithmetic Anything calculated is recomputed a second way — by hand and by the tool — and the two must agree before either is shown.
+3. Plausibility check Every figure is compared against its previous value and its peer group. A number that moved implausibly is re-checked before it is explained.
+4. Read against the page The finished page is read whole, in the order a stranger would read it, before it is published.
+The desk is deliberately small: one named publisher writes and checks, and correctness matters more than volume. What that costs in output it buys back in accountability — when something is wrong there is exactly one person responsible, and no committee to hide behind.
+Dating: published, updated and reviewed
+Three dates appear on long-lived pages, and they mean different things. They are never collapsed into one “last updated” stamp, because that hides which of them actually moved.
+Published
+Meaning first live
+Changes never
+The date a page first became public. It is a historical fact and is never rewritten.
+Updated
+Meaning text changed
+Changes each edit
+Moves only when the words, formula or layout change — not on a schedule.
+Reviewed
+Meaning figures rechecked
+Changes on re-check
+Moves only when the underlying figures were reopened and confirmed. A stale “reviewed” date is not touched to look fresh.
+Corrections: how they are made and how they are shown
+Corrections outrank new material here. A published error is fixed in place, dated, and described — the page is not quietly edited and the correction is not filed in a corner nobody reads.
+Factual error Corrected in place, with a dated note at the foot of the page stating what the figure was, what it is now, and when it changed.
+Method or formula error Treated as the more serious case: the page is corrected and a note explains the effect on any result it previously showed.
+Disputed reading Where a figure is genuinely contestable between authoritative sources, both are named and the difference is explained rather than one being silently picked.
+To report an error, use the contact page . Send the page address and the figure you believe is wrong; you do not need to prove anything, and you do not need to be polite about it. Every report is read and answered.
+Independence and advertising
+Advertising is sold and served by Google AdSense and appears in labelled positions. No advertiser is shown a page before publication, none can have one changed afterwards, and no payment of any kind buys coverage, a ranking, a listing or a favourable number.
+The desk takes no commission, referral fee or payment for including a product, and holds no position in anything it writes about at the time of writing. Where an illustration uses a real product or company, it is named as an example and not as a recommendation.
+Use of automated tools, and the limit on them
+Automation is used for the labour that is not judgement: fetching published series, formatting tables, checking that every figure has a date and a source, and catching broken links and unreadable contrast. It is not used to invent a figure, generate a verdict, or produce a page nobody read before it published.
+Every page is reviewed by the publisher before it goes live. A page assembled automatically without that review is not published here, which is also why the site is deliberately small relative to the plan behind it: a smaller honest site beats a large unchecked one.
+What this policy does not claim
+It does not claim the site is free of errors — a publication that claims that is either new or not checking. It does not claim every figure is the only defensible one, because statistical agencies revise, and revisions are noted rather than hidden. And it does not claim editorial review substitutes for professional advice: for a decision about your own money, the arithmetic here is a starting point, and the disclaimer is part of this policy, not an alternative to it.
+Version dated 5 November 2026 . This page changes when a practice changes; the change is described here rather than announced as an update.
+
+---
+
 ## Scalar Yield — money decisions, settled by arithmetic
 
 https://scalar-yield.pages.dev/

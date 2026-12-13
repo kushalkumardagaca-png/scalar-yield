@@ -261,6 +261,13 @@
     <summary>Financial disclaimer for Scalar Yield: education, not advice. Scope, illustrations, risk, sources, corrections, independence and the limits of liability.</summary>
   </entry>
   <entry>
+    <title>Editorial Standards &amp; Fact-Checking — Scalar Yield</title>
+    <link href="https://scalar-yield.pages.dev/editorial-standards/"/>
+    <id>https://scalar-yield.pages.dev/editorial-standards/</id>
+    <updated>2026-11-05T09:00:00Z</updated>
+    <summary>Scalar Yield editorial standards: the five rules every page passes, who checks each figure, how corrections and dates work, and where automation stops.</summary>
+  </entry>
+  <entry>
     <title>Instruments — Scalar Yield</title>
     <link href="https://scalar-yield.pages.dev/instruments/"/>
     <id>https://scalar-yield.pages.dev/instruments/</id>
@@ -420,12 +427,5 @@
     <id>https://scalar-yield.pages.dev/money-atlas/botswana/</id>
     <updated>2026-11-05T09:00:00Z</updated>
     <summary>Botswana in the Money Atlas: policy rate 5.50%, inflation 2.7%, lending at 6.3% and output per head of $7,778.</summary>
-  </entry>
-  <entry>
-    <title>Brazil — policy rate, inflation, tax and · Scalar Yield</title>
-    <link href="https://scalar-yield.pages.dev/money-atlas/brazil/"/>
-    <id>https://scalar-yield.pages.dev/money-atlas/brazil/</id>
-    <updated>2026-11-05T09:00:00Z</updated>
-    <summary>Money Atlas: Brazil. Policy rate 13.75%, inflation 4.6% for October 2026, national tax bands and a worked take-home on a salary of R$96,000.</summary>
   </entry>
 </feed>
