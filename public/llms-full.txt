@@ -823,6 +823,8 @@ A calculator that hides its formula is asking for faith.
 These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.
 Kushal Kumar Daga Publisher, Scalar Yield
 Write to the desk
+Data verification notice
+These are historical reference values, not verified current quotes. Annual World Bank observations, monthly inflation figures and regional stand-ins must not be treated as one common reference period. Open the relevant country page for measure-by-measure source comparisons and outstanding verification. Real deposit return means deposit rate minus inflation; real policy rate means policy rate minus inflation. Both are approximate comparisons, not investment returns. Argentina’s displayed annual CPI value belongs to 2024.
 
 ---
 
@@ -5503,6 +5505,8 @@ A calculator that hides its formula is asking for faith.
 These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.
 Kushal Kumar Daga Publisher, Scalar Yield
 Write to the desk
+Data verification notice
+These are historical reference values, not verified current quotes. Annual World Bank observations, monthly inflation figures and regional stand-ins must not be treated as one common reference period. Open the relevant country page for measure-by-measure source comparisons and outstanding verification. Real deposit return means deposit rate minus inflation; real policy rate means policy rate minus inflation. Both are approximate comparisons, not investment returns. Argentina’s displayed annual CPI value belongs to 2024.
 
 ---
 
