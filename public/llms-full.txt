@@ -5870,7 +5870,7 @@ Write to the desk
 | Argentina | https://scalar-yield.pages.dev/money-atlas/argentina/ | 35.00% | 219.9% |
 | Armenia | https://scalar-yield.pages.dev/money-atlas/armenia/ | 2.75% | 3.3% |
 | Aruba | https://scalar-yield.pages.dev/money-atlas/aruba/ | 8.38% | 4.3% |
-| Australia | https://scalar-yield.pages.dev/money-atlas/australia/ | 3.60% | 2.9% |
+| Australia | https://scalar-yield.pages.dev/money-atlas/australia/ | 4.85% | 2.9% |
 | Austria | https://scalar-yield.pages.dev/money-atlas/austria/ | 2.50% | 3.5% |
 | Azerbaijan | https://scalar-yield.pages.dev/money-atlas/azerbaijan/ | 2.75% | 5.6% |
 | Bahrain | https://scalar-yield.pages.dev/money-atlas/bahrain/ | 4.75% | 0.1% |
@@ -5892,7 +5892,7 @@ Write to the desk
 | Cabo Verde | https://scalar-yield.pages.dev/money-atlas/cabo-verde/ | 8.38% | 2.3% |
 | Cambodia | https://scalar-yield.pages.dev/money-atlas/cambodia/ | 3.00% | 2.4% |
 | Cameroon | https://scalar-yield.pages.dev/money-atlas/cameroon/ | 4.50% | 3.4% |
-| Canada | https://scalar-yield.pages.dev/money-atlas/canada/ | 2.75% | 2.1% |
+| Canada | https://scalar-yield.pages.dev/money-atlas/canada/ | 2.50% | 2.1% |
 | Central African Republic | https://scalar-yield.pages.dev/money-atlas/central-african-republic/ | 4.50% | 1.0% |
 | Chad | https://scalar-yield.pages.dev/money-atlas/chad/ | 4.50% | 3.9% |
 | Chile | https://scalar-yield.pages.dev/money-atlas/chile/ | 4.75% | 4.2% |
@@ -5969,7 +5969,7 @@ Write to the desk
 | Malta | https://scalar-yield.pages.dev/money-atlas/malta/ | 2.50% | 2.4% |
 | Mauritania | https://scalar-yield.pages.dev/money-atlas/mauritania/ | 8.38% | 1.5% |
 | Mauritius | https://scalar-yield.pages.dev/money-atlas/mauritius/ | 5.00% | 3.7% |
-| Mexico | https://scalar-yield.pages.dev/money-atlas/mexico/ | 7.50% | 3.8% |
+| Mexico | https://scalar-yield.pages.dev/money-atlas/mexico/ | 6.50% | 3.8% |
 | Micronesia | https://scalar-yield.pages.dev/money-atlas/micronesia/ | 4.00% | 5.4% |
 | Moldova | https://scalar-yield.pages.dev/money-atlas/moldova/ | 2.75% | 7.8% |
 | Mongolia | https://scalar-yield.pages.dev/money-atlas/mongolia/ | 3.00% | 8.6% |
