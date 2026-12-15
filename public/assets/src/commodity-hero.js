@@ -36,7 +36,7 @@
     }
     var wi = 0;
     function sizeTo(n) {
-      if (widths[n]) flip.style.width = widths[n] + 2 + 'px';
+      if (widths[n]) flip.style.width = widths[n] + 12 + 'px';
     }
     measure();
     window.addEventListener('resize', function () { measure(); sizeTo(wi); });
