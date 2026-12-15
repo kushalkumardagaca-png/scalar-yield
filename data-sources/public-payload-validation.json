@@ -1,0 +1,10 @@
+{
+  "trusted_cutoff": "2026-11-05",
+  "unique_exact_name_identity_candidates": 5023,
+  "not_live_feed_connections": true,
+  "amfi_rows_after_cutoff_excluded": 8911,
+  "amfi_rows_on_or_before_cutoff": 5626,
+  "ecb_payload_date": "2026-12-15",
+  "ecb_rate_ingestion_enabled": false,
+  "reason": "future-dated payload relative to trusted cutoff"
+}

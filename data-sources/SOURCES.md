@@ -38,3 +38,9 @@ See `REFRESH-POLICY.md` for the all-applicable-fields requirement, 10–120-seco
 `commodity-field-coverage.csv` records 32 field checks for each of 118 commodity rows. `commodity-derived-observations.json` contains supported arithmetic from existing dated observations, with period definitions preserved. It does not claim new feed connections or public-display permissions. Rebuild with `tools/build_field_coverage.py`.
 
 `twenty-provider-access-audit.json` and `.csv` contain a reproducible 20-provider access investigation, not twenty validated sources for every field. HTTP 200 is not proof of dataset access, symbol match or redistribution rights. Re-run `tools/audit_twenty_providers.py` to check access; requests do not bypass provider blocks.
+
+
+## Cross-asset source discovery
+`cross-asset-source-research.json` records 34 access probes spanning all eight inventory asset classes; a successful page request is not a working quote API or public-display permission. `all-instrument-research-queue.csv.gz` includes all 187,807 records with relevant discovery-source families, explicitly not exact joins or 20 validated sources per field.
+
+`public-identity-evidence.csv` contains unique exact-normalized-name matches from public Nasdaq listing directories. They require exchange, temporal and security-type review before adoption and do not change feed-connection counts. `public-payload-validation.json` records date exclusions; downloaded payload dates beyond the trusted 2026-11-05 cutoff are not ingested as current values. `research-samples/` contains bounded downloaded metadata samples for reproducibility, not approved website data.
