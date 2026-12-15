@@ -1,0 +1,14 @@
+{
+  "inventory_records": 187807,
+  "record_status_counts": {
+    "SOURCE_CANDIDATE_NOT_VALIDATED": 51852,
+    "PLANNING_SLOT_NEEDS_REAL_IDENTITY": 135837,
+    "CONNECTED_PUBLISHED_OBSERVATION_SNAPSHOT": 59,
+    "NO_VERIFIED_FREE_SERIES_FOR_EXACT_COMMODITY": 59
+  },
+  "current_cost": 0,
+  "paid_services_enabled": false,
+  "automatic_paid_upgrade": false,
+  "future_free_guarantee": false,
+  "coverage_note": "Every inventory record has a source-status row, not every record has a working feed. 135837 synthetic slots are not identified securities. Source-candidate rows are unverified."
+}

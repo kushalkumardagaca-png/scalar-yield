@@ -1,0 +1,119 @@
+sno,group,commodity_name,unit,price_source,category_hub,instrument_id,planned_url,phase_1,built
+1,Precious metals,Gold,USD/troy oz,LBMA spot · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187690,/instruments/commodity/gold-precious-metals-usd-troy-oz-cmd001/,YES,0
+2,Precious metals,Silver,USD/troy oz,LBMA spot · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187697,/instruments/commodity/silver-precious-metals-usd-troy-oz-cmd008/,YES,0
+3,Precious metals,Platinum,USD/troy oz,LBMA spot · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187694,/instruments/commodity/platinum-precious-metals-usd-troy-oz-cmd005/,YES,0
+4,Precious metals,Palladium,USD/troy oz,LBMA spot · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187693,/instruments/commodity/palladium-precious-metals-usd-troy-oz-cmd004/,YES,0
+5,Precious metals,Rhodium,USD/troy oz,metals.live · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187695,/instruments/commodity/rhodium-precious-metals-usd-troy-oz-cmd006/,YES,0
+6,Precious metals,Iridium,USD/troy oz,metals.live · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187691,/instruments/commodity/iridium-precious-metals-usd-troy-oz-cmd002/,YES,0
+7,Precious metals,Ruthenium,USD/troy oz,metals.live · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187696,/instruments/commodity/ruthenium-precious-metals-usd-troy-oz-cmd007/,YES,0
+8,Precious metals,Osmium,USD/troy oz,dailymetalprice (sparse),Commodities — Precious metals and gemstones,COMM-187692,/instruments/commodity/osmium-precious-metals-usd-troy-oz-cmd003/,YES,0
+9,Base metals,Copper,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187701,/instruments/commodity/copper-base-metals-usd-tonne-cmd012/,YES,0
+10,Base metals,Aluminium,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187698,/instruments/commodity/aluminium-base-metals-usd-tonne-cmd009/,YES,0
+11,Base metals,Zinc,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187708,/instruments/commodity/zinc-base-metals-usd-tonne-cmd019/,YES,0
+12,Base metals,Lead,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187703,/instruments/commodity/lead-base-metals-usd-tonne-cmd014/,YES,0
+13,Base metals,Nickel,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187705,/instruments/commodity/nickel-base-metals-usd-tonne-cmd016/,YES,0
+14,Base metals,Tin,USD/tonne,LME · metals.live · MetalCharts,Commodities — Precious metals and gemstones,COMM-187707,/instruments/commodity/tin-base-metals-usd-tonne-cmd018/,YES,0
+15,Base metals,Iron ore,USD/dry tonne,World Bank · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187702,/instruments/commodity/iron-ore-base-metals-usd-dry-tonne-cmd013/,YES,0
+16,Base metals,Steel rebar,USD/tonne,dailymetalprice · MetalCharts,Commodities — Precious metals and gemstones,COMM-187706,/instruments/commodity/steel-rebar-base-metals-usd-tonne-cmd017/,YES,0
+17,Base metals,Molybdenum,USD/lb,LME · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187704,/instruments/commodity/molybdenum-base-metals-usd-lb-cmd015/,YES,0
+18,Base metals,Cobalt,USD/tonne,LME · metals.live,Commodities — Precious metals and gemstones,COMM-187700,/instruments/commodity/cobalt-base-metals-usd-tonne-cmd011/,YES,0
+19,Base metals,Aluminium alloy,USD/tonne,LME,Commodities — Precious metals and gemstones,COMM-187699,/instruments/commodity/aluminium-alloy-base-metals-usd-tonne-cmd010/,YES,0
+20,Battery metals,Lithium carbonate,USD/kg,MetalCharts · dailymetalprice,Commodities — Precious metals and gemstones,COMM-187710,/instruments/commodity/lithium-carbonate-battery-metals-usd-kg-cmd021/,YES,0
+21,Battery metals,Uranium,USD/lb U3O8,dailymetalprice · MetalCharts,Commodities — Precious metals and gemstones,COMM-187712,/instruments/commodity/uranium-battery-metals-usd-lb-u3o8-cmd023/,YES,0
+22,Battery metals,Manganese,USD/dmtu,USGS · trade press,Commodities — Precious metals and gemstones,COMM-187711,/instruments/commodity/manganese-battery-metals-usd-dmtu-cmd022/,YES,0
+23,Battery metals,Graphite (flake),USD/tonne,trade press,Commodities — Precious metals and gemstones,COMM-187709,/instruments/commodity/graphite-flake-battery-metals-usd-tonne-cmd020/,YES,0
+24,Battery metals,Vanadium pentoxide,USD/lb,trade press,Commodities — Precious metals and gemstones,COMM-187713,/instruments/commodity/vanadium-pentoxide-battery-metals-usd-lb-cmd024/,YES,0
+25,Minor metals,Gallium,USD/kg,dailymetalprice · trade press,Commodities — Precious metals and gemstones,COMM-187720,/instruments/commodity/gallium-minor-metals-usd-kg-cmd031/,YES,0
+26,Minor metals,Germanium,USD/kg,dailymetalprice · trade press,Commodities — Precious metals and gemstones,COMM-187721,/instruments/commodity/germanium-minor-metals-usd-kg-cmd032/,YES,0
+27,Minor metals,Indium,USD/kg,dailymetalprice · trade press,Commodities — Precious metals and gemstones,COMM-187723,/instruments/commodity/indium-minor-metals-usd-kg-cmd034/,YES,0
+28,Minor metals,Tellurium,USD/kg,dailymetalprice,Commodities — Precious metals and gemstones,COMM-187730,/instruments/commodity/tellurium-minor-metals-usd-kg-cmd041/,YES,0
+29,Minor metals,Antimony,USD/tonne,dailymetalprice · trade press,Commodities — Precious metals and gemstones,COMM-187714,/instruments/commodity/antimony-minor-metals-usd-tonne-cmd025/,YES,0
+30,Minor metals,Bismuth,USD/lb,trade press,Commodities — Precious metals and gemstones,COMM-187717,/instruments/commodity/bismuth-minor-metals-usd-lb-cmd028/,YES,0
+31,Minor metals,Cadmium,USD/kg,USGS · trade press,Commodities — Precious metals and gemstones,COMM-187718,/instruments/commodity/cadmium-minor-metals-usd-kg-cmd029/,YES,0
+32,Minor metals,Mercury,USD/flask,trade press,Commodities — Precious metals and gemstones,COMM-187725,/instruments/commodity/mercury-minor-metals-usd-flask-cmd036/,YES,0
+33,Minor metals,Selenium,USD/lb,trade press,Commodities — Precious metals and gemstones,COMM-187728,/instruments/commodity/selenium-minor-metals-usd-lb-cmd039/,YES,0
+34,Minor metals,Magnesium,USD/tonne,trade press,Commodities — Precious metals and gemstones,COMM-187724,/instruments/commodity/magnesium-minor-metals-usd-tonne-cmd035/,YES,0
+35,Minor metals,Titanium sponge,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187731,/instruments/commodity/titanium-sponge-minor-metals-usd-kg-cmd042/,YES,0
+36,Minor metals,Tungsten (APT),USD/mtu,trade press,Commodities — Precious metals and gemstones,COMM-187732,/instruments/commodity/tungsten-apt-minor-metals-usd-mtu-cmd043/,YES,0
+37,Minor metals,Zirconium,USD/tonne,trade press,Commodities — Precious metals and gemstones,COMM-187733,/instruments/commodity/zirconium-minor-metals-usd-tonne-cmd044/,YES,0
+38,Minor metals,Hafnium,USD/kg,Fastmarkets (paid),Commodities — Precious metals and gemstones,COMM-187722,/instruments/commodity/hafnium-minor-metals-usd-kg-cmd033/,YES,0
+39,Minor metals,Rhenium,USD/kg,Fastmarkets (paid),Commodities — Precious metals and gemstones,COMM-187727,/instruments/commodity/rhenium-minor-metals-usd-kg-cmd038/,YES,0
+40,Minor metals,Tantalum,USD/lb,trade press,Commodities — Precious metals and gemstones,COMM-187729,/instruments/commodity/tantalum-minor-metals-usd-lb-cmd040/,YES,0
+41,Minor metals,Niobium,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187726,/instruments/commodity/niobium-minor-metals-usd-kg-cmd037/,YES,0
+42,Minor metals,Chromium,USD/tonne,trade press,Commodities — Precious metals and gemstones,COMM-187719,/instruments/commodity/chromium-minor-metals-usd-tonne-cmd030/,YES,0
+43,Minor metals,Beryllium,USD/lb,USGS,Commodities — Precious metals and gemstones,COMM-187716,/instruments/commodity/beryllium-minor-metals-usd-lb-cmd027/,YES,0
+44,Minor metals,Arsenic,USD/lb,trade press,Commodities — Precious metals and gemstones,COMM-187715,/instruments/commodity/arsenic-minor-metals-usd-lb-cmd026/,YES,0
+45,Rare earths,Neodymium oxide,USD/kg,dailymetalprice · trade press,Commodities — Precious metals and gemstones,COMM-187739,/instruments/commodity/neodymium-oxide-rare-earths-usd-kg-cmd050/,YES,0
+46,Rare earths,Praseodymium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187740,/instruments/commodity/praseodymium-oxide-rare-earths-usd-kg-cmd051/,YES,0
+47,Rare earths,Dysprosium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187735,/instruments/commodity/dysprosium-oxide-rare-earths-usd-kg-cmd046/,YES,0
+48,Rare earths,Terbium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187742,/instruments/commodity/terbium-oxide-rare-earths-usd-kg-cmd053/,YES,0
+49,Rare earths,Lanthanum oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187738,/instruments/commodity/lanthanum-oxide-rare-earths-usd-kg-cmd049/,YES,0
+50,Rare earths,Cerium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187734,/instruments/commodity/cerium-oxide-rare-earths-usd-kg-cmd045/,YES,0
+51,Rare earths,Samarium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187741,/instruments/commodity/samarium-oxide-rare-earths-usd-kg-cmd052/,YES,0
+52,Rare earths,Europium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187736,/instruments/commodity/europium-oxide-rare-earths-usd-kg-cmd047/,YES,0
+53,Rare earths,Gadolinium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187737,/instruments/commodity/gadolinium-oxide-rare-earths-usd-kg-cmd048/,YES,0
+54,Rare earths,Yttrium oxide,USD/kg,trade press,Commodities — Precious metals and gemstones,COMM-187743,/instruments/commodity/yttrium-oxide-rare-earths-usd-kg-cmd054/,YES,0
+55,Energy,Crude oil — Brent,USD/barrel,EIA · World Bank,Commodities — Energy and fuels,COMM-187747,/instruments/commodity/crude-oil-brent-energy-usd-barrel-cmd058/,YES,0
+56,Energy,Crude oil — WTI,USD/barrel,EIA · World Bank,Commodities — Energy and fuels,COMM-187750,/instruments/commodity/crude-oil-wti-energy-usd-barrel-cmd061/,YES,0
+57,Energy,Crude oil — Dubai,USD/barrel,World Bank,Commodities — Energy and fuels,COMM-187748,/instruments/commodity/crude-oil-dubai-energy-usd-barrel-cmd059/,YES,0
+58,Energy,Crude oil — Urals,USD/barrel,World Bank,Commodities — Energy and fuels,COMM-187749,/instruments/commodity/crude-oil-urals-energy-usd-barrel-cmd060/,YES,0
+59,Energy,Natural gas — Henry Hub,USD/MMBtu,EIA,Commodities — Energy and fuels,COMM-187756,/instruments/commodity/natural-gas-henry-hub-energy-usd-mmbtu-cmd067/,YES,0
+60,Energy,Natural gas — TTF Europe,EUR/MWh,ICE · trade press,Commodities — Energy and fuels,COMM-187757,/instruments/commodity/natural-gas-ttf-europe-energy-eur-mwh-cmd068/,YES,0
+61,Energy,LNG — Japan/Korea (JKM),USD/MMBtu,World Bank · Platts,Commodities — Energy and fuels,COMM-187755,/instruments/commodity/lng-japan-korea-jkm-energy-usd-mmbtu-cmd066/,YES,0
+62,Energy,Coal — Australia,USD/tonne,World Bank,Commodities — Energy and fuels,COMM-187744,/instruments/commodity/coal-australia-energy-usd-tonne-cmd055/,YES,0
+63,Energy,Coal — South Africa,USD/tonne,World Bank,Commodities — Energy and fuels,COMM-187746,/instruments/commodity/coal-south-africa-energy-usd-tonne-cmd057/,YES,0
+64,Energy,Coal — Colombia,USD/tonne,World Bank,Commodities — Energy and fuels,COMM-187745,/instruments/commodity/coal-colombia-energy-usd-tonne-cmd056/,YES,0
+65,Energy,Gasoline (RBOB),USD/gal,EIA,Commodities — Energy and fuels,COMM-187753,/instruments/commodity/gasoline-rbob-energy-usd-gal-cmd064/,YES,0
+66,Energy,Diesel,USD/gal,EIA,Commodities — Energy and fuels,COMM-187751,/instruments/commodity/diesel-energy-usd-gal-cmd062/,YES,0
+67,Energy,Heating oil,USD/gal,EIA,Commodities — Energy and fuels,COMM-187754,/instruments/commodity/heating-oil-energy-usd-gal-cmd065/,YES,0
+68,Energy,Propane,USD/gal,EIA,Commodities — Energy and fuels,COMM-187758,/instruments/commodity/propane-energy-usd-gal-cmd069/,YES,0
+69,Energy,Ethanol,USD/gal,EIA · trade press,Commodities — Energy and fuels,COMM-187752,/instruments/commodity/ethanol-energy-usd-gal-cmd063/,YES,0
+70,Grains,Wheat — US HRW,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187766,/instruments/commodity/wheat-us-hrw-grains-usd-tonne-cmd077/,YES,0
+71,Grains,Wheat — US SRW,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187767,/instruments/commodity/wheat-us-srw-grains-usd-tonne-cmd078/,YES,0
+72,Grains,Maize (corn),USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187760,/instruments/commodity/maize-corn-grains-usd-tonne-cmd071/,YES,0
+73,Grains,Rice — Thailand 5%,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187762,/instruments/commodity/rice-thailand-5-grains-usd-tonne-cmd073/,YES,0
+74,Grains,Rice — Thailand 25%,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187761,/instruments/commodity/rice-thailand-25-grains-usd-tonne-cmd072/,YES,0
+75,Grains,Rice — Thailand A1,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187763,/instruments/commodity/rice-thailand-a1-grains-usd-tonne-cmd074/,YES,0
+76,Grains,Rice — Vietnam 5%,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187764,/instruments/commodity/rice-vietnam-5-grains-usd-tonne-cmd075/,YES,0
+77,Grains,Barley,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187759,/instruments/commodity/barley-grains-usd-tonne-cmd070/,YES,0
+78,Grains,Sorghum,USD/tonne,World Bank,Commodities — Grains and oilseeds,COMM-187765,/instruments/commodity/sorghum-grains-usd-tonne-cmd076/,YES,0
+79,Oilseeds,Soybeans,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187776,/instruments/commodity/soybeans-oilseeds-usd-tonne-cmd087/,YES,0
+80,Oilseeds,Soybean meal,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187774,/instruments/commodity/soybean-meal-oilseeds-usd-tonne-cmd085/,YES,0
+81,Oilseeds,Soybean oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187775,/instruments/commodity/soybean-oil-oilseeds-usd-tonne-cmd086/,YES,0
+82,Oilseeds,Palm oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187771,/instruments/commodity/palm-oil-oilseeds-usd-tonne-cmd082/,YES,0
+83,Oilseeds,Palm-kernel oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187772,/instruments/commodity/palm-kernel-oil-oilseeds-usd-tonne-cmd083/,YES,0
+84,Oilseeds,Coconut oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187768,/instruments/commodity/coconut-oil-oilseeds-usd-tonne-cmd079/,YES,0
+85,Oilseeds,Groundnut oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187769,/instruments/commodity/groundnut-oil-oilseeds-usd-tonne-cmd080/,YES,0
+86,Oilseeds,Groundnuts,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187770,/instruments/commodity/groundnuts-oilseeds-usd-tonne-cmd081/,YES,0
+87,Oilseeds,Sunflower oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187777,/instruments/commodity/sunflower-oil-oilseeds-usd-tonne-cmd088/,YES,0
+88,Oilseeds,Rapeseed oil,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187773,/instruments/commodity/rapeseed-oil-oilseeds-usd-tonne-cmd084/,YES,0
+89,Softs,Cocoa,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187778,/instruments/commodity/cocoa-softs-usd-kg-cmd089/,YES,0
+90,Softs,Coffee — Arabica,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187779,/instruments/commodity/coffee-arabica-softs-usd-kg-cmd090/,YES,0
+91,Softs,Coffee — Robusta,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187780,/instruments/commodity/coffee-robusta-softs-usd-kg-cmd091/,YES,0
+92,Softs,Tea — Colombo,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187785,/instruments/commodity/tea-colombo-softs-usd-kg-cmd096/,YES,0
+93,Softs,Tea — Kolkata,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187786,/instruments/commodity/tea-kolkata-softs-usd-kg-cmd097/,YES,0
+94,Softs,Tea — Mombasa,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187787,/instruments/commodity/tea-mombasa-softs-usd-kg-cmd098/,YES,0
+95,Softs,Tea — average,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187788,/instruments/commodity/tea-average-softs-usd-kg-cmd099/,YES,0
+96,Softs,Sugar — world,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187784,/instruments/commodity/sugar-world-softs-usd-kg-cmd095/,YES,0
+97,Softs,Sugar — EU,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187783,/instruments/commodity/sugar-eu-softs-usd-kg-cmd094/,YES,0
+98,Softs,Cotton,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187781,/instruments/commodity/cotton-softs-usd-kg-cmd092/,YES,0
+99,Softs,Rubber (TSR20),USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187782,/instruments/commodity/rubber-tsr20-softs-usd-kg-cmd093/,YES,0
+100,Livestock & food,Beef,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187791,/instruments/commodity/beef-livestock-food-usd-kg-cmd102/,YES,0
+101,Livestock & food,Chicken,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187792,/instruments/commodity/chicken-livestock-food-usd-kg-cmd103/,YES,0
+102,Livestock & food,Lamb,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187794,/instruments/commodity/lamb-livestock-food-usd-kg-cmd105/,YES,0
+103,Livestock & food,Shrimp (Mexico),USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187796,/instruments/commodity/shrimp-mexico-livestock-food-usd-kg-cmd107/,YES,0
+104,Livestock & food,Fish meal,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187793,/instruments/commodity/fish-meal-livestock-food-usd-tonne-cmd104/,YES,0
+105,Livestock & food,Bananas — EU,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187789,/instruments/commodity/bananas-eu-livestock-food-usd-kg-cmd100/,YES,0
+106,Livestock & food,Bananas — US,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187790,/instruments/commodity/bananas-us-livestock-food-usd-kg-cmd101/,YES,0
+107,Livestock & food,Oranges,USD/kg,World Bank,Commodities — Precious metals and gemstones,COMM-187795,/instruments/commodity/oranges-livestock-food-usd-kg-cmd106/,YES,0
+108,Fertilizers,Urea — Eastern Europe,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187801,/instruments/commodity/urea-eastern-europe-fertilizers-usd-tonne-cmd112/,YES,0
+109,Fertilizers,DAP,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187797,/instruments/commodity/dap-fertilizers-usd-tonne-cmd108/,YES,0
+110,Fertilizers,TSP,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187800,/instruments/commodity/tsp-fertilizers-usd-tonne-cmd111/,YES,0
+111,Fertilizers,Phosphate rock,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187798,/instruments/commodity/phosphate-rock-fertilizers-usd-tonne-cmd109/,YES,0
+112,Fertilizers,Potassium chloride,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187799,/instruments/commodity/potassium-chloride-fertilizers-usd-tonne-cmd110/,YES,0
+113,Timber,Logs — Africa,USD/cubic m,World Bank,Commodities — Precious metals and gemstones,COMM-187802,/instruments/commodity/logs-africa-timber-usd-cubic-m-cmd113/,YES,0
+114,Timber,Logs — SE Asia,USD/cubic m,World Bank,Commodities — Precious metals and gemstones,COMM-187803,/instruments/commodity/logs-se-asia-timber-usd-cubic-m-cmd114/,YES,0
+115,Timber,Sawnwood — Africa,USD/cubic m,World Bank,Commodities — Precious metals and gemstones,COMM-187805,/instruments/commodity/sawnwood-africa-timber-usd-cubic-m-cmd116/,YES,0
+116,Timber,Sawnwood — SE Asia,USD/cubic m,World Bank,Commodities — Precious metals and gemstones,COMM-187806,/instruments/commodity/sawnwood-se-asia-timber-usd-cubic-m-cmd117/,YES,0
+117,Timber,Plywood,US cents/sheet,World Bank,Commodities — Precious metals and gemstones,COMM-187804,/instruments/commodity/plywood-timber-us-cents-sheet-cmd115/,YES,0
+118,Other,Tobacco,USD/tonne,World Bank,Commodities — Precious metals and gemstones,COMM-187807,/instruments/commodity/tobacco-other-usd-tonne-cmd118/,YES,0

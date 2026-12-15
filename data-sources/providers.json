@@ -1,0 +1,96 @@
+{
+  "review_date": "2026-11-05",
+  "cost_policy": "Zero-cost only; no paid subscriptions, billing credentials, trials that renew, or automatic upgrades. Third-party availability/pricing cannot be guaranteed forever.",
+  "sources": [
+    {
+      "id": "eia",
+      "name": "U.S. Energy Information Administration",
+      "data_url": "https://www.eia.gov/opendata/",
+      "terms_url": "https://www.eia.gov/about/copyrights_reuse.php",
+      "access": "Free API key for APIv2, or key-free official downloads",
+      "validation": "Three official XLS daily spot histories fetched and parsed. Reuse policy permits EIA data with acknowledgment; protected third-party material is excepted.",
+      "coverage": "Brent, WTI and Henry Hub explicitly connected; not all energy contracts.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "world-bank",
+      "name": "World Bank Pink Sheet",
+      "data_url": "https://www.worldbank.org/en/research/commodity-markets",
+      "terms_url": "https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections",
+      "access": "Key-free downloadable monthly PDFs/workbooks",
+      "validation": "Dataset catalog specifies CC BY 4.0. Ten dated PDF releases no later than 2026-11-05 parsed; source URLs and SHA256 recorded in commodity snapshot. Later-dated workbook quarantined.",
+      "coverage": "56 specific monthly series connected; monthly averages are not session OHLC or live quotes.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "sec",
+      "name": "SEC EDGAR",
+      "data_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "terms_url": "https://www.sec.gov/about/developer-resources",
+      "access": "Public identity/filing candidate; fair access requirements apply",
+      "validation": "Candidate for security identity/filings, not a verified quote feed for this inventory.",
+      "coverage": "Equities and ETFs candidate only; no per-instrument identity join or quote coverage validated.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "amfi",
+      "name": "AMFI NAV",
+      "data_url": "https://www.amfiindia.com/spages/NAVAll.txt",
+      "terms_url": "https://www.amfiindia.com/",
+      "access": "Public NAV download candidate",
+      "validation": "Prior inventory names cite this source; no per-record NAV/scheme-code match and public republication approval established in this pass.",
+      "coverage": "Indian mutual fund schemes candidate; not all 40000 fund slots.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "coingecko",
+      "name": "CoinGecko",
+      "data_url": "https://docs.coingecko.com/",
+      "terms_url": "https://www.coingecko.com/en/terms",
+      "access": "Free/demo candidate subject to current key, rate and license requirements",
+      "validation": "Inventory name provenance only. No per-record API IDs, price coverage or display permissions verified in this pass.",
+      "coverage": "Crypto spot candidate, not guaranteed 20000 live price series.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "usgs",
+      "name": "USGS National Minerals Information Center",
+      "data_url": "https://www.usgs.gov/centers/national-minerals-information-center/commodity-statistics-and-information",
+      "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "access": "Public historical/annual statistics candidate",
+      "validation": "Not connected; benchmark/specification and reuse exceptions need series-level checks.",
+      "coverage": "Selected minerals research, not live prices or trading OHLC.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "ecb",
+      "name": "ECB Data Portal",
+      "data_url": "https://data.ecb.europa.eu/help/api/overview",
+      "terms_url": "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html",
+      "access": "Reference FX candidate",
+      "validation": "Not joined/tested for these inventory rows in this pass.",
+      "coverage": "Reference FX rates candidate, not all FX contracts/venues.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "metals-live",
+      "name": "metals.live historical suggestion",
+      "data_url": "https://api.metals.live/v1/spot",
+      "terms_url": null,
+      "access": "Rejected as current dependency",
+      "validation": "Direct HTTPS request failed certificate verification; TLS was not bypassed. No reuse permission established.",
+      "coverage": "None connected.",
+      "forever_guarantee": false
+    },
+    {
+      "id": "paid-excluded",
+      "name": "Paid/unclear-license source labels",
+      "data_url": null,
+      "terms_url": null,
+      "access": "Excluded from zero-cost implementation",
+      "validation": "Fastmarkets (paid), trade press, scraped widgets and unnamed publisher labels are not approved feeds.",
+      "coverage": "No connected coverage inferred.",
+      "forever_guarantee": false
+    }
+  ]
+}

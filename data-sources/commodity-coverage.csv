@@ -1,0 +1,119 @@
+catalog_id,commodity,status,provider,official_source_id,source_series,frequency,unit,latest_observation,source_url,terms_url
+COMM-187690,Gold,Connected snapshot,World Bank,,Gold,Monthly average,USD/troy oz,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187697,Silver,Connected snapshot,World Bank,,Silver,Monthly average,USD/troy oz,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187694,Platinum,Connected snapshot,World Bank,,Platinum,Monthly average,USD/troy oz,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187693,Palladium,No verified free series connected,,,,,USD/troy oz,,,
+COMM-187695,Rhodium,No verified free series connected,,,,,USD/troy oz,,,
+COMM-187691,Iridium,No verified free series connected,,,,,USD/troy oz,,,
+COMM-187696,Ruthenium,No verified free series connected,,,,,USD/troy oz,,,
+COMM-187692,Osmium,No verified free series connected,,,,,USD/troy oz,,,
+COMM-187701,Copper,Connected snapshot,World Bank,,Copper,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187698,Aluminium,Connected snapshot,World Bank,,Aluminum,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187708,Zinc,Connected snapshot,World Bank,,Zinc,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187703,Lead,Connected snapshot,World Bank,,Lead,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187705,Nickel,Connected snapshot,World Bank,,Nickel,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187707,Tin,Connected snapshot,World Bank,,Tin,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187702,Iron ore,Connected snapshot,World Bank,,Iron ore,Monthly average,USD/dry tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187706,Steel rebar,No verified free series connected,,,,,USD/tonne,,,
+COMM-187704,Molybdenum,No verified free series connected,,,,,USD/lb,,,
+COMM-187700,Cobalt,No verified free series connected,,,,,USD/tonne,,,
+COMM-187699,Aluminium alloy,No verified free series connected,,,,,USD/tonne,,,
+COMM-187710,Lithium carbonate,No verified free series connected,,,,,USD/kg,,,
+COMM-187712,Uranium,No verified free series connected,,,,,USD/lb U3O8,,,
+COMM-187711,Manganese,No verified free series connected,,,,,USD/dmtu,,,
+COMM-187709,Graphite (flake),No verified free series connected,,,,,USD/tonne,,,
+COMM-187713,Vanadium pentoxide,No verified free series connected,,,,,USD/lb,,,
+COMM-187720,Gallium,No verified free series connected,,,,,USD/kg,,,
+COMM-187721,Germanium,No verified free series connected,,,,,USD/kg,,,
+COMM-187723,Indium,No verified free series connected,,,,,USD/kg,,,
+COMM-187730,Tellurium,No verified free series connected,,,,,USD/kg,,,
+COMM-187714,Antimony,No verified free series connected,,,,,USD/tonne,,,
+COMM-187717,Bismuth,No verified free series connected,,,,,USD/lb,,,
+COMM-187718,Cadmium,No verified free series connected,,,,,USD/kg,,,
+COMM-187725,Mercury,No verified free series connected,,,,,USD/flask,,,
+COMM-187728,Selenium,No verified free series connected,,,,,USD/lb,,,
+COMM-187724,Magnesium,No verified free series connected,,,,,USD/tonne,,,
+COMM-187731,Titanium sponge,No verified free series connected,,,,,USD/kg,,,
+COMM-187732,Tungsten (APT),No verified free series connected,,,,,USD/mtu,,,
+COMM-187733,Zirconium,No verified free series connected,,,,,USD/tonne,,,
+COMM-187722,Hafnium,No verified free series connected,,,,,USD/kg,,,
+COMM-187727,Rhenium,No verified free series connected,,,,,USD/kg,,,
+COMM-187729,Tantalum,No verified free series connected,,,,,USD/lb,,,
+COMM-187726,Niobium,No verified free series connected,,,,,USD/kg,,,
+COMM-187719,Chromium,No verified free series connected,,,,,USD/tonne,,,
+COMM-187716,Beryllium,No verified free series connected,,,,,USD/lb,,,
+COMM-187715,Arsenic,No verified free series connected,,,,,USD/lb,,,
+COMM-187739,Neodymium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187740,Praseodymium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187735,Dysprosium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187742,Terbium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187738,Lanthanum oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187734,Cerium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187741,Samarium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187736,Europium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187737,Gadolinium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187743,Yttrium oxide,No verified free series connected,,,,,USD/kg,,,
+COMM-187747,Crude oil — Brent,Connected snapshot,EIA,RBRTE,Europe Brent Spot Price FOB (Dollars per Barrel),Daily spot observation,USD/barrel,2026-11-05,https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls,https://www.eia.gov/about/copyrights_reuse.php
+COMM-187750,Crude oil — WTI,Connected snapshot,EIA,RWTC,"Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",Daily spot observation,USD/barrel,2026-11-05,https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls,https://www.eia.gov/about/copyrights_reuse.php
+COMM-187748,Crude oil — Dubai,Connected snapshot,World Bank,,"Crude oil, Dubai",Monthly average,USD/barrel,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187749,Crude oil — Urals,No verified free series connected,,,,,USD/barrel,,,
+COMM-187756,Natural gas — Henry Hub,Connected snapshot,EIA,RNGWHHD,Henry Hub Natural Gas Spot Price (Dollars per Million Btu),Daily spot observation,USD/MMBtu,2026-11-05,https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls,https://www.eia.gov/about/copyrights_reuse.php
+COMM-187757,Natural gas — TTF Europe,No verified free series connected,,,,,EUR/MWh,,,
+COMM-187755,LNG — Japan/Korea (JKM),No verified free series connected,,,,,USD/MMBtu,,,
+COMM-187744,Coal — Australia,Connected snapshot,World Bank,,"Coal, Australia",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187746,Coal — South Africa,Connected snapshot,World Bank,,"Coal, South Africa",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187745,Coal — Colombia,No verified free series connected,,,,,USD/tonne,,,
+COMM-187753,Gasoline (RBOB),No verified free series connected,,,,,USD/gal,,,
+COMM-187751,Diesel,No verified free series connected,,,,,USD/gal,,,
+COMM-187754,Heating oil,No verified free series connected,,,,,USD/gal,,,
+COMM-187758,Propane,No verified free series connected,,,,,USD/gal,,,
+COMM-187752,Ethanol,No verified free series connected,,,,,USD/gal,,,
+COMM-187766,Wheat — US HRW,Connected snapshot,World Bank,,"Wheat, U.S., HRW",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187767,Wheat — US SRW,Connected snapshot,World Bank,,"Wheat, U.S., SRW",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187760,Maize (corn),Connected snapshot,World Bank,,Maize,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187762,Rice — Thailand 5%,Connected snapshot,World Bank,,"Rice, Thailand 5%",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187761,Rice — Thailand 25%,Connected snapshot,World Bank,,"Rice, Thailand 25%",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187763,Rice — Thailand A1,Connected snapshot,World Bank,,"Rice, Thailand A1",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187764,Rice — Vietnam 5%,Connected snapshot,World Bank,,"Rice, Vietnam 5%",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187759,Barley,No verified free series connected,,,,,USD/tonne,,,
+COMM-187765,Sorghum,No verified free series connected,,,,,USD/tonne,,,
+COMM-187776,Soybeans,Connected snapshot,World Bank,,Soybeans,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187774,Soybean meal,Connected snapshot,World Bank,,Soybean meal,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187775,Soybean oil,Connected snapshot,World Bank,,Soybean oil,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187771,Palm oil,Connected snapshot,World Bank,,Palm oil,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187772,Palm-kernel oil,Connected snapshot,World Bank,,Palmkernel oil,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187768,Coconut oil,Connected snapshot,World Bank,,Coconut oil,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187769,Groundnut oil,Connected snapshot,World Bank,,Groundnut oil,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187770,Groundnuts,Connected snapshot,World Bank,,Groundnuts,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187777,Sunflower oil,No verified free series connected,,,,,USD/tonne,,,
+COMM-187773,Rapeseed oil,No verified free series connected,,,,,USD/tonne,,,
+COMM-187778,Cocoa,Connected snapshot,World Bank,,Cocoa,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187779,Coffee — Arabica,Connected snapshot,World Bank,,"Coffee, Arabica",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187780,Coffee — Robusta,Connected snapshot,World Bank,,"Coffee, Robusta",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187785,Tea — Colombo,Connected snapshot,World Bank,,"Tea, Colombo",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187786,Tea — Kolkata,Connected snapshot,World Bank,,"Tea, Kolkata",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187787,Tea — Mombasa,Connected snapshot,World Bank,,"Tea, Mombasa",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187788,Tea — average,Connected snapshot,World Bank,,"Tea, average",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187784,Sugar — world,Connected snapshot,World Bank,,"Sugar, World",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187783,Sugar — EU,Connected snapshot,World Bank,,"Sugar, EU",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187781,Cotton,Connected snapshot,World Bank,,Cotton,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187782,Rubber (TSR20),Connected snapshot,World Bank,,"Rubber, TSR20",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187791,Beef,Connected snapshot,World Bank,,Beef,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187792,Chicken,Connected snapshot,World Bank,,Chicken,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187794,Lamb,Connected snapshot,World Bank,,Lamb,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187796,Shrimp (Mexico),No verified free series connected,,,,,USD/kg,,,
+COMM-187793,Fish meal,Connected snapshot,World Bank,,Fish meal,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187789,Bananas — EU,Connected snapshot,World Bank,,"Bananas, EU",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187790,Bananas — US,Connected snapshot,World Bank,,"Bananas, U.S.",Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187795,Oranges,Connected snapshot,World Bank,,Oranges,Monthly average,USD/kg,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187801,Urea — Eastern Europe,Connected snapshot,World Bank,,"Urea, E. Europe",Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187797,DAP,Connected snapshot,World Bank,,DAP,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187800,TSP,Connected snapshot,World Bank,,TSP,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187798,Phosphate rock,Connected snapshot,World Bank,,Phosphate rock,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187799,Potassium chloride,Connected snapshot,World Bank,,Potassium chloride,Monthly average,USD/tonne,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187802,Logs — Africa,Connected snapshot,World Bank,,"Logs, Africa",Monthly average,USD/cubic m,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187803,Logs — SE Asia,Connected snapshot,World Bank,,"Logs, S.E. Asia",Monthly average,USD/cubic m,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187805,Sawnwood — Africa,Connected snapshot,World Bank,,"Sawnwood, Africa",Monthly average,USD/cubic m,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187806,Sawnwood — SE Asia,Connected snapshot,World Bank,,"Sawnwood, S.E. Asia",Monthly average,USD/cubic m,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187804,Plywood,Connected snapshot,World Bank,,Plywood,Monthly average,US cents/sheet,2026-10,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf,https://datacatalog.worldbank.org/search/dataset/0038238/commodity-prices-history-and-projections
+COMM-187807,Tobacco,No verified free series connected,,,,,USD/tonne,,,
