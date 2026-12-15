@@ -74,11 +74,16 @@ text-decoration:underline;opacity:.8;padding:0}
 (function(){
  function init(){
   var KEY='sy_consent';
+  var blocked=navigator.globalPrivacyControl===true;
+  var started=false;
   var box=document.getElementById('syConsent');
   if(!box) return;
   var choice=null;
   try{ choice=localStorage.getItem(KEY); }catch(e){}
   function grant(){
+    if(blocked || started) return;
+    started=true;
+    window['ga-disable-G-WRX7L90Y7L']=false;
     window.dataLayer=window.dataLayer||[];
     function gtag(){dataLayer.push(arguments);}
     window.gtag=gtag;
@@ -89,14 +94,25 @@ text-decoration:underline;opacity:.8;padding:0}
     s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-WRX7L90Y7L';
     document.head.appendChild(s);
     gtag('js',new Date());
-    gtag('config','G-WRX7L90Y7L',{anonymize_ip:true});
+    gtag('config','G-WRX7L90Y7L',{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false});
   }
   function decide(v){
     try{ localStorage.setItem(KEY,v); }catch(e){}
     box.classList.remove('on');
     if(v==='granted') grant();
+    else {
+      window['ga-disable-G-WRX7L90Y7L']=true;
+      document.cookie.split(';').forEach(function(c){
+        var n=c.split('=')[0].trim();
+        if(!/^_ga($|_)/.test(n)) return;
+        var domains=['',location.hostname,'.'+location.hostname];
+        domains.forEach(function(d){document.cookie=n+'=; Max-Age=0; path=/'+(d?'; domain='+d:'')+'; SameSite=Lax; Secure';});
+      });
+      if(started) location.reload();
+    }
   }
-  if(choice==='granted'){ grant(); }
+  if(blocked){ window['ga-disable-G-WRX7L90Y7L']=true; }
+  else if(choice==='granted'){ grant(); }
   else if(choice!=='denied'){ box.classList.add('on'); }
   document.getElementById('syYes').addEventListener('click',function(){decide('granted');});
   document.getElementById('syNo').addEventListener('click',function(){decide('denied');});
@@ -113,7 +129,7 @@ text-decoration:underline;opacity:.8;padding:0}
 <!-- sy-analytics:begin -->
 <div id="syConsent" role="dialog" aria-live="polite" aria-label="Analytics choice">
   <p><strong>May we count this visit?</strong> Scalar Yield uses Google Analytics only if you
-  allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+  allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
   <a href="/privacy/">Privacy Policy</a><br><button type="button" id="syChoices">Privacy choices</button>.</p>
   <div class="sy-btns">
     <button type="button" id="syYes">Allow analytics</button>
@@ -236,124 +252,36 @@ text-decoration:underline;opacity:.8;padding:0}
 <main class="page" id="main" style="padding:0">
 
   <div class="about-wrap">
-    <section class="ab-sec">
-      <h2>In one line</h2>
-      <p class="ab-lead">You should be able to read a financial site without being followed by it. This page lists every piece of information that exists because you visited — and the much longer list of what deliberately does not.</p>
-      <div class="lg-line" aria-hidden="false"><span class="lg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 018 0V10"/></svg></span>
-        <p>There is <b>no account, no login, no paywall and no tracker.</b> A policy nobody reads protects nobody, so this one is written to be read.</p></div>
-
-    </section>
-    <section class="ab-sec">
-      <h2>What happens when you open a page</h2>
-      <p>Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision. The one place a request leaves for another company is the live currency and country lookup on the calculators, disclosed in full further down.</p>
-      <p>By using the site you accept the practices described here. If you do not accept them, the site still works — but please do not use it.</p>
-
-    </section>
-    <section class="ab-sec">
-      <h2>What is collected</h2>
-      <div class="dk-rules" style="--n:4"><div class="dk-rule"><b>IP address</b><p>Recorded in infrastructure logs so abusive traffic and outages can be diagnosed.</p></div><div class="dk-rule"><b>Requested path and time</b><p>Which page was asked for, and when. This is how a broken deploy is spotted.</p></div><div class="dk-rule"><b>Browser and device headers</b><p>The user-agent string your browser sends by default, plus the referring address.</p></div><div class="dk-rule"><b>Error and performance data</b><p>Status codes and response times, used to keep pages fast and working.</p></div></div>
-    </section>
-    <section class="ab-sec">
-      <h2>What is deliberately not collected</h2>
-      <p>It is worth being explicit about the things this site does not do, because most financial sites do all of them.</p>
-      <div class="lg-split">
-        <div class="lg-box yes"><h3>Never happens here</h3><ul><li>No account, profile or login</li><li>No name, phone or address required</li><li>No card, bank or payment details</li><li>No tax or identity number</li><li>No one-time codes or credentials</li><li>No sale or share of reader data</li></ul></div>
-        <div class="lg-box no"><h3>No exceptions</h3><ul><li>Build a behavioural profile</li><li>Track you across other websites</li><li>Record what you type into a tool</li><li>Store calculator inputs anywhere</li><li>Email you because you visited</li></ul></div>
-      </div>
-      <p>If a page ever asks for a bank credential, a one-time code or a payment, it is not part of Scalar Yield — close it and, if you can, report it to the address at the end of this page.</p>
-
-    </section>
-    <section class="ab-sec">
-      <h2>Cookies and local storage</h2>
-      <p><strong>Advertising is served by Google AdSense</strong> once it is switched on, and Google sets its own advertising and measurement cookies on this site. Those cookies are set by Google, not by Scalar Yield: they may record that a browser has seen a page, which advertisements it has been shown, and whether it interacted with one. Google describes what it collects and why in its own policies. Scalar Yield does not read those cookies, does not receive the identity behind them, and does not combine them with anything else.</p>
-      <p>This paragraph is deliberately in the present tense: the disclosure exists before the first advertisement is served, so nothing about the arrangement is discovered after the fact.</p>
-      <p>The one optional measurement tool is Google Analytics, and it only loads if you press <strong>&ldquo;Allow analytics&rdquo;</strong> on the banner. If you press &ldquo;No thanks&rdquo;, nothing is loaded at all &mdash; no cookie, no script, no ping. You can change your mind any time with the <strong>Privacy choices</strong> link in the footer, which reopens the same banner.</p>
-      <p>One exception sits outside this publication's control. The hosting and content-delivery network may set a short-lived security cookie that helps distinguish real browsers from automated attacks. It is functional, contains no browsing history and is not readable by any other site. A privacy extension that blocks it may make a page refuse to load — that is the security check doing its job.</p>
-
-    </section>
-    <section class="ab-sec">
-      <h2>Measurement and advertising</h2>
-      <div class="dk-not"><div class="dk-not-item"><i aria-hidden="true"></i><div><b>One measurer, on request</b><p>Google Analytics is the only measurement tool, and it loads only after you press &ldquo;Allow analytics&rdquo;. No session recorder, no heatmap, no experiment platform.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>One ad partner: Google</b><p>AdSense is the only advertising system. No other network, no ad exchange arbitrage, no pop-ups, no interstitials.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>Counts, not profiles</b><p>Scalar Yield keeps no reader profile, holds no login and builds no behavioural record of its own.</p></div></div><div class="dk-not-item"><i aria-hidden="true"></i><div><b>Disclosure first</b><p>Advertising is described here in the present tense, before any advertisement is switched on.</p></div></div></div>
-    </section>
-    <section class="ab-sec">
-      <h2>The two outside services the calculators call</h2>
-      <p>Two features read live data, and both make a request from your browser to a server that is not ours. If you would rather nothing left the page, they simply do not run — every calculator still works without them, on the figure you type.</p>
-      <div class="dk-cols" style="--n:2"><div class="dk-col"><h3>Your country, for the default currency</h3><p>The <b>money desks</b> open on the currency closest to where you are, which means those pages ask ipwho.is &mdash; and get.geojs.io if that fails &mdash; for the country attached to your connection. Those services see your IP address, as any server you contact does. Neither is sent your name, and the answer is held only in memory for that visit. The <b>Money Atlas asks no such question</b>: since 5 November 2026 it sends nothing anywhere to guess where you are, and every reader is served the same 186 rows in the same order. It reads only your browser's own language setting, inside your tab, to light the row it suggests.</p></div><div class="dk-col"><h3>Exchange rates, for the live ticker</h3><p>The rates in the ticker are pulled from <b>open.er-api.com</b>, with <b>api.frankfurter.dev</b> as a fallback. These are public rate feeds: the request carries no information about you beyond the IP address the connection already has.</p></div></div>
-      <p>Neither request is made on the articles, the Money Atlas country pages or any calculator you leave untouched. Blocking them in your browser breaks nothing but the live ticker and the pre-filled currency.</p>
-    </section>
-    <section class="ab-sec">
-      <h2>Where the information passes through</h2>
-      <div class="dk-cols" style="--n:4"><div class="dk-col"><h3>Hosting and delivery</h3><p>Pages are served from a global delivery network, which terminates every request and sees the technical data above.</p></div><div class="dk-col"><h3>Source and deployment</h3><p>Content is stored in a version-controlled repository and published from it. No reader data is stored there.</p></div><div class="dk-col"><h3>Fonts and images</h3><p>Typefaces and images are served from this domain. No third-party font or image service is contacted while you read.</p></div><div class="dk-col"><h3>Email</h3><p>Letters to the desk are received through a commercial mail service, which necessarily handles the message and the address.</p></div></div>
-    </section>
-    <section class="ab-sec">
-      <h2>Email you send to the desk</h2>
-      <p>Writing to the desk is optional and entirely in your control. What you send is used to reply to you, to check a figure you have questioned, and to publish a correction if one is warranted. Your address is not added to a mailing list, because there is no list.</p>
-      <p>Messages are kept only as long as they are useful — usually until the correction is published or the question answered — and are then deleted. Ordinary email is not a secure channel: please do not send account numbers, card numbers, identity documents or credentials.</p>
-
-    </section>
-    <section class="ab-sec">
-      <h2>How long it is kept, and how it is protected</h2>
-      <p>Technical logs are retained only while they serve a purpose: diagnosing failures, defending against abuse, understanding which pages are broken. In practice they rotate out within weeks rather than being archived. Aggregate request counts live longer because they identify nobody.</p>
-      <p>The site is served over an encrypted connection, so traffic between your browser and the server is protected in transit. There is no database of readers to breach, no customer table to leak and no payment record to expose — a useful side-effect of not asking for anything. No system is perfectly secure, and this policy does not claim otherwise.</p>
-      <blockquote class="lg-quote"><p>The safest record is the one that was never collected.</p><cite>Why this page is short</cite></blockquote>
-
-    </section>
-    <section class="ab-sec">
-      <h2>Your rights, and how to use them</h2>
-      <p>Depending on where you live, you may have rights over information about you — under India's Digital Personal Data Protection Act, the GDPR in the European Union, or comparable laws elsewhere. Those rights typically include being told what is held, having it corrected or erased, withdrawing consent, and complaining to a regulator.</p>
-      <div class="lg-split">
-        <div class="lg-box yes"><h3>You can always</h3><ul><li>Ask what is held about you</li><li>Ask for a correction</li><li>Ask for deletion</li><li>Object to any processing</li><li>Complain to a regulator</li></ul></div>
-        <div class="lg-box no"><h3>You will never have to</h3><ul><li>Pay to exercise a right</li><li>Explain yourself to get access</li><li>Wait weeks for an answer</li></ul></div>
-      </div>
-      <p>In practice this site holds almost nothing that identifies you. If you have emailed the desk, that message is the only record, and a one-line request will get it deleted. Requests are read and answered by the publisher himself.</p>
-
-    </section>
-    <section class="ab-sec">
-      <h2>How advertising works here</h2>
-      <p>Scalar Yield is supported by advertising served by Google AdSense. This section states plainly what that means, because a financial publisher that hides its advertising arrangement is asking for trust it has not earned.</p>
-      <div class="dk-rules" style="--n:4"><div class="dk-rule"><b>Google serves the advertisements</b><p>Advertisements are chosen and delivered by Google, not sold by hand to individual advertisers.</p></div><div class="dk-rule"><b>Google uses cookies to serve them</b><p>Google and its partners use cookies to serve advertisements based on a visit to this site and other sites.</p></div><div class="dk-rule"><b>Personalised by default, controllable</b><p>You can switch personalised advertising off, and you can opt out of third-party vendor cookies entirely.</p></div><div class="dk-rule"><b>Never mixed with the content</b><p>Each advertisement carries an &ldquo;Advertisement&rdquo; label and sits apart from the writing. Paid placement is never disguised as a result.</p></div></div>
-      <p><strong>Third-party vendors, including Google, use cookies to serve advertisements based on a user's prior visits to this website or other websites.</strong> Google's use of advertising cookies enables it and its partners to serve advertisements to you based on your visit to this site and other sites on the internet. You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" rel="nofollow noopener" target="_blank">Google Ads Settings</a>, and you may opt out of third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>. Google explains its own handling of data in the <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">Google Privacy &amp; Terms</a> pages.</p>
-      <p>The calculators, the atlas and every figure are written, checked and published without regard to who advertises here. No advertiser has ever seen a page before publication, and none can have one changed.</p>
-    </section>
-    <section class="ab-sec">
-      <h2>Consent, and readers in the EEA, UK and Switzerland</h2>
-      <p>Readers in the European Economic Area, the United Kingdom and Switzerland see a consent message from Google's certified consent management platform before any advertising cookie is set, and can refuse personalised advertising there without losing access to any page.</p>
-      <p>Under the GDPR and the UK GDPR, the legal bases are: <strong>consent</strong> for analytics cookies and for personalised advertising; <strong>legitimate interest</strong> for the security cookie the hosting network sets and for aggregate request counts. Consent for analytics is asked for separately from consent for advertising, and refusing one does not block the other. Withdrawing consent is as easy as giving it: the <strong>Privacy choices</strong> link in the footer reopens the banner, and the Google consent message can be reopened from its own tab.</p>
-      <p>Where a reader is in India, the Digital Personal Data Protection Act 2023 applies. Personal data is processed only for the purposes named on this page, the notice is given before collection, and the rights below are honoured on request.</p>
-    </section>
-    <section class="ab-sec">
-      <h2>Your rights, and how to exercise them</h2>
-      <p>Write to the address in the footer with the words &ldquo;privacy request&rdquo; in the subject line. Nothing needs to be bought, subscribed to or proven to make a request. Requests are answered within thirty days, and if a request cannot be met the reason is given in writing.</p>
-      <div class="dk-rules" style="--n:4"><div class="dk-rule"><b>To know</b><p>What is held about you, where it came from, and who it has been shared with.</p></div><div class="dk-rule"><b>To correct</b><p>Anything wrong is corrected, and you are told what changed.</p></div><div class="dk-rule"><b>To delete</b><p>Anything held about you is deleted, except records the host must keep for security or law.</p></div><div class="dk-rule"><b>To object or complain</b><p>Processing can be objected to, and a complaint can be taken to the data-protection authority where you live.</p></div></div>
-      <p>Two practical limits, stated so the promise is not wider than the power: Scalar Yield cannot delete a log line that has already rotated out of existence, and it cannot reach inside Google's own systems. For those, use the Google and aboutads links above, or write to Google directly.</p>
-    </section>
-    <section class="ab-sec">
-      <h2>Children</h2>
-      <p>This site is written for adults making financial decisions and is not directed at children. Scalar Yield does not knowingly collect data from anyone under 18 and does not serve personalised advertising to anyone it knows to be a child. If you believe a child has sent personal data to the desk, write to the address in the footer and it is deleted.</p>
-    </section>
-    <section class="ab-sec">
-      <h2>Changes to this policy, and the date of this version</h2>
-      <p>This page changes when a practice changes, not on a schedule. Each substantive change is listed below with its date, so a reader can see what moved rather than being told a policy &ldquo;has been updated&rdquo;. The current version is dated <strong>5 November 2026</strong>.</p>
-      <div class="dk-rules" style="--n:3"><div class="dk-rule"><b>5 November 2026</b><p>Advertising disclosure added in the present tense: Google AdSense, its cookies, personalisation and opt-outs; consent bases for the EEA, UK and Switzerland; rights procedure stated with a thirty-day answer.</p></div><div class="dk-rule"><b>Earlier versions</b><p>Before this date the policy described a site with analytics only, and said so accurately at the time.</p></div><div class="dk-rule"><b>What does not change</b><p>No advertising cookie, no login and no reader profile of Scalar Yield's own making. That holds in every version.</p></div></div>
-    </section>
-    <section class="ab-sec">
-      <h2>Children, changes and contact</h2>
-      <p>The site is written for adults making financial decisions and is not directed at children. No information is knowingly collected from anyone under eighteen, and because there is no registration there is nothing to delete — but if a child has sent personal details by email, write in and they will be removed.</p>
-      <p>This policy changes when the site changes — when a tool is added, a provider replaced, or the law moves. The review date in the hero is updated with every revision so you can see at a glance whether you are reading the current one. Material changes are summarised in plain language rather than buried in a diff.</p>
-      <div class="lg-sign">
-        <div>
-          <h2>A calculator that hides its formula is asking for faith.</h2>
-          <p>These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure &mdash; it gets checked.</p>
-          <p class="lg-sig-name">Kushal Kumar Daga<span>Publisher, Scalar Yield</span></p>
-        </div>
-        <div class="lg-sig-acts">
-          <a class="lg-btn" href="/contact/">Write to the desk
-            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
-    </section>
+<section class="ab-sec"><h2>Who is responsible</h2><p>Scalar Yield is published by Kushal Kumar Daga in India. For privacy questions, complaints or requests, email <a href="mailto:scalaryield.official@gmail.com">scalaryield.official@gmail.com</a>. This notice covers the public website, its calculators, news, articles and instrument information, and correspondence with the publisher. It describes current practices, not a certification that every country's laws apply or have been satisfied.</p></section>
+<section class="ab-sec"><h2>What happens when you visit</h2><p>You do not need an account or payment to read the site. Cloudflare delivers and protects the pages and receives connection information such as your IP address, requested URL, time, browser headers and response information. Those records can be personal information even without your name. Optional Google Analytics is separate and is not loaded before your affirmative choice. Visiting the site or accepting its terms is not consent to optional analytics.</p></section>
+<section class="ab-sec"><h2>Information and purposes</h2><p>Connection information is processed to deliver pages, maintain availability and defend against abuse. If you allow Analytics, Google receives browser and device information, page and interaction information and online identifiers for audience measurement. Do not place sensitive information in a page URL or email it to us. We do not deliberately send calculator input values to Analytics. Messages you send contain your email address and whatever you choose to include, and are used to answer the message, investigate corrections and handle requests. There is no reader registration, payment collection or newsletter subscription on the current site.</p></section>
+<section class="ab-sec"><h2>Choices, cookies and local storage</h2><p>Optional analytics is off by default worldwide. “Allow analytics” permits Google Analytics; “No thanks” leaves it unloaded. Both choices leave the site available. Use “Privacy choices” to reopen the banner and select “No thanks” to withdraw. Withdrawal stops further analytics on the page and reloads it without the tag; it cannot undo information already sent. The browser stores the choice under sy_consent in local storage until changed or cleared. Analytics cookies commonly include _ga and _ga_* and are limited by this site's configuration to 180 days, without renewal on each visit; browser restrictions may shorten this. Cloudflare may use necessary security cookies with provider-controlled lifetimes. Clearing browser storage removes saved choices and may cause the banner to appear again. A Global Privacy Control signal prevents optional analytics even if an earlier choice allowed it.</p></section>
+<section class="ab-sec"><h2>Advertising status</h2><p>Google AdSense is not installed on the current site and there is no active advertising consent platform. We must not describe advertising as already running or personalised advertising as enabled by default. Before adding advertising, this notice and the technical controls must be reviewed and updated, with any required certified consent platform, regional opt-outs and disclosures in place. Analytics consent is not consent to advertising. We do not currently operate a sale-of-data programme or cross-context behavioural advertising on this site.</p></section>
+<section class="ab-sec"><h2>Calculator data and outside services</h2><p>Some calculator features contact external services for country or exchange-rate information. The services referenced by the current tools include ipwho.is and get.geojs.io for country lookup, and open.er-api.com and api.frankfurter.dev for rates. Such requests expose your IP address and normal request metadata to that provider, which applies its own practices; blocking a request can affect currency suggestions or live rates. Calculations can still use manually entered assumptions where provided. The Money Atlas does not need an external IP lookup to suggest a country. Do not enter bank credentials, card details, identity numbers or other secrets into tools. External links leave this site and are governed by their destination's notices.</p></section>
+<section class="ab-sec"><h2>Providers and international processing</h2><p>Cloudflare supplies hosting and delivery; Google supplies optional Analytics and the Gmail mailbox used for correspondence. Their infrastructure and support operations may process information outside your country, including in the United States and other locations. Overseas processing is not made lawful merely by a cookie-banner choice. Applicable transfer arrangements, provider terms and settings must be assessed for the relevant service and jurisdiction. Contact the publisher to ask about the arrangements applicable to your information; this notice does not claim a particular contractual safeguard or data location has been independently verified. Provider information is available from <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and <a href="https://policies.google.com/privacy">Google</a>.</p></section>
+<section class="ab-sec"><h2>Legal grounds where required</h2><p>Where European or UK data-protection law applies, optional audience measurement relies on consent. Delivering and protecting a requested page and answering ordinary correspondence may rely on legitimate interests, subject to necessity and balancing against individual rights, or another applicable legal ground. Legal requests may require compliance with a legal obligation. These descriptions do not replace the publisher's responsibility to document an applicable basis and safeguards. Other countries may use different grounds or consent requirements. We do not claim that a general education website is exempt from privacy law merely because it is free.</p></section>
+<section class="ab-sec"><h2>Retention and security</h2><p>Information should be kept only as long as needed for its stated purpose, including any applicable legal requirement or dispute. Provider-controlled logs, Analytics records, mailbox records and backups can have different retention periods. Exact account-level retention settings have not been independently verified, so we do not promise that all logs disappear within weeks or all messages are immediately erased. Ask the publisher about a particular record or request deletion where available. HTTPS protects data in transit, but no service or ordinary email can guarantee complete security. A deletion request may be subject to lawful retention and backup limits, which should be explained rather than concealed.</p></section>
+<section class="ab-sec"><h2>Your rights and requests</h2><p>Depending on applicable law, you may have rights to access, correct, delete or obtain a portable copy of information, restrict processing, object to processing based on legitimate interests, withdraw consent, opt out of sale or sharing where relevant, and complain to a regulator. These rights have exceptions and are not identical everywhere. Email the publisher with enough context to locate the information; you do not need an account or a lawyer. We may seek proportionate verification, but do not send identity documents unless a secure and necessary method has been agreed. Requests should be handled within the applicable legal deadline, with reasons for any lawful refusal or extension and any available appeal route. We do not promise an invented universal deadline. Exercising a privacy right should not lead to unlawful discrimination. Withdrawal does not affect the lawfulness of earlier processing.</p></section>
+<section class="ab-sec"><h2>Regional rights and complaints</h2><p>Where applicable, EEA and UK readers may complain to their national supervisory authority or the UK Information Commissioner's Office. California and other US-state rights depend on the law's coverage and relevant thresholds; access from a state alone does not establish that every business obligation applies. Canadian, Brazilian, Australian, Swiss and other readers may contact the publisher or their competent privacy regulator. Indian readers may use rights and grievance routes under provisions in force at the time of the request; this notice does not present future commencement dates as already-effective duties. You may contact a competent regulator without first accepting an exclusive foreign court or giving up mandatory local protections.</p></section>
+<section class="ab-sec"><h2>Children and automated decisions</h2><p>This financial-education site is intended for adults, not directed at children, and does not offer child accounts. We cannot infer a reader's age from a public page visit and therefore do not claim that no child data can ever be processed. If a child has supplied personal details, contact the publisher so the information can be reviewed and deleted where appropriate. We do not use the site's calculator outputs to make legally binding decisions about you, determine credit eligibility or execute trades. A calculator's arithmetic is not a personal financial assessment.</p></section>
+<section class="ab-sec"><h2>Changes and sources</h2><p>Material changes to collection, providers or optional tracking require this notice and relevant controls to be reviewed before the new processing begins. This revision corrects earlier claims of no tracking, active advertising consent controls and unverified retention guarantees. It also explains withdrawal and regional rights. Guidance informing this review includes the <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/other/report-work-undertaken-cookie-banner-taskforce_en">EDPB cookie-banner work</a>, <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/">UK ICO transparency guidance</a>, <a href="https://www.priv.gc.ca/en/privacy-topics/collecting-personal-information/consent/">Canadian consent guidance</a> and <a href="https://cppa.ca.gov/faq.html">California CPPA guidance</a>. These sources are not endorsements of this site. This notice does not establish compliance in every jurisdiction.</p></section>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
   </div>
 

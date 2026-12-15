@@ -74,11 +74,16 @@ text-decoration:underline;opacity:.8;padding:0}
 (function(){
  function init(){
   var KEY='sy_consent';
+  var blocked=navigator.globalPrivacyControl===true;
+  var started=false;
   var box=document.getElementById('syConsent');
   if(!box) return;
   var choice=null;
   try{ choice=localStorage.getItem(KEY); }catch(e){}
   function grant(){
+    if(blocked || started) return;
+    started=true;
+    window['ga-disable-G-WRX7L90Y7L']=false;
     window.dataLayer=window.dataLayer||[];
     function gtag(){dataLayer.push(arguments);}
     window.gtag=gtag;
@@ -89,14 +94,25 @@ text-decoration:underline;opacity:.8;padding:0}
     s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-WRX7L90Y7L';
     document.head.appendChild(s);
     gtag('js',new Date());
-    gtag('config','G-WRX7L90Y7L',{anonymize_ip:true});
+    gtag('config','G-WRX7L90Y7L',{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false});
   }
   function decide(v){
     try{ localStorage.setItem(KEY,v); }catch(e){}
     box.classList.remove('on');
     if(v==='granted') grant();
+    else {
+      window['ga-disable-G-WRX7L90Y7L']=true;
+      document.cookie.split(';').forEach(function(c){
+        var n=c.split('=')[0].trim();
+        if(!/^_ga($|_)/.test(n)) return;
+        var domains=['',location.hostname,'.'+location.hostname];
+        domains.forEach(function(d){document.cookie=n+'=; Max-Age=0; path=/'+(d?'; domain='+d:'')+'; SameSite=Lax; Secure';});
+      });
+      if(started) location.reload();
+    }
   }
-  if(choice==='granted'){ grant(); }
+  if(blocked){ window['ga-disable-G-WRX7L90Y7L']=true; }
+  else if(choice==='granted'){ grant(); }
   else if(choice!=='denied'){ box.classList.add('on'); }
   document.getElementById('syYes').addEventListener('click',function(){decide('granted');});
   document.getElementById('syNo').addEventListener('click',function(){decide('denied');});
@@ -113,7 +129,7 @@ text-decoration:underline;opacity:.8;padding:0}
 <!-- sy-analytics:begin -->
 <div id="syConsent" role="dialog" aria-live="polite" aria-label="Analytics choice">
   <p><strong>May we count this visit?</strong> Scalar Yield uses Google Analytics only if you
-  allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+  allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
   <a href="/privacy/">Privacy Policy</a><br><button type="button" id="syChoices">Privacy choices</button>.</p>
   <div class="sy-btns">
     <button type="button" id="syYes">Allow analytics</button>

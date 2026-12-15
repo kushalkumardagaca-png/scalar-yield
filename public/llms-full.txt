@@ -14,7 +14,7 @@ About Scalar Yield: an independent financial-education publication by Kushal Kum
 
 About Us — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -201,7 +201,7 @@ Daily articles at Scalar Yield: one question answered per page, the short answer
 
 Articles — explained once, properly · Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -312,7 +312,7 @@ Kushal Kumar Daga, chartered accountant, writes and publishes Scalar Yield. What
 
 Kushal Kumar Daga — the writer and publisher · Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -443,7 +443,7 @@ Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. 
 
 Annuity Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -569,7 +569,7 @@ Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, 
 
 Budget Planner — 50/30/20 — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -696,7 +696,7 @@ Country Rates & Schemes: Policy, deposit and lending rates for all 186 economies
 
 Country Rates & Schemes — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -834,7 +834,7 @@ Credit Card Payoff Calculator: How many months a balance needs, and what the int
 
 Credit Card Payoff Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -961,7 +961,7 @@ Emergency Fund Calculator: The size of the buffer that keeps a bad month from be
 
 Emergency Fund Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1087,7 +1087,7 @@ Fifteen free personal-finance calculators, with the working shown. Fifteen calcu
 
 Personal Calculators — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1466,7 +1466,7 @@ Inflation Calculator: What something will cost later, and what today’s money w
 
 Inflation Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1601,7 +1601,7 @@ Interest Income Calculator: Maturity value of a deposit under any compounding fr
 
 Interest Income Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1724,7 +1724,7 @@ How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly pay
 
 How Much Can I Borrow? — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1851,7 +1851,7 @@ Loan EMI Calculator: Monthly instalment, total interest and the exact date the l
 
 Loan EMI Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -1976,7 +1976,7 @@ Lump Sum Calculator: What one deposit becomes when it is left alone for years. F
 
 Lump Sum Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2103,7 +2103,7 @@ Loan Prepayment Calculator: What one extra payment a month does to the interest 
 
 Loan Prepayment Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2231,7 +2231,7 @@ Retirement Corpus Calculator: The corpus you need, and the monthly SIP that buil
 
 Retirement Corpus Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2360,7 +2360,7 @@ Savings Goal Calculator: The exact monthly amount that lands a target by a given
 
 Savings Goal Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2486,7 +2486,7 @@ SIP Calculator: What a fixed monthly investment becomes, and how much of it is g
 
 SIP Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2612,7 +2612,7 @@ SWP Calculator: What survives when you withdraw a fixed amount every month. Form
 
 SWP Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2740,7 +2740,7 @@ https://scalar-yield.pages.dev/commodities/
 
 Commodities — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2855,7 +2855,7 @@ Contact Scalar Yield and its publisher: questions, corrections, calculator issue
 
 Contact Us — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -2995,7 +2995,7 @@ Break-Even Calculator: Units and revenue needed before the business stops losing
 
 Break-Even Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3122,7 +3122,7 @@ Burn Rate & Runway Calculator: Months of cash left, and the month it reaches zer
 
 Burn Rate & Runway Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3248,7 +3248,7 @@ Business Loan EMI Calculator: EMI, interest and the true cost once the processin
 
 Business Loan EMI Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3376,7 +3376,7 @@ CAGR Calculator: The single annual rate that turns a start value into an end val
 
 CAGR Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3502,7 +3502,7 @@ The Formula Shelf: Every formula on this desk, printed on one page. Formula show
 
 The Formula Shelf — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3627,7 +3627,7 @@ Twelve free corporate-finance calculators, with the working shown. Twelve desks 
 
 For Corporates — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -3950,7 +3950,7 @@ Inventory & EOQ Calculator: The order quantity that minimises ordering plus hold
 
 Inventory & EOQ Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4076,7 +4076,7 @@ LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire
 
 LTV : CAC Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4199,7 +4199,7 @@ Markup ↔ Margin Converter: Convert a markup into the margin it actually repres
 
 Markup ↔ Margin Converter — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4324,7 +4324,7 @@ NPV, IRR & Payback Calculator: Three answers to one capital decision: worth, ret
 
 NPV, IRR & Payback Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4455,7 +4455,7 @@ Profit & Margin Calculator: Gross, operating and net margin from one set of numb
 
 Profit & Margin Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4583,7 +4583,7 @@ ROCE, ROE & ROA Calculator: Three lenses on whether the business earns its keep.
 
 ROCE, ROE & ROA Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4712,7 +4712,7 @@ Business Valuation Calculator: Two defensible methods, priced side by side. Form
 
 Business Valuation Calculator — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4840,7 +4840,7 @@ Financial disclaimer for Scalar Yield: education, not advice. Scope, illustratio
 
 Financial Disclaimer — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -4905,6 +4905,8 @@ Every source named
 No data sold
 Education, not advice
 Published when checked
+Mandatory rights and local protections
+Nothing in these terms or disclaimers excludes liability for fraud, intentional misconduct, or any liability or consumer right that applicable law does not allow us to exclude. Indian governing law does not remove mandatory protections or access to courts and regulators available where you live. Contacting the publisher first is encouraged, not a condition of exercising a legal right. Educational labelling does not override the substance of content or any applicable financial-promotion or professional-regulation requirement.
 Before anything else
 Scalar Yield explains how money, markets and products work. It does not tell you what to do with yours — and this page says so in writing, because a publication that never states its limits is asking you to guess them.
 The numbers are ours. The decision is yours. That sentence is the whole of this page; everything below is the detail behind it.
@@ -4999,7 +5001,7 @@ Scalar Yield editorial standards: the five rules every page passes, who checks e
 
 Editorial Standards & Fact-Checking — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5121,7 +5123,7 @@ Scalar Yield — the complete financial hub: instruments, prices, news and calcu
 
 Scalar Yield — money decisions, settled by arithmetic
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5258,7 +5260,7 @@ One page per instrument at Scalar Yield: the same questions in the same order, s
 
 Instruments — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5375,7 +5377,7 @@ The Country Money Atlas at Scalar Yield: 186 economies compared on 16 measures �
 
 Money Atlas — 186 economies, 16 measures · Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5512,7 +5514,7 @@ The daily money file at Scalar Yield: one global wrap, country notes and categor
 
 News — the daily money file · Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5612,7 +5614,7 @@ Scalar Yield privacy policy: no account, no login, no tracking. What little is l
 
 Privacy Policy — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5681,113 +5683,32 @@ Every source named
 No data sold
 Education, not advice
 Published when checked
-In one line
-You should be able to read a financial site without being followed by it. This page lists every piece of information that exists because you visited — and the much longer list of what deliberately does not.
-There is no account, no login, no paywall and no tracker. A policy nobody reads protects nobody, so this one is written to be read.
-What happens when you open a page
-Scalar Yield is a free, public financial-education site. You can read every page and use every calculator without giving a name, an email address, a phone number or a payment detail. What exists beyond that is a side-effect of how the web works, not a design decision. The one place a request leaves for another company is the live currency and country lookup on the calculators, disclosed in full further down.
-By using the site you accept the practices described here. If you do not accept them, the site still works — but please do not use it.
-What is collected
-IP address Recorded in infrastructure logs so abusive traffic and outages can be diagnosed.
-Requested path and time Which page was asked for, and when. This is how a broken deploy is spotted.
-Browser and device headers The user-agent string your browser sends by default, plus the referring address.
-Error and performance data Status codes and response times, used to keep pages fast and working.
-What is deliberately not collected
-It is worth being explicit about the things this site does not do, because most financial sites do all of them.
-Never happens here
-No account, profile or login
-No name, phone or address required
-No card, bank or payment details
-No tax or identity number
-No one-time codes or credentials
-No sale or share of reader data
-No exceptions
-Build a behavioural profile
-Track you across other websites
-Record what you type into a tool
-Store calculator inputs anywhere
-Email you because you visited
-If a page ever asks for a bank credential, a one-time code or a payment, it is not part of Scalar Yield — close it and, if you can, report it to the address at the end of this page.
-Cookies and local storage
-Advertising is served by Google AdSense once it is switched on, and Google sets its own advertising and measurement cookies on this site. Those cookies are set by Google, not by Scalar Yield: they may record that a browser has seen a page, which advertisements it has been shown, and whether it interacted with one. Google describes what it collects and why in its own policies. Scalar Yield does not read those cookies, does not receive the identity behind them, and does not combine them with anything else.
-This paragraph is deliberately in the present tense: the disclosure exists before the first advertisement is served, so nothing about the arrangement is discovered after the fact.
-The one optional measurement tool is Google Analytics, and it only loads if you press “Allow analytics” on the banner. If you press “No thanks”, nothing is loaded at all — no cookie, no script, no ping. You can change your mind any time with the Privacy choices link in the footer, which reopens the same banner.
-One exception sits outside this publication's control. The hosting and content-delivery network may set a short-lived security cookie that helps distinguish real browsers from automated attacks. It is functional, contains no browsing history and is not readable by any other site. A privacy extension that blocks it may make a page refuse to load — that is the security check doing its job.
-Measurement and advertising
-One measurer, on request Google Analytics is the only measurement tool, and it loads only after you press “Allow analytics”. No session recorder, no heatmap, no experiment platform.
-One ad partner: Google AdSense is the only advertising system. No other network, no ad exchange arbitrage, no pop-ups, no interstitials.
-Counts, not profiles Scalar Yield keeps no reader profile, holds no login and builds no behavioural record of its own.
-Disclosure first Advertising is described here in the present tense, before any advertisement is switched on.
-The two outside services the calculators call
-Two features read live data, and both make a request from your browser to a server that is not ours. If you would rather nothing left the page, they simply do not run — every calculator still works without them, on the figure you type.
-Your country, for the default currency
-The money desks open on the currency closest to where you are, which means those pages ask ipwho.is — and get.geojs.io if that fails — for the country attached to your connection. Those services see your IP address, as any server you contact does. Neither is sent your name, and the answer is held only in memory for that visit. The Money Atlas asks no such question : since 5 November 2026 it sends nothing anywhere to guess where you are, and every reader is served the same 186 rows in the same order. It reads only your browser's own language setting, inside your tab, to light the row it suggests.
-Exchange rates, for the live ticker
-The rates in the ticker are pulled from open.er-api.com , with api.frankfurter.dev as a fallback. These are public rate feeds: the request carries no information about you beyond the IP address the connection already has.
-Neither request is made on the articles, the Money Atlas country pages or any calculator you leave untouched. Blocking them in your browser breaks nothing but the live ticker and the pre-filled currency.
-Where the information passes through
-Hosting and delivery
-Pages are served from a global delivery network, which terminates every request and sees the technical data above.
-Source and deployment
-Content is stored in a version-controlled repository and published from it. No reader data is stored there.
-Fonts and images
-Typefaces and images are served from this domain. No third-party font or image service is contacted while you read.
-Email
-Letters to the desk are received through a commercial mail service, which necessarily handles the message and the address.
-Email you send to the desk
-Writing to the desk is optional and entirely in your control. What you send is used to reply to you, to check a figure you have questioned, and to publish a correction if one is warranted. Your address is not added to a mailing list, because there is no list.
-Messages are kept only as long as they are useful — usually until the correction is published or the question answered — and are then deleted. Ordinary email is not a secure channel: please do not send account numbers, card numbers, identity documents or credentials.
-How long it is kept, and how it is protected
-Technical logs are retained only while they serve a purpose: diagnosing failures, defending against abuse, understanding which pages are broken. In practice they rotate out within weeks rather than being archived. Aggregate request counts live longer because they identify nobody.
-The site is served over an encrypted connection, so traffic between your browser and the server is protected in transit. There is no database of readers to breach, no customer table to leak and no payment record to expose — a useful side-effect of not asking for anything. No system is perfectly secure, and this policy does not claim otherwise.
-The safest record is the one that was never collected.
-Why this page is short
-Your rights, and how to use them
-Depending on where you live, you may have rights over information about you — under India's Digital Personal Data Protection Act, the GDPR in the European Union, or comparable laws elsewhere. Those rights typically include being told what is held, having it corrected or erased, withdrawing consent, and complaining to a regulator.
-You can always
-Ask what is held about you
-Ask for a correction
-Ask for deletion
-Object to any processing
-Complain to a regulator
-You will never have to
-Pay to exercise a right
-Explain yourself to get access
-Wait weeks for an answer
-In practice this site holds almost nothing that identifies you. If you have emailed the desk, that message is the only record, and a one-line request will get it deleted. Requests are read and answered by the publisher himself.
-How advertising works here
-Scalar Yield is supported by advertising served by Google AdSense. This section states plainly what that means, because a financial publisher that hides its advertising arrangement is asking for trust it has not earned.
-Google serves the advertisements Advertisements are chosen and delivered by Google, not sold by hand to individual advertisers.
-Google uses cookies to serve them Google and its partners use cookies to serve advertisements based on a visit to this site and other sites.
-Personalised by default, controllable You can switch personalised advertising off, and you can opt out of third-party vendor cookies entirely.
-Never mixed with the content Each advertisement carries an “Advertisement” label and sits apart from the writing. Paid placement is never disguised as a result.
-Third-party vendors, including Google, use cookies to serve advertisements based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve advertisements to you based on your visit to this site and other sites on the internet. You may opt out of personalised advertising by visiting Google Ads Settings , and you may opt out of third-party vendors' use of cookies for personalised advertising at aboutads.info . Google explains its own handling of data in the Google Privacy & Terms pages.
-The calculators, the atlas and every figure are written, checked and published without regard to who advertises here. No advertiser has ever seen a page before publication, and none can have one changed.
-Consent, and readers in the EEA, UK and Switzerland
-Readers in the European Economic Area, the United Kingdom and Switzerland see a consent message from Google's certified consent management platform before any advertising cookie is set, and can refuse personalised advertising there without losing access to any page.
-Under the GDPR and the UK GDPR, the legal bases are: consent for analytics cookies and for personalised advertising; legitimate interest for the security cookie the hosting network sets and for aggregate request counts. Consent for analytics is asked for separately from consent for advertising, and refusing one does not block the other. Withdrawing consent is as easy as giving it: the Privacy choices link in the footer reopens the banner, and the Google consent message can be reopened from its own tab.
-Where a reader is in India, the Digital Personal Data Protection Act 2023 applies. Personal data is processed only for the purposes named on this page, the notice is given before collection, and the rights below are honoured on request.
-Your rights, and how to exercise them
-Write to the address in the footer with the words “privacy request” in the subject line. Nothing needs to be bought, subscribed to or proven to make a request. Requests are answered within thirty days, and if a request cannot be met the reason is given in writing.
-To know What is held about you, where it came from, and who it has been shared with.
-To correct Anything wrong is corrected, and you are told what changed.
-To delete Anything held about you is deleted, except records the host must keep for security or law.
-To object or complain Processing can be objected to, and a complaint can be taken to the data-protection authority where you live.
-Two practical limits, stated so the promise is not wider than the power: Scalar Yield cannot delete a log line that has already rotated out of existence, and it cannot reach inside Google's own systems. For those, use the Google and aboutads links above, or write to Google directly.
-Children
-This site is written for adults making financial decisions and is not directed at children. Scalar Yield does not knowingly collect data from anyone under 18 and does not serve personalised advertising to anyone it knows to be a child. If you believe a child has sent personal data to the desk, write to the address in the footer and it is deleted.
-Changes to this policy, and the date of this version
-This page changes when a practice changes, not on a schedule. Each substantive change is listed below with its date, so a reader can see what moved rather than being told a policy “has been updated”. The current version is dated 5 November 2026 .
-5 November 2026 Advertising disclosure added in the present tense: Google AdSense, its cookies, personalisation and opt-outs; consent bases for the EEA, UK and Switzerland; rights procedure stated with a thirty-day answer.
-Earlier versions Before this date the policy described a site with analytics only, and said so accurately at the time.
-What does not change No advertising cookie, no login and no reader profile of Scalar Yield's own making. That holds in every version.
-Children, changes and contact
-The site is written for adults making financial decisions and is not directed at children. No information is knowingly collected from anyone under eighteen, and because there is no registration there is nothing to delete — but if a child has sent personal details by email, write in and they will be removed.
-This policy changes when the site changes — when a tool is added, a provider replaced, or the law moves. The review date in the hero is updated with every revision so you can see at a glance whether you are reading the current one. Material changes are summarised in plain language rather than buried in a diff.
-A calculator that hides its formula is asking for faith.
-These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.
-Kushal Kumar Daga Publisher, Scalar Yield
-Write to the desk
+Who is responsible
+Scalar Yield is published by Kushal Kumar Daga in India. For privacy questions, complaints or requests, email scalaryield.official@gmail.com . This notice covers the public website, its calculators, news, articles and instrument information, and correspondence with the publisher. It describes current practices, not a certification that every country's laws apply or have been satisfied.
+What happens when you visit
+You do not need an account or payment to read the site. Cloudflare delivers and protects the pages and receives connection information such as your IP address, requested URL, time, browser headers and response information. Those records can be personal information even without your name. Optional Google Analytics is separate and is not loaded before your affirmative choice. Visiting the site or accepting its terms is not consent to optional analytics.
+Information and purposes
+Connection information is processed to deliver pages, maintain availability and defend against abuse. If you allow Analytics, Google receives browser and device information, page and interaction information and online identifiers for audience measurement. Do not place sensitive information in a page URL or email it to us. We do not deliberately send calculator input values to Analytics. Messages you send contain your email address and whatever you choose to include, and are used to answer the message, investigate corrections and handle requests. There is no reader registration, payment collection or newsletter subscription on the current site.
+Choices, cookies and local storage
+Optional analytics is off by default worldwide. “Allow analytics” permits Google Analytics; “No thanks” leaves it unloaded. Both choices leave the site available. Use “Privacy choices” to reopen the banner and select “No thanks” to withdraw. Withdrawal stops further analytics on the page and reloads it without the tag; it cannot undo information already sent. The browser stores the choice under sy_consent in local storage until changed or cleared. Analytics cookies commonly include _ga and _ga_* and are limited by this site's configuration to 180 days, without renewal on each visit; browser restrictions may shorten this. Cloudflare may use necessary security cookies with provider-controlled lifetimes. Clearing browser storage removes saved choices and may cause the banner to appear again. A Global Privacy Control signal prevents optional analytics even if an earlier choice allowed it.
+Advertising status
+Google AdSense is not installed on the current site and there is no active advertising consent platform. We must not describe advertising as already running or personalised advertising as enabled by default. Before adding advertising, this notice and the technical controls must be reviewed and updated, with any required certified consent platform, regional opt-outs and disclosures in place. Analytics consent is not consent to advertising. We do not currently operate a sale-of-data programme or cross-context behavioural advertising on this site.
+Calculator data and outside services
+Some calculator features contact external services for country or exchange-rate information. The services referenced by the current tools include ipwho.is and get.geojs.io for country lookup, and open.er-api.com and api.frankfurter.dev for rates. Such requests expose your IP address and normal request metadata to that provider, which applies its own practices; blocking a request can affect currency suggestions or live rates. Calculations can still use manually entered assumptions where provided. The Money Atlas does not need an external IP lookup to suggest a country. Do not enter bank credentials, card details, identity numbers or other secrets into tools. External links leave this site and are governed by their destination's notices.
+Providers and international processing
+Cloudflare supplies hosting and delivery; Google supplies optional Analytics and the Gmail mailbox used for correspondence. Their infrastructure and support operations may process information outside your country, including in the United States and other locations. Overseas processing is not made lawful merely by a cookie-banner choice. Applicable transfer arrangements, provider terms and settings must be assessed for the relevant service and jurisdiction. Contact the publisher to ask about the arrangements applicable to your information; this notice does not claim a particular contractual safeguard or data location has been independently verified. Provider information is available from Cloudflare and Google .
+Legal grounds where required
+Where European or UK data-protection law applies, optional audience measurement relies on consent. Delivering and protecting a requested page and answering ordinary correspondence may rely on legitimate interests, subject to necessity and balancing against individual rights, or another applicable legal ground. Legal requests may require compliance with a legal obligation. These descriptions do not replace the publisher's responsibility to document an applicable basis and safeguards. Other countries may use different grounds or consent requirements. We do not claim that a general education website is exempt from privacy law merely because it is free.
+Retention and security
+Information should be kept only as long as needed for its stated purpose, including any applicable legal requirement or dispute. Provider-controlled logs, Analytics records, mailbox records and backups can have different retention periods. Exact account-level retention settings have not been independently verified, so we do not promise that all logs disappear within weeks or all messages are immediately erased. Ask the publisher about a particular record or request deletion where available. HTTPS protects data in transit, but no service or ordinary email can guarantee complete security. A deletion request may be subject to lawful retention and backup limits, which should be explained rather than concealed.
+Your rights and requests
+Depending on applicable law, you may have rights to access, correct, delete or obtain a portable copy of information, restrict processing, object to processing based on legitimate interests, withdraw consent, opt out of sale or sharing where relevant, and complain to a regulator. These rights have exceptions and are not identical everywhere. Email the publisher with enough context to locate the information; you do not need an account or a lawyer. We may seek proportionate verification, but do not send identity documents unless a secure and necessary method has been agreed. Requests should be handled within the applicable legal deadline, with reasons for any lawful refusal or extension and any available appeal route. We do not promise an invented universal deadline. Exercising a privacy right should not lead to unlawful discrimination. Withdrawal does not affect the lawfulness of earlier processing.
+Regional rights and complaints
+Where applicable, EEA and UK readers may complain to their national supervisory authority or the UK Information Commissioner's Office. California and other US-state rights depend on the law's coverage and relevant thresholds; access from a state alone does not establish that every business obligation applies. Canadian, Brazilian, Australian, Swiss and other readers may contact the publisher or their competent privacy regulator. Indian readers may use rights and grievance routes under provisions in force at the time of the request; this notice does not present future commencement dates as already-effective duties. You may contact a competent regulator without first accepting an exclusive foreign court or giving up mandatory local protections.
+Children and automated decisions
+This financial-education site is intended for adults, not directed at children, and does not offer child accounts. We cannot infer a reader's age from a public page visit and therefore do not claim that no child data can ever be processed. If a child has supplied personal details, contact the publisher so the information can be reviewed and deleted where appropriate. We do not use the site's calculator outputs to make legally binding decisions about you, determine credit eligibility or execute trades. A calculator's arithmetic is not a personal financial assessment.
+Changes and sources
+Material changes to collection, providers or optional tracking require this notice and relevant controls to be reviewed before the new processing begins. This revision corrects earlier claims of no tracking, active advertising consent controls and unverified retention guarantees. It also explains withdrawal and regional rights. Guidance informing this review includes the EDPB cookie-banner work , UK ICO transparency guidance , Canadian consent guidance and California CPPA guidance . These sources are not endorsements of this site. This notice does not establish compliance in every jurisdiction.
 
 ---
 
@@ -5799,7 +5720,7 @@ Terms and conditions for Scalar Yield: free to read, licensed not transferred. A
 
 Terms & Conditions — Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
-allow it. Decline and nothing loads — no cookie, no ping, no profile. Read the
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
 Privacy choices .
 Allow analytics
@@ -5866,6 +5787,8 @@ Every source named
 No data sold
 Education, not advice
 Published when checked
+Mandatory rights and local protections
+Nothing in these terms or disclaimers excludes liability for fraud, intentional misconduct, or any liability or consumer right that applicable law does not allow us to exclude. Indian governing law does not remove mandatory protections or access to courts and regulators available where you live. Contacting the publisher first is encouraged, not a condition of exercising a legal right. Educational labelling does not override the substance of content or any applicable financial-promotion or professional-regulation requirement.
 The agreement
 Using this site is governed by a short agreement, not a wall of small print. Here is what you may do, what you may not, and who owns what — written to be read once and understood.
 These terms sit beside the Financial Disclaimer and the Privacy Policy . Read together, they take two minutes and settle almost every question a reader could have.
