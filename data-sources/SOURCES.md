@@ -32,3 +32,9 @@ Commodity table lists all 118 items, is searchable and internally scrollable at 
 
 ## Requested automatic updates
 See `REFRESH-POLICY.md` for the all-applicable-fields requirement, 10–120-second versus on-load modes, zero-cost/rights constraints, quota arithmetic and acceptance gates. These modes are requested, not yet enabled. The currently deployed snapshots do not fetch new upstream data on reload.
+
+
+## Field-level commodity evidence
+`commodity-field-coverage.csv` records 32 field checks for each of 118 commodity rows. `commodity-derived-observations.json` contains supported arithmetic from existing dated observations, with period definitions preserved. It does not claim new feed connections or public-display permissions. Rebuild with `tools/build_field_coverage.py`.
+
+`twenty-provider-access-audit.json` and `.csv` contain a reproducible 20-provider access investigation, not twenty validated sources for every field. HTTP 200 is not proof of dataset access, symbol match or redistribution rights. Re-run `tools/audit_twenty_providers.py` to check access; requests do not bypass provider blocks.

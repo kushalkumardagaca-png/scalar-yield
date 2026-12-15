@@ -23,5 +23,13 @@
     "status": "not universally feasible with verified zero-cost sources; not enabled",
     "automatic_refresh_enabled": false,
     "current_delivery": "published observation snapshots; a reload currently reads the published snapshot, not upstream provider data"
+  },
+  "multi_source_requirement": {
+    "candidate_research_target_per_instrument_per_applicable_field": 20,
+    "scope": "all actual instruments; planning slots first require real identity",
+    "target_is_not_verified_coverage": true,
+    "chart_preference": "TradingView official hosted widgets for exact supported symbols; permitted alternative otherwise",
+    "widget_data_export_to_tables": false,
+    "status": "requested; comprehensive research and integrations incomplete"
   }
 }

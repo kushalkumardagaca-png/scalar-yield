@@ -29,3 +29,10 @@ The user requests all applicable fields for every actual instrument, refreshed e
 
 ## Acceptance gate
 Do not mark an instrument fully connected until applicable field-by-field coverage, identity, access tests, rights, quotas, freshness labels and failure behavior are checked. The durable per-record status remains in instrument-source-register.csv.gz. Unverified candidates and synthetic identities must remain separate from connected instruments.
+
+## Expanded source and chart requirement
+Research target: 20 candidates per actual instrument per applicable data field. This is a research target, not 20 verified independent feeds, and no duplicate source rows will be manufactured to meet it. Preserve publisher lineage: mirrors of one feed are not independent confirmation. Prefer an authoritative source per field; use complementary sources and equivalent fallbacks only when identity, rights and definitions match.
+
+TradingView is the preferred hosted-chart option for exact supported symbols. Its official widget data FAQ states that it offers no general market-data API, widgets cannot accept our data, some symbols are unavailable, and paying for a personal account does not upgrade widget data rights. Its charting libraries require our own data. Official references: https://www.tradingview.com/widget-docs/faq/data/ and https://www.tradingview.com/charting-library-docs/latest/getting_started/product-comparison/ . Widget attribution must remain; do not scrape widget candles or technical ratings into the table. Chart-provider delays must be labelled separately from table timestamps.
+
+All 118 commodity chart mappings are explicitly pending in commodity-chart-mapping.csv; no TradingView symbol has been invented. Existing World Bank benchmarks must not silently become COMEX or MCX futures charts. External widgets cannot load in the offline workspace viewer; any future embedded draft needs an honest fallback and network-enabled browser testing. No new widgets or feed integrations are enabled by this requirement record.
