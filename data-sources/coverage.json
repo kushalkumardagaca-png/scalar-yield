@@ -10,5 +10,18 @@
   "paid_services_enabled": false,
   "automatic_paid_upgrade": false,
   "future_free_guarantee": false,
-  "coverage_note": "Every inventory record has a source-status row, not every record has a working feed. 135837 synthetic slots are not identified securities. Source-candidate rows are unverified."
+  "coverage_note": "Every inventory record has a source-status row, not every record has a working feed. 135837 synthetic slots are not identified securities. Source-candidate rows are unverified.",
+  "requested_refresh": {
+    "target_interval_seconds": [
+      10,
+      120
+    ],
+    "also_requested": [
+      "on page load",
+      "on manual reload"
+    ],
+    "status": "not universally feasible with verified zero-cost sources; not enabled",
+    "automatic_refresh_enabled": false,
+    "current_delivery": "published observation snapshots; a reload currently reads the published snapshot, not upstream provider data"
+  }
 }

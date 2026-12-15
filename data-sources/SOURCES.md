@@ -28,3 +28,7 @@ The downloaded latest World Bank workbook was dated later than the trusted revie
 
 ## Site behavior
 Commodity table lists all 118 items, is searchable and internally scrollable at 50-row capacity. Selection reveals information below it. Published observations, changes, period statistics and range-position meter are labeled by their true meaning. Range meter is not a trading signal. Trading OHLC is explicitly not supplied. Snapshots update only when the refresh and publish process is run; no continuous/live update claim is made.
+
+
+## Requested automatic updates
+See `REFRESH-POLICY.md` for the all-applicable-fields requirement, 10–120-second versus on-load modes, zero-cost/rights constraints, quota arithmetic and acceptance gates. These modes are requested, not yet enabled. The currently deployed snapshots do not fetch new upstream data on reload.
