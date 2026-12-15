@@ -2764,7 +2764,7 @@ By Kushal Kumar Daga. Published 5 November 2026, reviewed 5 November 2026.
 
 https://scalar-yield.pages.dev/commodities/
 
-Scalar Yield commodities section. The previous page content has been removed while a new structure is being prepared.
+Understand commodities with Scalar Yield: a clearer introduction to metals, energy and agriculture, alongside rotating educational financial notes.
 
 Commodities | Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
@@ -2782,7 +2782,44 @@ Scalar Yield
 No data sold
 Education, not advice
 Scalar Yield
-Commodities
+The commodities desk
+Understand commodities through clarity .
+From precious metals to energy and agriculture, a clearer view starts with understanding the material, the unit and the forces behind its price.
+Financial knowledge, one idea at a time
+Education. Not trading advice.
+Pause changing words
+A note for your money ‹ ✕ ›
+Price is not purchasing power
+Nominal return Before inflation
+Real return After inflation
+What matters What your money buys
+A positive nominal return can still lose purchasing power when inflation is higher. Compare returns and inflation over the same period.
+One commodity, different prices
+Spot price For prompt delivery
+Futures price For a specified contract
+Retail price May include other costs
+Delivery location, quality, freight, taxes and dealer margins can separate the price you see from the price you pay.
+Check the unit before the price
+Precious metals Often per troy ounce
+Crude oil Often per barrel
+Always check Currency and specification
+A troy ounce differs from an ordinary ounce. Contract units vary by publisher and venue; matching names alone does not make two quotes comparable.
+Diversification is not a guarantee
+Different assets May spread exposure
+Market stress Correlations can change
+Risk remains Losses are still possible
+Diversification may reduce concentration risk, but it does not eliminate market risk or guarantee a positive return.
+Compounding works both ways
+On investments Returns may earn returns
+On borrowing Interest may add to debt
+Before comparing Check fees and terms
+Investment returns are uncertain. Borrowing costs depend on the balance, rate, payment schedule and charges. A quoted annual rate is not the whole cost.
+Keep liquidity in the picture
+Liquidity Ability to buy or sell
+Bid–ask spread A transaction cost
+Thin markets Harder exits are possible
+A displayed price does not guarantee you can transact at that level. Trading volume, order size and market conditions affect execution.
+Financial field notes
 
 ---
 
