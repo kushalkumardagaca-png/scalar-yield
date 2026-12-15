@@ -5871,13 +5871,13 @@ Write to the desk
 | Armenia | https://scalar-yield.pages.dev/money-atlas/armenia/ | 2.75% | 3.3% |
 | Aruba | https://scalar-yield.pages.dev/money-atlas/aruba/ | 8.38% | 4.3% |
 | Australia | https://scalar-yield.pages.dev/money-atlas/australia/ | 3.60% | 2.9% |
-| Austria | https://scalar-yield.pages.dev/money-atlas/austria/ | 3.00% | 3.5% |
+| Austria | https://scalar-yield.pages.dev/money-atlas/austria/ | 2.50% | 3.5% |
 | Azerbaijan | https://scalar-yield.pages.dev/money-atlas/azerbaijan/ | 2.75% | 5.6% |
 | Bahrain | https://scalar-yield.pages.dev/money-atlas/bahrain/ | 4.75% | 0.1% |
 | Bangladesh | https://scalar-yield.pages.dev/money-atlas/bangladesh/ | 10.00% | 8.8% |
 | Barbados | https://scalar-yield.pages.dev/money-atlas/barbados/ | 8.38% | 0.8% |
 | Belarus | https://scalar-yield.pages.dev/money-atlas/belarus/ | 2.75% | 6.6% |
-| Belgium | https://scalar-yield.pages.dev/money-atlas/belgium/ | 2.65% | 2.5% |
+| Belgium | https://scalar-yield.pages.dev/money-atlas/belgium/ | 2.50% | 2.5% |
 | Belize | https://scalar-yield.pages.dev/money-atlas/belize/ | 8.38% | 1.1% |
 | Benin | https://scalar-yield.pages.dev/money-atlas/benin/ | 3.50% | 1.1% |
 | Bhutan | https://scalar-yield.pages.dev/money-atlas/bhutan/ | 6.75% | 3.6% |
@@ -5886,7 +5886,7 @@ Write to the desk
 | Botswana | https://scalar-yield.pages.dev/money-atlas/botswana/ | 5.50% | 2.7% |
 | Brazil | https://scalar-yield.pages.dev/money-atlas/brazil/ | 13.75% | 4.6% |
 | Brunei Darussalam | https://scalar-yield.pages.dev/money-atlas/brunei/ | 3.00% | 0.3% |
-| Bulgaria | https://scalar-yield.pages.dev/money-atlas/bulgaria/ | 1.81% | 4.6% |
+| Bulgaria | https://scalar-yield.pages.dev/money-atlas/bulgaria/ | 2.50% | 4.6% |
 | Burkina Faso | https://scalar-yield.pages.dev/money-atlas/burkina-faso/ | 3.50% | 0.6% |
 | Burundi | https://scalar-yield.pages.dev/money-atlas/burundi/ | 8.38% | 34.1% |
 | Cabo Verde | https://scalar-yield.pages.dev/money-atlas/cabo-verde/ | 8.38% | 2.3% |
@@ -5901,9 +5901,9 @@ Write to the desk
 | Comoros | https://scalar-yield.pages.dev/money-atlas/comoros/ | 8.38% | 3.2% |
 | Costa Rica | https://scalar-yield.pages.dev/money-atlas/costa-rica/ | 8.38% | 0.1% |
 | Cote d'Ivoire | https://scalar-yield.pages.dev/money-atlas/cote-divoire/ | 3.50% | 0.1% |
-| Croatia | https://scalar-yield.pages.dev/money-atlas/croatia/ | 2.65% | 3.7% |
+| Croatia | https://scalar-yield.pages.dev/money-atlas/croatia/ | 2.50% | 3.7% |
 | Curacao | https://scalar-yield.pages.dev/money-atlas/curacao/ | 8.38% | 2.6% |
-| Cyprus | https://scalar-yield.pages.dev/money-atlas/cyprus/ | 2.65% | 0.1% |
+| Cyprus | https://scalar-yield.pages.dev/money-atlas/cyprus/ | 2.50% | 0.1% |
 | Czechia | https://scalar-yield.pages.dev/money-atlas/czechia/ | 3.50% | 2.5% |
 | Denmark | https://scalar-yield.pages.dev/money-atlas/denmark/ | 1.60% | 1.9% |
 | Every country in the Money Atlas | https://scalar-yield.pages.dev/money-atlas/directory/ | — | — |
@@ -5915,17 +5915,17 @@ Write to the desk
 | Egypt | https://scalar-yield.pages.dev/money-atlas/egypt/ | 21.50% | 14.1% |
 | El Salvador | https://scalar-yield.pages.dev/money-atlas/el-salvador/ | 4.00% | 0.3% |
 | Equatorial Guinea | https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ | 4.50% | 2.9% |
-| Estonia | https://scalar-yield.pages.dev/money-atlas/estonia/ | 2.65% | 4.8% |
+| Estonia | https://scalar-yield.pages.dev/money-atlas/estonia/ | 2.50% | 4.8% |
 | Eswatini | https://scalar-yield.pages.dev/money-atlas/eswatini/ | 8.38% | 2.6% |
 | Ethiopia | https://scalar-yield.pages.dev/money-atlas/ethiopia/ | 8.38% | 13.2% |
 | Fiji | https://scalar-yield.pages.dev/money-atlas/fiji/ | 3.00% | 1.4% |
-| Finland | https://scalar-yield.pages.dev/money-atlas/finland/ | 2.65% | 0.3% |
+| Finland | https://scalar-yield.pages.dev/money-atlas/finland/ | 2.50% | 0.3% |
 | France | https://scalar-yield.pages.dev/money-atlas/france/ | 2.50% | 3.4% |
 | Gabon | https://scalar-yield.pages.dev/money-atlas/gabon/ | 4.50% | 1.8% |
 | Georgia | https://scalar-yield.pages.dev/money-atlas/georgia/ | 2.75% | 3.9% |
 | Germany | https://scalar-yield.pages.dev/money-atlas/germany/ | 2.50% | 2.8% |
 | Ghana | https://scalar-yield.pages.dev/money-atlas/ghana/ | 8.38% | 14.2% |
-| Greece | https://scalar-yield.pages.dev/money-atlas/greece/ | 3.75% | 2.5% |
+| Greece | https://scalar-yield.pages.dev/money-atlas/greece/ | 2.50% | 2.5% |
 | Grenada | https://scalar-yield.pages.dev/money-atlas/grenada/ | 8.38% | 0.6% |
 | Guatemala | https://scalar-yield.pages.dev/money-atlas/guatemala/ | 8.38% | 1.5% |
 | Guinea-Bissau | https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ | 3.50% | 0.9% |
@@ -5940,7 +5940,7 @@ Write to the desk
 | Indonesia | https://scalar-yield.pages.dev/money-atlas/indonesia/ | 5.75% | 1.9% |
 | Iran | https://scalar-yield.pages.dev/money-atlas/iran/ | 4.60% | 42.2% |
 | Iraq | https://scalar-yield.pages.dev/money-atlas/iraq/ | 4.60% | 0.3% |
-| Ireland | https://scalar-yield.pages.dev/money-atlas/ireland/ | 2.65% | 2.2% |
+| Ireland | https://scalar-yield.pages.dev/money-atlas/ireland/ | 2.50% | 2.2% |
 | Israel | https://scalar-yield.pages.dev/money-atlas/israel/ | 4.50% | 3.0% |
 | Italy | https://scalar-yield.pages.dev/money-atlas/italy/ | 2.50% | 5.5% |
 | Jamaica | https://scalar-yield.pages.dev/money-atlas/jamaica/ | 8.38% | 4.0% |
@@ -5953,20 +5953,20 @@ Write to the desk
 | Kuwait | https://scalar-yield.pages.dev/money-atlas/kuwait/ | 3.50% | 2.4% |
 | Kyrgyzstan | https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ | 2.75% | 8.2% |
 | Laos | https://scalar-yield.pages.dev/money-atlas/laos/ | 3.00% | 7.7% |
-| Latvia | https://scalar-yield.pages.dev/money-atlas/latvia/ | 2.65% | 3.7% |
+| Latvia | https://scalar-yield.pages.dev/money-atlas/latvia/ | 2.50% | 3.7% |
 | Lebanon | https://scalar-yield.pages.dev/money-atlas/lebanon/ | 4.60% | 14.6% |
 | Lesotho | https://scalar-yield.pages.dev/money-atlas/lesotho/ | 8.38% | 4.3% |
 | Liberia | https://scalar-yield.pages.dev/money-atlas/liberia/ | 8.38% | 8.3% |
 | Libya | https://scalar-yield.pages.dev/money-atlas/libya/ | 4.60% | 1.8% |
-| Lithuania | https://scalar-yield.pages.dev/money-atlas/lithuania/ | 2.65% | 3.8% |
-| Luxembourg | https://scalar-yield.pages.dev/money-atlas/luxembourg/ | 2.65% | 2.3% |
+| Lithuania | https://scalar-yield.pages.dev/money-atlas/lithuania/ | 2.50% | 3.8% |
+| Luxembourg | https://scalar-yield.pages.dev/money-atlas/luxembourg/ | 2.50% | 2.3% |
 | Macao | https://scalar-yield.pages.dev/money-atlas/macao/ | 4.25% | 0.3% |
 | Madagascar | https://scalar-yield.pages.dev/money-atlas/madagascar/ | 8.38% | 8.1% |
 | Malawi | https://scalar-yield.pages.dev/money-atlas/malawi/ | 8.38% | 28.4% |
 | Malaysia | https://scalar-yield.pages.dev/money-atlas/malaysia/ | 2.75% | 1.4% |
 | Maldives | https://scalar-yield.pages.dev/money-atlas/maldives/ | 6.75% | 4.0% |
 | Mali | https://scalar-yield.pages.dev/money-atlas/mali/ | 3.50% | 3.3% |
-| Malta | https://scalar-yield.pages.dev/money-atlas/malta/ | 2.65% | 2.4% |
+| Malta | https://scalar-yield.pages.dev/money-atlas/malta/ | 2.50% | 2.4% |
 | Mauritania | https://scalar-yield.pages.dev/money-atlas/mauritania/ | 8.38% | 1.5% |
 | Mauritius | https://scalar-yield.pages.dev/money-atlas/mauritius/ | 5.00% | 3.7% |
 | Mexico | https://scalar-yield.pages.dev/money-atlas/mexico/ | 7.50% | 3.8% |
@@ -5979,7 +5979,7 @@ Write to the desk
 | Myanmar | https://scalar-yield.pages.dev/money-atlas/myanmar/ | 3.00% | 8.8% |
 | Namibia | https://scalar-yield.pages.dev/money-atlas/namibia/ | 7.00% | 3.5% |
 | Nepal | https://scalar-yield.pages.dev/money-atlas/nepal/ | 5.00% | 2.7% |
-| Netherlands | https://scalar-yield.pages.dev/money-atlas/netherlands/ | 2.75% | 3.2% |
+| Netherlands | https://scalar-yield.pages.dev/money-atlas/netherlands/ | 2.50% | 3.2% |
 | New Zealand | https://scalar-yield.pages.dev/money-atlas/new-zealand/ | 3.00% | 2.8% |
 | Nicaragua | https://scalar-yield.pages.dev/money-atlas/nicaragua/ | 8.38% | 2.1% |
 | Niger | https://scalar-yield.pages.dev/money-atlas/niger/ | 3.50% | 4.5% |
@@ -5996,7 +5996,7 @@ Write to the desk
 | Peru | https://scalar-yield.pages.dev/money-atlas/peru/ | 4.25% | 1.5% |
 | Philippines | https://scalar-yield.pages.dev/money-atlas/philippines/ | 5.25% | 1.7% |
 | Poland | https://scalar-yield.pages.dev/money-atlas/poland/ | 4.75% | 3.8% |
-| Portugal | https://scalar-yield.pages.dev/money-atlas/portugal/ | 3.25% | 2.3% |
+| Portugal | https://scalar-yield.pages.dev/money-atlas/portugal/ | 2.50% | 2.3% |
 | Qatar | https://scalar-yield.pages.dev/money-atlas/qatar/ | 4.60% | 1.3% |
 | Republic of the Congo | https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ | 4.50% | 2.4% |
 | Romania | https://scalar-yield.pages.dev/money-atlas/romania/ | 6.50% | 7.2% |
@@ -6014,13 +6014,13 @@ Write to the desk
 | Seychelles | https://scalar-yield.pages.dev/money-atlas/seychelles/ | 8.38% | 0.3% |
 | Sierra Leone | https://scalar-yield.pages.dev/money-atlas/sierra-leone/ | 8.38% | 7.5% |
 | Singapore | https://scalar-yield.pages.dev/money-atlas/singapore/ | 2.00% | 0.9% |
-| Slovakia | https://scalar-yield.pages.dev/money-atlas/slovakia/ | 2.65% | 4.0% |
-| Slovenia | https://scalar-yield.pages.dev/money-atlas/slovenia/ | 2.65% | 2.4% |
+| Slovakia | https://scalar-yield.pages.dev/money-atlas/slovakia/ | 2.50% | 4.0% |
+| Slovenia | https://scalar-yield.pages.dev/money-atlas/slovenia/ | 2.50% | 2.4% |
 | Solomon Islands | https://scalar-yield.pages.dev/money-atlas/solomon-islands/ | 3.00% | 3.4% |
 | South Africa | https://scalar-yield.pages.dev/money-atlas/south-africa/ | 7.00% | 3.2% |
 | South Korea | https://scalar-yield.pages.dev/money-atlas/south-korea/ | 2.50% | 2.1% |
 | South Sudan | https://scalar-yield.pages.dev/money-atlas/south-sudan/ | 8.38% | 91.4% |
-| Spain | https://scalar-yield.pages.dev/money-atlas/spain/ | 2.00% | 2.7% |
+| Spain | https://scalar-yield.pages.dev/money-atlas/spain/ | 2.50% | 2.7% |
 | Sri Lanka | https://scalar-yield.pages.dev/money-atlas/sri-lanka/ | 8.00% | 4.8% |
 | Sudan | https://scalar-yield.pages.dev/money-atlas/sudan/ | 8.38% | 138.8% |
 | Suriname | https://scalar-yield.pages.dev/money-atlas/suriname/ | 8.38% | 9.2% |
