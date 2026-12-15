@@ -2760,13 +2760,13 @@ By Kushal Kumar Daga. Published 5 November 2026, reviewed 5 November 2026.
 
 ---
 
-## Commodities directory: 118 materials | Scalar Yield
+## Commodity markets: bullion, energy & metals | Scalar Yield
 
 https://scalar-yield.pages.dev/commodities/
 
-Browse 118 commodities by group, search names and units, compare catalog entries and view details. Price feeds are not connected.
+Explore 118 commodities across bullion, energy, metals and agriculture. Browse grouped listings and commodity details; market feeds are not connected.
 
-Commodities directory: 118 materials | Scalar Yield
+Commodity markets: bullion, energy & metals | Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
 allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy .
@@ -2777,144 +2777,164 @@ SCALAR YIELD
 Money decisions, settled by arithmetic — not opinion.
 One hundred and eighteen series
 118 catalog entries
-13 commodity groups
+Four market families
 No data sold
 Education, not advice
 Quotes not connected
 One hundred and eighteen series
 118 catalog entries
-13 commodity groups
+Four market families
 No data sold
 Education, not advice
 Quotes not connected
 Directory available · price feeds not connected. No live quotes, price changes or charts are shown. Units below are catalog conventions, not verified contract specifications.
-Find a commodity
+Major commodities
+EDITORIAL SHORTCUTS · NOT A RANKING
+Our catalog MCX Not connected NCDEX Not connected International Not connected Spot rates Not connected
+Browsing our material catalog. No exchange or spot quotes are supplied.
+Gold — USD/troy oz Quote not connected Silver — USD/troy oz Quote not connected Copper — USD/tonne Quote not connected Crude oil — Brent — USD/barrel Quote not connected Crude oil — WTI — USD/barrel Quote not connected Natural gas — Henry Hub — USD/MMBtu Quote not connected
+Bullion & precious metals
+Gold
+USD/troy oz · catalog unit
+— Quote unavailable
+1D 1W 1M 3M 1Y All
+∿ Price history is not connected
+No 1D history for Gold. No sample prices or simulated chart.
+A verified source, benchmark and timestamp are needed.
+No verified exchange assignment View commodity details ↗
+REFERENCE SNAPSHOT
+At a glance
+Commodity family Bullion & precious metals Subgroup Precious metals Catalog unit USD/troy oz Exchange / benchmark Not verified Contract / expiry Not assigned Quote timestamp Unavailable Material names are not exchange contract identifiers. Spot and futures prices must not be mixed.
+Market statistics & listings
 How to read this directory ↗
+All 118 Bullion & precious metals 8 Energy 16 Metals 45 Agriculture 49
+Overview Performance Technical Pivot levels
+Catalog overview: names, groups and units. Prices are not connected.
 Search commodities
 Sort by Catalog order Name A–Z Name Z–A Commodity group
 Export list ↓
-All commodities 118 Precious metals 8 Base metals 11 Battery metals 5 Minor metals 20 Rare earths 10 Energy 15 Grains 9 Oilseeds 10 Softs 11 Livestock & food 8 Fertilizers 5 Timber 5 Other 1
+All subgroups Precious metals Base metals Battery metals Nuclear fuels Minor metals Rare earths Energy Grains Oilseeds Softs Livestock & food Fertilizers Timber Other
 118 commodities
 Reset filters
-Commodity names, groups, catalog units and price availability Compare Commodity Group Catalog unit Price feed Details
-Gold ↗ Precious metals USD/troy oz Not connected Details →
-Silver ↗ Precious metals USD/troy oz Not connected Details →
-Platinum ↗ Precious metals USD/troy oz Not connected Details →
-Palladium ↗ Precious metals USD/troy oz Not connected Details →
-Rhodium ↗ Precious metals USD/troy oz Not connected Details →
-Iridium ↗ Precious metals USD/troy oz Not connected Details →
-Ruthenium ↗ Precious metals USD/troy oz Not connected Details →
-Osmium ↗ Precious metals USD/troy oz Not connected Details →
-Copper ↗ Base metals USD/tonne Not connected Details →
-Aluminium ↗ Base metals USD/tonne Not connected Details →
-Zinc ↗ Base metals USD/tonne Not connected Details →
-Lead ↗ Base metals USD/tonne Not connected Details →
-Nickel ↗ Base metals USD/tonne Not connected Details →
-Tin ↗ Base metals USD/tonne Not connected Details →
-Iron ore ↗ Base metals USD/dry tonne Not connected Details →
-Steel rebar ↗ Base metals USD/tonne Not connected Details →
-Molybdenum ↗ Base metals USD/lb Not connected Details →
-Cobalt ↗ Base metals USD/tonne Not connected Details →
-Aluminium alloy ↗ Base metals USD/tonne Not connected Details →
-Lithium carbonate ↗ Battery metals USD/kg Not connected Details →
-Uranium ↗ Battery metals USD/lb U3O8 Not connected Details →
-Manganese ↗ Battery metals USD/dmtu Not connected Details →
-Graphite (flake) ↗ Battery metals USD/tonne Not connected Details →
-Vanadium pentoxide ↗ Battery metals USD/lb Not connected Details →
-Gallium ↗ Minor metals USD/kg Not connected Details →
-Germanium ↗ Minor metals USD/kg Not connected Details →
-Indium ↗ Minor metals USD/kg Not connected Details →
-Tellurium ↗ Minor metals USD/kg Not connected Details →
-Antimony ↗ Minor metals USD/tonne Not connected Details →
-Bismuth ↗ Minor metals USD/lb Not connected Details →
-Cadmium ↗ Minor metals USD/kg Not connected Details →
-Mercury ↗ Minor metals USD/flask Not connected Details →
-Selenium ↗ Minor metals USD/lb Not connected Details →
-Magnesium ↗ Minor metals USD/tonne Not connected Details →
-Titanium sponge ↗ Minor metals USD/kg Not connected Details →
-Tungsten (APT) ↗ Minor metals USD/mtu Not connected Details →
-Zirconium ↗ Minor metals USD/tonne Not connected Details →
-Hafnium ↗ Minor metals USD/kg Not connected Details →
-Rhenium ↗ Minor metals USD/kg Not connected Details →
-Tantalum ↗ Minor metals USD/lb Not connected Details →
-Niobium ↗ Minor metals USD/kg Not connected Details →
-Chromium ↗ Minor metals USD/tonne Not connected Details →
-Beryllium ↗ Minor metals USD/lb Not connected Details →
-Arsenic ↗ Minor metals USD/lb Not connected Details →
-Neodymium oxide ↗ Rare earths USD/kg Not connected Details →
-Praseodymium oxide ↗ Rare earths USD/kg Not connected Details →
-Dysprosium oxide ↗ Rare earths USD/kg Not connected Details →
-Terbium oxide ↗ Rare earths USD/kg Not connected Details →
-Lanthanum oxide ↗ Rare earths USD/kg Not connected Details →
-Cerium oxide ↗ Rare earths USD/kg Not connected Details →
-Samarium oxide ↗ Rare earths USD/kg Not connected Details →
-Europium oxide ↗ Rare earths USD/kg Not connected Details →
-Gadolinium oxide ↗ Rare earths USD/kg Not connected Details →
-Yttrium oxide ↗ Rare earths USD/kg Not connected Details →
-Crude oil — Brent ↗ Energy USD/barrel Not connected Details →
-Crude oil — WTI ↗ Energy USD/barrel Not connected Details →
-Crude oil — Dubai ↗ Energy USD/barrel Not connected Details →
-Crude oil — Urals ↗ Energy USD/barrel Not connected Details →
-Natural gas — Henry Hub ↗ Energy USD/MMBtu Not connected Details →
-Natural gas — TTF Europe ↗ Energy EUR/MWh Not connected Details →
-LNG — Japan/Korea (JKM) ↗ Energy USD/MMBtu Not connected Details →
-Coal — Australia ↗ Energy USD/tonne Not connected Details →
-Coal — South Africa ↗ Energy USD/tonne Not connected Details →
-Coal — Colombia ↗ Energy USD/tonne Not connected Details →
-Gasoline (RBOB) ↗ Energy USD/gal Not connected Details →
-Diesel ↗ Energy USD/gal Not connected Details →
-Heating oil ↗ Energy USD/gal Not connected Details →
-Propane ↗ Energy USD/gal Not connected Details →
-Ethanol ↗ Energy USD/gal Not connected Details →
-Wheat — US HRW ↗ Grains USD/tonne Not connected Details →
-Wheat — US SRW ↗ Grains USD/tonne Not connected Details →
-Maize (corn) ↗ Grains USD/tonne Not connected Details →
-Rice — Thailand 5% ↗ Grains USD/tonne Not connected Details →
-Rice — Thailand 25% ↗ Grains USD/tonne Not connected Details →
-Rice — Thailand A1 ↗ Grains USD/tonne Not connected Details →
-Rice — Vietnam 5% ↗ Grains USD/tonne Not connected Details →
-Barley ↗ Grains USD/tonne Not connected Details →
-Sorghum ↗ Grains USD/tonne Not connected Details →
-Soybeans ↗ Oilseeds USD/tonne Not connected Details →
-Soybean meal ↗ Oilseeds USD/tonne Not connected Details →
-Soybean oil ↗ Oilseeds USD/tonne Not connected Details →
-Palm oil ↗ Oilseeds USD/tonne Not connected Details →
-Palm-kernel oil ↗ Oilseeds USD/tonne Not connected Details →
-Coconut oil ↗ Oilseeds USD/tonne Not connected Details →
-Groundnut oil ↗ Oilseeds USD/tonne Not connected Details →
-Groundnuts ↗ Oilseeds USD/tonne Not connected Details →
-Sunflower oil ↗ Oilseeds USD/tonne Not connected Details →
-Rapeseed oil ↗ Oilseeds USD/tonne Not connected Details →
-Cocoa ↗ Softs USD/kg Not connected Details →
-Coffee — Arabica ↗ Softs USD/kg Not connected Details →
-Coffee — Robusta ↗ Softs USD/kg Not connected Details →
-Tea — Colombo ↗ Softs USD/kg Not connected Details →
-Tea — Kolkata ↗ Softs USD/kg Not connected Details →
-Tea — Mombasa ↗ Softs USD/kg Not connected Details →
-Tea — average ↗ Softs USD/kg Not connected Details →
-Sugar — world ↗ Softs USD/kg Not connected Details →
-Sugar — EU ↗ Softs USD/kg Not connected Details →
-Cotton ↗ Softs USD/kg Not connected Details →
-Rubber (TSR20) ↗ Softs USD/kg Not connected Details →
-Beef ↗ Livestock & food USD/kg Not connected Details →
-Chicken ↗ Livestock & food USD/kg Not connected Details →
-Lamb ↗ Livestock & food USD/kg Not connected Details →
-Shrimp (Mexico) ↗ Livestock & food USD/kg Not connected Details →
-Fish meal ↗ Livestock & food USD/tonne Not connected Details →
-Bananas — EU ↗ Livestock & food USD/kg Not connected Details →
-Bananas — US ↗ Livestock & food USD/kg Not connected Details →
-Oranges ↗ Livestock & food USD/kg Not connected Details →
-Urea — Eastern Europe ↗ Fertilizers USD/tonne Not connected Details →
-DAP ↗ Fertilizers USD/tonne Not connected Details →
-TSP ↗ Fertilizers USD/tonne Not connected Details →
-Phosphate rock ↗ Fertilizers USD/tonne Not connected Details →
-Potassium chloride ↗ Fertilizers USD/tonne Not connected Details →
-Logs — Africa ↗ Timber USD/cubic m Not connected Details →
-Logs — SE Asia ↗ Timber USD/cubic m Not connected Details →
-Sawnwood — Africa ↗ Timber USD/cubic m Not connected Details →
-Sawnwood — SE Asia ↗ Timber USD/cubic m Not connected Details →
-Plywood ↗ Timber US cents/sheet Not connected Details →
-Tobacco ↗ Other USD/tonne Not connected Details →
+Commodity names, groups, catalog units and price availability Compare Commodity Group Catalog unit Price Change % Details
+Gold ↗ Precious metals USD/troy oz — Not connected — Details →
+Silver ↗ Precious metals USD/troy oz — Not connected — Details →
+Platinum ↗ Precious metals USD/troy oz — Not connected — Details →
+Palladium ↗ Precious metals USD/troy oz — Not connected — Details →
+Rhodium ↗ Precious metals USD/troy oz — Not connected — Details →
+Iridium ↗ Precious metals USD/troy oz — Not connected — Details →
+Ruthenium ↗ Precious metals USD/troy oz — Not connected — Details →
+Osmium ↗ Precious metals USD/troy oz — Not connected — Details →
+Copper ↗ Base metals USD/tonne — Not connected — Details →
+Aluminium ↗ Base metals USD/tonne — Not connected — Details →
+Zinc ↗ Base metals USD/tonne — Not connected — Details →
+Lead ↗ Base metals USD/tonne — Not connected — Details →
+Nickel ↗ Base metals USD/tonne — Not connected — Details →
+Tin ↗ Base metals USD/tonne — Not connected — Details →
+Iron ore ↗ Base metals USD/dry tonne — Not connected — Details →
+Steel rebar ↗ Base metals USD/tonne — Not connected — Details →
+Molybdenum ↗ Base metals USD/lb — Not connected — Details →
+Cobalt ↗ Base metals USD/tonne — Not connected — Details →
+Aluminium alloy ↗ Base metals USD/tonne — Not connected — Details →
+Lithium carbonate ↗ Battery metals USD/kg — Not connected — Details →
+Uranium ↗ Nuclear fuels USD/lb U3O8 — Not connected — Details →
+Manganese ↗ Battery metals USD/dmtu — Not connected — Details →
+Graphite (flake) ↗ Battery metals USD/tonne — Not connected — Details →
+Vanadium pentoxide ↗ Battery metals USD/lb — Not connected — Details →
+Gallium ↗ Minor metals USD/kg — Not connected — Details →
+Germanium ↗ Minor metals USD/kg — Not connected — Details →
+Indium ↗ Minor metals USD/kg — Not connected — Details →
+Tellurium ↗ Minor metals USD/kg — Not connected — Details →
+Antimony ↗ Minor metals USD/tonne — Not connected — Details →
+Bismuth ↗ Minor metals USD/lb — Not connected — Details →
+Cadmium ↗ Minor metals USD/kg — Not connected — Details →
+Mercury ↗ Minor metals USD/flask — Not connected — Details →
+Selenium ↗ Minor metals USD/lb — Not connected — Details →
+Magnesium ↗ Minor metals USD/tonne — Not connected — Details →
+Titanium sponge ↗ Minor metals USD/kg — Not connected — Details →
+Tungsten (APT) ↗ Minor metals USD/mtu — Not connected — Details →
+Zirconium ↗ Minor metals USD/tonne — Not connected — Details →
+Hafnium ↗ Minor metals USD/kg — Not connected — Details →
+Rhenium ↗ Minor metals USD/kg — Not connected — Details →
+Tantalum ↗ Minor metals USD/lb — Not connected — Details →
+Niobium ↗ Minor metals USD/kg — Not connected — Details →
+Chromium ↗ Minor metals USD/tonne — Not connected — Details →
+Beryllium ↗ Minor metals USD/lb — Not connected — Details →
+Arsenic ↗ Minor metals USD/lb — Not connected — Details →
+Neodymium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Praseodymium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Dysprosium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Terbium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Lanthanum oxide ↗ Rare earths USD/kg — Not connected — Details →
+Cerium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Samarium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Europium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Gadolinium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Yttrium oxide ↗ Rare earths USD/kg — Not connected — Details →
+Crude oil — Brent ↗ Energy USD/barrel — Not connected — Details →
+Crude oil — WTI ↗ Energy USD/barrel — Not connected — Details →
+Crude oil — Dubai ↗ Energy USD/barrel — Not connected — Details →
+Crude oil — Urals ↗ Energy USD/barrel — Not connected — Details →
+Natural gas — Henry Hub ↗ Energy USD/MMBtu — Not connected — Details →
+Natural gas — TTF Europe ↗ Energy EUR/MWh — Not connected — Details →
+LNG — Japan/Korea (JKM) ↗ Energy USD/MMBtu — Not connected — Details →
+Coal — Australia ↗ Energy USD/tonne — Not connected — Details →
+Coal — South Africa ↗ Energy USD/tonne — Not connected — Details →
+Coal — Colombia ↗ Energy USD/tonne — Not connected — Details →
+Gasoline (RBOB) ↗ Energy USD/gal — Not connected — Details →
+Diesel ↗ Energy USD/gal — Not connected — Details →
+Heating oil ↗ Energy USD/gal — Not connected — Details →
+Propane ↗ Energy USD/gal — Not connected — Details →
+Ethanol ↗ Energy USD/gal — Not connected — Details →
+Wheat — US HRW ↗ Grains USD/tonne — Not connected — Details →
+Wheat — US SRW ↗ Grains USD/tonne — Not connected — Details →
+Maize (corn) ↗ Grains USD/tonne — Not connected — Details →
+Rice — Thailand 5% ↗ Grains USD/tonne — Not connected — Details →
+Rice — Thailand 25% ↗ Grains USD/tonne — Not connected — Details →
+Rice — Thailand A1 ↗ Grains USD/tonne — Not connected — Details →
+Rice — Vietnam 5% ↗ Grains USD/tonne — Not connected — Details →
+Barley ↗ Grains USD/tonne — Not connected — Details →
+Sorghum ↗ Grains USD/tonne — Not connected — Details →
+Soybeans ↗ Oilseeds USD/tonne — Not connected — Details →
+Soybean meal ↗ Oilseeds USD/tonne — Not connected — Details →
+Soybean oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Palm oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Palm-kernel oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Coconut oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Groundnut oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Groundnuts ↗ Oilseeds USD/tonne — Not connected — Details →
+Sunflower oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Rapeseed oil ↗ Oilseeds USD/tonne — Not connected — Details →
+Cocoa ↗ Softs USD/kg — Not connected — Details →
+Coffee — Arabica ↗ Softs USD/kg — Not connected — Details →
+Coffee — Robusta ↗ Softs USD/kg — Not connected — Details →
+Tea — Colombo ↗ Softs USD/kg — Not connected — Details →
+Tea — Kolkata ↗ Softs USD/kg — Not connected — Details →
+Tea — Mombasa ↗ Softs USD/kg — Not connected — Details →
+Tea — average ↗ Softs USD/kg — Not connected — Details →
+Sugar — world ↗ Softs USD/kg — Not connected — Details →
+Sugar — EU ↗ Softs USD/kg — Not connected — Details →
+Cotton ↗ Softs USD/kg — Not connected — Details →
+Rubber (TSR20) ↗ Softs USD/kg — Not connected — Details →
+Beef ↗ Livestock & food USD/kg — Not connected — Details →
+Chicken ↗ Livestock & food USD/kg — Not connected — Details →
+Lamb ↗ Livestock & food USD/kg — Not connected — Details →
+Shrimp (Mexico) ↗ Livestock & food USD/kg — Not connected — Details →
+Fish meal ↗ Livestock & food USD/tonne — Not connected — Details →
+Bananas — EU ↗ Livestock & food USD/kg — Not connected — Details →
+Bananas — US ↗ Livestock & food USD/kg — Not connected — Details →
+Oranges ↗ Livestock & food USD/kg — Not connected — Details →
+Urea — Eastern Europe ↗ Fertilizers USD/tonne — Not connected — Details →
+DAP ↗ Fertilizers USD/tonne — Not connected — Details →
+TSP ↗ Fertilizers USD/tonne — Not connected — Details →
+Phosphate rock ↗ Fertilizers USD/tonne — Not connected — Details →
+Potassium chloride ↗ Fertilizers USD/tonne — Not connected — Details →
+Logs — Africa ↗ Timber USD/cubic m — Not connected — Details →
+Logs — SE Asia ↗ Timber USD/cubic m — Not connected — Details →
+Sawnwood — Africa ↗ Timber USD/cubic m — Not connected — Details →
+Sawnwood — SE Asia ↗ Timber USD/cubic m — Not connected — Details →
+Plywood ↗ Timber US cents/sheet — Not connected — Details →
+Tobacco ↗ Other USD/tonne — Not connected — Details →
 No matching commodities
 Try a shorter name or select All commodities.
 Clear search and filters
@@ -2922,6 +2942,11 @@ Clear search and filters
 Your comparison
 Clear comparison
 Choose up to four commodities using the checkboxes.
+Market movers
+REQUIRES VERIFIED MARKET DATA
+Active by value Active by volume OI gainers OI losers
+↗ Traded-value ranking unavailable
+No verified traded-value feed is connected. Catalog order is not market activity.
 Know what you are comparing
 01 / THE MATERIAL One name is not one contract
 Grade, purity, location, delivery terms and the observation period can distinguish two series for the same material. This directory does not assign exchange tickers or claim that each entry is directly tradable.
