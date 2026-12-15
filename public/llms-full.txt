@@ -4983,7 +4983,7 @@ It is fixed in public A dated note is added at the end of the page. Nothing is q
 It is signed The publisher reads every correction himself, because the limits belong to a person, not a website.
 Liability, law and updates
 To the extent permitted by law, the publication, its author and its affiliates are not liable for losses, damages or outcomes arising from using this site, from relying on something on it, or from being unable to use it. You take responsibility for your own financial decisions.
-This publication is written for an international readership from India, and uses Indian and international examples. Rules differ by country and by person, so an example that is correct where it was written may be wrong where it is read. This disclaimer is governed by Indian law; material changes carry a new review date and take effect when posted.
+This publication is written for an international readership from India, and uses Indian and international examples. Rules differ by country and by person, so an example that is correct where it was written may be wrong where it is read. This disclaimer is governed by Indian law, subject to mandatory local protections. Material changes apply prospectively when posted and cannot retrospectively remove accrued rights.
 Reasoning in the open, not a guarantee of a result.
 The service being offered
 A calculator that hides its formula is asking for faith.
@@ -5833,18 +5833,18 @@ Disclaimers and limits of liability
 Everything on this site is provided as is and as available, without warranty of any kind. The Financial Disclaimer is the full statement of what this publication is and is not — in short, education, never advice.
 To the fullest extent permitted by law, the publication and its publisher are not liable for any loss or damage arising from the use of, or inability to use, the site or its content — including investment losses, borrowing costs, lost profit or lost opportunity — whether framed in contract, tort, negligence or otherwise. Nothing in these terms excludes liability that cannot lawfully be excluded.
 Availability and changes
-The site is free, which means it comes without a service-level promise. Pages may be added, rewritten, corrected or removed at any time, and the service may be interrupted for maintenance, deployment or reasons outside its control. No compensation is offered for downtime, because nothing was paid for it.
+The site is free, which means it comes without a service-level promise. Pages may be added, rewritten, corrected or removed at any time, and the service may be interrupted for maintenance, deployment or reasons outside its control. There is no contractual uptime guarantee. This does not remove any remedy or liability that applicable law does not permit us to exclude.
 Content is written as of its publication date. Rates, rules and tax treatment change; a page that was correct last year is not automatically correct today. Where a fact matters to a decision, check the review date and the source it cites.
 Governing law and jurisdiction
 These terms are governed by the laws of India. Subject to any mandatory consumer protection where you live, the courts at Raipur, Chhattisgarh, have exclusive jurisdiction over any dispute arising out of or in connection with them.
-Before any dispute, write to the desk. Almost everything that could go wrong here — a wrong figure, a broken tool, a clause you think is unfair — is cheaper and faster to fix in an email than in a forum.
+If you wish, write to the desk before starting a dispute; doing so is not mandatory and does not suspend any legal deadline. Almost everything that could go wrong here — a wrong figure, a broken tool, a clause you think is unfair — is cheaper and faster to fix in an email than in a forum.
 The small print, plainly
 Four short clauses, in the order a lawyer would put them, in the language a reader can follow.
 Severability If one clause is found unenforceable, the rest continue in force.
 No waiver Not enforcing a right once does not mean giving it up.
 Entire agreement These terms, the disclaimer and the privacy policy are the whole agreement.
 No agency Nothing here creates a partnership, agency, employment or adviser relationship.
-These terms are written in English, and the English version governs. Headings are for convenience and do not change meaning. Delay caused by events outside reasonable control is not a breach.
+These terms are written in English. Where local law requires another language or gives a translated version legal effect, that requirement prevails. Headings are for convenience and do not change meaning. Delay caused by events outside reasonable control is not a breach.
 A calculator that hides its formula is asking for faith.
 These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.
 Kushal Kumar Daga Publisher, Scalar Yield
