@@ -5510,13 +5510,59 @@ These are historical reference values, not verified current quotes. Annual World
 
 ---
 
-## News — the daily money file · Scalar Yield
+## RBA raises cash rate to 4.85%: what the decision means
+
+https://scalar-yield.pages.dev/news/2026-11-05/rba-cash-rate-485/
+
+The RBA raised its cash rate target on 3 November 2026. The decision, inflation risks and limits of what it means for borrowers and savers.
+
+RBA raises cash rate to 4.85%: what the decision means
+May we count this visit? Scalar Yield uses Google Analytics only if you
+allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
+Privacy Policy
+Privacy choices .
+Allow analytics
+No thanks
+Skip to content
+SCALAR YIELD
+Money decisions, settled by arithmetic — not opinion.
+News · reviewed 5 November 2026
+RBA raises its cash rate target to 4.85%
+News archive · Event: 3 November 2026 · Published: 5 November 2026
+The Reserve Bank of Australia raised its cash rate target by 25 basis points to 4.85% on 3 November. The decision was split six votes to three. This report separates the announced policy change from the uncertain effects on household loans, deposits and future inflation.
+What did the RBA decide?
+The RBA increased its cash rate target by a quarter of a percentage point to 4.85%. Its statement records six members voting for the increase and three preferring to hold at 4.60%. These are policy settings, not a promise about the rate an individual bank will charge.
+A basis point is one hundredth of a percentage point, so a 25-basis-point increase is 0.25 percentage points. That distinction matters when comparing headlines: this was not a 25% increase in the cash rate. The target moved from 4.60% to 4.85%, a change in the benchmark used in the Australian monetary-policy framework.
+The decision date and this report’s publication date are different. The RBA statement is dated 3 November 2026; this report was prepared on 5 November. The number belongs to that named decision. It should not be treated as a permanently current quote after another policy meeting or a subsequent announcement.
+The primary source is the RBA’s own release, linked below. This report does not infer a market reaction from the decision: it supplies no share-price move, bond-yield change or exchange-rate response because those claims would require separate dated market evidence.
+Why did the Board raise the target?
+The Board said inflation remained elevated and broadly based, with a higher inflation outlook and continuing upside risks. It cited fuel and other commodity prices as well as domestic capacity pressures. That is the Board’s explanation for its decision, not proof that every household faces the same price changes.
+The release describes several possible transmission channels rather than one simple cause. Higher fuel prices can affect household transport bills directly and business costs indirectly. Businesses may absorb those costs, pass them to customers or change production. The scale and timing differ across sectors, so the policy statement is not a household-specific inflation calculation.
+The RBA also discussed tighter capacity pressures and strong demand for technology-related goods associated with AI investment. Those are elements of its assessment, not an independent finding by this publication. The statement’s forecasts depend on assumptions about the economy and can change when new information arrives.
+The Board said inflation was expected to remain above 3% for the coming year and expressed concern about inflation expectations becoming embedded. A forecast is not an observed result. Readers should distinguish the published cash-rate decision, which is a present policy fact, from the projected inflation path, which remains uncertain.
+What can borrowers and savers infer?
+A higher cash-rate target can influence funding costs and the rates offered on loans and deposits, but it does not mechanically change every contract by the same amount. Existing fixed rates, variable-rate terms, lender decisions and product conditions determine whether a particular household sees an immediate change.
+For a variable-rate borrower, the practical document is the lender’s notice and the loan contract. The central bank does not set that borrower’s repayment schedule. A lender may pass through all, some or none of a benchmark change, and the timing of any revised payment can differ from the policy announcement.
+For a saver, the relevant comparison is the actual deposit offer, including term, withdrawal conditions, balance limits, fees and any introductory rate. The cash-rate target is not an available retail savings product. Nor does subtracting a national inflation figure from it establish what an individual saver will earn after tax.
+A repayment calculator can illustrate a changed interest-rate assumption, but it cannot confirm a lender’s future pricing. If using the calculator directory , enter the rate in the product documents rather than copying the policy target into a loan field. Keep the loan balance, remaining term and repayment frequency consistent when comparing scenarios.
+What remains uncertain after this announcement?
+The release does not settle the next policy decision, the eventual peak in rates or the path of any asset price. The RBA said it would respond to incoming data and its assessment of risks. A split vote describes this meeting; it does not provide a reliable trading signal.
+The Board described competing pressures: tighter financial conditions can slow spending, while supply constraints and higher input prices can keep inflation elevated. Monetary policy acts through multiple channels and with uncertain lags. It is therefore possible for a rate increase and continued high inflation to appear together without that alone proving policy success or failure.
+This report offers no buy, sell or hold recommendation and no prediction for the Australian dollar, equities or housing. A national policy release does not reveal a reader’s income stability, debts, tax position or ability to bear losses. Those missing facts matter more to a personal decision than a headline interpretation.
+For subsequent developments, start with the RBA’s next published decision and distinguish the announcement date from the effective date. If a number or quotation here appears wrong, send the page link and the conflicting primary document through the contact page . Corrections should preserve the original event date rather than silently presenting an older decision as new news.
+Sources. Every figure above is taken from these publishers. Reviewed 5 November 2026.
+Reserve Bank of Australia — monetary policy decision, 3 November 2026
+By Kushal Kumar Daga. Published 5 November 2026, reviewed 5 November 2026.
+
+---
+
+## Financial news and policy reports · Scalar Yield
 
 https://scalar-yield.pages.dev/news/
 
-The daily money file at Scalar Yield: one global wrap, country notes and category pieces, every figure carrying its source and its date.
+Source-backed financial news and policy reports, with event dates, publication dates and links to primary documents.
 
-News — the daily money file · Scalar Yield
+Financial news and policy reports · Scalar Yield
 May we count this visit? Scalar Yield uses Google Analytics only if you
 allow it. Decline and Google Analytics does not load. Your choice is saved on this device. Read the
 Privacy Policy
@@ -5580,20 +5626,20 @@ Every source named
 No data sold
 Education, not advice
 Published when checked
-What this desk will be
-What is being built Daily News will carry the things that actually moved a number yesterday, sorted by the desk that covers them — markets and securities, commodities and currencies, corporate capital, macro policy, and digital finance.
+How this news desk works
+What this desk covers This news desk covers the things that actually moved a number yesterday, sorted by the desk that covers them — markets and securities, commodities and currencies, corporate capital, macro policy, and digital finance.
 How each item is built
 Sourced first A release, a filing, an exchange print or a central bank page. The primary document, not a summary of one.
 The number, dated Every figure carries the date it is true from. A rate quoted without a date is not a fact.
 The reason, plainly What moved and why, in language a household reader can follow without a glossary.
 No calls No buy, sell, hold, target or prediction. The desk explains the market; it does not advise on it.
 Where the desks sit
-The short version Ten country desks — the United States, China, the United Kingdom, Japan, Germany, India, France, Canada, Australia and Brazil — each publish a short note on what changed locally. A global wrap ties them together so a reader can see the same week from more than one economy.
+The short version Ten country desks — the United States, China, the United Kingdom, Japan, Germany, India, France, Canada, Australia and Brazil — are intended coverage areas, not a claim that each has a report every day. A global wrap ties them together so a reader can see the same week from more than one economy.
 What to expect on day one
 A working file
-Twenty-six items, checked and dated, rather than a placeholder page with a promise on it.
+Only completed, sourced reports appear in the published list below. Coverage is not yet comprehensive.
 A fixed rhythm
-Published at the same hour, so a reader knows when to look.
+Reports are published when the source checks and editorial review are complete, not on an unattended timer.
 An archive
 Every item keeps its address, so a link from last month still works next year.
 Nothing gated
@@ -5601,12 +5647,15 @@ No account, no paywall, no newsletter wall. Read it or do not.
 Written down, not assumed
 What it is A desk of general financial education, published free, with no account and no paywall.
 What it is not Not advice, not a recommendation, and not a professional engagement of any kind.
-When it opens When it is finished and useful. This page disappears on that day.
+When it opens The published list below is the current archive; new reports are added only after review.
 Ask about it Questions, corrections and topic suggestions all reach the publisher at one address.
 A calculator that hides its formula is asking for faith.
 These desks are free, need no account and store nothing. If one produces a number you cannot reconcile, send the page, the inputs and the figure — it gets checked.
 Kushal Kumar Daga Publisher, Scalar Yield
 Write to the desk
+Published reports
+Source-backed reports, dated by publication. Coverage is selective, not a complete market feed; no automatic daily schedule is promised.
+5 November 2026 — RBA raises its cash rate target to 4.85% The RBA raised its cash rate target on 3 November 2026. The decision, inflation risks and limits of what it means for borrowers and savers.
 
 ---
 
