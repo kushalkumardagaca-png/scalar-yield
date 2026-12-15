@@ -435,3 +435,5 @@ article.ed-body th, article.ed-body td { border-bottom: 1px solid var(--line, #E
 article.ed-body thead th { border-bottom: 2px solid var(--line, #EADCC8); }
 article.ed-body .src-line { font-size: .86em; color: var(--muted, #706251); border-top: 1px solid var(--line, #EADCC8); padding-top: .8em; margin-top: 2em; }
 @media print { article.ed-body p.bluf { border-left: 2px solid #000; } }
+
+@import url("/assets/commodities.css");
