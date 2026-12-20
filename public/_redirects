@@ -1,2 +1,3 @@
-# Permanent hostname migration; path preserved. Custom hostname does not match this rule.
-https://scalar-yield.pages.dev/* https://scalaryield.com/:splat 301
+# Path redirects belong here. No path changes in this migration.
+# The scalar-yield.pages.dev hostname migration must be configured through
+# Cloudflare account-level Bulk Redirects, then tested for path/query preservation.
