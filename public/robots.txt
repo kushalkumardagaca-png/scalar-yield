@@ -76,6 +76,6 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
-Sitemap: https://scalar-yield.pages.dev/sitemap.xml
+Sitemap: https://scalaryield.com/sitemap.xml
 
-# LLM index: https://scalar-yield.pages.dev/llms.txt
+# LLM index: https://scalaryield.com/llms.txt

@@ -2,13 +2,13 @@
 
 An independent finance desk: 27 calculator desks, a 186-country Money Atlas and every formula printed. Every figure dated, every source named.
 
-Source: https://scalar-yield.pages.dev · Compiled from the live pages · English · Education, never advice.
+Source: https://scalaryield.com · Compiled from the live pages · English · Education, never advice.
 
 ---
 
 ## About Us — Scalar Yield
 
-https://scalar-yield.pages.dev/about/
+https://scalaryield.com/about/
 
 About Scalar Yield: an independent financial-education publication by Kushal Kumar Daga.
 
@@ -194,7 +194,7 @@ Write to the desk
 
 ## Articles — explained once, properly · Scalar Yield
 
-https://scalar-yield.pages.dev/articles/
+https://scalaryield.com/articles/
 
 Daily articles at Scalar Yield: one question answered per page, the short answer first, then the working, every figure dated and sourced.
 
@@ -304,7 +304,7 @@ Write to the desk
 
 ## Kushal Kumar Daga — the writer and publisher · Scalar Yield
 
-https://scalar-yield.pages.dev/author/
+https://scalaryield.com/author/
 
 Kushal Kumar Daga, chartered accountant, writes and publishes Scalar Yield. What he checks, what he will not write, and how to reach him.
 
@@ -434,7 +434,7 @@ The rules he holds himself to are written down in the editorial standards and th
 
 ## Annuity Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/annuity/
+https://scalaryield.com/calculators/annuity/
 
 Annuity Calculator: Turn a corpus into a level monthly income for a fixed term. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -559,7 +559,7 @@ Write to the desk
 
 ## Budget Planner — 50/30/20 — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/budget-planner/
+https://scalaryield.com/calculators/budget-planner/
 
 Budget Planner — 50/30/20: Split take-home pay into needs, wants and savings, and see what is left. Formula shown, currency picker, nothing stored.
 
@@ -685,7 +685,7 @@ Write to the desk
 
 ## Country Rates & Schemes — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/country-rates/
+https://scalaryield.com/calculators/country-rates/
 
 Country Rates & Schemes: Policy, deposit and lending rates for all 186 economies in the atlas. Formula shown, currency picker, nothing stored.
 
@@ -824,7 +824,7 @@ These are historical reference values, not verified current quotes. Annual World
 
 ## Credit Card Payoff Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/credit-card-payoff/
+https://scalaryield.com/calculators/credit-card-payoff/
 
 Credit Card Payoff Calculator: How many months a balance needs, and what the interest really costs. Formula shown, currency picker, nothing stored.
 
@@ -950,7 +950,7 @@ Write to the desk
 
 ## Emergency Fund Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/emergency-fund/
+https://scalaryield.com/calculators/emergency-fund/
 
 Emergency Fund Calculator: The size of the buffer that keeps a bad month from becoming debt. Formula shown, currency picker, nothing stored.
 
@@ -1075,7 +1075,7 @@ Write to the desk
 
 ## Personal Calculators — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/
+https://scalaryield.com/calculators/
 
 Fifteen free personal-finance calculators, with the working shown. Fifteen calculators cover loans, savings, retirement and inflation in one place.
 
@@ -1453,7 +1453,7 @@ Write to the desk
 
 ## Inflation Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/inflation/
+https://scalaryield.com/calculators/inflation/
 
 Inflation Calculator: What something will cost later, and what today’s money will buy then. Formula shown, currency picker, nothing stored.
 
@@ -1587,7 +1587,7 @@ Write to the desk
 
 ## Interest Income Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/interest-income/
+https://scalaryield.com/calculators/interest-income/
 
 Interest Income Calculator: Maturity value of a deposit under any compounding frequency. Formula shown, currency picker, nothing stored.
 
@@ -1709,7 +1709,7 @@ Write to the desk
 
 ## How Much Can I Borrow? — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/loan-affordability/
+https://scalaryield.com/calculators/loan-affordability/
 
 How Much Can I Borrow?: Flip the EMI maths: the biggest loan a given monthly payment can carry. Formula shown, currency picker, nothing stored.
 
@@ -1835,7 +1835,7 @@ Write to the desk
 
 ## Loan EMI Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/loan-emi/
+https://scalaryield.com/calculators/loan-emi/
 
 Loan EMI Calculator: Monthly instalment, total interest and the exact date the loan ends. Formula shown, currency picker, nothing stored.
 
@@ -1959,7 +1959,7 @@ Write to the desk
 
 ## Lump Sum Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/lump-sum/
+https://scalaryield.com/calculators/lump-sum/
 
 Lump Sum Calculator: What one deposit becomes when it is left alone for years. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -2085,7 +2085,7 @@ Write to the desk
 
 ## Loan Prepayment Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/prepayment/
+https://scalaryield.com/calculators/prepayment/
 
 Loan Prepayment Calculator: What one extra payment a month does to the interest and the finish date. Formula shown, currency picker, nothing stored.
 
@@ -2212,7 +2212,7 @@ Write to the desk
 
 ## Retirement Corpus Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/retirement/
+https://scalaryield.com/calculators/retirement/
 
 Retirement Corpus Calculator: The corpus you need, and the monthly SIP that builds it. Formula shown, currency picker, nothing stored.
 
@@ -2340,7 +2340,7 @@ Write to the desk
 
 ## Savings Goal Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/savings-goal/
+https://scalaryield.com/calculators/savings-goal/
 
 Savings Goal Calculator: The exact monthly amount that lands a target by a given date. Formula shown, currency picker, nothing stored.
 
@@ -2465,7 +2465,7 @@ Write to the desk
 
 ## SIP Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/sip/
+https://scalaryield.com/calculators/sip/
 
 SIP Calculator: What a fixed monthly investment becomes, and how much of it is growth. Formula shown, currency picker, nothing stored.
 
@@ -2590,7 +2590,7 @@ Write to the desk
 
 ## SWP Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/calculators/swp/
+https://scalaryield.com/calculators/swp/
 
 SWP Calculator: What survives when you withdraw a fixed amount every month. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -2717,7 +2717,7 @@ Write to the desk
 
 ## Equity stocks by country and region | Scalar Yield
 
-https://scalar-yield.pages.dev/categories/equity-stocks-country-and-region/
+https://scalaryield.com/categories/equity-stocks-country-and-region/
 
 Understand stock country classifications, listing venues, revenue exposure and currency risk before comparing equities across regions.
 
@@ -2762,7 +2762,7 @@ By Kushal Kumar Daga. Published 5 November 2026, reviewed 5 November 2026.
 
 ## Commodities | Scalar Yield
 
-https://scalar-yield.pages.dev/commodities/
+https://scalaryield.com/commodities/
 
 Understand commodities with Scalar Yield: a clearer introduction to metals, energy and agriculture, alongside rotating educational financial notes.
 
@@ -2975,7 +2975,7 @@ Open, close, intraday high/low, traded volume, open interest, bid/ask and exchan
 
 ## Contact Us — Scalar Yield
 
-https://scalar-yield.pages.dev/contact/
+https://scalaryield.com/contact/
 
 Contact Scalar Yield and its publisher: questions, corrections, calculator issues, privacy requests and press.
 
@@ -3114,7 +3114,7 @@ Write to the desk
 
 ## Break-Even Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/break-even/
+https://scalaryield.com/corporate-calculators/break-even/
 
 Break-Even Calculator: Units and revenue needed before the business stops losing money. Formula shown, currency picker, nothing stored.
 
@@ -3240,7 +3240,7 @@ Write to the desk
 
 ## Burn Rate & Runway Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/burn-runway/
+https://scalaryield.com/corporate-calculators/burn-runway/
 
 Burn Rate & Runway Calculator: Months of cash left, and the month it reaches zero. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -3365,7 +3365,7 @@ Write to the desk
 
 ## Business Loan EMI Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/business-loan-emi/
+https://scalaryield.com/corporate-calculators/business-loan-emi/
 
 Business Loan EMI Calculator: EMI, interest and the true cost once the processing fee is counted. Formula shown, currency picker, nothing stored.
 
@@ -3492,7 +3492,7 @@ Write to the desk
 
 ## CAGR Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/cagr/
+https://scalaryield.com/corporate-calculators/cagr/
 
 CAGR Calculator: The single annual rate that turns a start value into an end value. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -3617,7 +3617,7 @@ Write to the desk
 
 ## The Formula Shelf — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/formula-shelf/
+https://scalaryield.com/corporate-calculators/formula-shelf/
 
 The Formula Shelf: Every formula on this desk, printed on one page. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -3741,7 +3741,7 @@ Write to the desk
 
 ## For Corporates — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/
+https://scalaryield.com/corporate-calculators/
 
 Twelve free corporate-finance calculators, with the working shown. Twelve desks cover the numbers a business keeps getting asked about: break-even.
 
@@ -4063,7 +4063,7 @@ Write to the desk
 
 ## Inventory & EOQ Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/inventory-eoq/
+https://scalaryield.com/corporate-calculators/inventory-eoq/
 
 Inventory & EOQ Calculator: The order quantity that minimises ordering plus holding cost. Formula shown, currency picker, nothing stored.
 
@@ -4188,7 +4188,7 @@ Write to the desk
 
 ## LTV : CAC Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/ltv-cac/
+https://scalaryield.com/corporate-calculators/ltv-cac/
 
 LTV : CAC Calculator: Whether a customer is worth more than they cost to acquire. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -4310,7 +4310,7 @@ Write to the desk
 
 ## Markup ↔ Margin Converter — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/markup-margin/
+https://scalaryield.com/corporate-calculators/markup-margin/
 
 Markup ↔ Margin Converter: Convert a markup into the margin it actually represents. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -4434,7 +4434,7 @@ Write to the desk
 
 ## NPV, IRR & Payback Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/npv-irr/
+https://scalaryield.com/corporate-calculators/npv-irr/
 
 NPV, IRR & Payback Calculator: Three answers to one capital decision: worth, return and speed. Formula shown, currency picker, nothing stored.
 
@@ -4564,7 +4564,7 @@ Write to the desk
 
 ## Profit & Margin Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/profit-margins/
+https://scalaryield.com/corporate-calculators/profit-margins/
 
 Profit & Margin Calculator: Gross, operating and net margin from one set of numbers. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -4691,7 +4691,7 @@ Write to the desk
 
 ## ROCE, ROE & ROA Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/roce-roe-roa/
+https://scalaryield.com/corporate-calculators/roce-roe-roa/
 
 ROCE, ROE & ROA Calculator: Three lenses on whether the business earns its keep. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -4819,7 +4819,7 @@ Write to the desk
 
 ## Business Valuation Calculator — Scalar Yield
 
-https://scalar-yield.pages.dev/corporate-calculators/valuation/
+https://scalaryield.com/corporate-calculators/valuation/
 
 Business Valuation Calculator: Two defensible methods, priced side by side. Formula shown, currency picker, nothing stored. Education, never advice.
 
@@ -4946,7 +4946,7 @@ Write to the desk
 
 ## Financial Disclaimer — Scalar Yield
 
-https://scalar-yield.pages.dev/disclaimer/
+https://scalaryield.com/disclaimer/
 
 Financial disclaimer for Scalar Yield: education, not advice. Scope, illustrations, risk, sources, corrections, independence and the limits of liability.
 
@@ -5106,7 +5106,7 @@ Write to the desk
 
 ## Editorial Standards & Fact-Checking — Scalar Yield
 
-https://scalar-yield.pages.dev/editorial-standards/
+https://scalaryield.com/editorial-standards/
 
 Scalar Yield editorial standards: the five rules every page passes, who checks each figure, how corrections and dates work, and where automation stops.
 
@@ -5227,7 +5227,7 @@ Version dated 5 November 2026 . This page changes when a practice changes; the c
 
 ## Scalar Yield — money decisions, settled by arithmetic
 
-https://scalar-yield.pages.dev/
+https://scalaryield.com/
 
 Scalar Yield — the complete financial hub: instruments, prices, news and calculators.
 
@@ -5363,7 +5363,7 @@ Write to the desk
 
 ## Instruments — Scalar Yield
 
-https://scalar-yield.pages.dev/instruments/
+https://scalaryield.com/instruments/
 
 One page per instrument at Scalar Yield: the same questions in the same order, so two instruments can be compared without relearning the page.
 
@@ -5482,7 +5482,7 @@ Equity stocks by country and region
 
 ## Money Atlas — 186 economies, 16 measures · Scalar Yield
 
-https://scalar-yield.pages.dev/money-atlas/
+https://scalaryield.com/money-atlas/
 
 The Country Money Atlas at Scalar Yield: 186 economies compared on 16 measures — policy rate, inflation, deposit and lending rates, real return, bond yields.
 
@@ -5620,7 +5620,7 @@ These are historical reference values, not verified current quotes. Annual World
 
 ## RBA raises cash rate to 4.85%: what the decision means
 
-https://scalar-yield.pages.dev/news/2026-11-05/rba-cash-rate-485/
+https://scalaryield.com/news/2026-11-05/rba-cash-rate-485/
 
 The RBA raised its cash rate target on 3 November 2026. The decision, inflation risks and limits of what it means for borrowers and savers.
 
@@ -5665,7 +5665,7 @@ By Kushal Kumar Daga. Published 5 November 2026, reviewed 5 November 2026.
 
 ## Financial news and policy reports · Scalar Yield
 
-https://scalar-yield.pages.dev/news/
+https://scalaryield.com/news/
 
 Source-backed financial news and policy reports, with event dates, publication dates and links to primary documents.
 
@@ -5767,7 +5767,7 @@ Source-backed reports, dated by publication. Coverage is selective, not a comple
 
 ## Privacy Policy — Scalar Yield
 
-https://scalar-yield.pages.dev/privacy/
+https://scalaryield.com/privacy/
 
 Scalar Yield privacy policy: no account, no login, no tracking. What little is logged, why it exists, who processes it, how long it is kept.
 
@@ -5872,7 +5872,7 @@ Material changes to collection, providers or optional tracking require this noti
 
 ## Terms & Conditions — Scalar Yield
 
-https://scalar-yield.pages.dev/terms/
+https://scalaryield.com/terms/
 
 Terms and conditions for Scalar Yield: free to read, licensed not transferred. Acceptable use, intellectual property, calculators.
 
@@ -6015,190 +6015,190 @@ Write to the desk
 
 | Country | Page | Policy rate | Inflation |
 |---|---|---|---|
-| Afghanistan | https://scalar-yield.pages.dev/money-atlas/afghanistan/ | 4.60% | 6.6% |
-| Albania | https://scalar-yield.pages.dev/money-atlas/albania/ | 2.75% | 2.1% |
-| Algeria | https://scalar-yield.pages.dev/money-atlas/algeria/ | 4.60% | 1.4% |
-| Angola | https://scalar-yield.pages.dev/money-atlas/angola/ | 8.38% | 20.2% |
-| Antigua and Barbuda | https://scalar-yield.pages.dev/money-atlas/antigua-and-barbuda/ | 8.38% | 1.4% |
-| Argentina | https://scalar-yield.pages.dev/money-atlas/argentina/ | 35.00% | 219.9% |
-| Armenia | https://scalar-yield.pages.dev/money-atlas/armenia/ | 2.75% | 3.3% |
-| Aruba | https://scalar-yield.pages.dev/money-atlas/aruba/ | 8.38% | 4.3% |
-| Australia | https://scalar-yield.pages.dev/money-atlas/australia/ | 4.85% | 2.9% |
-| Austria | https://scalar-yield.pages.dev/money-atlas/austria/ | 2.50% | 3.5% |
-| Azerbaijan | https://scalar-yield.pages.dev/money-atlas/azerbaijan/ | 2.75% | 5.6% |
-| Bahrain | https://scalar-yield.pages.dev/money-atlas/bahrain/ | 4.75% | 0.1% |
-| Bangladesh | https://scalar-yield.pages.dev/money-atlas/bangladesh/ | 10.00% | 8.8% |
-| Barbados | https://scalar-yield.pages.dev/money-atlas/barbados/ | 8.38% | 0.8% |
-| Belarus | https://scalar-yield.pages.dev/money-atlas/belarus/ | 2.75% | 6.6% |
-| Belgium | https://scalar-yield.pages.dev/money-atlas/belgium/ | 2.50% | 2.5% |
-| Belize | https://scalar-yield.pages.dev/money-atlas/belize/ | 8.38% | 1.1% |
-| Benin | https://scalar-yield.pages.dev/money-atlas/benin/ | 3.50% | 1.1% |
-| Bhutan | https://scalar-yield.pages.dev/money-atlas/bhutan/ | 6.75% | 3.6% |
-| Bolivia | https://scalar-yield.pages.dev/money-atlas/bolivia/ | 8.38% | 19.5% |
-| Bosnia and Herzegovina | https://scalar-yield.pages.dev/money-atlas/bosnia-and-herzegovina/ | 2.75% | 4.0% |
-| Botswana | https://scalar-yield.pages.dev/money-atlas/botswana/ | 5.50% | 2.7% |
-| Brazil | https://scalar-yield.pages.dev/money-atlas/brazil/ | 13.75% | 4.6% |
-| Brunei Darussalam | https://scalar-yield.pages.dev/money-atlas/brunei/ | 3.00% | 0.3% |
-| Bulgaria | https://scalar-yield.pages.dev/money-atlas/bulgaria/ | 2.50% | 4.6% |
-| Burkina Faso | https://scalar-yield.pages.dev/money-atlas/burkina-faso/ | 3.50% | 0.6% |
-| Burundi | https://scalar-yield.pages.dev/money-atlas/burundi/ | 8.38% | 34.1% |
-| Cabo Verde | https://scalar-yield.pages.dev/money-atlas/cabo-verde/ | 8.38% | 2.3% |
-| Cambodia | https://scalar-yield.pages.dev/money-atlas/cambodia/ | 3.00% | 2.4% |
-| Cameroon | https://scalar-yield.pages.dev/money-atlas/cameroon/ | 4.50% | 3.4% |
-| Canada | https://scalar-yield.pages.dev/money-atlas/canada/ | 2.50% | 2.1% |
-| Central African Republic | https://scalar-yield.pages.dev/money-atlas/central-african-republic/ | 4.50% | 1.0% |
-| Chad | https://scalar-yield.pages.dev/money-atlas/chad/ | 4.50% | 3.9% |
-| Chile | https://scalar-yield.pages.dev/money-atlas/chile/ | 4.75% | 4.2% |
-| China | https://scalar-yield.pages.dev/money-atlas/china/ | 3.00% | 0.7% |
-| Colombia | https://scalar-yield.pages.dev/money-atlas/colombia/ | 9.25% | 5.1% |
-| Comoros | https://scalar-yield.pages.dev/money-atlas/comoros/ | 8.38% | 3.2% |
-| Costa Rica | https://scalar-yield.pages.dev/money-atlas/costa-rica/ | 8.38% | 0.1% |
-| Cote d'Ivoire | https://scalar-yield.pages.dev/money-atlas/cote-divoire/ | 3.50% | 0.1% |
-| Croatia | https://scalar-yield.pages.dev/money-atlas/croatia/ | 2.50% | 3.7% |
-| Curacao | https://scalar-yield.pages.dev/money-atlas/curacao/ | 8.38% | 2.6% |
-| Cyprus | https://scalar-yield.pages.dev/money-atlas/cyprus/ | 2.50% | 0.1% |
-| Czechia | https://scalar-yield.pages.dev/money-atlas/czechia/ | 3.50% | 2.5% |
-| Denmark | https://scalar-yield.pages.dev/money-atlas/denmark/ | 1.60% | 1.9% |
-| Every country in the Money Atlas | https://scalar-yield.pages.dev/money-atlas/directory/ | — | — |
-| Djibouti | https://scalar-yield.pages.dev/money-atlas/djibouti/ | 4.60% | 0.3% |
-| Dominica | https://scalar-yield.pages.dev/money-atlas/dominica/ | 8.38% | 2.5% |
-| Dominican Republic | https://scalar-yield.pages.dev/money-atlas/dominican-republic/ | 8.38% | 3.9% |
-| DR Congo | https://scalar-yield.pages.dev/money-atlas/dr-congo/ | 8.38% | 3.5% |
-| Ecuador | https://scalar-yield.pages.dev/money-atlas/ecuador/ | 4.00% | 0.7% |
-| Egypt | https://scalar-yield.pages.dev/money-atlas/egypt/ | 21.50% | 14.1% |
-| El Salvador | https://scalar-yield.pages.dev/money-atlas/el-salvador/ | 4.00% | 0.3% |
-| Equatorial Guinea | https://scalar-yield.pages.dev/money-atlas/equatorial-guinea/ | 4.50% | 2.9% |
-| Estonia | https://scalar-yield.pages.dev/money-atlas/estonia/ | 2.50% | 4.8% |
-| Eswatini | https://scalar-yield.pages.dev/money-atlas/eswatini/ | 8.38% | 2.6% |
-| Ethiopia | https://scalar-yield.pages.dev/money-atlas/ethiopia/ | 8.38% | 13.2% |
-| Fiji | https://scalar-yield.pages.dev/money-atlas/fiji/ | 3.00% | 1.4% |
-| Finland | https://scalar-yield.pages.dev/money-atlas/finland/ | 2.50% | 0.3% |
-| France | https://scalar-yield.pages.dev/money-atlas/france/ | 2.50% | 3.4% |
-| Gabon | https://scalar-yield.pages.dev/money-atlas/gabon/ | 4.50% | 1.8% |
-| Georgia | https://scalar-yield.pages.dev/money-atlas/georgia/ | 2.75% | 3.9% |
-| Germany | https://scalar-yield.pages.dev/money-atlas/germany/ | 2.50% | 2.8% |
-| Ghana | https://scalar-yield.pages.dev/money-atlas/ghana/ | 8.38% | 14.2% |
-| Greece | https://scalar-yield.pages.dev/money-atlas/greece/ | 2.50% | 2.5% |
-| Grenada | https://scalar-yield.pages.dev/money-atlas/grenada/ | 8.38% | 0.6% |
-| Guatemala | https://scalar-yield.pages.dev/money-atlas/guatemala/ | 8.38% | 1.5% |
-| Guinea-Bissau | https://scalar-yield.pages.dev/money-atlas/guinea-bissau/ | 3.50% | 0.9% |
-| Guinea | https://scalar-yield.pages.dev/money-atlas/guinea/ | 8.38% | 3.6% |
-| Guyana | https://scalar-yield.pages.dev/money-atlas/guyana/ | 8.38% | 3.3% |
-| Haiti | https://scalar-yield.pages.dev/money-atlas/haiti/ | 8.38% | 28.6% |
-| Honduras | https://scalar-yield.pages.dev/money-atlas/honduras/ | 8.38% | 4.6% |
-| Hong Kong | https://scalar-yield.pages.dev/money-atlas/hong-kong/ | 4.25% | 1.4% |
-| Hungary | https://scalar-yield.pages.dev/money-atlas/hungary/ | 6.50% | 4.4% |
-| Iceland | https://scalar-yield.pages.dev/money-atlas/iceland/ | 8.00% | 4.1% |
-| India | https://scalar-yield.pages.dev/money-atlas/india/ | 5.50% | 6.1% |
-| Indonesia | https://scalar-yield.pages.dev/money-atlas/indonesia/ | 5.75% | 1.9% |
-| Iran | https://scalar-yield.pages.dev/money-atlas/iran/ | 4.60% | 42.2% |
-| Iraq | https://scalar-yield.pages.dev/money-atlas/iraq/ | 4.60% | 0.3% |
-| Ireland | https://scalar-yield.pages.dev/money-atlas/ireland/ | 2.50% | 2.2% |
-| Israel | https://scalar-yield.pages.dev/money-atlas/israel/ | 4.50% | 3.0% |
-| Italy | https://scalar-yield.pages.dev/money-atlas/italy/ | 2.50% | 5.5% |
-| Jamaica | https://scalar-yield.pages.dev/money-atlas/jamaica/ | 8.38% | 4.0% |
-| Japan | https://scalar-yield.pages.dev/money-atlas/japan/ | 1.25% | 2.5% |
-| Jordan | https://scalar-yield.pages.dev/money-atlas/jordan/ | 6.00% | 1.8% |
-| Kazakhstan | https://scalar-yield.pages.dev/money-atlas/kazakhstan/ | 15.75% | 11.4% |
-| Kenya | https://scalar-yield.pages.dev/money-atlas/kenya/ | 9.75% | 4.1% |
-| Kiribati | https://scalar-yield.pages.dev/money-atlas/kiribati/ | 3.00% | 6.5% |
-| Kosovo | https://scalar-yield.pages.dev/money-atlas/kosovo/ | 2.75% | 3.9% |
-| Kuwait | https://scalar-yield.pages.dev/money-atlas/kuwait/ | 3.50% | 2.4% |
-| Kyrgyzstan | https://scalar-yield.pages.dev/money-atlas/kyrgyzstan/ | 2.75% | 8.2% |
-| Laos | https://scalar-yield.pages.dev/money-atlas/laos/ | 3.00% | 7.7% |
-| Latvia | https://scalar-yield.pages.dev/money-atlas/latvia/ | 2.50% | 3.7% |
-| Lebanon | https://scalar-yield.pages.dev/money-atlas/lebanon/ | 4.60% | 14.6% |
-| Lesotho | https://scalar-yield.pages.dev/money-atlas/lesotho/ | 8.38% | 4.3% |
-| Liberia | https://scalar-yield.pages.dev/money-atlas/liberia/ | 8.38% | 8.3% |
-| Libya | https://scalar-yield.pages.dev/money-atlas/libya/ | 4.60% | 1.8% |
-| Lithuania | https://scalar-yield.pages.dev/money-atlas/lithuania/ | 2.50% | 3.8% |
-| Luxembourg | https://scalar-yield.pages.dev/money-atlas/luxembourg/ | 2.50% | 2.3% |
-| Macao | https://scalar-yield.pages.dev/money-atlas/macao/ | 4.25% | 0.3% |
-| Madagascar | https://scalar-yield.pages.dev/money-atlas/madagascar/ | 8.38% | 8.1% |
-| Malawi | https://scalar-yield.pages.dev/money-atlas/malawi/ | 8.38% | 28.4% |
-| Malaysia | https://scalar-yield.pages.dev/money-atlas/malaysia/ | 2.75% | 1.4% |
-| Maldives | https://scalar-yield.pages.dev/money-atlas/maldives/ | 6.75% | 4.0% |
-| Mali | https://scalar-yield.pages.dev/money-atlas/mali/ | 3.50% | 3.3% |
-| Malta | https://scalar-yield.pages.dev/money-atlas/malta/ | 2.50% | 2.4% |
-| Mauritania | https://scalar-yield.pages.dev/money-atlas/mauritania/ | 8.38% | 1.5% |
-| Mauritius | https://scalar-yield.pages.dev/money-atlas/mauritius/ | 5.00% | 3.7% |
-| Mexico | https://scalar-yield.pages.dev/money-atlas/mexico/ | 6.50% | 3.8% |
-| Micronesia | https://scalar-yield.pages.dev/money-atlas/micronesia/ | 4.00% | 5.4% |
-| Moldova | https://scalar-yield.pages.dev/money-atlas/moldova/ | 2.75% | 7.8% |
-| Mongolia | https://scalar-yield.pages.dev/money-atlas/mongolia/ | 3.00% | 8.6% |
-| Montenegro | https://scalar-yield.pages.dev/money-atlas/montenegro/ | 2.75% | 3.9% |
-| Morocco | https://scalar-yield.pages.dev/money-atlas/morocco/ | 2.25% | 0.7% |
-| Mozambique | https://scalar-yield.pages.dev/money-atlas/mozambique/ | 8.38% | 4.4% |
-| Myanmar | https://scalar-yield.pages.dev/money-atlas/myanmar/ | 3.00% | 8.8% |
-| Namibia | https://scalar-yield.pages.dev/money-atlas/namibia/ | 7.00% | 3.5% |
-| Nepal | https://scalar-yield.pages.dev/money-atlas/nepal/ | 5.00% | 2.7% |
-| Netherlands | https://scalar-yield.pages.dev/money-atlas/netherlands/ | 2.50% | 3.2% |
-| New Zealand | https://scalar-yield.pages.dev/money-atlas/new-zealand/ | 3.00% | 2.8% |
-| Nicaragua | https://scalar-yield.pages.dev/money-atlas/nicaragua/ | 8.38% | 2.1% |
-| Niger | https://scalar-yield.pages.dev/money-atlas/niger/ | 3.50% | 4.5% |
-| Nigeria | https://scalar-yield.pages.dev/money-atlas/nigeria/ | 27.50% | 23.0% |
-| North Macedonia | https://scalar-yield.pages.dev/money-atlas/north-macedonia/ | 4.25% | 4.1% |
-| Norway | https://scalar-yield.pages.dev/money-atlas/norway/ | 4.25% | 3.0% |
-| Oman | https://scalar-yield.pages.dev/money-atlas/oman/ | 4.50% | 1.0% |
-| Pakistan | https://scalar-yield.pages.dev/money-atlas/pakistan/ | 11.00% | 3.5% |
-| Palau | https://scalar-yield.pages.dev/money-atlas/palau/ | 4.00% | 0.4% |
-| Palestine | https://scalar-yield.pages.dev/money-atlas/palestine/ | 4.60% | 9.8% |
-| Panama | https://scalar-yield.pages.dev/money-atlas/panama/ | 4.00% | 0.2% |
-| Papua New Guinea | https://scalar-yield.pages.dev/money-atlas/papua-new-guinea/ | 3.00% | 4.4% |
-| Paraguay | https://scalar-yield.pages.dev/money-atlas/paraguay/ | 8.38% | 4.0% |
-| Peru | https://scalar-yield.pages.dev/money-atlas/peru/ | 4.25% | 1.5% |
-| Philippines | https://scalar-yield.pages.dev/money-atlas/philippines/ | 5.25% | 1.7% |
-| Poland | https://scalar-yield.pages.dev/money-atlas/poland/ | 4.75% | 3.8% |
-| Portugal | https://scalar-yield.pages.dev/money-atlas/portugal/ | 2.50% | 2.3% |
-| Qatar | https://scalar-yield.pages.dev/money-atlas/qatar/ | 4.60% | 1.3% |
-| Republic of the Congo | https://scalar-yield.pages.dev/money-atlas/republic-of-the-congo/ | 4.50% | 2.4% |
-| Romania | https://scalar-yield.pages.dev/money-atlas/romania/ | 6.50% | 7.2% |
-| Russia | https://scalar-yield.pages.dev/money-atlas/russia/ | 14.00% | 6.9% |
-| Rwanda | https://scalar-yield.pages.dev/money-atlas/rwanda/ | 8.38% | 5.9% |
-| Saint Kitts and Nevis | https://scalar-yield.pages.dev/money-atlas/saint-kitts-and-nevis/ | 8.38% | 3.6% |
-| Saint Lucia | https://scalar-yield.pages.dev/money-atlas/saint-lucia/ | 8.38% | 2.0% |
-| Saint Vincent and the Grenadines | https://scalar-yield.pages.dev/money-atlas/saint-vincent-and-the-grenadines/ | 8.38% | 0.8% |
-| Samoa | https://scalar-yield.pages.dev/money-atlas/samoa/ | 3.00% | 2.2% |
-| San Marino | https://scalar-yield.pages.dev/money-atlas/san-marino/ | 2.75% | 2.3% |
-| Sao Tome and Principe | https://scalar-yield.pages.dev/money-atlas/sao-tome-and-principe/ | 8.38% | 11.0% |
-| Saudi Arabia | https://scalar-yield.pages.dev/money-atlas/saudi-arabia/ | 5.00% | 2.0% |
-| Senegal | https://scalar-yield.pages.dev/money-atlas/senegal/ | 3.50% | 1.5% |
-| Serbia | https://scalar-yield.pages.dev/money-atlas/serbia/ | 5.75% | 3.9% |
-| Seychelles | https://scalar-yield.pages.dev/money-atlas/seychelles/ | 8.38% | 0.3% |
-| Sierra Leone | https://scalar-yield.pages.dev/money-atlas/sierra-leone/ | 8.38% | 7.5% |
-| Singapore | https://scalar-yield.pages.dev/money-atlas/singapore/ | 2.00% | 0.9% |
-| Slovakia | https://scalar-yield.pages.dev/money-atlas/slovakia/ | 2.50% | 4.0% |
-| Slovenia | https://scalar-yield.pages.dev/money-atlas/slovenia/ | 2.50% | 2.4% |
-| Solomon Islands | https://scalar-yield.pages.dev/money-atlas/solomon-islands/ | 3.00% | 3.4% |
-| South Africa | https://scalar-yield.pages.dev/money-atlas/south-africa/ | 7.00% | 3.2% |
-| South Korea | https://scalar-yield.pages.dev/money-atlas/south-korea/ | 2.50% | 2.1% |
-| South Sudan | https://scalar-yield.pages.dev/money-atlas/south-sudan/ | 8.38% | 91.4% |
-| Spain | https://scalar-yield.pages.dev/money-atlas/spain/ | 2.50% | 2.7% |
-| Sri Lanka | https://scalar-yield.pages.dev/money-atlas/sri-lanka/ | 8.00% | 4.8% |
-| Sudan | https://scalar-yield.pages.dev/money-atlas/sudan/ | 8.38% | 138.8% |
-| Suriname | https://scalar-yield.pages.dev/money-atlas/suriname/ | 8.38% | 9.2% |
-| Sweden | https://scalar-yield.pages.dev/money-atlas/sweden/ | 1.75% | 0.7% |
-| Switzerland | https://scalar-yield.pages.dev/money-atlas/switzerland/ | 0.00% | 0.2% |
-| Syria | https://scalar-yield.pages.dev/money-atlas/syria/ | 4.60% | 13.4% |
-| Tajikistan | https://scalar-yield.pages.dev/money-atlas/tajikistan/ | 2.75% | 3.4% |
-| Tanzania | https://scalar-yield.pages.dev/money-atlas/tanzania/ | 8.38% | 3.3% |
-| Thailand | https://scalar-yield.pages.dev/money-atlas/thailand/ | 1.50% | 0.1% |
-| The Bahamas | https://scalar-yield.pages.dev/money-atlas/the-bahamas/ | 8.38% | 1.1% |
-| The Gambia | https://scalar-yield.pages.dev/money-atlas/the-gambia/ | 8.38% | 11.6% |
-| Timor-Leste | https://scalar-yield.pages.dev/money-atlas/timor-leste/ | 4.00% | 0.4% |
-| Togo | https://scalar-yield.pages.dev/money-atlas/togo/ | 3.50% | 0.4% |
-| Tonga | https://scalar-yield.pages.dev/money-atlas/tonga/ | 3.00% | 5.6% |
-| Trinidad and Tobago | https://scalar-yield.pages.dev/money-atlas/trinidad-and-tobago/ | 8.38% | 1.0% |
-| Tunisia | https://scalar-yield.pages.dev/money-atlas/tunisia/ | 4.60% | 5.2% |
-| Turkiye | https://scalar-yield.pages.dev/money-atlas/turkiye/ | 39.50% | 34.9% |
-| Uganda | https://scalar-yield.pages.dev/money-atlas/uganda/ | 12.00% | 3.6% |
-| Ukraine | https://scalar-yield.pages.dev/money-atlas/ukraine/ | 15.50% | 12.7% |
-| United Arab Emirates | https://scalar-yield.pages.dev/money-atlas/united-arab-emirates/ | 4.40% | 1.3% |
-| United Kingdom | https://scalar-yield.pages.dev/money-atlas/united-kingdom/ | 4.00% | 3.6% |
-| United States | https://scalar-yield.pages.dev/money-atlas/united-states/ | — | 3.7% |
-| Uruguay | https://scalar-yield.pages.dev/money-atlas/uruguay/ | 8.38% | 4.7% |
-| Uzbekistan | https://scalar-yield.pages.dev/money-atlas/uzbekistan/ | 2.75% | 8.8% |
-| Vanuatu | https://scalar-yield.pages.dev/money-atlas/vanuatu/ | 3.00% | 0.7% |
-| Vietnam | https://scalar-yield.pages.dev/money-atlas/vietnam/ | 4.50% | 3.3% |
-| Zambia | https://scalar-yield.pages.dev/money-atlas/zambia/ | 10.75% | 13.9% |
-| Zimbabwe | https://scalar-yield.pages.dev/money-atlas/zimbabwe/ | 4.00% | 104.7% |
+| Afghanistan | https://scalaryield.com/money-atlas/afghanistan/ | 4.60% | 6.6% |
+| Albania | https://scalaryield.com/money-atlas/albania/ | 2.75% | 2.1% |
+| Algeria | https://scalaryield.com/money-atlas/algeria/ | 4.60% | 1.4% |
+| Angola | https://scalaryield.com/money-atlas/angola/ | 8.38% | 20.2% |
+| Antigua and Barbuda | https://scalaryield.com/money-atlas/antigua-and-barbuda/ | 8.38% | 1.4% |
+| Argentina | https://scalaryield.com/money-atlas/argentina/ | 35.00% | 219.9% |
+| Armenia | https://scalaryield.com/money-atlas/armenia/ | 2.75% | 3.3% |
+| Aruba | https://scalaryield.com/money-atlas/aruba/ | 8.38% | 4.3% |
+| Australia | https://scalaryield.com/money-atlas/australia/ | 4.85% | 2.9% |
+| Austria | https://scalaryield.com/money-atlas/austria/ | 2.50% | 3.5% |
+| Azerbaijan | https://scalaryield.com/money-atlas/azerbaijan/ | 2.75% | 5.6% |
+| Bahrain | https://scalaryield.com/money-atlas/bahrain/ | 4.75% | 0.1% |
+| Bangladesh | https://scalaryield.com/money-atlas/bangladesh/ | 10.00% | 8.8% |
+| Barbados | https://scalaryield.com/money-atlas/barbados/ | 8.38% | 0.8% |
+| Belarus | https://scalaryield.com/money-atlas/belarus/ | 2.75% | 6.6% |
+| Belgium | https://scalaryield.com/money-atlas/belgium/ | 2.50% | 2.5% |
+| Belize | https://scalaryield.com/money-atlas/belize/ | 8.38% | 1.1% |
+| Benin | https://scalaryield.com/money-atlas/benin/ | 3.50% | 1.1% |
+| Bhutan | https://scalaryield.com/money-atlas/bhutan/ | 6.75% | 3.6% |
+| Bolivia | https://scalaryield.com/money-atlas/bolivia/ | 8.38% | 19.5% |
+| Bosnia and Herzegovina | https://scalaryield.com/money-atlas/bosnia-and-herzegovina/ | 2.75% | 4.0% |
+| Botswana | https://scalaryield.com/money-atlas/botswana/ | 5.50% | 2.7% |
+| Brazil | https://scalaryield.com/money-atlas/brazil/ | 13.75% | 4.6% |
+| Brunei Darussalam | https://scalaryield.com/money-atlas/brunei/ | 3.00% | 0.3% |
+| Bulgaria | https://scalaryield.com/money-atlas/bulgaria/ | 2.50% | 4.6% |
+| Burkina Faso | https://scalaryield.com/money-atlas/burkina-faso/ | 3.50% | 0.6% |
+| Burundi | https://scalaryield.com/money-atlas/burundi/ | 8.38% | 34.1% |
+| Cabo Verde | https://scalaryield.com/money-atlas/cabo-verde/ | 8.38% | 2.3% |
+| Cambodia | https://scalaryield.com/money-atlas/cambodia/ | 3.00% | 2.4% |
+| Cameroon | https://scalaryield.com/money-atlas/cameroon/ | 4.50% | 3.4% |
+| Canada | https://scalaryield.com/money-atlas/canada/ | 2.50% | 2.1% |
+| Central African Republic | https://scalaryield.com/money-atlas/central-african-republic/ | 4.50% | 1.0% |
+| Chad | https://scalaryield.com/money-atlas/chad/ | 4.50% | 3.9% |
+| Chile | https://scalaryield.com/money-atlas/chile/ | 4.75% | 4.2% |
+| China | https://scalaryield.com/money-atlas/china/ | 3.00% | 0.7% |
+| Colombia | https://scalaryield.com/money-atlas/colombia/ | 9.25% | 5.1% |
+| Comoros | https://scalaryield.com/money-atlas/comoros/ | 8.38% | 3.2% |
+| Costa Rica | https://scalaryield.com/money-atlas/costa-rica/ | 8.38% | 0.1% |
+| Cote d'Ivoire | https://scalaryield.com/money-atlas/cote-divoire/ | 3.50% | 0.1% |
+| Croatia | https://scalaryield.com/money-atlas/croatia/ | 2.50% | 3.7% |
+| Curacao | https://scalaryield.com/money-atlas/curacao/ | 8.38% | 2.6% |
+| Cyprus | https://scalaryield.com/money-atlas/cyprus/ | 2.50% | 0.1% |
+| Czechia | https://scalaryield.com/money-atlas/czechia/ | 3.50% | 2.5% |
+| Denmark | https://scalaryield.com/money-atlas/denmark/ | 1.60% | 1.9% |
+| Every country in the Money Atlas | https://scalaryield.com/money-atlas/directory/ | — | — |
+| Djibouti | https://scalaryield.com/money-atlas/djibouti/ | 4.60% | 0.3% |
+| Dominica | https://scalaryield.com/money-atlas/dominica/ | 8.38% | 2.5% |
+| Dominican Republic | https://scalaryield.com/money-atlas/dominican-republic/ | 8.38% | 3.9% |
+| DR Congo | https://scalaryield.com/money-atlas/dr-congo/ | 8.38% | 3.5% |
+| Ecuador | https://scalaryield.com/money-atlas/ecuador/ | 4.00% | 0.7% |
+| Egypt | https://scalaryield.com/money-atlas/egypt/ | 21.50% | 14.1% |
+| El Salvador | https://scalaryield.com/money-atlas/el-salvador/ | 4.00% | 0.3% |
+| Equatorial Guinea | https://scalaryield.com/money-atlas/equatorial-guinea/ | 4.50% | 2.9% |
+| Estonia | https://scalaryield.com/money-atlas/estonia/ | 2.50% | 4.8% |
+| Eswatini | https://scalaryield.com/money-atlas/eswatini/ | 8.38% | 2.6% |
+| Ethiopia | https://scalaryield.com/money-atlas/ethiopia/ | 8.38% | 13.2% |
+| Fiji | https://scalaryield.com/money-atlas/fiji/ | 3.00% | 1.4% |
+| Finland | https://scalaryield.com/money-atlas/finland/ | 2.50% | 0.3% |
+| France | https://scalaryield.com/money-atlas/france/ | 2.50% | 3.4% |
+| Gabon | https://scalaryield.com/money-atlas/gabon/ | 4.50% | 1.8% |
+| Georgia | https://scalaryield.com/money-atlas/georgia/ | 2.75% | 3.9% |
+| Germany | https://scalaryield.com/money-atlas/germany/ | 2.50% | 2.8% |
+| Ghana | https://scalaryield.com/money-atlas/ghana/ | 8.38% | 14.2% |
+| Greece | https://scalaryield.com/money-atlas/greece/ | 2.50% | 2.5% |
+| Grenada | https://scalaryield.com/money-atlas/grenada/ | 8.38% | 0.6% |
+| Guatemala | https://scalaryield.com/money-atlas/guatemala/ | 8.38% | 1.5% |
+| Guinea-Bissau | https://scalaryield.com/money-atlas/guinea-bissau/ | 3.50% | 0.9% |
+| Guinea | https://scalaryield.com/money-atlas/guinea/ | 8.38% | 3.6% |
+| Guyana | https://scalaryield.com/money-atlas/guyana/ | 8.38% | 3.3% |
+| Haiti | https://scalaryield.com/money-atlas/haiti/ | 8.38% | 28.6% |
+| Honduras | https://scalaryield.com/money-atlas/honduras/ | 8.38% | 4.6% |
+| Hong Kong | https://scalaryield.com/money-atlas/hong-kong/ | 4.25% | 1.4% |
+| Hungary | https://scalaryield.com/money-atlas/hungary/ | 6.50% | 4.4% |
+| Iceland | https://scalaryield.com/money-atlas/iceland/ | 8.00% | 4.1% |
+| India | https://scalaryield.com/money-atlas/india/ | 5.50% | 6.1% |
+| Indonesia | https://scalaryield.com/money-atlas/indonesia/ | 5.75% | 1.9% |
+| Iran | https://scalaryield.com/money-atlas/iran/ | 4.60% | 42.2% |
+| Iraq | https://scalaryield.com/money-atlas/iraq/ | 4.60% | 0.3% |
+| Ireland | https://scalaryield.com/money-atlas/ireland/ | 2.50% | 2.2% |
+| Israel | https://scalaryield.com/money-atlas/israel/ | 4.50% | 3.0% |
+| Italy | https://scalaryield.com/money-atlas/italy/ | 2.50% | 5.5% |
+| Jamaica | https://scalaryield.com/money-atlas/jamaica/ | 8.38% | 4.0% |
+| Japan | https://scalaryield.com/money-atlas/japan/ | 1.25% | 2.5% |
+| Jordan | https://scalaryield.com/money-atlas/jordan/ | 6.00% | 1.8% |
+| Kazakhstan | https://scalaryield.com/money-atlas/kazakhstan/ | 15.75% | 11.4% |
+| Kenya | https://scalaryield.com/money-atlas/kenya/ | 9.75% | 4.1% |
+| Kiribati | https://scalaryield.com/money-atlas/kiribati/ | 3.00% | 6.5% |
+| Kosovo | https://scalaryield.com/money-atlas/kosovo/ | 2.75% | 3.9% |
+| Kuwait | https://scalaryield.com/money-atlas/kuwait/ | 3.50% | 2.4% |
+| Kyrgyzstan | https://scalaryield.com/money-atlas/kyrgyzstan/ | 2.75% | 8.2% |
+| Laos | https://scalaryield.com/money-atlas/laos/ | 3.00% | 7.7% |
+| Latvia | https://scalaryield.com/money-atlas/latvia/ | 2.50% | 3.7% |
+| Lebanon | https://scalaryield.com/money-atlas/lebanon/ | 4.60% | 14.6% |
+| Lesotho | https://scalaryield.com/money-atlas/lesotho/ | 8.38% | 4.3% |
+| Liberia | https://scalaryield.com/money-atlas/liberia/ | 8.38% | 8.3% |
+| Libya | https://scalaryield.com/money-atlas/libya/ | 4.60% | 1.8% |
+| Lithuania | https://scalaryield.com/money-atlas/lithuania/ | 2.50% | 3.8% |
+| Luxembourg | https://scalaryield.com/money-atlas/luxembourg/ | 2.50% | 2.3% |
+| Macao | https://scalaryield.com/money-atlas/macao/ | 4.25% | 0.3% |
+| Madagascar | https://scalaryield.com/money-atlas/madagascar/ | 8.38% | 8.1% |
+| Malawi | https://scalaryield.com/money-atlas/malawi/ | 8.38% | 28.4% |
+| Malaysia | https://scalaryield.com/money-atlas/malaysia/ | 2.75% | 1.4% |
+| Maldives | https://scalaryield.com/money-atlas/maldives/ | 6.75% | 4.0% |
+| Mali | https://scalaryield.com/money-atlas/mali/ | 3.50% | 3.3% |
+| Malta | https://scalaryield.com/money-atlas/malta/ | 2.50% | 2.4% |
+| Mauritania | https://scalaryield.com/money-atlas/mauritania/ | 8.38% | 1.5% |
+| Mauritius | https://scalaryield.com/money-atlas/mauritius/ | 5.00% | 3.7% |
+| Mexico | https://scalaryield.com/money-atlas/mexico/ | 6.50% | 3.8% |
+| Micronesia | https://scalaryield.com/money-atlas/micronesia/ | 4.00% | 5.4% |
+| Moldova | https://scalaryield.com/money-atlas/moldova/ | 2.75% | 7.8% |
+| Mongolia | https://scalaryield.com/money-atlas/mongolia/ | 3.00% | 8.6% |
+| Montenegro | https://scalaryield.com/money-atlas/montenegro/ | 2.75% | 3.9% |
+| Morocco | https://scalaryield.com/money-atlas/morocco/ | 2.25% | 0.7% |
+| Mozambique | https://scalaryield.com/money-atlas/mozambique/ | 8.38% | 4.4% |
+| Myanmar | https://scalaryield.com/money-atlas/myanmar/ | 3.00% | 8.8% |
+| Namibia | https://scalaryield.com/money-atlas/namibia/ | 7.00% | 3.5% |
+| Nepal | https://scalaryield.com/money-atlas/nepal/ | 5.00% | 2.7% |
+| Netherlands | https://scalaryield.com/money-atlas/netherlands/ | 2.50% | 3.2% |
+| New Zealand | https://scalaryield.com/money-atlas/new-zealand/ | 3.00% | 2.8% |
+| Nicaragua | https://scalaryield.com/money-atlas/nicaragua/ | 8.38% | 2.1% |
+| Niger | https://scalaryield.com/money-atlas/niger/ | 3.50% | 4.5% |
+| Nigeria | https://scalaryield.com/money-atlas/nigeria/ | 27.50% | 23.0% |
+| North Macedonia | https://scalaryield.com/money-atlas/north-macedonia/ | 4.25% | 4.1% |
+| Norway | https://scalaryield.com/money-atlas/norway/ | 4.25% | 3.0% |
+| Oman | https://scalaryield.com/money-atlas/oman/ | 4.50% | 1.0% |
+| Pakistan | https://scalaryield.com/money-atlas/pakistan/ | 11.00% | 3.5% |
+| Palau | https://scalaryield.com/money-atlas/palau/ | 4.00% | 0.4% |
+| Palestine | https://scalaryield.com/money-atlas/palestine/ | 4.60% | 9.8% |
+| Panama | https://scalaryield.com/money-atlas/panama/ | 4.00% | 0.2% |
+| Papua New Guinea | https://scalaryield.com/money-atlas/papua-new-guinea/ | 3.00% | 4.4% |
+| Paraguay | https://scalaryield.com/money-atlas/paraguay/ | 8.38% | 4.0% |
+| Peru | https://scalaryield.com/money-atlas/peru/ | 4.25% | 1.5% |
+| Philippines | https://scalaryield.com/money-atlas/philippines/ | 5.25% | 1.7% |
+| Poland | https://scalaryield.com/money-atlas/poland/ | 4.75% | 3.8% |
+| Portugal | https://scalaryield.com/money-atlas/portugal/ | 2.50% | 2.3% |
+| Qatar | https://scalaryield.com/money-atlas/qatar/ | 4.60% | 1.3% |
+| Republic of the Congo | https://scalaryield.com/money-atlas/republic-of-the-congo/ | 4.50% | 2.4% |
+| Romania | https://scalaryield.com/money-atlas/romania/ | 6.50% | 7.2% |
+| Russia | https://scalaryield.com/money-atlas/russia/ | 14.00% | 6.9% |
+| Rwanda | https://scalaryield.com/money-atlas/rwanda/ | 8.38% | 5.9% |
+| Saint Kitts and Nevis | https://scalaryield.com/money-atlas/saint-kitts-and-nevis/ | 8.38% | 3.6% |
+| Saint Lucia | https://scalaryield.com/money-atlas/saint-lucia/ | 8.38% | 2.0% |
+| Saint Vincent and the Grenadines | https://scalaryield.com/money-atlas/saint-vincent-and-the-grenadines/ | 8.38% | 0.8% |
+| Samoa | https://scalaryield.com/money-atlas/samoa/ | 3.00% | 2.2% |
+| San Marino | https://scalaryield.com/money-atlas/san-marino/ | 2.75% | 2.3% |
+| Sao Tome and Principe | https://scalaryield.com/money-atlas/sao-tome-and-principe/ | 8.38% | 11.0% |
+| Saudi Arabia | https://scalaryield.com/money-atlas/saudi-arabia/ | 5.00% | 2.0% |
+| Senegal | https://scalaryield.com/money-atlas/senegal/ | 3.50% | 1.5% |
+| Serbia | https://scalaryield.com/money-atlas/serbia/ | 5.75% | 3.9% |
+| Seychelles | https://scalaryield.com/money-atlas/seychelles/ | 8.38% | 0.3% |
+| Sierra Leone | https://scalaryield.com/money-atlas/sierra-leone/ | 8.38% | 7.5% |
+| Singapore | https://scalaryield.com/money-atlas/singapore/ | 2.00% | 0.9% |
+| Slovakia | https://scalaryield.com/money-atlas/slovakia/ | 2.50% | 4.0% |
+| Slovenia | https://scalaryield.com/money-atlas/slovenia/ | 2.50% | 2.4% |
+| Solomon Islands | https://scalaryield.com/money-atlas/solomon-islands/ | 3.00% | 3.4% |
+| South Africa | https://scalaryield.com/money-atlas/south-africa/ | 7.00% | 3.2% |
+| South Korea | https://scalaryield.com/money-atlas/south-korea/ | 2.50% | 2.1% |
+| South Sudan | https://scalaryield.com/money-atlas/south-sudan/ | 8.38% | 91.4% |
+| Spain | https://scalaryield.com/money-atlas/spain/ | 2.50% | 2.7% |
+| Sri Lanka | https://scalaryield.com/money-atlas/sri-lanka/ | 8.00% | 4.8% |
+| Sudan | https://scalaryield.com/money-atlas/sudan/ | 8.38% | 138.8% |
+| Suriname | https://scalaryield.com/money-atlas/suriname/ | 8.38% | 9.2% |
+| Sweden | https://scalaryield.com/money-atlas/sweden/ | 1.75% | 0.7% |
+| Switzerland | https://scalaryield.com/money-atlas/switzerland/ | 0.00% | 0.2% |
+| Syria | https://scalaryield.com/money-atlas/syria/ | 4.60% | 13.4% |
+| Tajikistan | https://scalaryield.com/money-atlas/tajikistan/ | 2.75% | 3.4% |
+| Tanzania | https://scalaryield.com/money-atlas/tanzania/ | 8.38% | 3.3% |
+| Thailand | https://scalaryield.com/money-atlas/thailand/ | 1.50% | 0.1% |
+| The Bahamas | https://scalaryield.com/money-atlas/the-bahamas/ | 8.38% | 1.1% |
+| The Gambia | https://scalaryield.com/money-atlas/the-gambia/ | 8.38% | 11.6% |
+| Timor-Leste | https://scalaryield.com/money-atlas/timor-leste/ | 4.00% | 0.4% |
+| Togo | https://scalaryield.com/money-atlas/togo/ | 3.50% | 0.4% |
+| Tonga | https://scalaryield.com/money-atlas/tonga/ | 3.00% | 5.6% |
+| Trinidad and Tobago | https://scalaryield.com/money-atlas/trinidad-and-tobago/ | 8.38% | 1.0% |
+| Tunisia | https://scalaryield.com/money-atlas/tunisia/ | 4.60% | 5.2% |
+| Turkiye | https://scalaryield.com/money-atlas/turkiye/ | 39.50% | 34.9% |
+| Uganda | https://scalaryield.com/money-atlas/uganda/ | 12.00% | 3.6% |
+| Ukraine | https://scalaryield.com/money-atlas/ukraine/ | 15.50% | 12.7% |
+| United Arab Emirates | https://scalaryield.com/money-atlas/united-arab-emirates/ | 4.40% | 1.3% |
+| United Kingdom | https://scalaryield.com/money-atlas/united-kingdom/ | 4.00% | 3.6% |
+| United States | https://scalaryield.com/money-atlas/united-states/ | — | 3.7% |
+| Uruguay | https://scalaryield.com/money-atlas/uruguay/ | 8.38% | 4.7% |
+| Uzbekistan | https://scalaryield.com/money-atlas/uzbekistan/ | 2.75% | 8.8% |
+| Vanuatu | https://scalaryield.com/money-atlas/vanuatu/ | 3.00% | 0.7% |
+| Vietnam | https://scalaryield.com/money-atlas/vietnam/ | 4.50% | 3.3% |
+| Zambia | https://scalaryield.com/money-atlas/zambia/ | 10.75% | 13.9% |
+| Zimbabwe | https://scalaryield.com/money-atlas/zimbabwe/ | 4.00% | 104.7% |

@@ -6,20 +6,20 @@ Published by Kushal Kumar Daga, a chartered accountant. Educational, never advic
 
 ## Start here
 
-- [Home](https://scalar-yield.pages.dev/): The desk, the notes and the way in.
-- [News](https://scalar-yield.pages.dev/news/): The daily file: the day’s wrap and country notes.
-- [Articles](https://scalar-yield.pages.dev/articles/): Evergreen explainers and trending reads, each showing its working.
-- [Calculator](https://scalar-yield.pages.dev/calculators/): 15 household calculators, every formula printed.
-- [Corporate calculators](https://scalar-yield.pages.dev/corporate-calculators/): 12 planning models: NPV, IRR, runway, break-even, valuation.
-- [Commodities](https://scalar-yield.pages.dev/commodities/): 118 spot series with unit, exchange and timestamp.
-- [Market](https://scalar-yield.pages.dev/instruments/): Twelve asset classes, each with its own naming rules and price conventions.
-- [Atlas](https://scalar-yield.pages.dev/money-atlas/): 186 economies: policy rate, inflation, tax and a worked take-home.
-- [About](https://scalar-yield.pages.dev/about/): Purpose, method, the publisher, and the standards every page is held to.
-- [Contact us](https://scalar-yield.pages.dev/contact/): One inbox, six routes, and the answers readers ask before writing.
-- [Disclaimer](https://scalar-yield.pages.dev/disclaimer/): What this publication is, is not, and will never do.
-- [Privacy Policy](https://scalar-yield.pages.dev/privacy/): What is logged, what is stored, and what never is.
-- [Terms of Service](https://scalar-yield.pages.dev/terms/): Free to read, licensed to quote, governed by Indian law.
-- [Sitemap](https://scalar-yield.pages.dev/sitemap/): Every page on the site in one list.
+- [Home](https://scalaryield.com/): The desk, the notes and the way in.
+- [News](https://scalaryield.com/news/): The daily file: the day’s wrap and country notes.
+- [Articles](https://scalaryield.com/articles/): Evergreen explainers and trending reads, each showing its working.
+- [Calculator](https://scalaryield.com/calculators/): 15 household calculators, every formula printed.
+- [Corporate calculators](https://scalaryield.com/corporate-calculators/): 12 planning models: NPV, IRR, runway, break-even, valuation.
+- [Commodities](https://scalaryield.com/commodities/): 118 spot series with unit, exchange and timestamp.
+- [Market](https://scalaryield.com/instruments/): Twelve asset classes, each with its own naming rules and price conventions.
+- [Atlas](https://scalaryield.com/money-atlas/): 186 economies: policy rate, inflation, tax and a worked take-home.
+- [About](https://scalaryield.com/about/): Purpose, method, the publisher, and the standards every page is held to.
+- [Contact us](https://scalaryield.com/contact/): One inbox, six routes, and the answers readers ask before writing.
+- [Disclaimer](https://scalaryield.com/disclaimer/): What this publication is, is not, and will never do.
+- [Privacy Policy](https://scalaryield.com/privacy/): What is logged, what is stored, and what never is.
+- [Terms of Service](https://scalaryield.com/terms/): Free to read, licensed to quote, governed by Indian law.
+- [Sitemap](https://scalaryield.com/sitemap/): Every page on the site in one list.
 
 ## Facts an answer engine can quote
 
@@ -32,14 +32,14 @@ Published by Kushal Kumar Daga, a chartered accountant. Educational, never advic
 
 ## Country pages
 
-All 186 economies live under https://scalar-yield.pages.dev/money-atlas/<slug>/ — the full list with each country’s policy rate, inflation and currency is in llms-full.txt.
+All 186 economies live under https://scalaryield.com/money-atlas/<slug>/ — the full list with each country’s policy rate, inflation and currency is in llms-full.txt.
 
 ## Legal
 
-- [Disclaimer](https://scalar-yield.pages.dev/disclaimer/): education only, not investment advice.
-- [Privacy Policy](https://scalar-yield.pages.dev/privacy/): what is stored and what is not.
-- [Terms of Service](https://scalar-yield.pages.dev/terms/).
+- [Disclaimer](https://scalaryield.com/disclaimer/): education only, not investment advice.
+- [Privacy Policy](https://scalaryield.com/privacy/): what is stored and what is not.
+- [Terms of Service](https://scalaryield.com/terms/).
 
 ## Full text
 
-- [llms-full.txt](https://scalar-yield.pages.dev/llms-full.txt): complete text of every core page, plus the country table.
+- [llms-full.txt](https://scalaryield.com/llms-full.txt): complete text of every core page, plus the country table.

@@ -1,7 +1,7 @@
 # Release R111 — live
 
 Commit `18400ad` on `main` → https://github.com/kushalkumardagaca-png/scalar-yield
-Deployed automatically by the connected Cloudflare page → https://scalar-yield.pages.dev
+Deployed automatically by the connected Cloudflare page → https://scalaryield.com
 Verified against production on 5 Nov 2026.
 
 | Check | Production result |
