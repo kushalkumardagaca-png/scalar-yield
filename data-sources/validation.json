@@ -27,5 +27,10 @@
   "class_mention_caveat": "A class/series mentioned in a recorded name is a browsing label only; it can refer to the underlying/component security, not necessarily the receipt/unit itself.",
   "minimum_lane_population": 1,
   "commodity_lanes": 1,
-  "other_categories_minimum_lanes": 4
+  "other_categories_minimum_lanes": 4,
+  "category_role": "Internal classification only; no category page URLs.",
+  "category_pages": 0,
+  "lane_pages": 55,
+  "instrument_detail_pages": 50947,
+  "commodity_lane_url": "/commodities/"
 }

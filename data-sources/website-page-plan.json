@@ -1,0 +1,41 @@
+{
+  "status": "final_user_confirmed_structure",
+  "scope": "Complete website for exactly 50,947 selected instrument records",
+  "instrument_records": 50947,
+  "categories": 13,
+  "lanes": 55,
+  "membership_rule": "Each selected inventory ID has exactly one category and one lane; each lane belongs to exactly one category.",
+  "master_file": "../selected-instruments-master.xlsx",
+  "source_list": "../source-list/combined-deduplicated-instrument-sources.csv",
+  "assignments": "../instrument-structure/instrument-assignments.csv",
+  "validation": "../instrument-structure/validation.json",
+  "news_article_scope": "Retain /news/ and /articles/ hubs only; no individual stories/articles or daily editorial automation.",
+  "core_support_page_count": "To finalize from actual requirements; no arbitrary page budget.",
+  "data_readiness_approved": false,
+  "classification_caveats": "Equity categories are recorded-name security types, not country groups. Recorded venue labels and name-based classifications require authoritative validation. Crypto lanes remain alphabetic.",
+  "unchanged_constraints": [
+    "Do not invent data or official identifiers.",
+    "No paid market-data service or quota evasion.",
+    "Do not change website theme, fonts, colours or lockup.",
+    "Finish page/field standards before adding instrument/lane URLs.",
+    "Publish only through tools/publish.sh.",
+    "Do not declare a partial or empty launch complete."
+  ],
+  "minimum_lanes_per_category": 1,
+  "commodity_lanes": 1,
+  "other_categories_minimum_lanes": 4,
+  "category_role": "Internal grouping/filter metadata only; no standalone category pages.",
+  "category_pages": 0,
+  "lane_pages": 55,
+  "instrument_detail_pages": 50947,
+  "instrument_section_page_targets": 51002,
+  "commodity_lane_url": "/commodities/",
+  "commodity_navigation_target": "/commodities/",
+  "commodity_lane_rule": "The existing Commodities navigation tab opens the single All commodities lane directly; do not create a separate commodity category, directory or duplicate all-commodities URL.",
+  "url_families": [
+    "Lane listing pages",
+    "Individual instrument-detail pages"
+  ],
+  "other_lane_url_mapping": "Not yet finalized; do not invent or publish routes until route and page standards pass.",
+  "count_note": "51,002 lane/detail page targets include the existing /commodities/ URL, which is rebuilt as a lane, not counted twice. This is not the full website URL count."
+}
