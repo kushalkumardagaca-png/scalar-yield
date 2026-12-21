@@ -1,15 +1,14 @@
 category_id,category_name,instrument_count,lane_count
-EQ-US,Equities — United States,7901,5
-EQ-IN,Equities — India,2651,3
-EQ-AU,Equities — Australia,1881,3
-EQ-OTHER,Equities — other recorded countries,1448,5
-EQ-UNREC,Equities — country unrecorded,366,5
+EQ-ORD,Equities — common and ordinary shares,5315,2
+EQ-PREF,Equities — preferred shares,250,1
+EQ-DR,Equities — depositary receipts,894,2
+EQ-WR,Equities — warrants and rights,511,4
+EQ-UNIT,Equities — units,338,1
+EQ-OTHER,Equities — other recorded securities,6939,4
 ETF,Exchange-traded funds,5495,5
 MF-DIRECT,Mutual funds — Direct-labelled plans,4413,3
 MF-REGULAR,Mutual funds — Regular-labelled plans,4425,3
 MF-OTHER,Mutual funds — plan not stated in recorded name,5699,3
 CRYPTO,Cryptocurrency spot assets,16166,8
 FX,Foreign exchange pairs,435,5
-CM-METALS,Commodities — metals,11,2
-CM-ENERGY,Commodities — energy,7,3
-CM-AGRI,Commodities — agriculture and other materials,49,7
+COMMODITIES,Commodities,67,12
