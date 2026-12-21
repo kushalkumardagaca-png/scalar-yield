@@ -1,54 +1,59 @@
 lane_id,category_id,lane_name,instrument_count
-L01,EQ-ORD,ASX — recorded venue,2
-L02,EQ-ORD,Nasdaq/NYSE — recorded venue,5313
-L03,EQ-PREF,Nasdaq/NYSE — recorded venue,250
-L04,EQ-DR,Nasdaq/NYSE — recorded venue,495
-L05,EQ-DR,US listed — recorded venue,399
-L06,EQ-WR,ASX — recorded venue,1
-L07,EQ-WR,NSE India — recorded venue,1
-L08,EQ-WR,Nasdaq/NYSE — recorded venue,508
-L09,EQ-WR,US listed — recorded venue,1
-L10,EQ-UNIT,Nasdaq/NYSE — recorded venue,338
-L11,EQ-OTHER,ASX — recorded venue,1847
-L12,EQ-OTHER,NSE India — recorded venue,2641
-L13,EQ-OTHER,Nasdaq/NYSE — recorded venue,399
-L14,EQ-OTHER,US listed — recorded venue,2052
-L15,ETF,Commodities — name-labelled,109
-L16,ETF,Digital assets — name-labelled,99
-L17,ETF,Fixed income — name-labelled,605
-L18,ETF,Leveraged or inverse — name-labelled,659
-L19,ETF,Other recorded ETFs,4023
-L20,MF-DIRECT,Distribution or IDCW — name-labelled,2366
-L21,MF-DIRECT,Growth — name-labelled,1873
-L22,MF-DIRECT,Option not stated in recorded name,174
-L23,MF-REGULAR,Distribution or IDCW — name-labelled,2441
-L24,MF-REGULAR,Growth — name-labelled,1878
-L25,MF-REGULAR,Option not stated in recorded name,106
-L26,MF-OTHER,Distribution or IDCW — name-labelled,38
-L27,MF-OTHER,Growth — name-labelled,72
-L28,MF-OTHER,Option not stated in recorded name,5589
-L29,CRYPTO,Names 0–9,89
-L30,CRYPTO,Names A–D,4594
-L31,CRYPTO,Names E–H,2247
-L32,CRYPTO,Names I–L,1646
-L33,CRYPTO,Names M–P,2769
-L34,CRYPTO,Names Q–T,3048
-L35,CRYPTO,Names U–Z,1741
-L36,CRYPTO,Other initial characters,32
-L37,FX,EUR base,28
-L38,FX,GBP base,26
-L39,FX,JPY base,27
-L40,FX,Other base currencies,325
-L41,FX,USD base,29
-L42,COMMODITIES,Base and industrial metals,7
-L43,COMMODITIES,Coal,2
-L44,COMMODITIES,Crude oil,3
-L45,COMMODITIES,Fertilizers,5
-L46,COMMODITIES,Grains,9
-L47,COMMODITIES,Livestock and food,8
-L48,COMMODITIES,Natural gas and LNG,2
-L49,COMMODITIES,Oilseeds and vegetable oils,10
-L50,COMMODITIES,Other agricultural materials,1
-L51,COMMODITIES,Precious metals,4
-L52,COMMODITIES,Soft commodities,11
-L53,COMMODITIES,Timber and forestry,5
+L01,EQ-ORD,Class A mentioned in recorded name,1010
+L02,EQ-ORD,Class B mentioned in recorded name,38
+L03,EQ-ORD,Class not specified in recorded name,4260
+L04,EQ-ORD,Other class letter mentioned in recorded name,7
+L05,EQ-PREF,Other or unstated series,119
+L06,EQ-PREF,Series A mentioned in recorded name,69
+L07,EQ-PREF,Series B mentioned in recorded name,31
+L08,EQ-PREF,Series C mentioned in recorded name,31
+L09,EQ-DR,Class A mentioned in recorded name,39
+L10,EQ-DR,Class B mentioned in recorded name,3
+L11,EQ-DR,Class not specified in recorded name,848
+L12,EQ-DR,Other class letter mentioned in recorded name,4
+L13,EQ-WR,ASX — recorded venue,1
+L14,EQ-WR,NSE India — recorded venue,1
+L15,EQ-WR,Nasdaq/NYSE — recorded venue,508
+L16,EQ-WR,US listed — recorded venue,1
+L17,EQ-UNIT,Class A mentioned in recorded name,44
+L18,EQ-UNIT,Class B mentioned in recorded name,1
+L19,EQ-UNIT,Class not specified in recorded name,292
+L20,EQ-UNIT,Other class letter mentioned in recorded name,1
+L21,EQ-OTHER,ASX — recorded venue,1847
+L22,EQ-OTHER,NSE India — recorded venue,2641
+L23,EQ-OTHER,Nasdaq/NYSE — recorded venue,399
+L24,EQ-OTHER,US listed — recorded venue,2052
+L25,ETF,Commodities — name-labelled,109
+L26,ETF,Digital assets — name-labelled,99
+L27,ETF,Fixed income — name-labelled,605
+L28,ETF,Leveraged or inverse — name-labelled,659
+L29,ETF,Other recorded ETFs,4023
+L30,MF-DIRECT,Growth — name-labelled,1873
+L31,MF-DIRECT,Option not stated in recorded name,150
+L32,MF-DIRECT,Other distribution or IDCW — name-labelled,2214
+L33,MF-DIRECT,Reinvestment mentioned in recorded name,176
+L34,MF-REGULAR,Growth — name-labelled,1878
+L35,MF-REGULAR,Option not stated in recorded name,86
+L36,MF-REGULAR,Other distribution or IDCW — name-labelled,2287
+L37,MF-REGULAR,Reinvestment mentioned in recorded name,174
+L38,MF-OTHER,Growth — name-labelled,72
+L39,MF-OTHER,Option not stated in recorded name,5588
+L40,MF-OTHER,Other distribution or IDCW — name-labelled,38
+L41,MF-OTHER,Reinvestment mentioned in recorded name,1
+L42,CRYPTO,Names 0–9,89
+L43,CRYPTO,Names A–D,4594
+L44,CRYPTO,Names E–H,2247
+L45,CRYPTO,Names I–L,1646
+L46,CRYPTO,Names M–P,2769
+L47,CRYPTO,Names Q–T,3048
+L48,CRYPTO,Names U–Z,1741
+L49,CRYPTO,Other initial characters,32
+L50,FX,EUR base,28
+L51,FX,GBP base,26
+L52,FX,JPY base,27
+L53,FX,Other base currencies,325
+L54,FX,USD base,29
+L55,COMMODITIES,Agriculture and food,38
+L56,COMMODITIES,Energy,7
+L57,COMMODITIES,"Fertilizers, forestry and other materials",11
+L58,COMMODITIES,Metals,11

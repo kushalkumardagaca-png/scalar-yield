@@ -1,14 +1,14 @@
 category_id,category_name,instrument_count,lane_count
-EQ-ORD,Equities — common and ordinary shares,5315,2
-EQ-PREF,Equities — preferred shares,250,1
-EQ-DR,Equities — depositary receipts,894,2
+EQ-ORD,Equities — common and ordinary shares,5315,4
+EQ-PREF,Equities — preferred shares,250,4
+EQ-DR,Equities — depositary receipts,894,4
 EQ-WR,Equities — warrants and rights,511,4
-EQ-UNIT,Equities — units,338,1
+EQ-UNIT,Equities — units,338,4
 EQ-OTHER,Equities — other recorded securities,6939,4
 ETF,Exchange-traded funds,5495,5
-MF-DIRECT,Mutual funds — Direct-labelled plans,4413,3
-MF-REGULAR,Mutual funds — Regular-labelled plans,4425,3
-MF-OTHER,Mutual funds — plan not stated in recorded name,5699,3
+MF-DIRECT,Mutual funds — Direct-labelled plans,4413,4
+MF-REGULAR,Mutual funds — Regular-labelled plans,4425,4
+MF-OTHER,Mutual funds — plan not stated in recorded name,5699,4
 CRYPTO,Cryptocurrency spot assets,16166,8
 FX,Foreign exchange pairs,435,5
-COMMODITIES,Commodities,67,12
+COMMODITIES,Commodities,67,4
