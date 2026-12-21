@@ -1,0 +1,24 @@
+{
+  "version": "single-membership-v1",
+  "selected_instruments": 50947,
+  "categories": 14,
+  "lanes": 60,
+  "categories_populated": 14,
+  "lanes_populated": 60,
+  "assignment_rows": 50947,
+  "unique_instrument_ids": 50947,
+  "exactly_one_category_and_lane_per_record": true,
+  "category_count_sum": 50947,
+  "lane_count_sum": 50947,
+  "source_list_sha256": "1727d50fa7f895d83a73f30aec7abfc9ad636f4cb11db88b1d3259809f54a8ed",
+  "assignments_sha256": "e3ed7c34ea0ec8dca97256172d4c475d494f95a4b70a4b6a96647bab7fe6bc72",
+  "classification_basis": [
+    "Equity geography uses stored country, not assumed trading venue or investment exposure. Missing stored country is explicit.",
+    "Security-type, ETF-theme and fund-plan/option lanes are deterministic recorded-name labels, not verified legal/economic classifications. First matching rule wins.",
+    "Crypto lanes are alphabetical browsing buckets because chain/theme identities are not yet verified.",
+    "FX lanes use explicit base currency in the recorded pair name.",
+    "Commodity lanes use explicit product labels from recorded benchmark names."
+  ],
+  "readiness": "Browsing assignment complete; identity, rights, fields and refresh validation remain outstanding. No page publication authorized merely by assignment.",
+  "source_assignments_preserved": true
+}

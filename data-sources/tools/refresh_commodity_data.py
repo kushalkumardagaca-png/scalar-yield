@@ -74,7 +74,7 @@ for name,code,url,unit in eia:
 master=list(csv.DictReader((R/'data-sources/inventory-commodities.csv').open()));data=[]
 for x in master:
  name=x['commodity_name'];v={'id':x['instrument_id'],'name':name,'catalog_unit':x['unit'],'group':x['group'],'provider':None,'official_id':None,'precise_name':name+' — benchmark/contract not verified','history':[],'unit':x['unit'],'note':'No verified zero-cost reusable price series connected for this specific material/benchmark. Catalog source labels were research suggestions, not verified feeds.'};v.update(entries.get(name,{}));data.append(v)
-assert len(data)==118
+assert len(data)==67
 payload={'as_of':TODAY.isoformat(),'mode':'published-observation snapshot; not streaming','refresh_policy':'Reproducible zero-key downloads; updated when refresh tool is run and mandatory publish succeeds. No background schedule enabled.','items':data,'world_bank_releases':sources}
 p=R/'data-sources/commodity-snapshot.json';p.write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')))
 print('Connected:',sum(bool(x['history']) for x in data),'of',len(data),'providers', {p:sum(x['provider']==p for x in data) for p in ['EIA','World Bank']});print('World Bank releases',len(sources));print('First',[(x['name'],x['history'][-1]) for x in data if x['history']][:5])

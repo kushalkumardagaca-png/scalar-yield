@@ -1,0 +1,61 @@
+lane_id,category_id,lane_name,instrument_count
+L01,EQ-US,Depositary receipts — name-labelled,589
+L02,EQ-US,Other recorded equities,6492
+L03,EQ-US,Preferred shares — name-labelled,224
+L04,EQ-US,Units — name-labelled,246
+L05,EQ-US,Warrants and rights — name-labelled,350
+L06,EQ-IN,Depositary receipts — name-labelled,2
+L07,EQ-IN,Other recorded equities,2648
+L08,EQ-IN,Warrants and rights — name-labelled,1
+L09,EQ-AU,Depositary receipts — name-labelled,12
+L10,EQ-AU,Other recorded equities,1866
+L11,EQ-AU,Warrants and rights — name-labelled,3
+L12,EQ-OTHER,Depositary receipts — name-labelled,278
+L13,EQ-OTHER,Other recorded equities,1003
+L14,EQ-OTHER,Preferred shares — name-labelled,11
+L15,EQ-OTHER,Units — name-labelled,46
+L16,EQ-OTHER,Warrants and rights — name-labelled,110
+L17,EQ-UNREC,Depositary receipts — name-labelled,21
+L18,EQ-UNREC,Other recorded equities,245
+L19,EQ-UNREC,Preferred shares — name-labelled,15
+L20,EQ-UNREC,Units — name-labelled,2
+L21,EQ-UNREC,Warrants and rights — name-labelled,83
+L22,ETF,Commodities — name-labelled,109
+L23,ETF,Digital assets — name-labelled,99
+L24,ETF,Fixed income — name-labelled,605
+L25,ETF,Leveraged or inverse — name-labelled,659
+L26,ETF,Other recorded ETFs,4023
+L27,MF-DIRECT,Distribution or IDCW — name-labelled,2366
+L28,MF-DIRECT,Growth — name-labelled,1873
+L29,MF-DIRECT,Option not stated in recorded name,174
+L30,MF-REGULAR,Distribution or IDCW — name-labelled,2441
+L31,MF-REGULAR,Growth — name-labelled,1878
+L32,MF-REGULAR,Option not stated in recorded name,106
+L33,MF-OTHER,Distribution or IDCW — name-labelled,38
+L34,MF-OTHER,Growth — name-labelled,72
+L35,MF-OTHER,Option not stated in recorded name,5589
+L36,CRYPTO,Names 0–9,89
+L37,CRYPTO,Names A–D,4594
+L38,CRYPTO,Names E–H,2247
+L39,CRYPTO,Names I–L,1646
+L40,CRYPTO,Names M–P,2769
+L41,CRYPTO,Names Q–T,3048
+L42,CRYPTO,Names U–Z,1741
+L43,CRYPTO,Other initial characters,32
+L44,FX,EUR base,28
+L45,FX,GBP base,26
+L46,FX,JPY base,27
+L47,FX,Other base currencies,325
+L48,FX,USD base,29
+L49,CM-METALS,Base and industrial metals,7
+L50,CM-METALS,Precious metals,4
+L51,CM-ENERGY,Coal,2
+L52,CM-ENERGY,Crude oil,3
+L53,CM-ENERGY,Natural gas and LNG,2
+L54,CM-AGRI,Fertilizers,5
+L55,CM-AGRI,Grains,9
+L56,CM-AGRI,Livestock and food,8
+L57,CM-AGRI,Oilseeds and vegetable oils,10
+L58,CM-AGRI,Other agricultural materials,1
+L59,CM-AGRI,Soft commodities,11
+L60,CM-AGRI,Timber and forestry,5

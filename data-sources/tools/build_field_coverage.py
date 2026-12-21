@@ -15,5 +15,5 @@ for x in snapshot['items']:
 (D/'commodity-derived-observations.json').write_text(json.dumps({'snapshot_as_of':snapshot['as_of'],'not_live':True,'period_definition':'Each moving-average period is one supplied observation; monthly series produce monthly averages of observations, not daily indicators.','items':metrics},indent=2)+'\n')
 with (D/'commodity-field-coverage.csv').open('w',newline='') as f:
  w=csv.writer(f);w.writerow(['instrument_id','instrument_name','field','status','value','observation_frequency','source_url','requested_candidate_target','new_validated_sources','limitation']);w.writerows(rows)
-assert len(metrics)==118
+assert len(metrics)==67
 print(f'{len(metrics)} instruments, {len(rows)} field records, {sum(r[3]=="AVAILABLE_FROM_EXISTING_OBSERVATIONS" for r in rows)} observation-derived fields populated; no new quote feed claimed.')
