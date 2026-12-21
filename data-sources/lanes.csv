@@ -53,7 +53,4 @@ L51,FX,GBP base,26
 L52,FX,JPY base,27
 L53,FX,Other base currencies,325
 L54,FX,USD base,29
-L55,COMMODITIES,Agriculture and food,38
-L56,COMMODITIES,Energy,7
-L57,COMMODITIES,"Fertilizers, forestry and other materials",11
-L58,COMMODITIES,Metals,11
+L55,COMMODITIES,All commodities,67

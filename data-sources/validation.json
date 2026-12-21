@@ -1,29 +1,31 @@
 {
-  "version": "single-membership-v3",
+  "version": "single-membership-v4",
   "selected_instruments": 50947,
   "categories": 13,
-  "lanes": 58,
+  "lanes": 55,
   "categories_populated": 13,
-  "lanes_populated": 58,
+  "lanes_populated": 55,
   "assignment_rows": 50947,
   "unique_instrument_ids": 50947,
   "exactly_one_category_and_lane_per_record": true,
   "category_count_sum": 50947,
   "lane_count_sum": 50947,
   "source_list_sha256": "1727d50fa7f895d83a73f30aec7abfc9ad636f4cb11db88b1d3259809f54a8ed",
-  "assignments_sha256": "48c0e6649301892884f040ce95d1ae9232de684e95ead5f2baf650dbd6a83f40",
+  "assignments_sha256": "22249d6eb409aa0d524421981005790f6a4aa4618a3be915b489b738a648ef29",
   "classification_basis": [
     "Equity categories use recorded-name security type, never country. Common/ordinary, receipt and unit lanes use explicit class mentions; preferred lanes use series mentions; warrants/other lanes use recorded venue.",
     "Security-type, ETF-theme and fund-plan/option lanes are deterministic recorded-name labels, not verified legal/economic classifications. First matching rule wins.",
     "Crypto lanes are alphabetical browsing buckets because chain/theme identities are not yet verified.",
     "FX lanes use explicit base currency in the recorded pair name.",
     "Commodity lanes use explicit product labels from recorded benchmark names.",
-    "All 67 commodities share one category with 4 product lanes."
+    "All 67 commodities share one category and one lane: All commodities."
   ],
   "readiness": "Browsing assignment complete; identity, rights, fields and refresh validation remain outstanding. No page publication authorized merely by assignment.",
   "source_assignments_preserved": true,
   "equity_security_type_not_established_by_name": 6939,
-  "minimum_lanes_per_category": 4,
+  "minimum_lanes_per_category": 1,
   "class_mention_caveat": "A class/series mentioned in a recorded name is a browsing label only; it can refer to the underlying/component security, not necessarily the receipt/unit itself.",
-  "minimum_lane_population": 1
+  "minimum_lane_population": 1,
+  "commodity_lanes": 1,
+  "other_categories_minimum_lanes": 4
 }
