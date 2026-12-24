@@ -2,7 +2,7 @@
 No token is logged, persisted to reports, or exported as a workflow output.
 """
 from pathlib import Path
-import concurrent.futures,datetime,difflib,fnmatch,json,os,re,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
+import concurrent.futures,datetime,difflib,fnmatch,hashlib,json,os,re,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
 from prepare_selected import prepare,ROOT,OUT
 REPORT=ROOT/'deployment-status/latest.json';REPORT.parent.mkdir(exist_ok=True)
 STATE={'status':'STARTING','commit':os.environ.get('GITHUB_SHA'),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'production_deployed':False,'production_verified':False,'worker_3_changed':False,'steps':[]}
@@ -41,7 +41,9 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
- tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/tv-charts-v1.js','chartjs',{}),('/research/lightweight-charts-5.0.9.standalone.production.js','vendor',{}),('/','home',{})]
+ tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
+ versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
+ tests.extend((item['url'],'hashed',item) for item in versioned.values())
  for path in ['/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
   tests.append((path,'excluded',{}))
  def one(test):
@@ -57,12 +59,13 @@ def verify(base,records,production=False):
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
    assert r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
    assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
+   for item in versioned.values():assert ('="'+item['url']+'"').encode() in body,(path,'chart dependency not versioned')
+  elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
   elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'lane-rows' in body
-  elif kind=='chartjs':assert b'createChart' in body and b'chart-data' in body
-  elif kind=='vendor':assert b'TradingView Lightweight Charts' in body
+  elif kind=='chartjs':assert b'getContext' in body and b'chart-data' in body
   elif kind=='home':
    expected=normalized_homepage((ROOT/'public/index.html').read_bytes());actual=normalized_homepage(body)
    # Uploaded bytes are already checked. Zone-level edge injections outside the

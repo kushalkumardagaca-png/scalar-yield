@@ -1,7 +1,7 @@
 """Package the exact populated release; no data fetching or numerical changes."""
 from pathlib import Path
 import base64,collections,hashlib,html,json,re,shutil,tarfile
-from chart_patch import patch_release
+from chart_patch import patch_release,version_chart_assets
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
 EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
 
@@ -83,6 +83,8 @@ def prepare():
  assert len(re.findall(r'<h1\b',s))==1 and not re.search('crypto',s,re.I),'Stale hub heading or excluded category'
  about=main/'about/index.html';a=about.read_text();a,n=re.subn(r'<p>Equities, government bonds, funds, ETFs, indices, currencies, crypto spot and 118 commodity series\. Every page carries a price with a live, end-of-day or delayed badge, and a timestamp\.</p>','<p>The selected instrument section contains 30,456 records across 18 category groupings and 69 lanes. Existing numerical values and dated charts are historical snapshots, not live quotes. Missing data and source limitations remain visible.</p>',a);assert n==1,'Expected old About scope statement not found';about.write_text(a)
  hub.write_text(s.replace('</head>',style+'</head>'))
+ chart_renderer['versioned_assets']=version_chart_assets(main,release,records)
+ chart_renderer['cache_safe_asset_urls']=True
  for w in (1,2):
   root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
   config={'name':f'scalaryield-instruments-{w}','main':'worker.mjs','compatibility_date':'2026-11-01','assets':{'directory':'assets','binding':'ASSETS','html_handling':'auto-trailing-slash','not_found_handling':'none'},'workers_dev':False,'preview_urls':False,'keep_vars':True}

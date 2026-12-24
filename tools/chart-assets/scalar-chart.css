@@ -1,0 +1,42 @@
+/* Scalar Yield Chart: independently implemented white/teal interface, chart-scoped only. */
+.chart-shell.panel{background:#fff;color:#131722;border:0;overflow:hidden;padding:16px 12px 10px;box-shadow:none;border-radius:12px}
+.chart-shell .cardhead{margin:0;padding:4px 6px 16px;border:0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.chart-shell .cardhead h2,.chart-shell .sc-chart-legend{display:none}
+.chart-shell .sc-full-chart{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#131722;border:1px solid #e0e3eb;border-radius:8px;font:14px/1.4 Inter,Arial,sans-serif;padding:7px 11px;min-height:36px;cursor:pointer}
+.chart-shell .sc-full-chart span{font-size:20px;line-height:1}
+.chart-shell button:focus-visible,.chart-shell a:focus-visible,.chart-shell summary:focus-visible{outline:2px solid #089981;outline-offset:3px}
+.chart-shell button:disabled{cursor:default}
+.chart-shell #plot{height:480px;min-height:320px;width:100%;padding:0;min-width:0;position:relative;background:#fff;border:0;border-radius:0;overflow:hidden}
+.chart-shell #plot table{width:auto!important;min-width:0!important;margin:0!important;border:0!important;border-spacing:0!important}
+.chart-shell #plot td{padding:0!important;border:0!important;background:transparent!important}
+.chart-shell .sc-plot-wrap{position:relative;min-width:0}
+.chart-shell .sc-window-empty{position:absolute;inset:0 75px 28px 0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#787b86;font:12px/1.6 Inter,Arial,sans-serif;pointer-events:none;background:rgba(255,255,255,.94)}
+.chart-shell .sc-window-empty[hidden]{display:none}
+.chart-shell .ranges{display:flex;gap:8px;align-items:stretch;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding:24px 2px 12px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chart-shell .ranges::-webkit-scrollbar{display:none}
+.chart-shell .ranges button{background:transparent;color:#131722;border:0;border-radius:14px;padding:12px 14px;min-width:78px;min-height:66px;flex:0 0 auto;text-align:center;font:600 13px/1.5 Inter,Arial,sans-serif;cursor:pointer}
+.chart-shell .ranges button:hover{background:#f7f7f8}
+.chart-shell .ranges button[aria-pressed=true]{background:#f0f0f0;color:#131722}
+.chart-shell .ranges button:disabled{opacity:.5}
+.chart-shell .sc-period-label,.chart-shell .sc-period-return{display:block;white-space:nowrap}
+.chart-shell .sc-period-return{font-weight:500;color:#787b86;font-variant-numeric:tabular-nums}
+.chart-shell .sc-period-return[data-sign=up]{color:#089981}
+.chart-shell .sc-period-return[data-sign=down]{color:#f23645}
+.chart-shell .sc-chart-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 6px 8px;min-width:0}
+.chart-shell .sc-chart-state{color:#787b86;font:10px/1.5 Inter,Arial,sans-serif;max-width:75%}
+.chart-shell .sc-options{position:relative;font:10px/1.5 Inter,Arial,sans-serif;color:#787b86}
+.chart-shell .sc-options summary{cursor:pointer;white-space:nowrap;color:#787b86}.chart-shell .sc-options summary::marker{color:#787b86}
+.chart-shell .sc-options-buttons{position:absolute;right:0;bottom:24px;display:flex;gap:4px;padding:6px;background:#fff;border:1px solid #e0e3eb;border-radius:7px;box-shadow:0 3px 14px #13172214;z-index:5}
+.chart-shell .sc-options button{font:11px Inter,Arial,sans-serif;background:#fff;color:#131722;border:0;border-radius:5px;padding:7px;white-space:nowrap;cursor:pointer}
+.chart-shell .sc-options button[aria-pressed=true]{background:#f0f0f0;color:#089981}
+.chart-shell .chartfoot{margin:0;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 6px 4px;border:0;color:#787b86;font-size:9px}
+.chart-shell .sc-attribution{margin:0;padding:2px 6px;color:#787b86;font-size:9px;line-height:1.5}
+.chart-shell .sc-attribution a{color:#787b86;text-decoration:underline}
+.chart-shell .sc-empty{height:100%;display:flex;align-items:center;justify-content:center;padding:30px;color:#787b86;text-align:center;font:13px/1.7 Inter,Arial,sans-serif;box-sizing:border-box}
+.chart-shell.sc-expanded{position:fixed;inset:0;z-index:10000;width:100vw;height:100dvh;max-width:none;margin:0;border-radius:0;display:flex;flex-direction:column;box-sizing:border-box}
+.chart-shell.sc-expanded .sc-plot-wrap{flex:1;min-height:0}
+.chart-shell.sc-expanded #plot{height:100%;min-height:0}
+.chart-shell.sc-expanded .ranges{flex-shrink:0;padding-top:10px}
+@media(max-width:600px){.chart-shell.panel{padding:12px 6px 8px}.chart-shell #plot{height:400px;min-height:320px}.chart-shell .cardhead{padding-bottom:14px}.chart-shell .ranges{gap:5px;padding-top:22px}.chart-shell .ranges button{padding:11px 12px;min-width:75px}.chart-shell .chartfoot{font-size:9px}.chart-shell .sc-attribution{font-size:8px}.chart-shell.sc-expanded #plot{height:100%;min-height:0}}
+
+.chart-shell #plot canvas{position:absolute;inset:0;display:block;max-width:100%;background:transparent}.chart-shell #plot{touch-action:pan-y;cursor:crosshair;outline-offset:-2px}.chart-shell #plot:active{cursor:grabbing}.chart-shell .sc-own-note{margin:0;padding:2px 6px;color:#787b86;font-size:9px;line-height:1.5}
