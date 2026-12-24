@@ -41,6 +41,29 @@
   });
   btn[1].addEventListener('click', function () { w.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
 
+  /* ---------- the two menu rows: on small screens each one swipes by itself ---------- */
+  if (!d.querySelector('.kd-nav a[aria-current], .kd-nav a.on, .kd-nav a.active'))
+    all('.kd-nav a').forEach(function (a) { if (a.pathname === location.pathname) a.setAttribute('aria-current', 'page'); });
+  all('.kd-nav .kd-r1, .kd-nav .kd-r2').forEach(function (row) {
+    function edges() {
+      var x = row.scrollLeft, max = row.scrollWidth - row.clientWidth;
+      row.classList.toggle('vb-more-l', x > 3);
+      row.classList.toggle('vb-more-r', x < max - 3);
+    }
+    function settle() {
+      var cur = row.querySelector('a[aria-current], a.on, a.active');
+      if (cur && row.scrollWidth > row.clientWidth) {   /* open with the current page's tab in view */
+        var a = row.getBoundingClientRect(), b = cur.getBoundingClientRect();
+        row.scrollLeft += b.left - a.left - (a.width - b.width) / 2;
+      }
+      edges();
+    }
+    row.addEventListener('scroll', edges, { passive: true });
+    w.addEventListener('resize', edges, { passive: true });
+    settle();
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(edges);
+  });
+
   /* ---------- scroll state: compact header, dock arrow ---------- */
   var ticking = false;
   function onScroll() {
