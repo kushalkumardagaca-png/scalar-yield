@@ -62,9 +62,24 @@ def prepare():
   text=(release/r['file']).read_text();title=re.search(r'<h1>(.*?)</h1>',text,re.S)[1];crumb=re.search(r'<div class="crumb">Lane workspace / (.*?)</div>',text,re.S)[1]
   grouped[crumb].append((r['path'],title))
  sections=''.join('<section class="selected-category"><h2>'+cat+'</h2><ul>'+''.join('<li><a href="'+html.escape(path,quote=True)+'">'+title+'</a></li>' for path,title in lanes)+'</ul></section>' for cat,lanes in grouped.items())
- content='<h1>Instruments</h1><p>Browse all 30,456 selected instruments across 18 categories and 69 lanes. Saved values and dated charts are historical snapshots, not live quotes. Missing fields remain marked unavailable.</p><p>Coverage: 9,199 at 100%; 6,819 at 90–&lt;100%; 13,146 at 85–&lt;90%; 1,292 below 85%. Coverage measures field availability, not data quality or investment suitability.</p><div class="selected-categories">'+sections+'</div>'
+ content='<h2>Browse instrument lanes</h2><p>Browse all 30,456 selected instruments across 18 categories and 69 lanes. Saved values and dated charts are historical snapshots, not live quotes. Missing fields remain marked unavailable.</p><p>Coverage: 9,199 at 100%; 6,819 at 90–&lt;100%; 13,146 at 85–&lt;90%; 1,292 below 85%. Coverage measures field availability, not data quality or investment suitability.</p><div class="selected-categories">'+sections+'</div>'
  s=re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+content+m[2],s,flags=re.S)
  style='<style>.selected-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.selected-category{padding:18px;border:1px solid #EADCC8;border-radius:12px;background:#FFFDF8}.selected-category h2{font-size:22px}.selected-category li{margin:10px 0}.selected-category a{color:#9C4522}main>p{line-height:1.7}</style>'
+ # The live project's old hero sits outside <main>; update its stale scope
+ # claims too, while retaining the original hero, note carousel and lockup.
+ s=s.replace('One hundred and eighty-seven thousand','30,456 selected instruments')
+ s=re.sub(r'(<p class="hero-lede">).*?(</p>)',lambda m:m[1]+'Browse 30,456 selected instruments across 18 categories and 69 lanes. Existing values and dated charts are saved historical snapshots, not live quotes; unavailable fields remain clearly marked.'+m[2],s,flags=re.S)
+ s=s.replace('data build in progress','saved historical snapshots')
+ def note(title,rows,fine):
+  return '<div class="note-pane"><p class="note-q">'+title+'</p>'+''.join('<div class="note-row"><span>'+a+'</span><b>'+b+'</b></div>' for a,b in rows)+'<p class="note-fine">'+fine+'</p></div>'
+ notes=note('The selected library',[('Instruments','30,456'),('Category groupings','18'),('Complete lanes','69')],'Every selected instrument is retained. Each lane stays together on one detail Worker.')
+ notes+=note('Mandatory-field availability',[('100%','9,199'),('90–&lt;100%','6,819'),('85–&lt;90%','13,146'),('Below 85%','1,292')],'Fixed asset-applicable checklists; missing fields are not counted as available.')
+ notes+=note('Actual dated charts',[('With saved charts','30,298'),('Without eligible charts','158'),('Snapshot cutoff','5 Nov 2026')],'Charts connect actual retained observations. No missing history is invented.')
+ notes+=note('Read the source context',[('Values','source-specific units'),('History','recorded cadence'),('Unavailable','marked —')],'Snapshot fields can have different dates. Coverage does not establish identity, freshness or display rights.')
+ notes+=note('Education, not advice',[('Saved observations','not live quotes'),('A listing','not a recommendation'),('Access','₹0; no account')],'Research limitations remain visible. No buy/sell rating or fabricated value is added.')
+ s,n=re.subn(r'(<div class="note-track">).*?(</div>\s*</div>\s*<div class="note-foot">)',lambda m:m[1]+notes+m[2],s,flags=re.S);assert n==1,'Original hero note carousel not found'
+ assert len(re.findall(r'<h1\b',s))==1 and not re.search('crypto',s,re.I),'Stale hub heading or excluded category'
+ about=main/'about/index.html';a=about.read_text();a,n=re.subn(r'<p>Equities, government bonds, funds, ETFs, indices, currencies, crypto spot and 118 commodity series\. Every page carries a price with a live, end-of-day or delayed badge, and a timestamp\.</p>','<p>The selected instrument section contains 30,456 records across 18 category groupings and 69 lanes. Existing numerical values and dated charts are historical snapshots, not live quotes. Missing data and source limitations remain visible.</p>',a);assert n==1,'Expected old About scope statement not found';about.write_text(a)
  hub.write_text(s.replace('</head>',style+'</head>'))
  for w in (1,2):
   root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
