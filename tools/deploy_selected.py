@@ -27,6 +27,15 @@ def wrangler(*args,cwd=ROOT):
  if p.returncode:raise RuntimeError('Wrangler failed: '+args[0]+' (see masked Actions log)')
  return text
 def project():return api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}')
+def normalized_homepage(body):
+ # Cloudflare's existing zone-level Email Address Obfuscation changes mailto
+ # attributes and injects its decoder script on the custom domain. Do not
+ # disable that protection; compare all other homepage bytes unchanged.
+ text=body.decode('utf-8')
+ text=re.sub(r'href="(?:mailto:[^"]*|/cdn-cgi/l/email-protection#[^"]*)"','href="EXISTING_EMAIL_LINK"',text)
+ text=re.sub(r'<script data-cfasync="false" src="/cdn-cgi/scripts/[a-fA-F0-9]+/cloudflare-static/email-decode.min.js"></script>','',text)
+ return text
+
 def verify(base,records,production=False):
  base=base.rstrip('/');lane_records=[r for r in records if 'id' not in r];chosen={}
  for r in records:
@@ -52,7 +61,7 @@ def verify(base,records,production=False):
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'chart-data' in body
-  elif kind=='home':assert body==(ROOT/'public/index.html').read_bytes(),'Existing homepage changed'
+  elif kind=='home':assert normalized_homepage(body)==normalized_homepage((ROOT/'public/index.html').read_bytes()),'Existing homepage changed beyond Cloudflare email protection'
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
  return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True}
 
@@ -119,7 +128,7 @@ def main():
  except Exception:
   rollback=[]
   if production_attempted and previous:
-   try:api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}/deployments/{previous}/rollback','POST',{});rollback.append('Pages restored')
+   try:api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}/deployments/{previous}/rollback','POST',{});rollback.append('Pages restored');STATE['production_rolled_back']=True
    except Exception as ex:rollback.append('Pages rollback needs attention: '+str(ex)[:300])
   for route in removed_routes:
    try:api(f'/zones/{zone}/workers/routes','POST',{'pattern':route['pattern'],'script':route.get('script')});rollback.append('Previous route restored')
