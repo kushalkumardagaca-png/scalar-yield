@@ -1,6 +1,7 @@
 """Package the exact populated release; no data fetching or numerical changes."""
 from pathlib import Path
 import base64,collections,hashlib,html,json,re,shutil,tarfile
+from chart_patch import patch_release
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
 EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
 
@@ -37,6 +38,7 @@ def prepare():
   p=release/r['file'];s=p.read_text()
   for old,new in replacements.items():s=s.replace(old,new)
   p.write_text(s)
+ chart_renderer=patch_release(release,records)
  # Never replace the main homepage with the internal review utility.
  main=OUT/'main';shutil.copytree(ROOT/'public',main)
  assert not (main/'_worker.js').exists(),'Existing Pages Function requires explicit merge; stopping'
@@ -97,6 +99,6 @@ def prepare():
   p=(OUT/f'details-{r["worker"]}'/'assets'/r['path'].lstrip('/')/'index.html') if 'id' in r else main/r['path'].lstrip('/')/'index.html'
   assert p.is_file(),str(p)
  assert (main/'index.html').read_bytes()==(ROOT/'public/index.html').read_bytes()
- info={'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points,'main_homepage_preserved':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
+ info={'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points,'main_homepage_preserved':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
  (OUT/'validation.json').write_text(json.dumps(info,indent=2));print(json.dumps(info,indent=2));return info
 if __name__=='__main__':prepare()

@@ -1,0 +1,26 @@
+/* Only the chart panel departs from the website colour scheme. */
+.chart-shell.panel{background:#131722;color:#d1d4dc;border:1px solid #2a2e39;overflow:hidden;padding:0;box-shadow:none}
+.chart-shell .cardhead{margin:0;padding:16px 18px;border-bottom:1px solid #2a2e39;gap:14px;align-items:center;flex-wrap:wrap}
+.chart-shell .cardhead h2{font-family:Inter,Arial,sans-serif;color:#d1d4dc;font-size:16px;margin:0;font-weight:600}
+.chart-shell .ranges{display:flex;gap:4px;flex-wrap:wrap}
+.chart-shell .ranges button,.chart-shell .tv-chart-tools button{background:transparent;color:#b2b5be;border:1px solid transparent;border-radius:4px;min-height:32px;padding:5px 9px;font-family:Inter,Arial,sans-serif;font-size:11px;cursor:pointer}
+.chart-shell .ranges button:hover,.chart-shell .tv-chart-tools button:hover{background:#2a2e39;color:#f0f3fa}
+.chart-shell .ranges button[aria-pressed=true],.chart-shell .tv-chart-tools button[aria-pressed=true]{background:#1e2c52;color:#82a6ff;border-color:#3556a0}
+.chart-shell button:focus-visible,.chart-shell a:focus-visible{outline:2px solid #90b2ff;outline-offset:2px}
+.chart-shell button:disabled{opacity:.45;cursor:default}
+.chart-shell .tv-chart-legend{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:12px 18px 4px;font-family:Inter,Arial,sans-serif;font-size:11px;min-width:0}
+.chart-shell .tv-chart-name{color:#d1d4dc;max-width:100%;overflow-wrap:anywhere}
+.chart-shell .tv-chart-value{color:#82a6ff;font-size:13px;font-variant-numeric:tabular-nums}
+.chart-shell .tv-chart-date{color:#b2b5be;font-variant-numeric:tabular-nums}
+.chart-shell .tv-chart-badge{background:#2a2e39;border:1px solid #363a45;border-radius:3px;padding:2px 5px;font-size:9px;color:#b2b5be;text-transform:uppercase;letter-spacing:.05em}
+.chart-shell #plot{height:380px;min-height:300px;width:100%;padding:0;min-width:0;position:relative;background:#131722;border:0;border-radius:0;overflow:hidden}
+.chart-shell #plot table{width:auto!important;min-width:0!important;margin:0!important;border:0!important;border-spacing:0!important}
+.chart-shell #plot td{padding:0!important;border:0!important;background:transparent!important}
+.chart-shell .tv-chart-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:8px 16px;border-top:1px solid #2a2e39}
+.chart-shell .tv-chart-state{color:#b2b5be;font-size:10px}
+.chart-shell .chartfoot{margin:0;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 18px;border-top:1px solid #2a2e39;color:#9598a1;font-size:10px}
+.chart-shell .tv-attribution{margin:0;padding:0 18px 12px;color:#9598a1;font-size:9px;line-height:1.5}
+.chart-shell .tv-attribution a{color:#82a6ff;text-decoration:none}
+.chart-shell .tv-attribution a:hover{text-decoration:underline}
+.chart-shell .tv-empty{height:100%;display:flex;align-items:center;justify-content:center;padding:30px;color:#b2b5be;text-align:center;font:13px/1.7 Inter,Arial,sans-serif;box-sizing:border-box}
+@media(max-width:600px){.chart-shell #plot{height:320px;min-height:260px}.chart-shell .cardhead{padding:12px}.chart-shell .tv-chart-legend{padding:10px 12px 2px}.chart-shell .chartfoot{padding:10px 12px}.chart-shell .tv-attribution{padding:0 12px 12px}.chart-shell .tv-chart-tools{padding:6px 10px}.chart-shell .ranges button{padding:5px 8px}}

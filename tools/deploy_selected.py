@@ -41,7 +41,7 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
- tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/','home',{})]
+ tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/tv-charts-v1.js','chartjs',{}),('/research/lightweight-charts-5.0.9.standalone.production.js','vendor',{}),('/','home',{})]
  for path in ['/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
   tests.append((path,'excluded',{}))
  def one(test):
@@ -60,7 +60,9 @@ def verify(base,records,production=False):
   elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
-  elif kind=='js':assert b'chart-data' in body
+  elif kind=='js':assert b'lane-rows' in body
+  elif kind=='chartjs':assert b'createChart' in body and b'chart-data' in body
+  elif kind=='vendor':assert b'TradingView Lightweight Charts' in body
   elif kind=='home':
    expected=normalized_homepage((ROOT/'public/index.html').read_bytes());actual=normalized_homepage(body)
    # Uploaded bytes are already checked. Zone-level edge injections outside the
