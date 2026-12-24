@@ -23,6 +23,7 @@ def api(path,method='GET',payload=None):
 def wrangler(*args,cwd=ROOT):
  cmd=['npx','--no-install','wrangler',*args];p=subprocess.run(cmd,cwd=cwd,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
  text=p.stdout.replace(TOKEN,'[REDACTED]') if TOKEN else p.stdout;print(text,flush=True)
+ STATE.setdefault('wrangler_commands',[]).append({'command':' '.join(args),'exit_code':p.returncode,'output_tail':text[-3500:]})
  if p.returncode:raise RuntimeError('Wrangler failed: '+args[0]+' (see masked Actions log)')
  return text
 def project():return api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}')
@@ -40,7 +41,7 @@ def verify(base,records,production=False):
    with urllib.request.urlopen(req,timeout=45) as response:code=response.status;body=response.read();headers=response.headers;final=response.url
   except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
   if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
-  assert code==200,(path,code)
+  assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
   assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
@@ -54,6 +55,15 @@ def verify(base,records,production=False):
   elif kind=='home':assert body==(ROOT/'public/index.html').read_bytes(),'Existing homepage changed'
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
  return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True}
+
+def verify_ready(base,records,production=False):
+ # Bounded retries only for propagation of our newly deployed assets.
+ for attempt in range(12):
+  try:return verify(base,records,production)
+  except AssertionError as ex:
+   if '403' in str(ex) or '429' in str(ex) or attempt==11:raise
+   record('WAITING_FOR_DEPLOYMENT_PROPAGATION',attempt=attempt+1,detail=str(ex)[:250])
+   time.sleep(15)
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
@@ -91,7 +101,7 @@ def main():
   wrangler('pages','deploy',str(OUT/'main'),'--project-name',PROJECT,'--branch',preview_branch,'--commit-dirty=true',cwd=OUT/'pages')
   deployments=api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}/deployments?per_page=20');candidates=[d for d in deployments if d.get('deployment_trigger',{}).get('metadata',{}).get('branch')==preview_branch]
   assert candidates,'Preview deployment not returned by Pages';preview=candidates[0]['url'];STATE['preview_url']=preview
-  STATE['preview_verification']=verify(preview,records);record('STAGING_VERIFIED')
+  STATE['preview_verification']=verify_ready(preview,records);record('STAGING_VERIFIED')
   # Replace native Git auto-builds with this ordered workflow. Otherwise a later
   # source-only Git build would erase the generated lanes and service router.
   fresh=project();source=fresh.get('source')
@@ -105,7 +115,7 @@ def main():
   production_attempted=True
   wrangler('pages','deploy',str(OUT/'main'),'--project-name',PROJECT,'--branch',prod_branch,'--commit-dirty=true',cwd=OUT/'pages')
   STATE['production_deployed']=True;record('PAGES_PRODUCTION_DEPLOYED')
-  STATE['production_verification']=verify('https://scalaryield.com',records,True);STATE['production_verified']=True;STATE['production_url']='https://scalaryield.com/instruments/';STATE['status']='SUCCESS';record('PRODUCTION_VERIFIED')
+  STATE['production_verification']=verify_ready('https://scalaryield.com',records,True);STATE['production_verified']=True;STATE['production_url']='https://scalaryield.com/instruments/';STATE['status']='SUCCESS';record('PRODUCTION_VERIFIED')
  except Exception:
   rollback=[]
   if production_attempted and previous:
