@@ -1,8 +1,8 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (['/instruments','/instruments/','/instruments/index.html'].includes(url.pathname)) return new Response(request.method==='HEAD'?null:'This page has been removed.', {status:404,headers:{'Content-Type':'text/plain; charset=utf-8','X-Robots-Tag':'noindex, nofollow','Cache-Control':'no-store'}});
     if (!url.pathname.startsWith('/instruments/')) return env.ASSETS.fetch(request);
-    if (url.pathname === '/instruments/') return env.ASSETS.fetch(request);
     const match = /^\/instruments\/([a-z]+-[0-9]+)\/(?:index\.html)?$/i.exec(url.pathname)
       || /^\/instruments\/([a-z]+-[0-9]+)$/i.exec(url.pathname);
     const id = match?.[1]?.toLowerCase();
@@ -24,7 +24,7 @@ export default {
     headers.set('X-Content-Type-Options', 'nosniff');
     headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
     headers.set('X-Frame-Options', 'SAMEORIGIN');
-    headers.set('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; object-src 'none'; frame-ancestors 'self'; base-uri 'self'");
+    headers.set('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; font-src 'self' data:; img-src 'self' data:; object-src 'none'; frame-ancestors 'self'; base-uri 'self'");
     headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
     return new Response(request.method === 'HEAD' ? null : response.body, {status:response.status,headers});
   }

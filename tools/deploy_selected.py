@@ -41,10 +41,10 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
- tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
+ tests += [('/instruments/','excluded',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
  versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
- for path in ['/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
+ for path in ['/instruments','/instruments/index.html','/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
   tests.append((path,'excluded',{}))
  def one(test):
   path,kind,r=test;req=urllib.request.Request(base+path,headers={'User-Agent':'ScalarYieldDeploymentVerification/1.0'})
@@ -57,17 +57,18 @@ def verify(base,records,production=False):
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
+   assert b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'standard site chrome missing')
    assert r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
    assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
    for item in versioned.values():assert ('="'+item['url']+'"').encode() in body,(path,'chart dependency not versioned')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
-  elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body,(path,'missing populated lane table')
+  elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'lane-rows' in body
   elif kind=='chartjs':assert b'getContext' in body and b'chart-data' in body
   elif kind=='home':
-   expected=normalized_homepage((ROOT/'public/index.html').read_bytes());actual=normalized_homepage(body)
+   expected=normalized_homepage((OUT/'main/index.html').read_bytes());actual=normalized_homepage(body)
    # Uploaded bytes are already checked. Zone-level edge injections outside the
    # main content are not a source edit: compare the live content and assets.
    fragment=lambda text,tag:re.search(r'<'+tag+r'\b[^>]*>.*?</'+tag+'>',text,re.S).group(0)

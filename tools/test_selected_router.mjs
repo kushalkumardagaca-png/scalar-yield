@@ -21,5 +21,5 @@ for(const path of [canonical.slice(0,-1),canonical+'index.html',canonical.toUppe
 }
 assert.equal((await router.fetch(new Request('https://scalaryield.com'+canonical,{method:'POST'}),env)).status,405);
 assert.equal((await router.fetch(new Request('https://scalaryield.com'+canonical,{method:'HEAD'}),env)).body,null);
-assert.equal(await (await router.fetch(new Request('https://scalaryield.com/instruments/'),env)).text(),'main');
+for(const path of ['/instruments','/instruments/','/instruments/index.html']){calls=[];const r=await router.fetch(new Request('https://scalaryield.com'+path),env);assert.equal(r.status,404);assert.equal(calls.length,0);}
 console.log(JSON.stringify({every_selected_route_tested:checked,canonical_redirects:true,unselected_and_crypto_404:true,post_rejected:true,head_no_body:true}));

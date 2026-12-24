@@ -51,7 +51,7 @@ def version_chart_assets(main,release,records):
  New HTML must never ask for that URL, even when the chart itself is new.
  """
  import json
- names=['selected-pages.css','selected-pages.js','scalar-chart.css','scalar-chart.js']
+ names=['selected-pages.css','selected-pages.js','scalar-chart.css','scalar-chart.js','site-chrome.css','site-chrome.js']
  mapping={}
  for name in names:
   source=main/'research'/name;digest=hashlib.sha256(source.read_bytes()).hexdigest();path=Path(name);versioned=path.stem+'.'+digest[:12]+path.suffix
