@@ -5,3 +5,8 @@ node_modules/
 .env.*
 *.log
 .DS_Store
+
+.deployment/
+deployment-status/
+
+__pycache__/

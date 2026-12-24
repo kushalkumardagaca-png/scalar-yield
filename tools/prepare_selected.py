@@ -1,0 +1,77 @@
+"""Package the exact populated release; no data fetching or numerical changes."""
+from pathlib import Path
+import collections,hashlib,html,json,re,shutil,tarfile
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
+EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
+
+def prepare():
+ assert hashlib.sha256(ARCHIVE.read_bytes()).hexdigest()==EXPECTED,'Populated release checksum mismatch'
+ if OUT.exists():shutil.rmtree(OUT)
+ OUT.mkdir();release=OUT/'release'
+ with tarfile.open(ARCHIVE) as archive:
+  for member in archive.getmembers():
+   assert not member.issym() and not member.islnk() and not member.isdev(),'Unsafe archive member'
+   assert (release/member.name).resolve().is_relative_to(release.resolve()),'Unsafe archive path'
+  archive.extractall(release,filter='data')
+ records=json.loads((release/'route-manifest.json').read_text())['records'];assert len(records)==30525
+ ids=set();lane_owners=collections.defaultdict(set);counts=collections.Counter();charts=0;points=0;ownership={};lane_records=[]
+ for r in records:
+  body=(release/r['file']).read_bytes();assert hashlib.sha256(body).hexdigest()==r['sha256'],r['path']
+  assert 'CRYPTO'!=r['category'] and not r.get('id','').startswith('CRYP-')
+  if 'id' in r:
+   assert r['id'] not in ids;ids.add(r['id']);counts[r['worker']]+=1;lane_owners[r['lane']].add(r['worker']);ownership[r['id'].lower()]=r['worker']
+   match=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S);assert match
+   pts=json.loads(match[1])['points'];charts+=len(pts)>=2;points+=len(pts)
+  else:lane_records.append(r)
+ assert len(ids)==30456 and len(lane_records)==69 and counts=={1:20000,2:10456}
+ assert all(len(v)==1 for v in lane_owners.values());assert charts==30298
+ assert len({r['category'] for r in records})==18
+ # Keep research limitations, noindex, every number and every chart verbatim.
+ # Only deployment-state prose changes: these files will no longer be local.
+ replacements={
+  'Research build · not live':'Saved-data snapshot · delayed',
+  'Local research build—not approved for public launch.':'Saved-data research snapshot—not live market data.',
+  'Main website and production Workers unchanged.':'Historical snapshot; missing values remain unavailable.',
+  'this lane listing belongs to the main site.':'this lane listing belongs to the main site.'}
+ for r in records:
+  p=release/r['file'];s=p.read_text()
+  for old,new in replacements.items():s=s.replace(old,new)
+  p.write_text(s)
+ # Never replace the main homepage with the internal review utility.
+ main=OUT/'main';shutil.copytree(ROOT/'public',main)
+ assert not (main/'_worker.js').exists(),'Existing Pages Function requires explicit merge; stopping'
+ assert not (ROOT/'functions').exists(),'Existing Functions require explicit integration; stopping'
+ assets=release/'main/assets'
+ for p in assets.rglob('*'):
+  if p.is_file() and p.relative_to(assets).as_posix()!='index.html':
+   target=main/p.relative_to(assets);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
+ # Replace the existing coming-soon instruments desk, not its header/lockup/footer.
+ hub=main/'instruments/index.html';s=hub.read_text();assert s.count('<main')==1
+ grouped=collections.defaultdict(list)
+ for r in lane_records:
+  text=(release/r['file']).read_text();title=re.search(r'<h1>(.*?)</h1>',text,re.S)[1];crumb=re.search(r'<div class="crumb">Lane workspace / (.*?)</div>',text,re.S)[1]
+  grouped[crumb].append((r['path'],title))
+ sections=''.join('<section class="selected-category"><h2>'+cat+'</h2><ul>'+''.join('<li><a href="'+html.escape(path,quote=True)+'">'+title+'</a></li>' for path,title in lanes)+'</ul></section>' for cat,lanes in grouped.items())
+ content='<h1>Instruments</h1><p>Browse all 30,456 selected instruments across 18 categories and 69 lanes. Saved values and dated charts are historical snapshots, not live quotes. Missing fields remain marked unavailable.</p><p>Coverage: 9,199 at 100%; 6,819 at 90–&lt;100%; 13,146 at 85–&lt;90%; 1,292 below 85%. Coverage measures field availability, not data quality or investment suitability.</p><div class="selected-categories">'+sections+'</div>'
+ s=re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda m:m[1]+content+m[2],s,flags=re.S)
+ style='<style>.selected-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.selected-category{padding:18px;border:1px solid #EADCC8;border-radius:12px;background:#FFFDF8}.selected-category h2{font-size:22px}.selected-category li{margin:10px 0}.selected-category a{color:#9C4522}main>p{line-height:1.7}</style>'
+ hub.write_text(s.replace('</head>',style+'</head>'))
+ for w in (1,2):
+  root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
+  config={'name':f'scalaryield-instruments-{w}','main':'worker.mjs','compatibility_date':'2026-11-01','assets':{'directory':'assets','binding':'ASSETS','html_handling':'auto-trailing-slash','not_found_handling':'none'},'workers_dev':False,'preview_urls':False,'keep_vars':True}
+  (root/'wrangler.jsonc').write_text(json.dumps(config,indent=2))
+  assert sum(p.is_file() for p in (root/'assets').rglob('*'))==counts[w]
+ # The map excludes every unselected ID, including archived crypto IDs.
+ router='const OWNERS='+json.dumps(ownership,separators=(',',':'))+';\n'+(ROOT/'tools/selected_router.mjs').read_text()
+ (main/'_worker.js').write_text(router)
+ (main/'_routes.json').write_text(json.dumps({'version':1,'include':['/instruments/*'],'exclude':['/instruments/']},indent=2))
+ config={'name':'scalar-yield','pages_build_output_dir':'../main','compatibility_date':'2026-11-01','services':[{'binding':'DETAILS_1','service':'scalaryield-instruments-1'},{'binding':'DETAILS_2','service':'scalaryield-instruments-2'}]}
+ (OUT/'pages').mkdir();(OUT/'pages/wrangler.jsonc').write_text(json.dumps(config,indent=2))
+ n=sum(p.is_file() for p in main.rglob('*'));assert n<20000
+ for r in records:
+  p=(OUT/f'details-{r["worker"]}'/'assets'/r['path'].lstrip('/')/'index.html') if 'id' in r else main/r['path'].lstrip('/')/'index.html'
+  assert p.is_file(),str(p)
+ assert (main/'index.html').read_bytes()==(ROOT/'public/index.html').read_bytes()
+ info={'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points,'main_homepage_preserved':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
+ (OUT/'validation.json').write_text(json.dumps(info,indent=2));print(json.dumps(info,indent=2));return info
+if __name__=='__main__':prepare()

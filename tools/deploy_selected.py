@@ -1,0 +1,127 @@
+"""Authenticated CI-only deployment; preview verification precedes production.
+No token is logged, persisted to reports, or exported as a workflow output.
+"""
+from pathlib import Path
+import concurrent.futures,datetime,fnmatch,json,os,re,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
+from prepare_selected import prepare,ROOT,OUT
+REPORT=ROOT/'deployment-status/latest.json';REPORT.parent.mkdir(exist_ok=True)
+STATE={'status':'STARTING','commit':os.environ.get('GITHUB_SHA'),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'production_deployed':False,'production_verified':False,'worker_3_changed':False,'steps':[]}
+TOKEN=os.environ.get('CLOUDFLARE_API_TOKEN','');ACCOUNT=os.environ.get('CLOUDFLARE_ACCOUNT_ID','');API='https://api.cloudflare.com/client/v4';PROJECT='scalar-yield'
+
+def record(step,**data):
+ STATE['steps'].append({'step':step,**data});STATE['updated_at_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat();REPORT.write_text(json.dumps(STATE,indent=2));print(step,flush=True)
+def api(path,method='GET',payload=None):
+ req=urllib.request.Request(API+path,data=json.dumps(payload).encode() if payload is not None else None,headers={'Authorization':'Bearer '+TOKEN,'Content-Type':'application/json'},method=method)
+ try:
+  with urllib.request.urlopen(req,timeout=60) as r:data=json.load(r)
+ except urllib.error.HTTPError as ex:
+  try:err=json.load(ex)
+  except Exception:err={}
+  codes=[{'code':e.get('code'),'message':e.get('message','')[:180]} for e in err.get('errors',[])];raise RuntimeError(f'Cloudflare {method} {path}: HTTP {ex.code}; {codes}') from None
+ if not data.get('success'):raise RuntimeError('Cloudflare API rejected '+path+': '+str(data.get('errors',[]))[:350])
+ return data.get('result')
+def wrangler(*args,cwd=ROOT):
+ cmd=['npx','--no-install','wrangler',*args];p=subprocess.run(cmd,cwd=cwd,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+ text=p.stdout.replace(TOKEN,'[REDACTED]') if TOKEN else p.stdout;print(text,flush=True)
+ if p.returncode:raise RuntimeError('Wrangler failed: '+args[0]+' (see masked Actions log)')
+ return text
+def project():return api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}')
+def verify(base,records,production=False):
+ base=base.rstrip('/');lane_records=[r for r in records if 'id' not in r];chosen={}
+ for r in records:
+  if 'id' in r:chosen.setdefault(r['lane'],r)
+ tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
+ tests += [('/instruments/','hub',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/','home',{})]
+ for path in ['/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
+  tests.append((path,'excluded',{}))
+ def one(test):
+  path,kind,r=test;req=urllib.request.Request(base+path,headers={'User-Agent':'ScalarYieldDeploymentVerification/1.0'})
+  try:
+   with urllib.request.urlopen(req,timeout=45) as response:code=response.status;body=response.read();headers=response.headers;final=response.url
+  except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
+  if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
+  assert code==200,(path,code)
+  assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
+  if kind=='instrument':
+   local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
+   assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
+   assert r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
+   assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
+  elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body,(path,'missing populated lane table')
+  elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
+  elif kind=='css':assert b'@font-face' in body
+  elif kind=='js':assert b'chart-data' in body
+  elif kind=='home':assert body==(ROOT/'public/index.html').read_bytes(),'Existing homepage changed'
+ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
+ return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True}
+
+def main():
+ assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
+ STATE['validation']=prepare();subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
+ domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
+ previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous
+ STATE['pages_project']=PROJECT;STATE['pages_domains']=domains
+ # The API token must be limited to the existing instrument Workers; never edit base Worker or third Worker.
+ backups={};changed=[];source_original=None;removed_routes=[];production_attempted=False
+ try:
+  for w in (1,2):
+   name=f'scalaryield-instruments-{w}';settings=api(f'/accounts/{ACCOUNT}/workers/scripts/{name}/settings')
+   assert not [x for x in settings.get('bindings',[]) if x.get('name')!='ASSETS'],f'{name} has existing non-asset bindings; explicit merge required'
+   deployments=api(f'/accounts/{ACCOUNT}/workers/scripts/{name}/deployments')
+   values=deployments.get('deployments',[]) if isinstance(deployments,dict) else deployments
+   if values:
+    versions=values[0].get('versions',[])
+    assert len(versions)==1 and versions[0].get('percentage',100)==100,'Existing split deployment needs explicit preservation'
+    backups[w]=versions[0]['version_id']
+   else:raise RuntimeError(name+' has no rollback version; stopping before deployment')
+  # Detect zone routes that would bypass Pages; only known instrument-only routes can be changed.
+  zones=api('/zones?name=scalaryield.com&account.id='+ACCOUNT);assert len(zones)==1,'Expected one exact domain zone';zone=zones[0]['id'];routes=api(f'/zones/{zone}/workers/routes');conflicts=[]
+  for route in routes:
+   pattern=route.get('pattern','');plain=re.sub(r'^https?://','',pattern)
+   if any(fnmatch.fnmatchcase('scalaryield.com'+r['path'],plain) for r in records[:1]+[next(x for x in records if 'id' not in x)]):
+    pathpart=plain.partition('/')[2]
+    assert route.get('script') in {'scalaryield-instruments-1','scalaryield-instruments-2','scalaryield-instruments-3'} and (pathpart.startswith('instruments/') or pathpart.startswith('lanes/')),'A broader production route intercepts Pages; stopping for safe integration'
+    conflicts.append(route)
+  record('HOSTING_ACCESS_AND_EXISTING_TARGETS_VERIFIED')
+  for w in (1,2):
+   wrangler('deploy','--config',str(OUT/f'details-{w}/wrangler.jsonc'));changed.append(w);record('DETAIL_WORKER_DEPLOYED',worker=w)
+  # Explicit config supplies the two service bindings without touching the main base Worker.
+  preview_branch='selected-staging-'+os.environ.get('GITHUB_RUN_ID','manual')
+  wrangler('pages','deploy',str(OUT/'main'),'--project-name',PROJECT,'--branch',preview_branch,'--commit-dirty=true',cwd=OUT/'pages')
+  deployments=api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}/deployments?per_page=20');candidates=[d for d in deployments if d.get('deployment_trigger',{}).get('metadata',{}).get('branch')==preview_branch]
+  assert candidates,'Preview deployment not returned by Pages';preview=candidates[0]['url'];STATE['preview_url']=preview
+  STATE['preview_verification']=verify(preview,records);record('STAGING_VERIFIED')
+  # Replace native Git auto-builds with this ordered workflow. Otherwise a later
+  # source-only Git build would erase the generated lanes and service router.
+  fresh=project();source=fresh.get('source')
+  if source:
+   source_original=json.loads(json.dumps(source));new=json.loads(json.dumps(source));new.setdefault('config',{})['production_deployments_enabled']=False;new['config']['preview_deployment_setting']='none'
+   api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}','PATCH',{'source':new})
+   check=project().get('source',{}).get('config',{});assert check.get('production_deployments_enabled') is False,'Native auto-build disable not confirmed'
+   record('ORDERED_WORKFLOW_REPLACES_NATIVE_GIT_AUTO_BUILDS')
+  for route in conflicts:
+   api(f'/zones/{zone}/workers/routes/{route["id"]}','DELETE');removed_routes.append(route)
+  production_attempted=True
+  wrangler('pages','deploy',str(OUT/'main'),'--project-name',PROJECT,'--branch',prod_branch,'--commit-dirty=true',cwd=OUT/'pages')
+  STATE['production_deployed']=True;record('PAGES_PRODUCTION_DEPLOYED')
+  STATE['production_verification']=verify('https://scalaryield.com',records,True);STATE['production_verified']=True;STATE['production_url']='https://scalaryield.com/instruments/';STATE['status']='SUCCESS';record('PRODUCTION_VERIFIED')
+ except Exception:
+  rollback=[]
+  if production_attempted and previous:
+   try:api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}/deployments/{previous}/rollback','POST',{});rollback.append('Pages restored')
+   except Exception as ex:rollback.append('Pages rollback needs attention: '+str(ex)[:300])
+  for route in removed_routes:
+   try:api(f'/zones/{zone}/workers/routes','POST',{'pattern':route['pattern'],'script':route.get('script')});rollback.append('Previous route restored')
+   except Exception as ex:rollback.append('Route restore needs attention: '+str(ex)[:300])
+  if source_original:
+   try:api(f'/accounts/{ACCOUNT}/pages/projects/{PROJECT}','PATCH',{'source':source_original});rollback.append('Native build settings restored')
+   except Exception as ex:rollback.append('Build settings restore needs attention: '+str(ex)[:300])
+  for w in reversed(changed):
+   try:wrangler('rollback',backups[w],'--config',str(OUT/f'details-{w}/wrangler.jsonc'),'--yes','--message','Automatic rollback after selected release failed');rollback.append('Worker '+str(w)+' restored')
+   except Exception as ex:rollback.append('Worker rollback needs attention: '+str(ex)[:300])
+  STATE['rollback']=rollback;raise
+if __name__=='__main__':
+ try:main()
+ except Exception as ex:
+  STATE['status']='FAILED';STATE['error']=str(ex).replace(TOKEN,'[REDACTED]') if TOKEN else str(ex);record('DEPLOYMENT_STOPPED');print(STATE['error'],file=sys.stderr);sys.exit(1)
