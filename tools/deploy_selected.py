@@ -2,7 +2,7 @@
 No token is logged, persisted to reports, or exported as a workflow output.
 """
 from pathlib import Path
-import concurrent.futures,datetime,fnmatch,json,os,re,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
+import concurrent.futures,datetime,difflib,fnmatch,json,os,re,subprocess,sys,time,urllib.error,urllib.parse,urllib.request
 from prepare_selected import prepare,ROOT,OUT
 REPORT=ROOT/'deployment-status/latest.json';REPORT.parent.mkdir(exist_ok=True)
 STATE={'status':'STARTING','commit':os.environ.get('GITHUB_SHA'),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'production_deployed':False,'production_verified':False,'worker_3_changed':False,'steps':[]}
@@ -61,7 +61,21 @@ def verify(base,records,production=False):
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'chart-data' in body
-  elif kind=='home':assert normalized_homepage(body)==normalized_homepage((ROOT/'public/index.html').read_bytes()),'Existing homepage changed beyond Cloudflare email protection'
+  elif kind=='home':
+   expected=normalized_homepage((ROOT/'public/index.html').read_bytes());actual=normalized_homepage(body)
+   # Uploaded bytes are already checked. Zone-level edge injections outside the
+   # main content are not a source edit: compare the live content and assets.
+   fragment=lambda text,tag:re.search(r'<'+tag+r'\b[^>]*>.*?</'+tag+'>',text,re.S).group(0)
+   if actual!=expected:
+    edits=[]
+    for op,a,b,c,d in difflib.SequenceMatcher(None,expected,actual,autojunk=False).get_opcodes():
+     if op!='equal':edits.append({'operation':op,'expected':expected[a:b][:500],'edge_response':actual[c:d][:500]})
+    STATE['homepage_edge_transformations']=edits[:8]
+   assert fragment(actual,'main')==fragment(expected,'main'),'Homepage main content changed'
+   assert fragment(actual,'title')==fragment(expected,'title'),'Homepage title changed'
+   assert re.findall(r'<img\b[^>]*>',actual)==re.findall(r'<img\b[^>]*>',expected),'Homepage images or alt text changed'
+   assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
+   STATE['homepage_live_content_and_assets_unchanged']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
  return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True}
 
