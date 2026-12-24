@@ -9,6 +9,8 @@
   var fine = w.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
   function all(s, r) { return [].slice.call((r || d).querySelectorAll(s)); }
 
+  setTimeout(function () { H.classList.add('vb-ready'); }, 500);   /* transitions switch on once the page is standing */
+
   /* ---------- currency glyphs drifting behind the page ---------- */
   var g = d.createElement('div');
   g.className = 'vb-glyphs';
@@ -41,12 +43,28 @@
   });
   btn[1].addEventListener('click', function () { w.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
 
-  /* ---------- small screens: bring the current page's tab into view ---------- */
-  var nav = d.querySelector('.kd-nav'), cur = nav && nav.querySelector('a[aria-current], a.on, a.active');
-  if (cur && nav.scrollWidth > nav.clientWidth) {
-    var nr = nav.getBoundingClientRect(), cr = cur.getBoundingClientRect();
-    nav.scrollLeft += cr.left - nr.left - (nr.width - cr.width) / 2;
-  }
+  /* ---------- the two menu rows: on small screens each one swipes by itself ---------- */
+  if (!d.querySelector('.kd-nav a[aria-current], .kd-nav a.on, .kd-nav a.active'))
+    all('.kd-nav a').forEach(function (a) { if (a.pathname === location.pathname) a.setAttribute('aria-current', 'page'); });
+  all('.kd-nav .kd-r1, .kd-nav .kd-r2').forEach(function (row) {
+    function edges() {
+      var x = row.scrollLeft, max = row.scrollWidth - row.clientWidth;
+      row.classList.toggle('vb-more-l', x > 3);
+      row.classList.toggle('vb-more-r', x < max - 3);
+    }
+    function settle() {
+      var cur = row.querySelector('a[aria-current], a.on, a.active');
+      if (cur && row.scrollWidth > row.clientWidth) {   /* open with the current page's tab in view */
+        var a = row.getBoundingClientRect(), b = cur.getBoundingClientRect();
+        row.scrollLeft += b.left - a.left - (a.width - b.width) / 2;
+      }
+      edges();
+    }
+    row.addEventListener('scroll', edges, { passive: true });
+    w.addEventListener('resize', edges, { passive: true });
+    settle();
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(edges);
+  });
 
   /* ---------- scroll state: compact header, dock arrow ---------- */
   var ticking = false;
@@ -74,6 +92,11 @@
   }
 
   if (reduce || !('IntersectionObserver' in w)) { H.classList.add('vb-still'); return; }
+
+  /* ---------- whatever is on the first screen is simply there; reveals start below it ---------- */
+  var first = all('.rv').filter(function (el) { return el.getBoundingClientRect().top < w.innerHeight + 40; });
+  first.forEach(function (el) { el.classList.add('vb-now', 'in'); });
+  setTimeout(function () { first.forEach(function (el) { el.classList.remove('vb-now'); }); }, 1200);
 
   /* ---------- a receipt figure gives a small beat when it changes ---------- */
   if ('MutationObserver' in w) {
@@ -106,7 +129,7 @@
     });
   }, { rootMargin: '0px 0px -6% 0px', threshold: 0.04 });
   arrive.forEach(function (el) {
-    if (el.getBoundingClientRect().top < w.innerHeight * 0.9) return;   /* already on screen: leave it be */
+    if (el.getBoundingClientRect().top < w.innerHeight) return;   /* already on screen: leave it be */
     el.classList.add('vb-wait');
     io.observe(el);
   });
