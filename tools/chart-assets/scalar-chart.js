@@ -45,9 +45,12 @@
    else{const months=({'1M':1,'3M':3,'6M':6,'1Y':12})[key],day=result.getUTCDate();result.setUTCDate(1);result.setUTCMonth(result.getUTCMonth()-months);const maxDay=new Date(Date.UTC(result.getUTCFullYear(),result.getUTCMonth()+1,0)).getUTCDate();result.setUTCDate(Math.min(day,maxDay));}
    return result.getTime();
   }
+  let activePeriod='ALL';
   function choosePeriod(key){
    panel.querySelectorAll('[data-range]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.range===key)));
    const start=cutoff(key),samples=data.filter(point=>point.time>=start);hover=-1;
+   if(samples.length<2){state.textContent='This period has fewer than two saved observations. Showing the previous supported view; no prices are invented.';panel.querySelectorAll('[data-range]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.range===activePeriod)));return;}
+   activePeriod=key;
    if(samples.length<2){view={from:start,to:last.time+DAY*.2,empty:true};emptyLayer.hidden=false;state.textContent='Too few saved observations in this period; select a longer range.';}
    else{const span=Math.max(DAY,samples.at(-1).time-samples[0].time);view={from:samples[0].time-span*.005,to:samples.at(-1).time+span*.25,empty:false};emptyLayer.hidden=true;state.textContent='Saved history · '+(key==='ALL'?'all observations':key)+' · not live';}
    requestDraw();
@@ -56,8 +59,12 @@
    const key=button.dataset.range,boundary=cutoff(key),first=data.find(point=>point.time===boundary),result=button.querySelector('.sc-period-return');
    if(first){const change=100*(last.value/first.value-1);result.textContent=change.toFixed(2)+'%';result.dataset.sign=change>=0?'up':'down';button.title='Actual saved observations: '+first.date+' to '+last.date;}
    else{result.textContent='—';button.title='No saved observation on exact boundary '+dateText(boundary)+'; return unavailable.';}
+   const count=data.filter(point=>point.time>=boundary).length;
+   if(count<2){button.disabled=true;button.setAttribute('aria-disabled','true');button.title='Unavailable: only '+count+' actual saved observation in this period; at least two are needed. Longer supported periods remain available.';result.textContent='Too few points';}
    button.addEventListener('click',()=>choosePeriod(key));
   }
+  const unsupported=[...panel.querySelectorAll('[data-range]:disabled')];
+  if(unsupported.length){const notice=document.createElement('p');notice.className='sc-history-notice';notice.textContent='Shorter greyed-out periods lack enough saved observations. This chart contains '+data.length+' dated points; disabled periods cannot show a truthful price line. Supported periods remain selectable.';panel.querySelector('.ranges').after(notice);}
   panel.querySelector('[data-sc-fit]').addEventListener('click',()=>choosePeriod('ALL'));
   for(const button of panel.querySelectorAll('[data-sc-mode]'))button.addEventListener('click',()=>{area=button.dataset.scMode==='area';panel.querySelectorAll('[data-sc-mode]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));requestDraw();});
   function niceStep(raw){const power=10**Math.floor(Math.log10(Math.max(raw,1e-12))),fraction=raw/power;return (fraction<=1?1:fraction<=2?2:fraction<=2.5?2.5:fraction<=5?5:10)*power;}

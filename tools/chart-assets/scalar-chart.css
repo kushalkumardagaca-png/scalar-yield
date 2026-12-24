@@ -40,3 +40,5 @@
 @media(max-width:600px){.chart-shell.panel{padding:12px 6px 8px}.chart-shell #plot{height:400px;min-height:320px}.chart-shell .cardhead{padding-bottom:14px}.chart-shell .ranges{gap:5px;padding-top:22px}.chart-shell .ranges button{padding:11px 12px;min-width:75px}.chart-shell .chartfoot{font-size:9px}.chart-shell .sc-attribution{font-size:8px}.chart-shell.sc-expanded #plot{height:100%;min-height:0}}
 
 .chart-shell #plot canvas{position:absolute;inset:0;display:block;max-width:100%;background:transparent}.chart-shell #plot{touch-action:pan-y;cursor:crosshair;outline-offset:-2px}.chart-shell #plot:active{cursor:grabbing}.chart-shell .sc-own-note{margin:0;padding:2px 6px;color:#787b86;font-size:9px;line-height:1.5}
+
+.chart-shell .ranges button:disabled{opacity:.48;cursor:not-allowed;background:#f3f4f4;color:#666}.chart-shell .ranges button:disabled .sc-period-return{font-size:10px;color:#666}.chart-shell .sc-history-notice{font:11px/1.5 Inter,Arial,sans-serif;color:#646b70;margin:6px 20px 10px}
