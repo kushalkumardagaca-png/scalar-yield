@@ -9,6 +9,8 @@
   var fine = w.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
   function all(s, r) { return [].slice.call((r || d).querySelectorAll(s)); }
 
+  setTimeout(function () { H.classList.add('vb-ready'); }, 500);   /* transitions switch on once the page is standing */
+
   /* ---------- currency glyphs drifting behind the page ---------- */
   var g = d.createElement('div');
   g.className = 'vb-glyphs';
@@ -91,6 +93,11 @@
 
   if (reduce || !('IntersectionObserver' in w)) { H.classList.add('vb-still'); return; }
 
+  /* ---------- whatever is on the first screen is simply there; reveals start below it ---------- */
+  var first = all('.rv').filter(function (el) { return el.getBoundingClientRect().top < w.innerHeight + 40; });
+  first.forEach(function (el) { el.classList.add('vb-now', 'in'); });
+  setTimeout(function () { first.forEach(function (el) { el.classList.remove('vb-now'); }); }, 1200);
+
   /* ---------- a receipt figure gives a small beat when it changes ---------- */
   if ('MutationObserver' in w) {
     var mo = new MutationObserver(function (ms) {
@@ -122,7 +129,7 @@
     });
   }, { rootMargin: '0px 0px -6% 0px', threshold: 0.04 });
   arrive.forEach(function (el) {
-    if (el.getBoundingClientRect().top < w.innerHeight * 0.9) return;   /* already on screen: leave it be */
+    if (el.getBoundingClientRect().top < w.innerHeight) return;   /* already on screen: leave it be */
     el.classList.add('vb-wait');
     io.observe(el);
   });

@@ -337,5 +337,6 @@ body,.kd-nav .kd-r1>li,.kd-nav .kd-r2,.kd-nav .kd-r2>li,.hero,.hero .hero-badge,
 .squig path{animation:none!important;stroke-dashoffset:0!important}
 /* the first moments: things are set in place, not eased into place */
 html:not(.vb-ready):not(#a):not(#b) body *{transition:none!important}
-.vb-now,.hero .rv,.kd-nav .rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+/* the footer sits too low on the page to trigger its own reveal, so it never hides */
+.vb-now,.hero .rv,.kd-nav .rv,.site-footer .rv,.site-footer .rv.in{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
 }
