@@ -1,6 +1,6 @@
 """Package the exact populated release; no data fetching or numerical changes."""
 from pathlib import Path
-import collections,hashlib,html,json,re,shutil,tarfile
+import base64,collections,hashlib,html,json,re,shutil,tarfile
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
 EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
 
@@ -45,6 +45,16 @@ def prepare():
  for p in assets.rglob('*'):
   if p.is_file() and p.relative_to(assets).as_posix()!='index.html':
    target=main/p.relative_to(assets);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
+ # Preserve the exact embedded font bytes but serve them same-origin, so
+ # existing site CSP font-src self need not be weakened for the lane pages.
+ css_path=main/'research/selected-pages.css';css=css_path.read_text();font_number=[0]
+ def external_font(match):
+  font_number[0]+=1;name='snapshot-font-'+str(font_number[0])+'.woff2'
+  (main/'research'/name).write_bytes(base64.b64decode(match[1],validate=True))
+  return 'url("/research/'+name+'")'
+ css=re.sub(r'url\("data:font/woff2;base64,([A-Za-z0-9+/=]+)"\)',external_font,css)
+ assert font_number[0]==2,'Expected both original embedded font faces'
+ css_path.write_text(css)
  # Replace the existing coming-soon instruments desk, not its header/lockup/footer.
  hub=main/'instruments/index.html';s=hub.read_text();assert s.count('<main')==1
  grouped=collections.defaultdict(list)
