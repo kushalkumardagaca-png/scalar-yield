@@ -81,8 +81,19 @@ def strip(group,ticker=False,global_=False):
  title='Commodity benchmarks' if ticker else 'Global market-cap leaders' if global_ else 'Explore similar instruments'
  return '<section class="related-strip '+('rs-ticker' if ticker else 'rs-compact')+' '+('sy-standalone-only' if not global_ and not ticker else '')+'" data-rs-group="'+esc(group)+'" aria-label="'+title+'"><h2 class="'+('rs-sr-only' if ticker else 'rs-heading')+'">'+title+'</h2><div class="rs-viewport" tabindex="0" aria-label="Instrument links. Hover or touch to pause; swipe either direction."></div><p class="rs-instructions"><span>Hover / touch to pause · swipe either way</span><span class="rs-live-status">'+('Eligible existing pages · global market-cap proxy, not actual views' if global_ else 'Saved snapshots · dates and native units vary')+'</span></p></section>'
 def commodity_short(name):
- base=name.rsplit(' — ',1)[0]
+ base=re.sub(r' — (?:USD/[^\n]+|US cents/[^\n]+)$','',name)
  return re.sub(r' \((?:Precious metals|Base metals|Livestock & food|Grains|Energy|Softs|Oilseeds|Fertilizers|Timber|Other)\)$','',base)
+def display_name(name,kind):
+ # Remove only metadata, never identity-bearing grades, benchmarks, share classes or fund options.
+ if kind=='commodity':return commodity_short(name)
+ if kind=='fx':return re.sub(r'\s+spot FX rate$','',name,flags=re.I)
+ return name
+def replace_display_name(text,original,clean):
+ if original==clean:return text
+ # Original chart/source JSON remains byte-for-byte intact. Only rendered HTML is cleaned.
+ parts=re.split(r'(<script\b[^>]*>.*?</script>)',text,flags=re.S|re.I)
+ for i in range(0,len(parts),2):parts[i]=parts[i].replace(esc(original),esc(clean))
+ return ''.join(parts)
 def hero(m):
  pts=m['points'];price=pts[-1][1] if pts else number(m['quote']);date=pts[-1][0] if pts else m['asof'];previous=pts[-2][1] if len(pts)>1 else None;change=price-previous if previous is not None and price is not None else None;pct=change/previous*100 if change is not None and previous else None
  change_text=(('+' if change>=0 else '')+display(change)+' ('+('+' if pct>=0 else '')+display(pct)+'%)') if pct is not None else '—'
@@ -99,7 +110,7 @@ def parse_instrument(text,r,category_name):
  fact_block=re.search(r'<div class="factgrid">(.*?)</div></section>',text,re.S)[1];pairs=[(plain(k),plain(v)) for k,v in re.findall(r'<div class="fact"[^>]*><span>(.*?)</span><b>(.*?)</b>',fact_block,re.S)]
  stats_block=re.search(r'<div class="stats">(.*?)</div><aside',text,re.S)[1];stats=[tuple(map(plain,x)) for x in re.findall(r'<div class="stat"><span>(.*?)</span><b>(.*?)</b><small>(.*?)</small></div>',stats_block,re.S)]
  assert pairs and len(stats)==6,r['id']
- return dict(r,name=name,symbol=symbol,kind=kind,unit=native,currency=currency,quote=q,asof=date,points=points,payload=payload[0],fields=pairs,stats=stats,category_name=category_name)
+ return dict(r,name=display_name(name,kind),source_name=name,symbol=symbol,kind=kind,unit=native,currency=currency,quote=q,asof=date,points=points,payload=payload[0],fields=pairs,stats=stats,category_name=category_name)
 def apply_approved_design(main,release,records,root):
  lanes=[r for r in records if 'id' not in r];category_names={};lane_meta={}
  for r in lanes:
@@ -118,12 +129,13 @@ def apply_approved_design(main,release,records,root):
   family={'equity':'equities','etf':'etfs','mutual fund':'funds','fx':'fx','commodity':'commodities'}[m['kind']]
   # A compact data body can be re-used directly below any lane without duplicating hero/chrome.
   summary=summary_html(m);chart=chart_template.replace('__PAYLOAD__',m['payload']);chart=re.sub(r'(<strong id="aw-latest">).*?(</strong>)',lambda x:x[1]+esc(display(m['points'][-1][1] if m['points'] else None))+x[2],chart);chart=re.sub(r'(<small id="aw-asof">).*?(</small>)',lambda x:x[1]+esc(m['unit']+' · '+(m['points'][-1][0] if m['points'] else 'history unavailable'))+x[2],chart)
-  body='<div class="sy-data-body" data-id="'+esc(m['id'])+'" data-unit="'+esc(m['unit'])+'" data-currency="'+esc(m['currency'])+'" data-kind="'+m['kind']+'">'+summary+strip(family)+chart+facts_html(m)+'</div>'
+  body='<div class="sy-data-body" data-id="'+esc(m['id'])+'" data-display-name="'+esc(m['name'])+'" data-unit="'+esc(m['unit'])+'" data-currency="'+esc(m['currency'])+'" data-kind="'+m['kind']+'">'+summary+strip(family)+chart+facts_html(m)+'</div>'
   sources=re.search(r'<details class="panel"><summary>Sources, limitations and methodology</summary>(.*?)</details>',before,re.S);source=sources[1] if sources else '<p>Original source history and field dates remain source-specific.</p>'
   notes='<section class="sy-notes"><article><h3>Sources & limitations</h3>'+source+'</article><article><h3>Units & reporting periods</h3><p>CCY? means the financial reporting currency was not retained; it is not silently assumed to match the quote currency. FY/FQ are source fiscal-year/quarter inputs; TTM means trailing twelve months. Exact source periods can differ. K/M/B are rounded displays; hover or focus for exact figures.</p><p>Saved observations are not live quotes or a trading recommendation. No missing OHLC, volume or history is invented.</p></article></section>'
   lane=lane_meta[r['lane']];crumb='<div class="crumb">'+esc(m['category_name'])+' / <a href="'+esc(lane['path'])+'">'+esc(lane['name'])+'</a></div>'
   inner=strip('commodities',True)+hero(m)+crumb+body+notes+strip('global',global_=True)+disclaimer
   after=re.sub(r'(<main\b[^>]*>).*?(</main>)',lambda match:match[1]+inner+match[2],before,count=1,flags=re.S).replace('</head>',deps+'</head>',1)
+  after=replace_display_name(after,m['source_name'],m['name'])
   assert re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',after,re.S)[1]==re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',before,re.S)[1],r['id']
   assert len(re.findall(r'<h1\b',after))==1,r['id'];path.write_text(after);rendered+=1
   # Only retain compact related-card inputs, not all page histories in build memory.
@@ -142,7 +154,7 @@ def apply_approved_design(main,release,records,root):
  groups['commodities']=[m['id'] for m in commodities]
  global_ids=reviewed['groups']['global'];assert len(global_ids)==20 and all(i in models for i in global_ids)
  for id_ in global_ids:
-  original=next(m for m in reviewed['instruments'] if m['id']==id_);related[id_]={**original,'source':'Retained global market-cap proxy snapshot','mode':'saved'}
+  original=next(m for m in reviewed['instruments'] if m['id']==id_);related[id_]={**original,'name':display_name(original['name'],models[id_]['kind']),'source':'Retained global market-cap proxy snapshot','mode':'saved'}
  groups['global']=global_ids
  # Each lane's lower strip is category-specific, not simply the global list.
  for category in category_names:
@@ -163,6 +175,8 @@ def apply_approved_design(main,release,records,root):
   # Preserve every original row and native field, adding only an explicit source unit.
   def row_units(match):
    row=match[0];id_=re.search(r'data-id="([^"]+)"',row)[1];m=models[id_];cells=re.findall(r'<td\b[^>]*>.*?</td>',row,re.S)
+   row=re.sub(r'(<td class="name"><a[^>]*><b>).*?(</b>)',lambda x:x[1]+esc(m['name'])+x[2],row,count=1,flags=re.S)
+   row=re.sub(r'data-name="[^"]*"','data-name="'+esc(m['name'].lower())+'"',row,count=1)
    old=cells[2];new=old.replace('</td>','<small class="lane-source-unit">'+esc(m['unit'])+'</small></td>');return row.replace(old,new,1)
   tbody=re.sub(r'<tr\b.*?</tr>',row_units,tbody,flags=re.S)
   hero_html='<section class="instrument-hero hero legal"><div class="hero-in"><div class="hero-copy"><p class="hero-badge"><i></i>'+esc(lane['category_name'])+'</p><h1>'+esc(lane['name'])+'</h1><p class="hero-lede">Search the complete existing lane · saved source snapshots</p><ul class="lg-meta"><li><b>Members</b><span>'+f'{count:,}'+' instruments</span></li><li><b>Type</b><span>'+esc(lane['category_name'])+'</span></li></ul><ul class="hero-trust"><li>Complete retained membership</li><li>Education, not advice</li></ul></div><div class="note-wrap"><aside class="lane-hero-note"><span class="lane-note-kick">THE LANE NOTE</span><h2>A place for every instrument.</h2><div class="lane-note-count">'+f'{count:,}'+'<small>existing instruments · none omitted</small></div><div class="lane-note-rule"><span>Explore the complete lane</span><b>Search · sort · analyse</b></div></aside></div></div></section>'
