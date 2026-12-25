@@ -14,6 +14,8 @@ root=Path.cwd();v=json.loads((root/'.deployment/approved-design-validation.json'
 assert v['passed'] and v['instrument_pages']==30456 and v['lane_pages']==69 and v['categories']==18
 assert v['all_original_field_values_preserved'] and v['all_membership_and_ownership_preserved'] and v['actual_observations_preserved']==8904983
 assert b['passed'] and b['instrument_category_templates']==18 and b['all_lane_pages']==69
+t=json.loads((root/'.deployment/site-design-browser-validation.json').read_text());f=json.loads((root/'.deployment/site-design-functions-validation.json').read_text());assert t['passed'] and t['existing_pages_checked']==230 and t['viewport_checks']==1150 and t['verified_widths']==[320,393,768,1024,1440];assert f['passed'] and f['calculator_pages_checked']==27
+assert t['shared_css']==json.loads((root/'.deployment/site-design-validation.json').read_text())['shared_css']
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 changed=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines()
 assert changed,'No reviewed source changes to publish'

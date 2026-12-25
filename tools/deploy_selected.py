@@ -41,6 +41,11 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
+ # Check every newly themed existing page and the immutable shared theme CSS.
+ theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
+ for item in theme['pages']:
+  file=item['file'];path='/'+file.removesuffix('index.html') if file.endswith('index.html') else '/'+file;tests.append((path,'theme',item))
+ theme_css=theme['shared_css'];tests.append((theme_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_css.lstrip('/')).read_bytes()).hexdigest()}))
  tests += [('/instruments/','excluded',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
  versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
@@ -61,6 +66,10 @@ def verify(base,records,production=False):
    assert r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
    assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
    for item in versioned.values():assert ('="'+item['url']+'"').encode() in body,(path,'chart dependency not versioned')
+  elif kind=='theme':
+   assert b'sy-unified' in body and b'data-site-design="approved-shared"' in body,(path,'shared approved theme missing')
+   assert ('href="'+theme_css+'"').encode() in body,(path,'wrong shared theme CSS')
+   assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
   elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
@@ -83,7 +92,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_live_content_and_assets_unchanged']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True}
+ return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
