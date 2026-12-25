@@ -96,7 +96,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

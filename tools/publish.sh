@@ -1,9 +1,30 @@
 #!/usr/bin/env bash
-# Single approved publication entrypoint, called by the ordered GitHub workflow.
+# Sole approved entrypoint: local validated source publication -> ordered CI deploy.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-if [[ "${GITHUB_ACTIONS:-}" != "true" ]]; then
-  echo 'Remote deployment uses GitHub Actions and its saved repository secrets.' >&2
-  exit 2
+MSG="${1:-Publish approved instrument and lane design}"
+if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
+  exec python3 tools/deploy_selected.py
 fi
-python3 tools/deploy_selected.py
+# Only a complete, locally verified existing-scope build can enqueue production.
+python3 - <<'PY'
+from pathlib import Path
+import json,subprocess
+root=Path.cwd();v=json.loads((root/'.deployment/approved-design-validation.json').read_text());b=json.loads((root/'.deployment/approved-design-browser-validation.json').read_text())
+assert v['passed'] and v['instrument_pages']==30456 and v['lane_pages']==69 and v['categories']==18
+assert v['all_original_field_values_preserved'] and v['all_membership_and_ownership_preserved'] and v['actual_observations_preserved']==8904983
+assert b['passed'] and b['instrument_category_templates']==18 and b['all_lane_pages']==69
+assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
+changed=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines()
+assert changed,'No reviewed source changes to publish'
+for line in changed:
+ path=line[3:]
+ assert path.startswith('tools/'),('Unreviewed path outside the approved design tooling',path)
+print('Publication gate passed: existing 30,456 instruments, 69 lanes, all source fields/history retained, browser checks passed.')
+PY
+git add -- tools
+git -c user.name='Arena Agent' -c user.email='agent@arena.ai' commit -m "$MSG"
+git push origin HEAD:main
+printf '\nOrdered deployment queued for commit: '
+git rev-parse HEAD
+printf 'GitHub Actions invokes this same publisher, stages and verifies before Pages production, with rollback on failure.\n'

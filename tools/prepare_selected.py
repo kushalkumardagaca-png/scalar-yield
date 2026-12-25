@@ -3,6 +3,7 @@ from pathlib import Path
 import base64,collections,hashlib,html,json,re,shutil,tarfile
 from chart_patch import patch_release,version_chart_assets
 from chrome_patch import patch_site_chrome
+from approved_design_patch import apply_approved_design
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
 EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
 
@@ -85,6 +86,7 @@ def prepare():
  about=main/'about/index.html';a=about.read_text();a,n=re.subn(r'<p>Equities, government bonds, funds, ETFs, indices, currencies, crypto spot and 118 commodity series\. Every page carries a price with a live, end-of-day or delayed badge, and a timestamp\.</p>','<p>The selected instrument section contains 30,456 records across 18 category groupings and 69 lanes. Existing numerical values and dated charts are historical snapshots, not live quotes. Missing data and source limitations remain visible.</p>',a);assert n==1,'Expected old About scope statement not found';about.write_text(a)
  hub.write_text(s.replace('</head>',style+'</head>'))
  site_chrome=patch_site_chrome(main,release,records,ROOT)
+ approved_design=apply_approved_design(main,release,records,ROOT)
  chart_renderer['versioned_assets']=version_chart_assets(main,release,records)
  chart_renderer['cache_safe_asset_urls']=True
  for w in (1,2):
@@ -103,6 +105,6 @@ def prepare():
   p=(OUT/f'details-{r["worker"]}'/'assets'/r['path'].lstrip('/')/'index.html') if 'id' in r else main/r['path'].lstrip('/')/'index.html'
   assert p.is_file(),str(p)
  assert (main/'index.html').is_file() and not (main/'instruments/index.html').exists()
- info={'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_preserved_except_removed_hub_links_and_menu_script':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
+ info={'approved_design':approved_design,'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_preserved_except_removed_hub_links_and_menu_script':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
  (OUT/'validation.json').write_text(json.dumps(info,indent=2));print(json.dumps(info,indent=2));return info
 if __name__=='__main__':prepare()

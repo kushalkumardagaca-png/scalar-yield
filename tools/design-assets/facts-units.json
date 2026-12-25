@@ -1,0 +1,102 @@
+{
+  "unit_provenance": "Original field contracts in retained legacy source: source-testing/data-system/build_field_distribution.py. Financial currency values and exact fiscal dates were not retained.",
+  "units": {
+    "Price": {
+      "label": "INR \u00b7 snapshot",
+      "meaning": "Quote price in Indian rupees; exact quote time was not supplied."
+    },
+    "Open": {
+      "label": "INR \u00b7 snapshot",
+      "meaning": "Reported opening quote in Indian rupees; session date was not retained."
+    },
+    "High": {
+      "label": "INR \u00b7 snapshot",
+      "meaning": "Reported quote-session high in Indian rupees; session date was not retained."
+    },
+    "Low": {
+      "label": "INR \u00b7 snapshot",
+      "meaning": "Reported quote-session low in Indian rupees; session date was not retained."
+    },
+    "Volume": {
+      "label": "shares \u00b7 snapshot",
+      "meaning": "Reported equity trading volume, in shares. Source quote/session date not supplied."
+    },
+    "Previous close": {
+      "label": "INR \u00b7 prior close",
+      "meaning": "Previous reported closing price in Indian rupees. Exact source session date not supplied."
+    },
+    "Market capitalisation": {
+      "label": "INR \u00b7 snapshot",
+      "meaning": "Total equity market capitalisation in quote currency INR; saved snapshot."
+    },
+    "P/E": {
+      "label": "\u00d7 \u00b7 TTM",
+      "meaning": "Dimensionless price/earnings multiple using trailing-twelve-month earnings."
+    },
+    "EPS": {
+      "label": "CCY?/share \u00b7 TTM",
+      "meaning": "Basic earnings per share, trailing twelve months. Financial reporting currency code was not retained; do not assume INR or convert this value."
+    },
+    "Revenue": {
+      "label": "CCY? \u00b7 FY",
+      "meaning": "Annual (fiscal-year) revenue. The fiscal-year end and financial reporting currency code were not retained. CCY? means unknown reporting currency, not INR."
+    },
+    "Net income": {
+      "label": "CCY? \u00b7 FY",
+      "meaning": "Annual (fiscal-year) net income. The fiscal-year end and financial reporting currency code were not retained. CCY? means unknown reporting currency, not INR."
+    },
+    "Book value per share": {
+      "label": "CCY?/share \u00b7 FQ",
+      "meaning": "Book value per share from the fiscal-quarter field. Exact quarter-end and reporting currency code were not retained."
+    },
+    "Shares outstanding": {
+      "label": "shares \u00b7 snapshot",
+      "meaning": "Reported shares outstanding, a share count rather than money."
+    },
+    "Dividend yield": {
+      "label": "% \u00b7 saved yield",
+      "meaning": "Reported dividend yield in percentage points, not a cash dividend. Quote timestamp not supplied."
+    },
+    "Return on equity": {
+      "label": "% \u00b7 source period",
+      "meaning": "Reported return on equity in percentage points. Exact source reporting period was not retained."
+    },
+    "Return on assets": {
+      "label": "% \u00b7 source period",
+      "meaning": "Reported return on assets in percentage points. Exact source reporting period was not retained."
+    },
+    "Price/book": {
+      "label": "\u00d7 \u00b7 FQ input",
+      "meaning": "Dimensionless price/book multiple, using the fiscal-quarter book-value field. Exact source quarter-end not retained."
+    },
+    "Beta": {
+      "label": "coefficient \u00b7 1Y",
+      "meaning": "One-year beta coefficient; dimensionless, not a percentage or currency amount."
+    },
+    "52-week high": {
+      "label": "INR \u00b7 52 weeks",
+      "meaning": "Saved reported 52-week high, in Indian rupees."
+    },
+    "52-week low": {
+      "label": "INR \u00b7 52 weeks",
+      "meaning": "Saved reported 52-week low, in Indian rupees."
+    },
+    "12-month return": {
+      "label": "% \u00b7 12 months",
+      "meaning": "Historical price change over twelve months, in percent; not dividend-reinvested total return."
+    },
+    "SMA20": {
+      "label": "INR \u00b7 20 closes",
+      "meaning": "Simple mean of twenty saved closing-price observations in INR, not an assured complete twenty-day trading calendar."
+    },
+    "RSI14": {
+      "label": "index 0\u2013100 \u00b7 14 obs.",
+      "meaning": "Relative strength index on a 0\u2013100 scale, using fourteen saved observations. It is not a percentage return."
+    },
+    "Maximum drawdown": {
+      "label": "% \u00b7 saved history",
+      "meaning": "Maximum saved closing-price drawdown in percent, over retained history. Not an annual return."
+    }
+  },
+  "price_panel": "Five exact saved quote prices on a shared INR axis, zero-baseline by default; optional explicitly labelled range zoom. Volume is kept separate in shares. No invented historical OHLC."
+}
