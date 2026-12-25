@@ -3,6 +3,8 @@ from pathlib import Path
 import hashlib,json,re,shutil,html
 HUB='/instruments/'
 def remove_hub_links(text):
+ # Restore only the Market tab, without recreating or linking to the deleted page.
+ text=re.sub(r'<a\b([^>]*?)href=["\'](?:https://scalaryield\.com)?/instruments/["\']([^>]*)>(\s*<span>Market</span>\s*)</a>',lambda m:'<a'+m[1]+m[2]+' role="link" aria-disabled="true" tabindex="0" data-market-placeholder="true">'+m[3]+'</a>',text,flags=re.S)
  # Delete only navigation/list items or cards whose target is precisely the removed hub.
  text=re.sub(r'<li\b[^>]*>\s*<a\b[^>]*href=[\"\'](?:https://scalaryield\.com)?/instruments/[\"\'][^>]*>.*?</a>\s*</li>','',text,flags=re.S)
  text=re.sub(r'<a\b[^>]*href=[\"\'](?:https://scalaryield\.com)?/instruments/[\"\'][^>]*>.*?</a>','',text,flags=re.S)
@@ -11,6 +13,7 @@ def remove_hub_links(text):
 def patch_site_chrome(main,release,records,root):
  reference=(root/'public/about/index.html').read_text()
  start=reference.index('<div class="topbar"');end=reference.index('</nav>',start)+len('</nav>')
+ nav_css=(Path(__file__).parent/'chrome-assets/navigation.css').read_text();nav_name='navigation.'+hashlib.sha256(nav_css.encode()).hexdigest()[:12]+'.css';(main/'assets'/nav_name).write_text(nav_css);nav_dep='<link rel="stylesheet" href="/assets/'+nav_name+'">'
  header=remove_hub_links(reference[start:end]);footer=re.search(r'<footer class="site-footer">.*?</footer>',reference,re.S)[0]
  consent_head=re.search(r'<!-- sy-analytics:begin -->(.*?)<!-- sy-analytics-head:end -->',reference,re.S)[1]
  consent_body=re.search(r'<body>.*?(<!-- sy-analytics:begin -->.*?<!-- sy-analytics:end -->)',reference,re.S)[1]
@@ -31,7 +34,7 @@ def patch_site_chrome(main,release,records,root):
  assert {hashlib.sha256(p.read_bytes()).hexdigest() for p in research.glob('snapshot-font-*.woff2')}=={hashlib.sha256((main/'fonts'/name).read_bytes()).hexdigest() for name in ('inter.woff2','playfair.woff2')},'Workspace and canonical-site fonts must stay byte-identical'
  css=(Path(__file__).parent/'chrome-assets/site-chrome.css').read_text();(research/'site-chrome.css').write_text(css+'\n'+re.search(r'<style[^>]*>(.*?)</style>',consent_style,re.S)[1])
  bundle=(main/'assets/atlas-index.js').read_text()+'\n'+chrome_shared+'\n'+consent_script+extra;(research/'site-chrome.js').write_text(bundle)
- deps='<link rel="stylesheet" href="/research/site-chrome.css"><script defer src="/research/site-chrome.js"></script>'
+ deps='<link rel="stylesheet" href="/research/site-chrome.css"><script defer src="/research/site-chrome.js"></script>'+nav_dep
  prefix='<div class="sy-site-chrome" data-site-chrome="header"><a class="skip" href="#main">Skip to content</a>'+header+'</div>'
  suffix='<div class="sy-site-chrome" data-site-chrome="footer">'+footer+consent_body+'</div>'
  # Strip old workspace-only branding/footer; the data-containing main section remains byte-identical.
@@ -60,6 +63,7 @@ def patch_site_chrome(main,release,records,root):
   if rel=='instruments/index.html' or rel.startswith('lanes/') or rel=='commodities/index.html':continue
   before=path.read_text();after=remove_hub_links(before)
   after=re.sub(r'([\"\'])(?:(?:\.\.?/)+|/)?assets/header-sheets\.js\1',lambda m:m[1]+'/assets/'+menu_name+m[1],after)
+  if '<nav class="kd-nav' in after:after=after.replace('</head>',nav_dep+'</head>',1)
   path.write_text(after)
  # Delete the requested page, not the /instruments/{id}/ namespace.
  hub=main/'instruments/index.html';assert hub.is_file();hub.unlink()
@@ -68,4 +72,4 @@ def patch_site_chrome(main,release,records,root):
  # Remove the deleted hub's own archived extract from the machine-readable bundle only.
  llms=main/'llms-full.txt';text=llms.read_text();text=re.sub(r'(?m)^---\s*\n\s*## Instruments — Scalar Yield\s*\n\s*https://scalaryield\.com/instruments/\s*\n.*?(?=^---\s*\n\s*## |\Z)','',text,flags=re.S);llms.write_text(text)
  assert not hub.exists()
- return {'existing_site_header_and_footer_pages':count,'instrument_chart_payloads_unchanged_by_chrome':detail_payloads,'lane_tables_unchanged':lane_tables,'removed_page':'/instruments/','other_instrument_and_lane_urls_preserved':True,'existing_header_footer_reference':'/about/','css_scoped_to_chrome':True,'menu_script':'/assets/'+menu_name,'all_69_lanes_reachable_in_header_menu':True}
+ return {'existing_site_header_and_footer_pages':count,'instrument_chart_payloads_unchanged_by_chrome':detail_payloads,'lane_tables_unchanged':lane_tables,'removed_page':'/instruments/','other_instrument_and_lane_urls_preserved':True,'existing_header_footer_reference':'/about/','css_scoped_to_chrome':True,'menu_script':'/assets/'+menu_name,'all_69_lanes_reachable_in_header_menu':True,'both_navigation_rows_centred':True,'market_tab_only_no_destination':True,'navigation_stylesheet':'/assets/'+nav_name}

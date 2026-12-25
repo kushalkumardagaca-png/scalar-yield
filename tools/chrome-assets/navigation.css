@@ -1,0 +1,9 @@
+@layer vibe {
+/* Both existing navigation rows are centred when they fit. Overflow remains fully swipeable. */
+html :is(#page_list_top#page_list_top#page_list_top,body,.sy-site-chrome) nav.kd-nav ul.tabs:is(.kd-r1,.kd-r2){justify-content:center!important;justify-content:safe center!important;padding-left:14px!important;padding-right:14px!important;margin-left:0!important;margin-right:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-x:auto!important;overflow-y:hidden!important;-webkit-mask:none!important;mask:none!important}
+html body nav.kd-nav [data-market-placeholder]{cursor:default!important}
+html body nav.kd-nav [data-market-placeholder]:hover{transform:none!important}
+html :is(#page_list_top#page_list_top#page_list_top,body,.sy-site-chrome) nav.kd-nav ul.tabs:is(.kd-r1,.kd-r2)>li:first-child{margin-inline-start:auto!important}
+html :is(#page_list_top#page_list_top#page_list_top,body,.sy-site-chrome) nav.kd-nav ul.tabs:is(.kd-r1,.kd-r2)>li:last-child{margin-inline-end:auto!important}
+
+}
