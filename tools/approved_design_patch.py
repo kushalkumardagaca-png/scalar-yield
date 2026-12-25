@@ -67,7 +67,7 @@ def facts_html(m):
   if len(vals)>=20:extra.append(('Displayed-history SMA20',display(sum(vals[-20:])/20),m['unit']+' · 20 observations'))
   if len(vals)>=50:extra.append(('Displayed-history SMA50',display(sum(vals[-50:])/50),m['unit']+' · 50 observations'))
   if hi[1]!=lo[1]:extra.append(('Position in observed range',display(position),'% · retained extrema, not session range'))
-  derived='<section class="sy-derived"><h3>Calculated from the retained chart history</h3><div class="factgrid">'+''.join('<div class="fact" tabindex="0"><span>'+esc(k)+'</span><b>'+esc(v)+'</b><small class="cv-unit">'+esc(u)+'</small></div>' for k,v,u in extra)+'</div></section>'
+  derived='<section class="sy-derived"><div class="factgrid">'+''.join('<div class="fact" tabindex="0"><span>'+esc(k)+'</span><b>'+esc(v)+'</b><small class="cv-unit">'+esc(u)+'</small></div>' for k,v,u in extra)+'</div></section>'
  return '<section class="facts dense-facts units-visuals sy-facts" aria-label="Asset-specific numerical data"><div class="factgrid">'+body+'</div>'+derived+'</section>'
 def summary_html(m):
  out=''
