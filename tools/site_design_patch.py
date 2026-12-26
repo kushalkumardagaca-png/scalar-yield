@@ -31,6 +31,12 @@ def apply_site_design(main,root):
   assert re.findall(r'<script\b[^>]*>.*?</script>',before,re.S)==re.findall(r'<script\b[^>]*>.*?</script>',after,re.S),('Scripts changed',rel)
   assert len(re.findall(r'\bsy-unified\b',re.search(r'<body\b[^>]*>',after)[0]))==1
   if rel=='about/index.html':
+   for label,ext in [('about-logo-motion','gif'),('about-logo-still','png'),('about-logo-motion','js')]:
+    blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset_name=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset_name).write_bytes(blob);url='/assets/'+asset_name
+    if ext=='js':after=after.replace('</body>','<script defer src="'+url+'" data-about-logo-runtime="true"></script></body>',1)
+    else:
+     after=after.replace('/assets/'+label+'.'+ext,url)
+     if ext=='png':after=after.replace('src="/brand/emblem-192.png" data-about-logo','src="'+url+'" data-about-logo')
    about_css=(Path(__file__).parent/'design-assets/about-boxes.css').read_bytes();about_name='about-boxes.'+hashlib.sha256(about_css).hexdigest()[:12]+'.css';(main/'assets'/about_name).write_bytes(about_css);after=after.replace('</head>','<link rel="stylesheet" href="/assets/'+about_name+'" data-about-layout="boxed"></head>',1)
   after=after.replace('</body>',script_dep+'</body>',1)
   target.write_text(after);pages.append({'file':rel,'content_sha256_before':hashlib.sha256(before.encode()).hexdigest(),'content_and_functions_unchanged':True,**composition})
