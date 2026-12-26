@@ -16,6 +16,11 @@ with sync_playwright() as p:
   assert pg.locator('.pmv>li,.who>li,.about-process>li,.pg-rules>li,.cover>li,.promi>li').evaluate_all('es=>es.every(e=>{const r=e.getBoundingClientRect();return r.width>=Math.min(innerWidth-110,190)&&r.right<=innerWidth+1&&r.left>=0})'),(width,'card bounds')
   for detail in pg.locator('.pmv>li>.as-disclosure').all():
    detail.locator('summary').click();assert detail.get_attribute('open') is not None
+  assert pg.locator('.fs-line>li b').evaluate_all('es=>es.every(e=>getComputedStyle(e).color==="rgb(36, 22, 16)")'),(width,'milestone heading contrast')
+  assert pg.locator('.fs-line>li span').evaluate_all('es=>es.every(e=>getComputedStyle(e).color==="rgb(95, 80, 67)")'),(width,'milestone body contrast')
+  assert pg.locator('.fs-line>li b').first.evaluate('e=>{const n=e.firstChild,s=n.textContent,start=s.indexOf("Chhattisgarh"),r=document.createRange();r.setStart(n,start);r.setEnd(n,start+12);return r.getClientRects().length===1}'),(width,'Chhattisgarh split inside word')
+  cards=pg.locator('.fs-line>li').evaluate_all('es=>es.map(e=>{const r=e.getBoundingClientRect();return {width:r.width,top:r.top,left:r.left}})');assert min(c['width'] for c in cards)>=190,(width,'milestone cards squeezed')
+  if width>1100 or width<=640:assert len(set(round(c['left']) for c in cards))==1,(width,'timeline should be one column')
   pg.locator('.fs-line>li:nth-child(3) button').click();assert pg.locator('.fs>div:first-child>p').nth(4).evaluate('e=>e.classList.contains("as-story-selected")');assert pg.locator('.fs-line>li:nth-child(3)').get_attribute('data-selected')=='true'
   for detail in pg.locator('.about-process>li>.as-disclosure').all():
    detail.locator('summary').click();assert detail.get_attribute('open') is not None
