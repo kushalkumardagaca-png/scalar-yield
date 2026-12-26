@@ -83,3 +83,14 @@ body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about 
 }
 
 }
+/* Repair legacy icon-grid rules: these boxes contain plain text, not icon/text pairs. */
+@layer vibe{
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .edu-list{width:100%!important;min-width:0!important;grid-template-columns:minmax(0,1fr)!important;align-content:start!important}
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .edu-list li{display:block!important;grid-template-columns:none!important;width:100%!important;min-width:0!important;max-width:100%!important;height:auto!important;min-height:0!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important;line-height:1.75!important}
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sign:before,body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sign:after{content:none!important;display:none!important}
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sign>div{min-width:0!important;max-width:100%!important}
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sig-acts{justify-self:start!important;max-width:100%!important}
+body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sig-acts a{max-width:100%!important;white-space:normal!important;text-align:center!important;box-sizing:border-box!important}
+@media(min-width:761px) and (max-width:1000px){body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .scene-10 .promi{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:1000px){body.sy-unified:not(#sy-about#sy-about#sy-about#sy-about) main.sy-bespoke-about .lg-sign{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}}
+}
