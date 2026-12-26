@@ -5,6 +5,7 @@ from chart_patch import patch_release,version_chart_assets
 from chrome_patch import patch_site_chrome
 from approved_design_patch import apply_approved_design
 from site_design_patch import apply_site_design
+from commodity_ticker_patch import apply_commodity_ticker
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';ARCHIVE=ROOT/'deployment/selected-site-release.tar.xz'
 EXPECTED='7836130ceaecaf948b3cc1491c81c37e062c626bd942c2577b6441201c45dbdd'
 
@@ -89,6 +90,7 @@ def prepare():
  site_chrome=patch_site_chrome(main,release,records,ROOT)
  approved_design=apply_approved_design(main,release,records,ROOT)
  site_design=apply_site_design(main,ROOT)
+ commodity_ticker=apply_commodity_ticker(main,release,records)
  chart_renderer['versioned_assets']=version_chart_assets(main,release,records)
  chart_renderer['cache_safe_asset_urls']=True
  for w in (1,2):
@@ -107,6 +109,6 @@ def prepare():
   p=(OUT/f'details-{r["worker"]}'/'assets'/r['path'].lstrip('/')/'index.html') if 'id' in r else main/r['path'].lstrip('/')/'index.html'
   assert p.is_file(),str(p)
  assert (main/'index.html').is_file() and not (main/'instruments/index.html').exists()
- info={'site_design':site_design,'approved_design':approved_design,'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_content_preserved_with_approved_shared_theme':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
+ info={'commodity_ticker':commodity_ticker,'site_design':site_design,'approved_design':approved_design,'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_content_preserved_with_approved_shared_theme':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
  (OUT/'validation.json').write_text(json.dumps(info,indent=2));print(json.dumps(info,indent=2));return info
 if __name__=='__main__':prepare()

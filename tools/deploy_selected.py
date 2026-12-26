@@ -47,6 +47,9 @@ def verify(base,records,production=False):
   file=item['file'];path='/'+file.removesuffix('index.html') if file.endswith('index.html') else '/'+file;tests.append((path,'theme',item))
  theme_css=theme['shared_css'];tests.append((theme_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_css.lstrip('/')).read_bytes()).hexdigest()}))
  theme_js=theme['shared_js'];tests.append((theme_js,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_js.lstrip('/')).read_bytes()).hexdigest()}))
+ ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
+ for key in ['shared_css','shared_js','shared_data']:
+  url=ticker[key];tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  tests += [('/instruments/','excluded',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
  versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
@@ -59,6 +62,9 @@ def verify(base,records,production=False):
   except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
   if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
   assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
+  if kind in {'instrument','theme','lane','home'}:
+   assert body.count(b'data-site-chrome="commodity-strip"')==1,(path,'shared commodity strip missing or duplicated')
+   assert all(ticker[k].encode() in body for k in ['shared_css','shared_js','shared_data']),(path,'shared commodity strip dependency missing')
   assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
