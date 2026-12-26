@@ -7,5 +7,6 @@ if(kind==='contact'){
  const faq=$('.ct-faq');if(faq){const controls=el('div','ps-faq-controls');controls.append(button('Show all answers',()=>$$('details',faq).forEach(d=>d.open=true)),button('Collapse answers',()=>$$('details',faq).forEach(d=>d.open=false)));faq.before(controls)}
 }
 const privacy=$('[data-ps-privacy]');if(privacy){privacy.hidden=false;privacy.addEventListener('click',()=>document.getElementById('syChoices')?.click())}
-const nav=$('.ps-contents');if(nav){const footer=el('div','ps-reference-tools');footer.append(button('Copy this page link',()=>copy(location.origin+location.pathname,'Page link copied.',footer)));nav.after(footer)}
+// Motion is local, decorative and visibility-aware; no reader preference is stored.
+const motion=matchMedia('(prefers-reduced-motion: reduce)');function syncMotion(){main.dataset.pxMotion=!motion.matches&&!document.hidden?'on':'off'};motion.addEventListener('change',syncMotion);document.addEventListener('visibilitychange',syncMotion);syncMotion();const observer=new IntersectionObserver(entries=>entries.forEach(entry=>entry.target.dataset.pxVisible=String(entry.isIntersecting)),{rootMargin:'80px',threshold:.03});$$('[data-service-section]').forEach(s=>observer.observe(s));
 let printStates=[];addEventListener('beforeprint',()=>{printStates=$$('details').map(d=>[d,d.open]);printStates.forEach(([d])=>d.open=true)});addEventListener('afterprint',()=>printStates.forEach(([d,open])=>d.open=open));main.dataset.serviceReady='true';})();

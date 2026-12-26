@@ -72,17 +72,23 @@ def decorate_service_page(text,kind):
   key=node['attrs'].get('data-service-section')
   if not key:continue
   header=next(n for n in tree.nodes if n['attrs'].get('class')=='sy-scene-heading' and node['open_end']<=n['start']<node['close_start']);title=text[header['open_end']:header['close_start']];index=node['attrs']['data-chapter'];label=ART[kind][key][0]
-  inner='<div class="px-title"><span class="px-eyebrow">'+index+' / '+html.escape(label)+'</span>'+title+'</div>'+artwork(kind,key,index)
+  inner='<div class="px-title"><span class="px-eyebrow">'+html.escape(label)+'</span>'+title+'</div>'+artwork(kind,key,index)
   edits.append((header['open_end'],header['close_start'],inner))
  for a,b,replacement in sorted(edits,reverse=True):text=text[:a]+replacement+text[b:]
  # A distinct, non-repeating large illustration identifies each document at its frontispiece.
  first=next(iter(ART[kind]));hero_art=artwork(kind,first,'00').replace('px-'+kind+'-'+first,'px-cover-'+kind+'-'+first).replace('class="px-art ','class="px-art px-cover-art ')
  start=text.index('<span class="ps-page-mark"');end=text.index('</span>',start)+7;text=text[:start]+hero_art+text[end:]
- # Explicit printed indexes are stable even when legacy card CSS establishes style containment.
- tree=Tree(text);edits=[];counts={}
- for node in tree.nodes:
-  classes=node['attrs'].get('class','').split();group=next((c for c in classes if c in {'ct-route','lg-card','dk-not-item','dk-rule','lg-step'}),None)
-  if group:
-   parent=id(node['parent']);counts[(group,parent)]=counts.get((group,parent),0)+1;number=str(counts[(group,parent)]).zfill(2);tag=text[node['start']:node['open_end']];edits.append((node['start'],node['open_end'],tag[:-1]+' data-card-index="'+number+'">'))
- for a,b,replacement in sorted(edits,reverse=True):text=text[:a]+replacement+text[b:]
+ # Collage only adjacent, prose-led sections. Reading order and all source nodes are retained.
+ pairs={
+  'contact':[],
+  'privacy':[('advertising','external'),('providers','grounds'),('retention','rights'),('regional','children')],
+  'disclaimer':[('rights','boundary'),('publisher','illustrations'),('risk','certainty')],
+  'terms':[('rights','agreement'),('contributions','tools'),('accounts','external'),('liability','availability')]
+ }
+ for first,second in pairs[kind]:
+  tree=Tree(text);a=next(n for n in tree.nodes if n['attrs'].get('data-service-section')==first);b=next(n for n in tree.nodes if n['attrs'].get('data-service-section')==second)
+  assert not text[a['end']:b['start']].strip(),(kind,first,second,'Non-adjacent collage sections')
+  text=text[:a['start']]+'<div class="px-collage px-collage-'+first+'-'+second+'" data-service-collage="true">'+text[a['start']:b['end']]+'</div>'+text[b['end']:]
+ ambient='<div class="px-ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>'
+ needle='<div class="about-wrap">';assert needle in text;text=text.replace(needle,needle+ambient,1)
  return text

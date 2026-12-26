@@ -17,7 +17,18 @@ COMPOSITIONS={
 
 def apply_service_design(text,rel,main):
  kind=PAGES[rel];assert 'data-service-design=' not in text,'Service design already applied'
+ # Self-hosted OFL display families are scoped to this authorised four-page design.
+ (main/'fonts').mkdir(exist_ok=True)
+ for face in ['italiana','unbounded']:
+  for suffix in ['.ttf','-OFL.txt']:
+   (main/'fonts'/('service-'+face+suffix)).write_bytes((Path(__file__).parent/'design-assets'/(face+suffix)).read_bytes())
+
  before=text
+ # Explicit authorisation: remove the redundant in-page legal navigation tabs, not the shared header.
+ removed_tabs=[]
+ for tab in [n for n in Tree(text).nodes if n['attrs'].get('class')=='lg-tabs']:
+  removed_tabs.append(text[tab['start']:tab['end']])
+ for fragment in removed_tabs:text=text.replace(fragment,'',1)
  if kind=='contact':text=text.replace('<h2>Six routes, one inbox</h2>','<h2>Five routes, one inbox</h2>')
  tree=Tree(text);hero=next(n for n in tree.nodes if n['tag']=='section' and 'hero' in n['attrs'].get('class','').split());label,title,lede,note,rows,fine=LESSONS[kind];e=lambda x:html.escape(x,quote=True)
  review=re.search(r'<li><b>Reviewed</b><span>(.*?)</span></li>',text[hero['start']:hero['end']],re.S);review_html='<p class="ps-page-review">Reviewed: '+review[1]+'</p>' if review else ''
@@ -33,6 +44,7 @@ def apply_service_design(text,rel,main):
  if kind=='contact':
   faq=next(n for n in Tree(text).nodes if n['attrs'].get('data-service-section')=='answers');fragment=text[faq['start']:faq['end']];fragment=re.sub(r'<details(?![^>]*\bopen\b)([^>]*)>',r'<details open\1>',fragment);text=text[:faq['start']]+fragment+text[faq['end']:]
  nav='<div class="ps-page-intro" data-service-insert="true"><div><span class="ps-page-kicker">SCALAR YIELD / '+e(label)+'</span><p class="ps-page-title">'+{'contact':'A direct line to the desk.','privacy':'Your information. Your choices.','disclaimer':'Understand the boundary.','terms':'The conditions, clearly set out.'}[kind]+'</p>'+review_html+'</div><span class="ps-page-mark" aria-hidden="true">'+{'contact':'↗','privacy':'◎','disclaimer':'≠','terms':'§'}[kind]+'</span></div><nav class="ps-contents" aria-label="'+e(label)+' sections" data-service-insert="true"><span class="ps-contents-label">ON THIS PAGE</span><ol>'+''.join('<li><a href="#'+anchor+'"><span aria-hidden="true">'+str(i+1).zfill(2)+'</span>'+e(title)+'</a></li>' for i,(anchor,title) in enumerate(links))+'</ol></nav>'
+ nav=nav.split('<nav class="ps-contents"',1)[0]
  text,n=re.subn(r'(<div class="about-wrap[^\"]*">)',lambda m:m[0]+nav,text,count=1);assert n==1
  if kind=='privacy':
   marker='data-service-section="choices"';tree=Tree(text);section=next(n for n in tree.nodes if n['attrs'].get('data-service-section')=='choices');text=text[:section['close_start']]+'<div class="ps-privacy-actions" data-service-insert="true"><button type="button" data-ps-privacy hidden>Review privacy choices</button><p>Opens the existing consent controls. Reading this policy does not change your choice.</p></div>'+text[section['close_start']:]
@@ -43,6 +55,7 @@ def apply_service_design(text,rel,main):
  for script in re.findall(r'<script\b[^>]*>.*?</script>',before,re.S):assert script in text,(kind,'Original script changed')
  oldmain=re.search(r'<main\b.*?</main>',before,re.S)[0];newmain=re.search(r'<main\b.*?</main>',text,re.S)[0]
  for para in re.findall(r'<p\b[^>]*>.*?</p>',oldmain,re.S):assert para in newmain,(kind,'Policy paragraph changed')
+ for fragment in removed_tabs:oldmain=oldmain.replace(fragment,'',1)
  for a in re.findall(r'<a\b[^>]*>.*?</a>',oldmain,re.S):assert a in newmain,(kind,'Original link changed')
  for ext in ['css','js']:
   blob=(Path(__file__).parent/'design-assets'/('service-pages.'+ext)).read_bytes();asset='service-pages.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset).write_bytes(blob)
