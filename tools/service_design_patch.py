@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib,html,re
 from bespoke_design import Tree,plain
+from service_artwork import decorate_service_page
 PAGES={'contact/index.html':'contact','privacy/index.html':'privacy','disclaimer/index.html':'disclaimer','terms/index.html':'terms'}
 LESSONS={
  'contact':('CONTACT US','The rate is only part of the cost.','A borrowing comparison needs more than an interest rate. Check the fees, repayment schedule and total amount payable over the same period.','The borrowing checklist',[('Interest rate','Check the charging basis'),('Up-front fees','Include in total cost'),('Repayment timing','Read the schedule'),('Total payable','Compare like with like')],'A lower headline rate does not necessarily mean a lower total cost. These are comparison principles, not a personal borrowing recommendation.'),
@@ -35,6 +36,7 @@ def apply_service_design(text,rel,main):
  text,n=re.subn(r'(<div class="about-wrap[^\"]*">)',lambda m:m[0]+nav,text,count=1);assert n==1
  if kind=='privacy':
   marker='data-service-section="choices"';tree=Tree(text);section=next(n for n in tree.nodes if n['attrs'].get('data-service-section')=='choices');text=text[:section['close_start']]+'<div class="ps-privacy-actions" data-service-insert="true"><button type="button" data-ps-privacy hidden>Review privacy choices</button><p>Opens the existing consent controls. Reading this policy does not change your choice.</p></div>'+text[section['close_start']:]
+ text=decorate_service_page(text,kind)
  # Header/footer and every original main paragraph/link/script remain untouched.
  for pattern in [r'<div class="topbar".*?</nav>',r'<footer class="site-footer">.*?</footer>']:
   assert re.search(pattern,before,re.S)[0]==re.search(pattern,text,re.S)[0],(kind,'Shared chrome altered')

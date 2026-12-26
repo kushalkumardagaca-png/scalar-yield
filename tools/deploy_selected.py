@@ -93,6 +93,7 @@ def verify(base,records,production=False):
    if r['page_design'] in ['contact','privacy','disclaimer','terms']:
     assert ('data-service-design="'+r['page_design']+'"').encode() in body and b'ps-financial-note' in body,(path,'Service design or financial lesson missing')
     assert body.count(b'data-service-section=')==r['sections'],(path,'Service policy section missing')
+    assert body.count(b'data-service-art=')==r['sections']+1,(path,'Bespoke service section artwork missing')
 
    assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
