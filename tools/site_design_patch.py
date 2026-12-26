@@ -31,7 +31,7 @@ def apply_site_design(main,root):
   assert re.findall(r'<script\b[^>]*>.*?</script>',before,re.S)==re.findall(r'<script\b[^>]*>.*?</script>',after,re.S),('Scripts changed',rel)
   assert len(re.findall(r'\bsy-unified\b',re.search(r'<body\b[^>]*>',after)[0]))==1
   if rel=='about/index.html':
-   for label,ext in [('about-logo-motion','gif'),('about-logo-still','png'),('about-logo-motion','js')]:
+   for label,ext in [('about-logo-motion','js')]:
     blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset_name=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset_name).write_bytes(blob);url='/assets/'+asset_name
     if ext=='js':after=after.replace('</body>','<script defer src="'+url+'" data-about-logo-runtime="true"></script></body>',1)
     else:
