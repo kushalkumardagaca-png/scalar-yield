@@ -105,7 +105,7 @@ def verify(base,records,production=False):
    assert fragment(actual,'title')==fragment(expected,'title'),'Homepage title changed'
    assert re.findall(r'<img\b[^>]*>',actual)==re.findall(r'<img\b[^>]*>',expected),'Homepage images or alt text changed'
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
-   STATE['homepage_live_content_and_assets_unchanged']=True
+   STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
  return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
