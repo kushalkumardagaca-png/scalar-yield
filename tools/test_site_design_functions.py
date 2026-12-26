@@ -1,6 +1,6 @@
 """Compare calculator results and working inputs against the pre-theme build."""
 from pathlib import Path
-import json,os,sys
+import json,os,sys,datetime
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1];BASE=os.environ.get('SY_TEST_URL','http://127.0.0.1:8790');BASELINE=Path('/home/user/.cache/sy-site-design-functions-before.json')
 paths=sorted('/'+str(p.parent.relative_to(ROOT/'public'))+'/' for family in ['calculators','corporate-calculators'] for p in (ROOT/'public'/family).glob('*/index.html'))
@@ -8,7 +8,7 @@ results={}
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.environ.get('SY_BROWSER','/tmp/sy-browser/chromium-1260/chrome-linux64/chrome'),args=['--no-sandbox'])
  for path in paths:
-  context=b.new_context(viewport={'width':393,'height':1000},reduced_motion='reduce');page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.goto(BASE+path,wait_until='networkidle');root=page.locator('[data-calc]').first
+  context=b.new_context(viewport={'width':393,'height':1000},reduced_motion='reduce');page=context.new_page();page.clock.set_fixed_time(datetime.datetime(2026,11,5,tzinfo=datetime.timezone.utc));errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.goto(BASE+path,wait_until='networkidle');root=page.locator('[data-calc]').first
   assert root.count(),path
   default=root.locator('.cl-out').inner_text();inp=root.locator('input[type=number]:visible').first;change=None
   if inp.count():
