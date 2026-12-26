@@ -70,7 +70,7 @@ def verify(base,records,production=False):
   elif kind=='theme':
    assert b'sy-unified' in body and b'data-site-design="approved-shared"' in body,(path,'shared approved theme missing')
    assert ('href="'+theme_css+'"').encode() in body,(path,'wrong shared theme CSS')
-   assert ('src="'+theme_js+'"').encode() in body and b'data-playful-enhancement="true"' in body,(path,'playful enhancement script missing')
+   assert ('src="'+theme_js+'"').encode() in body and b'data-editorial-enhancement="true"' in body,(path,'editorial enhancement script missing')
    assert ('data-page-design="'+r['page_design']+'"').encode() in body,(path,'content-led page composition missing')
    assert body.count(b'data-composition=')==r['sections'],(path,'section composition count mismatch')
    assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')

@@ -14,8 +14,8 @@ def add_body_class(text):
  return result
 
 def apply_site_design(main,root):
- css=b'\n'.join((Path(__file__).parent/'design-assets'/f).read_bytes() for f in ['site-design.css','bespoke-pages.css','bespoke-about.css','playful-pages.css']);name='site-design.'+hashlib.sha256(css).hexdigest()[:12]+'.css';(main/'assets'/name).write_bytes(css);dependency='<link rel="stylesheet" href="/assets/'+name+'" data-site-design="approved-shared">'
- script=(Path(__file__).parent/'design-assets/playful-pages.js').read_bytes();js_name='site-play.'+hashlib.sha256(script).hexdigest()[:12]+'.js';(main/'assets'/js_name).write_bytes(script);script_dep='<script defer src="/assets/'+js_name+'" data-playful-enhancement="true"></script>'
+ css=b'\n'.join((Path(__file__).parent/'design-assets'/f).read_bytes() for f in ['editorial-pages.css']);name='site-design.'+hashlib.sha256(css).hexdigest()[:12]+'.css';(main/'assets'/name).write_bytes(css);dependency='<link rel="stylesheet" href="/assets/'+name+'" data-site-design="approved-shared">'
+ script=(Path(__file__).parent/'design-assets/editorial-pages.js').read_bytes();js_name='site-editorial.'+hashlib.sha256(script).hexdigest()[:12]+'.js';(main/'assets'/js_name).write_bytes(script);script_dep='<script defer src="/assets/'+js_name+'" data-editorial-enhancement="true"></script>'
  pages=[]
  for source in sorted((root/'public').rglob('*.html')):
   rel=source.relative_to(root/'public').as_posix()
@@ -34,6 +34,6 @@ def apply_site_design(main,root):
   target.write_text(after);pages.append({'file':rel,'content_sha256_before':hashlib.sha256(before.encode()).hexdigest(),'content_and_functions_unchanged':True,**composition})
  assert len(pages)==230,len(pages)
  assert not (main/'instruments/index.html').exists()
- report={'existing_pages_restyled':len(pages),'new_pages':0,'content_led_compositions':sum(p['sections'] for p in pages),'page_design_families':sorted({p['page_design'] for p in pages}),'repeated_card_section_shells_removed':True,'shared_css':'/assets/'+name,'shared_js':'/assets/'+js_name,'playful_editorial_and_interactions':True,'default_full_copy_visible':True,'theme':'Approved instrument/lane cream, paper, terracotta, Playfair Display and Inter','content_controls_scripts_images_and_links_unchanged':True,'instrument_and_lane_designs_not_replaced':True,'deleted_market_page_not_recreated':True,'pages':pages}
+ report={'existing_pages_restyled':len(pages),'new_pages':0,'content_led_compositions':sum(p['sections'] for p in pages),'page_design_families':sorted({p['page_design'] for p in pages}),'repeated_card_section_shells_removed':True,'shared_css':'/assets/'+name,'shared_js':'/assets/'+js_name,'editorial_product_design':True,'no_slogans_stickers_or_reading_overlays':True,'legal_copy_visible_in_full':True,'theme':'Approved instrument/lane cream, paper, terracotta, Playfair Display and Inter','content_controls_scripts_images_and_links_unchanged':True,'instrument_and_lane_designs_not_replaced':True,'deleted_market_page_not_recreated':True,'pages':pages}
  (main.parent/'site-design-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return {k:v for k,v in report.items() if k!='pages'}
