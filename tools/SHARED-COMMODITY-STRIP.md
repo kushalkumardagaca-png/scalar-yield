@@ -14,3 +14,7 @@
 ## Hero-card and sticky-note content rule
 
 Hero cards and sticky notes are reserved for financial knowledge: clear concepts, financial facts with their dates/units, or explicitly labelled worked examples. Do not fill these elements with founder biographies, site descriptions, mission statements or promotional copy. Keep that information in the main page body. Any illustrative assumptions must be visible, calculations correct, and results not described as forecasts or guaranteed returns. This is a standing content requirement for future page work; it does not authorise unrelated page edits.
+
+
+## Service-page heading clarification
+The user clarified that “unique headings” means differing heading DESIGN AND ANIMATION, NOT different font families. Keep heading typography consistent. Distinguish the heading frames, accents, lines, shapes and motion; do not treat adding typefaces as satisfying this requirement. Current four-page correction uses existing Playfair Display throughout main/section headings, with six motion/frame treatments; no new display fonts. Respect reduced motion and preserve always-readable text.

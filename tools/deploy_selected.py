@@ -55,8 +55,6 @@ def verify(base,records,production=False):
  service_urls=set()
  for family in ['contact','privacy','disclaimer','terms']:
   service_body=(OUT/'main'/family/'index.html').read_text();urls=re.findall(r'(?:href|src)="([^"]+)" data-service-design="'+family+'"',service_body);assert len(urls)==2,(family,'Service design dependencies missing');service_urls.update(urls)
- for name in ['italiana.ttf','unbounded.ttf']:
-  url='/fonts/service-'+name;tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  for url in sorted(service_urls):tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  name_css=json.loads((OUT/'validation.json').read_text())['site_chrome']['navigation_stylesheet'];tests.append((name_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/name_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())

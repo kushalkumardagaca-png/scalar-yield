@@ -66,14 +66,36 @@ def artwork(kind,key,index):
  label,motif=ART[kind][key];uid='px-'+kind+'-'+key
  return '<div class="px-art px-art-'+motif+'" aria-hidden="true" data-service-art="'+uid+'"><svg viewBox="0 0 240 175" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="'+uid+'-paper" x1="40" y1="20" x2="190" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#f8f0e3"/></linearGradient></defs><g class="px-orbit"><ellipse cx="120" cy="91" rx="108" ry="61" stroke-dasharray="2 7"/></g><g class="px-drawing" style="--px-paper-fill:url(#'+uid+'-paper)">'+DRAWINGS[motif]+'</g></svg></div>'
 
+# Heading identity comes from shape and choreography, never a switch of typeface.
+HEADING_DESIGNS={
+ 'contact':['ink','corners','ribbon','orbit','signal','flourish'],
+ 'privacy':['corners','signal','ink','orbit','ribbon','flourish','orbit','corners','signal','ink','orbit','ribbon','flourish'],
+ 'disclaimer':['corners','signal','ink','ribbon','corners','flourish','orbit','signal','orbit','ink','ribbon','corners','signal','flourish','ink'],
+ 'terms':['corners','ink','orbit','signal','ribbon','flourish','corners','orbit','signal','ribbon','ink','corners','flourish']}
+HEADING_PATHS={
+ 'ink':'<path class="ph-line" d="M9 127Q230 117 584 125M42 135Q302 125 536 133"/><circle class="ph-dot" cx="20" cy="126" r="3"/>',
+ 'corners':'<path class="ph-wash" d="M12 15h560v111H12z"/><path class="ph-line" d="M4 38V7h45M551 7h42v31M593 107v30h-42M49 137H4v-30"/><path class="ph-detail" d="M569 16h13v13h-13z"/>',
+ 'orbit':'<ellipse class="ph-wash" cx="300" cy="73" rx="294" ry="65"/><ellipse class="ph-line" cx="300" cy="73" rx="294" ry="65"/><path class="ph-trace" d="M88 29Q288-14 519 38"/><circle class="ph-dot" cx="577" cy="48" r="4"/>',
+ 'ribbon':'<path class="ph-wash" d="M2 106L575 85l22 41-573 18z"/><path class="ph-line" d="M14 126l568-22"/><path class="ph-detail" d="M567 112l18 15-25 9"/>',
+ 'signal':'<path class="ph-wash" d="M0 9h15v125H0z"/><path class="ph-line" d="M2 9v125M13 28v91M32 131h560"/><path class="ph-trace" d="M32 131h560"/><circle class="ph-dot" cx="41" cy="131" r="3"/>',
+ 'flourish':'<path class="ph-line" d="M10 119Q80 142 165 123T340 125T540 122q25-8 39 1t-8 10"/><path class="ph-trace" d="M459 18q42-23 80-5t47 5"/><path class="ph-detail" d="M561 4l6 8-6 8-6-8z"/>'}
+def heading_frame(title,design,role='section'):
+ return '<div class="px-heading" data-heading-design="'+design+'" data-heading-role="'+role+'">'+title+'<svg class="px-heading-decor" viewBox="0 0 600 150" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">'+HEADING_PATHS[design]+'</svg></div>'
+
 def decorate_service_page(text,kind):
  tree=Tree(text);edits=[]
  for node in tree.nodes:
   key=node['attrs'].get('data-service-section')
   if not key:continue
-  header=next(n for n in tree.nodes if n['attrs'].get('class')=='sy-scene-heading' and node['open_end']<=n['start']<node['close_start']);title=text[header['open_end']:header['close_start']];index=node['attrs']['data-chapter'];label=ART[kind][key][0]
-  inner='<div class="px-title"><span class="px-eyebrow">'+html.escape(label)+'</span>'+title+'</div>'+artwork(kind,key,index)
+  header=next(n for n in tree.nodes if n['attrs'].get('class')=='sy-scene-heading' and node['open_end']<=n['start']<node['close_start']);title=text[header['open_end']:header['close_start']];index=node['attrs']['data-chapter'];label=ART[kind][key][0];design=HEADING_DESIGNS[kind][list(ART[kind]).index(key)]
+  inner='<div class="px-title"><span class="px-eyebrow">'+html.escape(label)+'</span>'+heading_frame(title,design)+'</div>'+artwork(kind,key,index)
   edits.append((header['open_end'],header['close_start'],inner))
+ for a,b,replacement in sorted(edits,reverse=True):text=text[:a]+replacement+text[b:]
+ # Main page and financial hero headings use the same family, each with its own motion treatment.
+ tree=Tree(text);edits=[]
+ for node in tree.nodes:
+  if node['attrs'].get('class')=='ps-page-title':edits.append((node['start'],node['end'],heading_frame(text[node['start']:node['end']],{'contact':'ink','privacy':'orbit','disclaimer':'signal','terms':'corners'}[kind],'page')))
+  if node['tag']=='h1':edits.append((node['start'],node['end'],heading_frame(text[node['start']:node['end']],{'contact':'ribbon','privacy':'corners','disclaimer':'flourish','terms':'ink'}[kind],'hero')))
  for a,b,replacement in sorted(edits,reverse=True):text=text[:a]+replacement+text[b:]
  # A distinct, non-repeating large illustration identifies each document at its frontispiece.
  first=next(iter(ART[kind]));hero_art=artwork(kind,first,'00').replace('px-'+kind+'-'+first,'px-cover-'+kind+'-'+first).replace('class="px-art ','class="px-art px-cover-art ')

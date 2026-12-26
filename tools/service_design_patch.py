@@ -17,12 +17,6 @@ COMPOSITIONS={
 
 def apply_service_design(text,rel,main):
  kind=PAGES[rel];assert 'data-service-design=' not in text,'Service design already applied'
- # Self-hosted OFL display families are scoped to this authorised four-page design.
- (main/'fonts').mkdir(exist_ok=True)
- for face in ['italiana','unbounded']:
-  for suffix in ['.ttf','-OFL.txt']:
-   (main/'fonts'/('service-'+face+suffix)).write_bytes((Path(__file__).parent/'design-assets'/(face+suffix)).read_bytes())
-
  before=text
  # Explicit authorisation: remove the redundant in-page legal navigation tabs, not the shared header.
  removed_tabs=[]

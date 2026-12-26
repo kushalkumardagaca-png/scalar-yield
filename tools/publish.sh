@@ -29,7 +29,7 @@ for line in changed:
   import hashlib
   service=json.loads((root/'.deployment/service-pages-validation.json').read_text());assert service['passed'] and service['viewport_checks']==20 and service['distinct_page_designs']==4 and service['policy_body_text_and_links_preserved'] and service['approved_palette_only'] and service['consistent_components_within_sections'] and service['financial_only_heroes'] and service['contact_and_privacy_controls'] and service['clipboard_fallback'] and service['print_nojs_keyboard'] and service['unrelated_pages_untouched']
   assert service['redundant_local_navigation_removed'] and service['decorative_numbering_removed']
-  for name,digest in service['display_font_hashes'].items():assert digest==hashlib.sha256((root/'tools/design-assets'/name).read_bytes()).hexdigest()
+  assert service['consistent_heading_typeface'] and service['heading_designs']==6 and service['heading_animation_and_reduced_motion_verified']
   for rel,digest in service['source_hashes'].items():assert digest==hashlib.sha256((root/'public'/rel).read_bytes()).hexdigest()
   for ext in ['css','js']:assert service[ext+'_sha256']==hashlib.sha256((root/('tools/design-assets/service-pages.'+ext)).read_bytes()).hexdigest()
   assert service['helper_sha256']==hashlib.sha256((root/'tools/service_design_patch.py').read_bytes()).hexdigest()
