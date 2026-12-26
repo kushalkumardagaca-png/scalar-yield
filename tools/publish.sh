@@ -25,6 +25,12 @@ assert changed,'No reviewed source changes to publish'
 for line in changed:
  path=line[3:]
  assert path.startswith('tools/') or path in {'public/about/index.html','public/index.html'},('Unreviewed path outside the approved scope',path)
+ if path.startswith('tools/design-assets/service-pages.') or path=='tools/service_design_patch.py':
+  import hashlib
+  service=json.loads((root/'.deployment/service-pages-validation.json').read_text());assert service['passed'] and service['viewport_checks']==20 and service['distinct_page_designs']==4 and service['policy_body_text_and_links_preserved'] and service['approved_palette_only'] and service['consistent_components_within_sections'] and service['financial_only_heroes'] and service['contact_and_privacy_controls'] and service['clipboard_fallback'] and service['print_nojs_keyboard'] and service['unrelated_pages_untouched']
+  for rel,digest in service['source_hashes'].items():assert digest==hashlib.sha256((root/'public'/rel).read_bytes()).hexdigest()
+  for ext in ['css','js']:assert service[ext+'_sha256']==hashlib.sha256((root/('tools/design-assets/service-pages.'+ext)).read_bytes()).hexdigest()
+  assert service['helper_sha256']==hashlib.sha256((root/'tools/service_design_patch.py').read_bytes()).hexdigest()
  if path.startswith('tools/design-assets/about-signature.'):
   import hashlib
   a=json.loads((root/'.deployment/about-signature-validation.json').read_text());assert a['passed'] and a['source_unchanged'] and a['viewport_checks']==7 and a['interactions_keyboard_print_nojs'] and a['approved_orbital_logo_preserved'] and a['homepage_untouched'] and a['consistent_pattern_within_each_section'] and a['approved_palette_only']

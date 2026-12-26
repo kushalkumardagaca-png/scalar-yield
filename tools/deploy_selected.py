@@ -52,6 +52,10 @@ def verify(base,records,production=False):
   tests.append((logo_url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/logo_url.lstrip('/')).read_bytes()).hexdigest()}))
  for signature_url in re.findall(r'(?:href|src)="([^"]+)" data-about-signature="true"',(OUT/'main/about/index.html').read_text()):
   tests.append((signature_url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/signature_url.lstrip('/')).read_bytes()).hexdigest()}))
+ service_urls=set()
+ for family in ['contact','privacy','disclaimer','terms']:
+  service_body=(OUT/'main'/family/'index.html').read_text();urls=re.findall(r'(?:href|src)="([^"]+)" data-service-design="'+family+'"',service_body);assert len(urls)==2,(family,'Service design dependencies missing');service_urls.update(urls)
+ for url in sorted(service_urls):tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  name_css=json.loads((OUT/'validation.json').read_text())['site_chrome']['navigation_stylesheet'];tests.append((name_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/name_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
  for key in ['shared_css','shared_js','shared_data']:
@@ -86,6 +90,10 @@ def verify(base,records,production=False):
    assert ('src="'+theme_js+'"').encode() in body and b'data-editorial-enhancement="true"' in body,(path,'editorial enhancement script missing')
    assert ('data-page-design="'+r['page_design']+'"').encode() in body,(path,'content-led page composition missing')
    assert body.count(b'data-composition=')==r['sections'],(path,'section composition count mismatch')
+   if r['page_design'] in ['contact','privacy','disclaimer','terms']:
+    assert ('data-service-design="'+r['page_design']+'"').encode() in body and b'ps-financial-note' in body,(path,'Service design or financial lesson missing')
+    assert body.count(b'data-service-section=')==r['sections'],(path,'Service policy section missing')
+
    assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
   elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')

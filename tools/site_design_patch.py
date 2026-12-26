@@ -4,6 +4,7 @@ Presentation only: no text, controls, links, images, data, scripts or page URLs 
 from pathlib import Path
 import hashlib,json,re
 from bespoke_design import restyle_content,Tree,plain
+from service_design_patch import apply_service_design,PAGES as SERVICE_PAGES
 EXCLUDED={'instruments/index.html','commodities/index.html'}
 def add_body_class(text):
  def body(m):
@@ -30,6 +31,7 @@ def apply_site_design(main,root):
   assert invariant_tags(before)==invariant_tags(after),('Existing controls, links, images or markup changed',rel)
   assert re.findall(r'<script\b[^>]*>.*?</script>',before,re.S)==re.findall(r'<script\b[^>]*>.*?</script>',after,re.S),('Scripts changed',rel)
   assert len(re.findall(r'\bsy-unified\b',re.search(r'<body\b[^>]*>',after)[0]))==1
+  if rel in SERVICE_PAGES:after=apply_service_design(after,rel,main)
   if rel=='index.html':
    for label,ext in [('home-redesign','css'),('home-redesign','js')]:
     blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset).write_bytes(blob)
