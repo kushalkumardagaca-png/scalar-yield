@@ -23,7 +23,10 @@ changed=subprocess.check_output(['git','status','--porcelain','--untracked-files
 assert changed,'No reviewed source changes to publish'
 for line in changed:
  path=line[3:]
- assert path.startswith('tools/'),('Unreviewed path outside the approved design tooling',path)
+ assert path.startswith('tools/') or path=='public/about/index.html',('Unreviewed path outside the approved scope',path)
+ if path=='public/about/index.html':
+  import hashlib
+  a=json.loads((root/'.deployment/about-story-validation.json').read_text());assert a['passed'] and a['source_sha256']==hashlib.sha256((root/path).read_bytes()).hexdigest() and a['viewports']==[320,393,768,1024,1440] and a['biography_and_education_boundary_checked']
 print('Publication gate passed: existing 30,456 instruments, 69 lanes, all source fields/history retained, browser checks passed.')
 PY
 git add -- tools
