@@ -1,0 +1,14 @@
+/* Shared header: orbital accents belong to the linked name, never the icon. */
+@layer vibe{
+html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title{position:relative!important;display:inline-block!important;isolation:isolate!important;overflow:visible!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .tb-a{position:relative!important;z-index:1!important;overflow:visible!important;animation:sy-wordmark-flight 9s ease-in-out infinite!important;transform-origin:center!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .sy-wordmark-motion{position:absolute!important;display:block!important;left:-14px!important;top:-7px!important;width:calc(100% + 28px)!important;height:calc(100% + 14px)!important;max-width:none!important;overflow:visible!important;pointer-events:none!important;z-index:0!important;color:#bc5b33!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .sy-wordmark-motion .wm-ring{fill:none!important;stroke:#ae673c66!important;stroke-width:.7px!important;vector-effect:non-scaling-stroke!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .sy-wordmark-motion .wm-ring-two{stroke:#c79a6359!important;stroke-width:.65px!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .sy-wordmark-motion .wm-stream{fill:none!important;stroke:#bc5b3370!important;stroke-width:.9px!important;vector-effect:non-scaling-stroke!important;stroke-linecap:round!important;stroke-dasharray:34 155!important;animation:sy-wordmark-stream 16s linear infinite!important}
+html body:not(#sy-name#sy-name#sy-name#sy-name) .sy-wordmark-motion .wm-ball{fill:url(#sy-name-ball)!important;stroke:none!important;filter:drop-shadow(0 1px 2px #80432133)!important}
+@keyframes sy-wordmark-flight{0%,100%{transform:translate3d(-.6px,.8px,0) rotate(-.16deg)}35%{transform:translate3d(.8px,-1.4px,0) rotate(.19deg)}70%{transform:translate3d(.4px,.5px,0) rotate(-.12deg)}}
+@keyframes sy-wordmark-stream{to{stroke-dashoffset:-756}}
+@media(prefers-reduced-motion:reduce){html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .tb-a{animation:none!important;transform:none!important}html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .sy-wordmark-motion{display:none!important}}
+@media print{html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .sy-wordmark-motion{display:none!important}html body:not(#sy-name#sy-name#sy-name#sy-name) .topbar-title .tb-a{animation:none!important;transform:none!important}}
+}

@@ -1,6 +1,7 @@
 """Apply existing site chrome to selected pages; delete only the confirmed hub URL."""
 from pathlib import Path
 import hashlib,json,re,shutil,html
+from wordmark_motion import add_wordmark_motion
 HUB='/instruments/'
 def remove_hub_links(text):
  # Restore only the Market tab, without recreating or linking to the deleted page.
@@ -13,8 +14,8 @@ def remove_hub_links(text):
 def patch_site_chrome(main,release,records,root):
  reference=(root/'public/about/index.html').read_text()
  start=reference.index('<div class="topbar"');end=reference.index('</nav>',start)+len('</nav>')
- nav_css=(Path(__file__).parent/'chrome-assets/navigation.css').read_text();nav_name='navigation.'+hashlib.sha256(nav_css.encode()).hexdigest()[:12]+'.css';(main/'assets'/nav_name).write_text(nav_css);nav_dep='<link rel="stylesheet" href="/assets/'+nav_name+'">'
- header=remove_hub_links(reference[start:end]);footer=re.search(r'<footer class="site-footer">.*?</footer>',reference,re.S)[0]
+ nav_css=(Path(__file__).parent/'chrome-assets/navigation.css').read_text()+'\n'+(Path(__file__).parent/'chrome-assets/wordmark-motion.css').read_text();nav_name='navigation.'+hashlib.sha256(nav_css.encode()).hexdigest()[:12]+'.css';(main/'assets'/nav_name).write_text(nav_css);nav_dep='<link rel="stylesheet" href="/assets/'+nav_name+'">'
+ header=add_wordmark_motion(remove_hub_links(reference[start:end]));footer=re.search(r'<footer class="site-footer">.*?</footer>',reference,re.S)[0]
  consent_head=re.search(r'<!-- sy-analytics:begin -->(.*?)<!-- sy-analytics-head:end -->',reference,re.S)[1]
  consent_body=re.search(r'<body>.*?(<!-- sy-analytics:begin -->.*?<!-- sy-analytics:end -->)',reference,re.S)[1]
  consent_style=re.search(r'<style.*?</style>',consent_head,re.S)[0]
@@ -61,7 +62,7 @@ def patch_site_chrome(main,release,records,root):
  for path in main.rglob('*.html'):
   rel=path.relative_to(main).as_posix()
   if rel=='instruments/index.html' or rel.startswith('lanes/') or rel=='commodities/index.html':continue
-  before=path.read_text();after=remove_hub_links(before)
+  before=path.read_text();after=add_wordmark_motion(remove_hub_links(before))
   after=re.sub(r'([\"\'])(?:(?:\.\.?/)+|/)?assets/header-sheets\.js\1',lambda m:m[1]+'/assets/'+menu_name+m[1],after)
   if '<nav class="kd-nav' in after:after=after.replace('</head>',nav_dep+'</head>',1)
   path.write_text(after)
@@ -72,4 +73,4 @@ def patch_site_chrome(main,release,records,root):
  # Remove the deleted hub's own archived extract from the machine-readable bundle only.
  llms=main/'llms-full.txt';text=llms.read_text();text=re.sub(r'(?m)^---\s*\n\s*## Instruments — Scalar Yield\s*\n\s*https://scalaryield\.com/instruments/\s*\n.*?(?=^---\s*\n\s*## |\Z)','',text,flags=re.S);llms.write_text(text)
  assert not hub.exists()
- return {'existing_site_header_and_footer_pages':count,'instrument_chart_payloads_unchanged_by_chrome':detail_payloads,'lane_tables_unchanged':lane_tables,'removed_page':'/instruments/','other_instrument_and_lane_urls_preserved':True,'existing_header_footer_reference':'/about/','css_scoped_to_chrome':True,'menu_script':'/assets/'+menu_name,'all_69_lanes_reachable_in_header_menu':True,'both_navigation_rows_centred':True,'market_tab_only_no_destination':True,'navigation_stylesheet':'/assets/'+nav_name}
+ return {'existing_site_header_and_footer_pages':count,'instrument_chart_payloads_unchanged_by_chrome':detail_payloads,'lane_tables_unchanged':lane_tables,'removed_page':'/instruments/','other_instrument_and_lane_urls_preserved':True,'existing_header_footer_reference':'/about/','css_scoped_to_chrome':True,'menu_script':'/assets/'+menu_name,'all_69_lanes_reachable_in_header_menu':True,'both_navigation_rows_centred':True,'animated_header_name_not_icon':True,'market_tab_only_no_destination':True,'navigation_stylesheet':'/assets/'+nav_name}

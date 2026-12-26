@@ -50,6 +50,7 @@ def verify(base,records,production=False):
  about_css=re.search(r'href="([^"]+)" data-about-layout="boxed"',(OUT/'main/about/index.html').read_text())[1];tests.append((about_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/about_css.lstrip('/')).read_bytes()).hexdigest()}))
  for logo_url in re.findall(r'data-(?:motion|still)-src="([^"]+)"',(OUT/'main/about/index.html').read_text())+re.findall(r'src="([^"]+)" data-about-logo-runtime="true"',(OUT/'main/about/index.html').read_text()):
   tests.append((logo_url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/logo_url.lstrip('/')).read_bytes()).hexdigest()}))
+ name_css=json.loads((OUT/'validation.json').read_text())['site_chrome']['navigation_stylesheet'];tests.append((name_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/name_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
  for key in ['shared_css','shared_js','shared_data']:
   url=ticker[key];tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
@@ -67,6 +68,7 @@ def verify(base,records,production=False):
   assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
   if kind in {'instrument','theme','lane','home'}:
    assert body.count(b'data-site-chrome="commodity-strip"')==1,(path,'shared commodity strip missing or duplicated')
+   assert body.count(b'data-header-name-motion="true"')==1 and name_css.encode() in body,(path,'name-only shared header motion missing')
    assert all(ticker[k].encode() in body for k in ['shared_css','shared_js','shared_data']),(path,'shared commodity strip dependency missing')
   assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
   if kind=='instrument':
