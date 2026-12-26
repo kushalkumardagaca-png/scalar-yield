@@ -50,6 +50,8 @@ def verify(base,records,production=False):
  about_css=re.search(r'href="([^"]+)" data-about-layout="boxed"',(OUT/'main/about/index.html').read_text())[1];tests.append((about_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/about_css.lstrip('/')).read_bytes()).hexdigest()}))
  for logo_url in re.findall(r'data-(?:motion|still)-src="([^"]+)"',(OUT/'main/about/index.html').read_text())+re.findall(r'src="([^"]+)" data-about-logo-runtime="true"',(OUT/'main/about/index.html').read_text()):
   tests.append((logo_url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/logo_url.lstrip('/')).read_bytes()).hexdigest()}))
+ for signature_url in re.findall(r'(?:href|src)="([^"]+)" data-about-signature="true"',(OUT/'main/about/index.html').read_text()):
+  tests.append((signature_url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/signature_url.lstrip('/')).read_bytes()).hexdigest()}))
  name_css=json.loads((OUT/'validation.json').read_text())['site_chrome']['navigation_stylesheet'];tests.append((name_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/name_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
  for key in ['shared_css','shared_js','shared_data']:

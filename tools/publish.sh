@@ -25,6 +25,11 @@ assert changed,'No reviewed source changes to publish'
 for line in changed:
  path=line[3:]
  assert path.startswith('tools/') or path in {'public/about/index.html','public/index.html'},('Unreviewed path outside the approved scope',path)
+ if path.startswith('tools/design-assets/about-signature.'):
+  import hashlib
+  a=json.loads((root/'.deployment/about-signature-validation.json').read_text());assert a['passed'] and a['source_unchanged'] and a['viewport_checks']==7 and a['interactions_keyboard_print_nojs'] and a['approved_orbital_logo_preserved'] and a['homepage_untouched']
+  assert a['source_sha256']==hashlib.sha256((root/'public/about/index.html').read_bytes()).hexdigest()
+  for ext in ['css','js']:assert a[ext+'_sha256']==hashlib.sha256((root/('tools/design-assets/about-signature.'+ext)).read_bytes()).hexdigest()
  if path=='public/index.html':
   import hashlib
   h=json.loads((root/'.deployment/home-redesign-validation.json').read_text());assert h['passed'] and h['source_sha256']==hashlib.sha256((root/path).read_bytes()).hexdigest() and h['viewports']==[320,393,768,1024,1440] and h['existing_lanes']==69 and h['interactive_checks'] and h['shared_header_footer_unchanged'] and h['financial_only_hero']

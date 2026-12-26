@@ -43,6 +43,10 @@ def apply_site_design(main,root):
     else:
      after=after.replace('/assets/'+label+'.'+ext,url)
      if ext=='png':after=after.replace('src="/brand/emblem-192.png" data-about-logo','src="'+url+'" data-about-logo')
+   for label,ext in [('about-signature','css'),('about-signature','js')]:
+    blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset_name=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset_name).write_bytes(blob)
+    dep='<link rel="stylesheet" href="/assets/'+asset_name+'" data-about-signature="true">' if ext=='css' else '<script defer src="/assets/'+asset_name+'" data-about-signature="true"></script>'
+    after=after.replace('</head>' if ext=='css' else '</body>',dep+('</head>' if ext=='css' else '</body>'),1)
    about_css=(Path(__file__).parent/'design-assets/about-boxes.css').read_bytes();about_name='about-boxes.'+hashlib.sha256(about_css).hexdigest()[:12]+'.css';(main/'assets'/about_name).write_bytes(about_css);after=after.replace('</head>','<link rel="stylesheet" href="/assets/'+about_name+'" data-about-layout="boxed"></head>',1)
   after=after.replace('</body>',script_dep+'</body>',1)
   target.write_text(after);pages.append({'file':rel,'content_sha256_before':hashlib.sha256(before.encode()).hexdigest(),'content_and_functions_unchanged':True,**composition})
