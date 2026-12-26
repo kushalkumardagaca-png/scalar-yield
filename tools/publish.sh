@@ -30,6 +30,8 @@ for line in changed:
 print('Publication gate passed: existing 30,456 instruments, 69 lanes, all source fields/history retained, browser checks passed.')
 PY
 git add -- tools
+# About is the only separately authorised content source in this release scope.
+if ! git diff --quiet -- public/about/index.html; then git add -- public/about/index.html; fi
 git -c user.name='Arena Agent' -c user.email='agent@arena.ai' commit -m "$MSG"
 git push origin HEAD:main
 printf '\nOrdered deployment queued for commit: '
