@@ -46,6 +46,7 @@ def verify(base,records,production=False):
  for item in theme['pages']:
   file=item['file'];path='/'+file.removesuffix('index.html') if file.endswith('index.html') else '/'+file;tests.append((path,'theme',item))
  theme_css=theme['shared_css'];tests.append((theme_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_css.lstrip('/')).read_bytes()).hexdigest()}))
+ theme_js=theme['shared_js'];tests.append((theme_js,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_js.lstrip('/')).read_bytes()).hexdigest()}))
  tests += [('/instruments/','excluded',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
  versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
@@ -69,6 +70,7 @@ def verify(base,records,production=False):
   elif kind=='theme':
    assert b'sy-unified' in body and b'data-site-design="approved-shared"' in body,(path,'shared approved theme missing')
    assert ('href="'+theme_css+'"').encode() in body,(path,'wrong shared theme CSS')
+   assert ('src="'+theme_js+'"').encode() in body and b'data-playful-enhancement="true"' in body,(path,'playful enhancement script missing')
    assert ('data-page-design="'+r['page_design']+'"').encode() in body,(path,'content-led page composition missing')
    assert body.count(b'data-composition=')==r['sections'],(path,'section composition count mismatch')
    assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
