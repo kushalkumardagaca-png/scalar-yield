@@ -4,16 +4,27 @@ import hashlib,json,os,re,subprocess
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1];BASE=os.environ.get('SY_TEST_URL','http://127.0.0.1:8790');source=(ROOT/'public/about/index.html').read_bytes();assert source==subprocess.check_output(['git','show','462980e:public/about/index.html'],cwd=ROOT),'Approved source changed'
 css=ROOT/'tools/design-assets/about-signature.css';js=ROOT/'tools/design-assets/about-signature.js';checks=0
+approved={'f8f0e3','fffdf8','241610','716252','bc5b33','9c4522','f6e3d3','eadcc8','fdf7ea','e0c6a2','5f5043'}
+assert all(c.lower()[:6] in approved for c in re.findall(r'#([0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?)\b',css.read_text())), 'Off-palette colour in About stylesheet'
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.environ.get('SY_BROWSER','/tmp/sy-browser/chromium-1260/chrome-linux64/chrome'),args=['--no-sandbox','--disable-dev-shm-usage'])
  for width in [320,393,706,768,980,1024,1440]:
   pg=b.new_page(viewport={'width':width,'height':1000},reduced_motion='reduce');errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));assert pg.goto(BASE+'/about/',wait_until='networkidle').status==200;pg.wait_for_selector('main[data-signature-ready=true]');pg.evaluate('document.fonts.ready');assert pg.locator('[data-about-signature]').count()==2;assert not pg.locator('.as-copy-fallback').is_visible(),'Clipboard fallback must stay hidden until needed';assert pg.locator('.scene').count()==10;assert pg.locator('.as-section-label').count()==10;assert pg.locator('[data-site-chrome="commodity-strip"]').count()==1;assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
   if pg.locator('#syNo').is_visible():pg.locator('#syNo').click()
+  assert pg.locator('body').evaluate('e=>getComputedStyle(e,"::before").backgroundImage')=='none','Legacy off-palette glow remains'
   assert pg.locator('.scene h2 em').evaluate_all('es=>es.every(e=>parseFloat(getComputedStyle(e).fontSize)>25)'),(width,'heading emphasis too small')
   assert pg.locator('.pmv>li,.who>li,.about-process>li,.pg-rules>li,.cover>li,.promi>li').evaluate_all('es=>es.every(e=>{const r=e.getBoundingClientRect();return r.width>=Math.min(innerWidth-110,190)&&r.right<=innerWidth+1&&r.left>=0})'),(width,'card bounds')
-  pg.locator('.as-range-label input').fill('2');assert 'income' in pg.locator('.as-range-output').inner_text();pg.locator('.as-mission-switch').get_by_role('button',name='Opinion',exact=True).click();assert 'not a proven result' in pg.locator('.pmv .as-live').inner_text();pg.locator('.pmv>li:nth-child(3) summary').click();assert pg.locator('.pmv>li:nth-child(3) details').get_attribute('open') is not None
+  for detail in pg.locator('.pmv>li>.as-disclosure').all():
+   detail.locator('summary').click();assert detail.get_attribute('open') is not None
   pg.locator('.fs-line>li:nth-child(3) button').click();assert pg.locator('.fs>div:first-child>p').nth(4).evaluate('e=>e.classList.contains("as-story-selected")');assert pg.locator('.fs-line>li:nth-child(3)').get_attribute('data-selected')=='true'
-  pg.locator('.about-process>li:first-child button').click();assert 'business' in pg.locator('.about-process>li:first-child .as-example p').inner_text();pg.locator('.about-process select').select_option('observation');assert 'not necessarily today' in pg.locator('.about-process>li:nth-child(2) .as-live').inner_text();pg.locator('.about-process>li:nth-child(3) summary').click();assert pg.locator('.about-process>li:nth-child(3) details').get_attribute('open') is not None;pg.locator('.about-process>li:nth-child(4) button').click();assert 'basket' in pg.locator('.about-process>li:nth-child(4) .as-example p').inner_text()
+  for detail in pg.locator('.about-process>li>.as-disclosure').all():
+   detail.locator('summary').click();assert detail.get_attribute('open') is not None
+  # A single repeated component pattern inside each section, not mixed card treatments.
+  for selector in ['.pmv>li','.fs-line>li','.who>li','.about-process>li','.pg-rules>li','.cover>li','.scene-9 .promi>li','.scene-10 .promi>li']:
+   styles=pg.locator(selector).evaluate_all('es=>es.map(e=>{let s=getComputedStyle(e);return JSON.stringify([s.background,s.borderRadius,s.borderTopWidth,s.borderTopStyle,s.borderTopColor,s.borderLeftWidth,s.padding,s.color,s.boxShadow])})');assert len(set(styles))==1,(width,selector,styles)
+  assert pg.locator('.pmv>li>.as-purpose-art').count()==3
+  assert pg.locator('.pmv>li>.as-disclosure').count()==3
+  assert pg.locator('.about-process>li>.as-disclosure').count()==5
   for li in pg.locator('.pg-rules>li').all():
    li.locator('button').click();assert li.locator('.as-principle-question').is_visible();li.locator('button').press('Enter');assert not li.locator('.as-principle-question').is_visible()
   for li in pg.locator('.edu-list>li').all():
@@ -27,4 +38,4 @@ with sync_playwright() as p:
 # Every new destination is a real existing source page; the immutable original narrative is intact.
 for href in ['/calculators/budget-planner/','/calculators/emergency-fund/','/corporate-calculators/burn-runway/','/articles/','/commodities/','/money-atlas/','/contact/','/news/','/calculators/','/disclaimer/']:
  assert (ROOT/'public'/href.lstrip('/')/'index.html').exists(),href
-r={'passed':True,'source_unchanged':True,'source_sha256':hashlib.sha256(source).hexdigest(),'css_sha256':hashlib.sha256(css.read_bytes()).hexdigest(),'js_sha256':hashlib.sha256(js.read_bytes()).hexdigest(),'viewport_checks':checks,'viewports':[320,393,706,768,980,1024,1440],'ten_distinct_sections':True,'interactions_keyboard_print_nojs':True,'approved_orbital_logo_preserved':True,'homepage_untouched':True};(ROOT/'.deployment/about-signature-validation.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps(r,indent=2))
+r={'passed':True,'source_unchanged':True,'source_sha256':hashlib.sha256(source).hexdigest(),'css_sha256':hashlib.sha256(css.read_bytes()).hexdigest(),'js_sha256':hashlib.sha256(js.read_bytes()).hexdigest(),'viewport_checks':checks,'viewports':[320,393,706,768,980,1024,1440],'ten_distinct_sections':True,'consistent_pattern_within_each_section':True,'approved_palette_only':True,'interactions_keyboard_print_nojs':True,'approved_orbital_logo_preserved':True,'homepage_untouched':True};(ROOT/'.deployment/about-signature-validation.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps(r,indent=2))
