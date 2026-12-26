@@ -30,6 +30,8 @@ def apply_site_design(main,root):
   assert invariant_tags(before)==invariant_tags(after),('Existing controls, links, images or markup changed',rel)
   assert re.findall(r'<script\b[^>]*>.*?</script>',before,re.S)==re.findall(r'<script\b[^>]*>.*?</script>',after,re.S),('Scripts changed',rel)
   assert len(re.findall(r'\bsy-unified\b',re.search(r'<body\b[^>]*>',after)[0]))==1
+  if rel=='about/index.html':
+   about_css=(Path(__file__).parent/'design-assets/about-boxes.css').read_bytes();about_name='about-boxes.'+hashlib.sha256(about_css).hexdigest()[:12]+'.css';(main/'assets'/about_name).write_bytes(about_css);after=after.replace('</head>','<link rel="stylesheet" href="/assets/'+about_name+'" data-about-layout="boxed"></head>',1)
   after=after.replace('</body>',script_dep+'</body>',1)
   target.write_text(after);pages.append({'file':rel,'content_sha256_before':hashlib.sha256(before.encode()).hexdigest(),'content_and_functions_unchanged':True,**composition})
  assert len(pages)==230,len(pages)

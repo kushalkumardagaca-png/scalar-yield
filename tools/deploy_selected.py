@@ -47,6 +47,7 @@ def verify(base,records,production=False):
   file=item['file'];path='/'+file.removesuffix('index.html') if file.endswith('index.html') else '/'+file;tests.append((path,'theme',item))
  theme_css=theme['shared_css'];tests.append((theme_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_css.lstrip('/')).read_bytes()).hexdigest()}))
  theme_js=theme['shared_js'];tests.append((theme_js,'hashed',{'sha256':hashlib.sha256((OUT/'main'/theme_js.lstrip('/')).read_bytes()).hexdigest()}))
+ about_css=re.search(r'href="([^"]+)" data-about-layout="boxed"',(OUT/'main/about/index.html').read_text())[1];tests.append((about_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/about_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
  for key in ['shared_css','shared_js','shared_data']:
   url=ticker[key];tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
