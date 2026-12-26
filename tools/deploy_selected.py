@@ -114,7 +114,11 @@ def verify_ready(base,records,production=False):
  for attempt in range(12):
   try:return verify(base,records,production)
   except AssertionError as ex:
-   if '403' in str(ex) or '429' in str(ex) or attempt==11:raise
+   # Inspect the actual HTTP status, not digits inside an instrument ID.
+   # /equi-000403/ returning 404 is not an HTTP 403 access rejection.
+   detail=ex.args[0] if ex.args else None
+   access_or_rate_limit=isinstance(detail,tuple) and len(detail)>1 and detail[1] in (403,429)
+   if access_or_rate_limit or attempt==11:raise
    record('WAITING_FOR_DEPLOYMENT_PROPAGATION',attempt=attempt+1,detail=str(ex)[:250])
    time.sleep(15)
 
