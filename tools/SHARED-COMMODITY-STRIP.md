@@ -10,3 +10,7 @@
 - `related-controller.js` supplies the same interaction implementation for the default component. The generated controller is isolated from the separate category/global related strips. Shared assets have content-hashed URLs.
 - `test_commodity_ticker.py` checks complete current HTML coverage, future-template inheritance in memory, no duplicates, responsive rendering, pause/resume, drag in both directions, keyboard access, and script/network-failure fallbacks. It does not create a public test page.
 - Publish only with `bash tools/publish.sh "message"`. Publication gates require the component validation, and preview/production checks verify its marker and hashed dependencies.
+
+## Hero-card and sticky-note content rule
+
+Hero cards and sticky notes are reserved for financial knowledge: clear concepts, financial facts with their dates/units, or explicitly labelled worked examples. Do not fill these elements with founder biographies, site descriptions, mission statements or promotional copy. Keep that information in the main page body. Any illustrative assumptions must be visible, calculations correct, and results not described as forecasts or guaranteed returns. This is a standing content requirement for future page work; it does not authorise unrelated page edits.
