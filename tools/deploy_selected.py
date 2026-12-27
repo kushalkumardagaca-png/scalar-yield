@@ -41,6 +41,8 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
+ folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==69 and folio['rows']==30456
+ for url in folio['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Check every newly themed existing page and the immutable shared theme CSS.
  theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
  for item in theme['pages']:
@@ -97,7 +99,11 @@ def verify(base,records,production=False):
 
    assert b'data-market-placeholder="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
-  elif kind=='lane':assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
+  elif kind=='lane':
+   local=(OUT/'main'/path.strip('/')/'index.html').read_text();actual=body.decode();assert b'data-lane-design="folio"' in body and all(url.encode() in body for url in folio['assets']),(path,'approved folio missing')
+   for id in ['lp-records','lp-detail-payload','lp-similar-payload']:
+    pattern=r'<script type="application/json" id="'+id+r'">(.*?)</script>';assert json.loads(re.search(pattern,actual,re.S)[1])==json.loads(re.search(pattern,local,re.S)[1]),(path,id,'lane data mismatch')
+   assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'lane-rows' in body
