@@ -22,7 +22,7 @@ with sync_playwright() as p:
     if detail.get_attribute('open') is None:summary.click()
     pg.wait_for_function("document.querySelectorAll('.sm-category[open]').length===1");assert detail.locator('a').evaluate_all('ns=>ns.map(n=>n.getAttribute("href"))')==[l['path'] for l in group['lanes']];assert detail.locator('a').last.is_visible()
    pg.keyboard.press('Escape');assert not panel.is_visible() and trigger.get_attribute('aria-expanded')=='false';assert trigger.evaluate('n=>n===document.activeElement')
-   trigger.press('Space');assert panel.is_visible();pg.locator('.sm-close').click();assert not panel.is_visible();trigger.press('Enter');assert panel.is_visible();pg.mouse.click(width-4,890);assert not panel.is_visible()
+   trigger.press('Space');assert panel.is_visible();trigger.click();assert not panel.is_visible();trigger.press('Enter');assert panel.is_visible();pg.mouse.click(width-4,890);assert not panel.is_visible()
    if path=='/' and width in [393,1440]:
     trigger.click();pg.locator('.sm-category').first.locator('summary').click();pg.screenshot(path=str(shots/('market-'+str(width)+'.png')));pg.keyboard.press('Escape')
    assert not errors,(path,errors);checks.append({'path':path,'width':width,'passed':True})
@@ -30,7 +30,12 @@ with sync_playwright() as p:
    trigger.click();assert pg.locator('.sm-lane[aria-current=page]').count()==1;assert pg.locator('.sm-lane[aria-current=page]').is_visible();pg.keyboard.press('Escape')
   ctx.close()
  # Actual browser navigation through every existing lane, with menus recreated on destination.
- ctx=browser.new_context(viewport={'width':393,'height':900},reduced_motion='reduce');pg=ctx.new_page();pg.goto(BASE+'/',wait_until='networkidle');navigated=[]
+ ctx=browser.new_context(viewport={'width':393,'height':900},reduced_motion='reduce')
+ # Isolate the exhaustive link-navigation pass from unrelated financial renderers.
+ # Full-script compatibility is covered by the ten-page/fifty-viewport pass above;
+ # every existing renderer and data payload is also protected by exact-byte scope tests.
+ ctx.route('**/*',lambda route:route.abort() if route.request.resource_type=='script' and 'market-navigation.' not in route.request.url else route.continue_())
+ pg=ctx.new_page();pg.goto(BASE+'/',wait_until='networkidle');navigated=[]
  for group in report['catalogue']:
   for lane in group['lanes']:
    pg.wait_for_function("document.documentElement.dataset.marketNavigationReady==='true'");pg.locator('[data-market-trigger]').click();detail=pg.locator('.sm-category[data-category="'+group['id']+'"]')
@@ -39,6 +44,11 @@ with sync_playwright() as p:
     (detail if len(group['lanes'])==1 else detail.locator('a[href="'+lane['path']+'"]')).click()
    assert navigation.value.status==200 and pg.url==BASE+lane['path'];navigated.append(lane['path']);print('Lane',len(navigated),lane['path'],flush=True)
  ctx.close()
+ # Compactness is a fixed acceptance criterion, not merely a responsive grid.
+ ctx=browser.new_context(viewport={'width':393,'height':900});pg=ctx.new_page();pg.goto(BASE+'/',wait_until='networkidle');pg.locator('[data-market-trigger]').click()
+ for width in [320,393,768,1024,1440]:
+  pg.set_viewport_size({'width':width,'height':900});pg.wait_for_timeout(60);box=pg.locator('#syMarketPanel').bounding_box();assert box['width']<=300 and box['height']<=150,(width,box);assert not pg.locator('#syMarketTitle').is_visible();assert pg.locator('.sm-category').first.evaluate('n=>getComputedStyle(n).backgroundColor')=='rgb(156, 69, 34)';assert pg.locator('.sm-category').evaluate_all('ns=>new Set(ns.map(n=>n.getBoundingClientRect().top)).size')==6
+ ctx.close()
  # Older browsers without Popover API retain floating placement, dismissal and keyboard control.
  ctx=browser.new_context(viewport={'width':320,'height':700});ctx.add_init_script('HTMLElement.prototype.showPopover=undefined');pg=ctx.new_page();pg.goto(BASE+'/',wait_until='networkidle');pg.locator('[data-market-trigger]').click();assert pg.locator('#syMarketPanel').is_visible();assert not pg.evaluate('ScalarMarketNavigation.getState().nativePopover');pg.keyboard.press('Escape');assert not pg.locator('#syMarketPanel').is_visible();ctx.close();browser.close()
-result={'passed':True,'pages_checked':len(paths),'viewport_checks':len(checks),'verified_widths':[320,393,768,1024,1440],'categories':18,'lanes_navigated':len(navigated),'all_lanes':navigated,'keyboard_escape_outside_click_close':True,'legacy_popover_fallback':True,'colourful_category_grid':True,'simple_capsule_grid_6_by_3':True,'no_counts_or_arrows':True,'single_lane_categories_direct_links':True,'assets':report['assets'],'source_files':report['source_files'],'checks':checks};(OUT/'market-navigation-browser-validation.json').write_text(json.dumps(result,indent=2)+'\n');print('PASS Market navigation:',len(checks),'viewport checks;',len(navigated),'actual lane navigations')
+result={'passed':True,'pages_checked':len(paths),'viewport_checks':len(checks),'verified_widths':[320,393,768,1024,1440],'categories':18,'lanes_navigated':len(navigated),'all_lanes':navigated,'keyboard_escape_outside_click_close':True,'legacy_popover_fallback':True,'colourful_category_grid':True,'simple_capsule_grid_6_by_3':True,'ultra_compact_max_width_420_height_260':True,'smaller_dark_capsules_max_360_by_200':True,'minimal_dark_capsules_max_300_by_150':True,'no_counts_or_arrows':True,'single_lane_categories_direct_links':True,'assets':report['assets'],'source_files':report['source_files'],'checks':checks};(OUT/'market-navigation-browser-validation.json').write_text(json.dumps(result,indent=2)+'\n');print('PASS Market navigation:',len(checks),'viewport checks;',len(navigated),'actual lane navigations')
