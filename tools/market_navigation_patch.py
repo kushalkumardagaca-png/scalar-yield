@@ -10,6 +10,8 @@ def strip_market(s):
  s=re.sub(r'<script\b[^>]*data-market-navigation="script"[^>]*></script>','',s)
  return s.replace(NEW,OLD)
 def catalogue(release,records):
+ fresh=release.parent/'meaningful-taxonomy-catalogue.json'
+ if fresh.exists():return json.loads(fresh.read_text())
  groups={}
  for r in records:
   if 'id' in r:continue
@@ -28,7 +30,7 @@ def apply_market_navigation(main,release,records):
   after=before.replace(OLD,NEW).replace('</head>',deps+'</head>',1);assert strip_market(after)==before,p;p.write_text(after);n+=1
  for r in records:
   if 'id' not in r:(release/r['file']).write_bytes((main/r['path'].lstrip('/')/'index.html').read_bytes())
- result={'passed':True,'pages':n,'categories':18,'lanes':69,'catalogue':data,'assets':assets,'source_files':{str(p.relative_to(Path(__file__).parent)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(__file__),A/'runtime.js',A/'layout.css']},'page_content_and_all_existing_assets_unchanged':True};assert n==30755
+ result={'passed':True,'pages':n,'categories':len(data),'lanes':sum(len(c['lanes']) for c in data),'catalogue':data,'assets':assets,'source_files':{str(p.relative_to(Path(__file__).parent)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(__file__),A/'runtime.js',A/'layout.css']},'page_content_and_all_existing_assets_unchanged':True};assert n==len(files)
  (main.parent/'market-navigation-validation.json').write_text(json.dumps(result,indent=2)+'\n');return result
 if __name__=='__main__':
  root=Path(__file__).resolve().parents[1];out=root/'.deployment';records=json.loads((out/'release/route-manifest.json').read_text())['records'];apply_market_navigation(out/'main',out/'release',records)

@@ -23,7 +23,8 @@ def expected(model,p,r,t):
  if model=='landed':return p*r+p*t
  raise AssertionError(model)
 def main():
- records=json.loads((ROOT/'.deployment/release/route-manifest.json').read_text())['records'];validate_topics(records)
+ records=json.loads((ROOT/'.deployment/release/route-manifest.json').read_text())['records'];meaningful=(ROOT/'.deployment/meaningful-taxonomy-validation.json').exists()
+ if not meaningful:validate_topics(records)
  cases=[]
  for category,l in LESSONS.items():
   base=[x[3] for x in l['inputs']]
@@ -36,11 +37,18 @@ def main():
  source=(ROOT/'tools/design-assets/lane-folio/learning.js').read_text()
  script="global.window={};\n"+source+"\nconst cases="+json.dumps(cases)+";let n=0;for(const c of cases){let a,error;try{a=window.ScalarLaneLearning.solve(c.model,...c.values).value;}catch(e){error=e;}if(c.invalid){if(!error)throw Error('Invalid case accepted: '+JSON.stringify(c));}else if(error||Math.abs(a-c.expected)>Math.max(1e-7,Math.abs(c.expected)*1e-9)){throw Error(JSON.stringify({c,a,error:String(error)}));}n++;}console.log(n+' independent model/default/boundary checks passed.');"
  result=subprocess.run(['node','-e',script],check=True,capture_output=True,text=True);print(result.stdout.strip())
+ heroes=set();notes=set();lane_count=0
  for r in records:
   if 'id' in r:continue
-  text=(ROOT/'.deployment/main'/r['path'].strip('/')/'index.html').read_text();c=r['category'];l=LESSONS[c]
+  text=(ROOT/'.deployment/main'/r['path'].strip('/')/'index.html').read_text();c=r['category'];lane_count+=1
+  if meaningful:
+   payload=json.loads(re.search(r'id="lp-learning-payload">(.*?)</script>',text,re.S)[1]);assert payload['model']=='cost' and payload['category']==c and len(payload['lenses'])==3 and payload['inputs']==[[1,10000,1,100],[1,500,1,50],[0,500,1,5]]
+   assert 'CU is an illustrative currency unit' in text and '@@READ@@' not in text and '@@LAB@@' not in text
+   heroes.add(re.search(r'<section class="lp-hero\b.*?</section>',text,re.S)[0]);notes.add(re.search(r'<aside class="lp-growth-note.*?</aside>',text,re.S)[0]);continue
+  l=LESSONS[c]
   payload=json.loads(re.search(r'id="lp-learning-payload">(.*?)</script>',text,re.S)[1]);assert payload['model']==l['model'] and payload['lenses']==l['lenses']
   assert l['foot'].split('.')[0] in text and '@@READ@@' not in text and '@@LAB@@' not in text
- report={'passed':True,'lanes':69,'unique_hero_messages':69,'unique_note_messages':69,'category_lessons':18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
+ if meaningful:assert len(heroes)==len(notes)==lane_count
+ report={'passed':True,'lanes':lane_count,'unique_hero_messages':len(heroes) if meaningful else 69,'unique_note_messages':len(notes) if meaningful else 69,'category_lessons':5 if meaningful else 18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
  (ROOT/'.deployment/lane-editorial-validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 if __name__=='__main__':main()

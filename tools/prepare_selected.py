@@ -97,8 +97,13 @@ def prepare():
  instrument_folio=apply_instrument_folio(main,release,records)
  from hero_folio_patch import apply_hero_folio
  hero_folio=apply_hero_folio(main,release,records)
+ from meaningful_taxonomy_patch import apply_meaningful_taxonomy
+ meaningful_taxonomy=apply_meaningful_taxonomy(main,release,records)
  from market_navigation_patch import apply_market_navigation
  market_navigation=apply_market_navigation(main,release,records)
+ for r in records:
+  p=release/r['file'];r['sha256']=hashlib.sha256(p.read_bytes()).hexdigest();r['bytes']=p.stat().st_size
+ manifest=release/'route-manifest.json';value=json.loads(manifest.read_text());value['records']=records;manifest.write_text(json.dumps(value,separators=(',',':')))
  for w in (1,2):
   root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
   config={'name':f'scalaryield-instruments-{w}','main':'worker.mjs','compatibility_date':'2026-11-01','assets':{'directory':'assets','binding':'ASSETS','html_handling':'auto-trailing-slash','not_found_handling':'none'},'workers_dev':False,'preview_urls':False,'keep_vars':True}
@@ -115,6 +120,6 @@ def prepare():
   p=(OUT/f'details-{r["worker"]}'/'assets'/r['path'].lstrip('/')/'index.html') if 'id' in r else main/r['path'].lstrip('/')/'index.html'
   assert p.is_file(),str(p)
  assert (main/'index.html').is_file() and not (main/'instruments/index.html').exists()
- info={'commodity_ticker':commodity_ticker,'site_design':site_design,'approved_design':approved_design,'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':len(lane_records),'categories':len(grouped),'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_content_preserved_with_approved_shared_theme':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
+ info={'commodity_ticker':commodity_ticker,'site_design':site_design,'approved_design':approved_design,'site_chrome':site_chrome,'chart_renderer':chart_renderer,'instrument_pages':len(ids),'lane_pages':meaningful_taxonomy['lane_pages'],'categories':meaningful_taxonomy['categories'],'meaningful_taxonomy':meaningful_taxonomy,'worker_asset_counts':dict(counts),'main_asset_files':n,'dated_charts':charts,'actual_chart_samples':points+chart_renderer.get('added_actual_observations',0),'main_homepage_content_preserved_with_approved_shared_theme':True,'original_populated_archive_sha256':EXPECTED,'all_original_hashes_verified':True,'crypto_excluded':True,'chart_data_unchanged':not bool(chart_renderer.get('expanded_verified_chart_payloads')),'original_chart_prices_preserved':True,'coverage_bands':{'100':9199,'90_to_lt100':6819,'85_to_lt90':13146,'below85':1292},'noindex_retained':True}
  (OUT/'validation.json').write_text(json.dumps(info,indent=2));print(json.dumps(info,indent=2));return info
 if __name__=='__main__':prepare()

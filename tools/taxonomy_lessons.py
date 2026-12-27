@@ -1,0 +1,24 @@
+"""Asset-family learning, independent of retired share-class/plan batches."""
+import re,html,json
+
+def apply(s,lane,category):
+ e=lambda v:html.escape(str(v),quote=True)
+ name=lane['name'];basis=lane['basis'];family=category['id']
+ third={'equities':('RIGHTS','What security rights are actually recorded?','An issuer sector does not establish voting, conversion, preference or depositary rights. Keep the recorded security type and read the issuer terms.'),'etfs':('STRUCTURE','Does the exposure use leverage or derivatives?','A shared exposure category does not imply identical replication, leverage, fees, liquidity or tracking outcomes. Read the product documents.'),'mutual-funds':('PLAN & OPTION','Which plan and distribution option is retained?','A common mandate can contain direct and regular plans and growth or distribution options. Their NAVs and costs are not interchangeable.'),'foreign-exchange':('DIRECTION','Which side is the base currency?','The first currency is the base and the second is the quote. Reversing a pair changes the rate and interpretation; conversion costs remain separate.'),'commodities':('BENCHMARK','What exactly does this benchmark measure?','A family can contain distinct grades, locations, delivery terms and physical units. A saved benchmark is not necessarily an investable product.')}[family]
+ lenses={'date':['EVIDENCE','Why is this record in this lane?',basis+' '+('This lane is explicitly unresolved; no sector or strategy is inferred.' if lane['unverified'] else 'The reference classification is not a current holding or business-activity audit.')],'unit':['COMPARABILITY','What must be checked before comparing?',category['description']+' Keep units, observation dates and source cadence visible.'],'gaps':list(third)}
+ def reading(m):
+  b=m[0];b=re.sub(r'<h2>.*?</h2>','<h2>'+e(name)+'.<br>Read beyond the label.</h2>',b,count=1,flags=re.S);b=re.sub(r'(</svg></div>)<p>.*?</p>',lambda n:n[1]+'<p>'+e(basis)+'</p>',b,count=1,flags=re.S);b=re.sub(r'(<div class="lp-reading-hint">).*?(</div>)',lambda n:n[1]+'Explore the evidence, comparability and structural questions.'+n[2],b,count=1,flags=re.S)
+  for id,value in [('lp-dial-label',lenses['date'][0]),('lp-dial-title',lenses['date'][1]),('lp-dial-description',lenses['date'][2])]:b=re.sub(r'(<[^>]*id="'+id+r'"[^>]*>).*?(</[^>]+>)',lambda n:n[1]+e(value)+n[2],b,count=1,flags=re.S)
+  for key,title in [('date','Evidence'),('unit','Compare'),('gaps',third[0].title())]:b=re.sub(r'(<button[^>]*data-lens="'+key+r'"[^>]*>).*?(</button>)',lambda n:n[1]+e(title)+n[2],b,count=1,flags=re.S)
+  return b
+ s=re.sub(r'<section class="lp-reading".*?</section>',reading,s,count=1,flags=re.S)
+ # Cost is an explicit hypothetical illustration, never a valuation of the selected record.
+ def lab(m):
+  b=m[0];b=re.sub(r'<h2>.*?</h2>','<h2>Quantity and price.<br>Keep costs separate.</h2>',b,count=1,flags=re.S);b=re.sub(r'(</svg></div>)<p>.*?</p>',lambda n:n[1]+'<p>Explore hypothetical quantity × unit price plus one-off cost. No inputs are taken from the selected instrument. This illustration does not establish that a benchmark or security is directly investable.</p>',b,count=1,flags=re.S)
+  b=re.sub(r'<label for="lp-principal">.*?</label>','<label for="lp-principal"><span>Hypothetical quantity</span><input id="lp-principal" type="number" min="1" max="10000" step="1" value="100"></label>',b,count=1,flags=re.S)
+  for id,label,minimum,maximum,value in [('lp-rate','Illustrative unit price · CU',1,500,50),('lp-years','One-off cost · CU',0,500,5)]:b=re.sub(r'<label for="'+id+r'">.*?</label>','<label for="'+id+'"><span>'+label+' <output id="'+id+'-label" for="'+id+'">—</output></span><input id="'+id+'" type="range" min="'+str(minimum)+'" max="'+str(maximum)+'" step="1" value="'+str(value)+'"><small>'+str(minimum)+' <span>'+str(maximum)+'</span></small></label>',b,count=1,flags=re.S)
+  b=re.sub(r'(<div class="lp-result-content">).*?(</div>)',lambda n:n[1]+'<span>ILLUSTRATED OUTLAY</span><strong id="lp-future">—</strong><p>Quantity × price <b id="lp-start">—</b><br>One-off cost <b id="lp-earned">—</b></p>'+n[2],b,count=1,flags=re.S)
+  b=re.sub(r'(<p class="lp-lab-foot">).*?(</p>)',lambda n:n[1]+'CU is an illustrative currency unit, not an inferred source currency. Outlay = quantity × price + one-off cost. This excludes taxes, spreads, financing and future price changes.'+n[2],b,count=1,flags=re.S);return b
+ s=re.sub(r'<section class="lp-lab".*?</section>',lab,s,count=1,flags=re.S)
+ data={'lenses':lenses,'model':'cost','inputs':[[1,10000,1,100],[1,500,1,50],[0,500,1,5]],'labels':['Hypothetical quantity','Illustrative unit price · CU','One-off cost · CU'],'result':'ILLUSTRATED OUTLAY','category':family}
+ s=re.sub(r'(<script type="application/json" id="lp-learning-payload">).*?(</script>)',lambda n:n[1]+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+n[2],s,flags=re.S);return s

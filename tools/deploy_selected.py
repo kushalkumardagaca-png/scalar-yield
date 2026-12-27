@@ -41,8 +41,11 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
- folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==69 and folio['rows']==30456
- for url in folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']+json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ taxonomy=json.loads((OUT/'meaningful-taxonomy-validation.json').read_text())
+ tests += [(path,'taxonomy',{}) for path in taxonomy['category_pages']+['/market/','/market/methodology/']]
+ tests += [(old,'redirect',{'target':new}) for canonical,new in taxonomy['redirects'].items() for old in [canonical,canonical.rstrip('/'),canonical+'index.html']]
+ folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==len(lane_records) and folio['rows']==30456
+ for url in taxonomy['assets']+folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']+json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Check every newly themed existing page and the immutable shared theme CSS.
  theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
  for item in theme['pages']:
@@ -109,6 +112,9 @@ def verify(base,records,production=False):
    for id in ['lp-records','lp-detail-payload','lp-similar-payload','lp-learning-payload']:
     pattern=r'<script type="application/json" id="'+id+r'">(.*?)</script>';assert json.loads(re.search(pattern,actual,re.S)[1])==json.loads(re.search(pattern,local,re.S)[1]),(path,id,'lane data mismatch')
    assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
+  elif kind=='taxonomy':
+   local=(OUT/'main'/path.strip('/')/'index.html').read_text();actual=body.decode();assert re.search(r'<main\b.*?</main>',local,re.S)[0]==re.search(r'<main\b.*?</main>',actual,re.S)[0],(path,'taxonomy content mismatch')
+  elif kind=='redirect':assert urllib.parse.urlsplit(final).path==r['target'],(path,'old batch redirect failed',final)
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'lane-rows' in body
@@ -129,7 +135,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_69_lanes_checked':len(lane_records)==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])==69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
@@ -146,7 +152,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_hero_folio_build.py' if (OUT/'hero-folio-validation.json').is_file() else 'tools/test_instrument_folio_scope.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_market_navigation_build.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous
@@ -194,7 +200,7 @@ def main():
   production_attempted=True
   wrangler('pages','deploy',str(OUT/'main'),'--project-name',PROJECT,'--branch',prod_branch,'--commit-dirty=true',cwd=OUT/'pages')
   STATE['production_deployed']=True;record('PAGES_PRODUCTION_DEPLOYED')
-  STATE['production_verification']=verify_ready('https://scalaryield.com',records,True);STATE['production_verified']=True;STATE['production_url']='https://scalaryield.com/instruments/';STATE['status']='SUCCESS';record('PRODUCTION_VERIFIED')
+  STATE['production_verification']=verify_ready('https://scalaryield.com',records,True);STATE['production_verified']=True;STATE['production_url']='https://scalaryield.com/market/';STATE['status']='SUCCESS';record('PRODUCTION_VERIFIED')
  except Exception:
   rollback=[]
   if production_attempted and previous:

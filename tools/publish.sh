@@ -8,7 +8,9 @@ if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
 fi
 # The instrument rollout has its own exhaustive data/browser gate and exact-hash
 # regression proof for every unchanged lane/service/chrome output.
-if [[ -f .deployment/market-navigation-validation.json ]]; then
+if [[ -f .deployment/meaningful-taxonomy-validation.json ]]; then
+  python3 tools/validate_taxonomy_publication.py
+elif [[ -f .deployment/market-navigation-validation.json ]]; then
   python3 tools/validate_market_publication.py
 elif [[ -f .deployment/hero-folio-validation.json ]]; then
   python3 tools/validate_hero_publication.py

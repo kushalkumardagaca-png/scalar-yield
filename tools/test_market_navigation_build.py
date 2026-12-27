@@ -3,6 +3,11 @@ from pathlib import Path
 import hashlib,json,re
 from market_navigation_patch import strip_market,catalogue,NEW
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';M=OUT/'main';R=OUT/'release';A=ROOT/'tools/design-assets/market-navigation'
+if (OUT/'meaningful-taxonomy-validation.json').exists():
+ # The authorised structural migration supersedes the old navigation-only exact-page baseline.
+ from test_meaningful_taxonomy import main
+ main()
+ raise SystemExit(0)
 report=json.loads((OUT/'market-navigation-validation.json').read_text());records=json.loads((R/'route-manifest.json').read_text())['records'];baseline=json.loads((A/'pre-market-baseline.json').read_text());recordbase=json.loads((A/'pre-market-records.json').read_text())
 assert report['passed'] and report['pages']==30755 and report['catalogue']==catalogue(R,records)
 for name,digest in report['source_files'].items():assert hashlib.sha256((ROOT/'tools'/name).read_bytes()).hexdigest()==digest,('Untested source',name)
