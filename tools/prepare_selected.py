@@ -93,6 +93,8 @@ def prepare():
  commodity_ticker=apply_commodity_ticker(main,release,records)
  chart_renderer['versioned_assets']=version_chart_assets(main,release,records)
  chart_renderer['cache_safe_asset_urls']=True
+ from instrument_folio_patch import apply_instrument_folio
+ instrument_folio=apply_instrument_folio(main,release,records)
  for w in (1,2):
   root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
   config={'name':f'scalaryield-instruments-{w}','main':'worker.mjs','compatibility_date':'2026-11-01','assets':{'directory':'assets','binding':'ASSETS','html_handling':'auto-trailing-slash','not_found_handling':'none'},'workers_dev':False,'preview_urls':False,'keep_vars':True}

@@ -42,7 +42,7 @@ def verify(base,records,production=False):
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
  folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==69 and folio['rows']==30456
- for url in folio['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ for url in folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Check every newly themed existing page and the immutable shared theme CSS.
  theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
  for item in theme['pages']:
@@ -83,7 +83,8 @@ def verify(base,records,production=False):
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
    assert b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'standard site chrome missing')
-   assert r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
+   assert b'data-instrument-folio="true"' in body and b'id="instrument-folio-config"' in body and b'ip-context-tabs' not in body and r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
+   local_config=re.search(r'<script type="application/json" id="instrument-folio-config">(.*?)</script>',local,re.S)[1];live_config=re.search(rb'<script type="application/json" id="instrument-folio-config">(.*?)</script>',body,re.S);assert live_config and json.loads(live_config[1])==json.loads(local_config),(path,'calculator category/currency configuration mismatch')
    assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
    for item in versioned.values():assert ('="'+item['url']+'"').encode() in body,(path,'chart dependency not versioned')
   elif kind=='theme':
@@ -141,7 +142,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_instrument_folio_scope.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

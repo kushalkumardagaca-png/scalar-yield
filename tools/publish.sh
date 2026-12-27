@@ -6,6 +6,11 @@ MSG="${1:-Publish approved instrument and lane design}"
 if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
   exec python3 tools/deploy_selected.py
 fi
+# The instrument rollout has its own exhaustive data/browser gate and exact-hash
+# regression proof for every unchanged lane/service/chrome output.
+if [[ -f .deployment/instrument-folio-scope-validation.json ]]; then
+  python3 tools/validate_instrument_publication.py
+else
 # Only a complete, locally verified existing-scope build can enqueue production.
 python3 - <<'PY'
 from pathlib import Path
@@ -55,6 +60,7 @@ for line in changed:
   a=json.loads((root/'.deployment/about-story-validation.json').read_text());assert a['passed'] and a['source_sha256']==hashlib.sha256((root/path).read_bytes()).hexdigest() and a['viewports']==[320,393,768,1024,1440] and a['biography_and_education_boundary_checked']
 print('Publication gate passed: existing 30,456 instruments, 69 lanes, all source fields/history retained, browser checks passed.')
 PY
+fi
 git add -- tools
 # About narrative and homepage redesign are the separately authorised source edits.
 if ! git diff --quiet -- public/about/index.html; then git add -- public/about/index.html; fi
