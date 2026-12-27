@@ -101,7 +101,7 @@ def verify(base,records,production=False):
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
   elif kind=='lane':
    local=(OUT/'main'/path.strip('/')/'index.html').read_text();actual=body.decode();assert b'data-lane-design="folio"' in body and all(url.encode() in body for url in folio['assets']),(path,'approved folio missing')
-   for id in ['lp-records','lp-detail-payload','lp-similar-payload']:
+   for id in ['lp-records','lp-detail-payload','lp-similar-payload','lp-learning-payload']:
     pattern=r'<script type="application/json" id="'+id+r'">(.*?)</script>';assert json.loads(re.search(pattern,actual,re.S)[1])==json.loads(re.search(pattern,local,re.S)[1]),(path,id,'lane data mismatch')
    assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
@@ -141,7 +141,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

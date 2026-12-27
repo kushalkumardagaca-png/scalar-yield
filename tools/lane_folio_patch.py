@@ -5,6 +5,7 @@ from pathlib import Path
 import hashlib,html,json,re
 from bespoke_design import plain
 from service_artwork import heading_frame
+from lane_editorial import apply_editorial,validate_topics
 A=Path(__file__).parent/'design-assets'/'lane-folio'
 CATEGORIES={
 'EQ-CLASS':('Class-designated shares','Class-designated<br><em>shares.</em>','These are common or ordinary equity shares with a recorded class designation. A share is an ownership interest, not a guaranteed claim on a fixed return. Voting rights, distributions and other terms can differ by class. Verify the exact share class, issuer, market, currency and corporate actions before comparing records.'),
@@ -49,11 +50,12 @@ def parse_rows(text,models):
  return records
 
 def apply_lane_folio(main,release,records,models,related):
+ validate_topics(records);category_offsets={}
  lanes=[r for r in records if 'id' not in r];byid={r['id']:r for r in records if 'id' in r};look={r['id']:r for r in related['instruments']};meta={}
  for r in lanes:
   text=(main/r['path'].strip('/')/'index.html').read_text();meta[r['lane']]={'title':plain(re.search(r'<h1>(.*?)</h1>',text,re.S)[1]),'record':r}
  assets=[]
- for ext,content in [('css',(A/'chart.css').read_text()+'\n'+(A/'layout.css').read_text()),('js',(A.parent/'analysis-engine.js').read_text()+'\n'+(A/'runtime.js').read_text())]:
+ for ext,content in [('css',(A/'chart.css').read_text()+'\n'+(A/'layout.css').read_text()),('js',(A.parent/'analysis-engine.js').read_text()+'\n'+(A/'learning.js').read_text()+'\n'+(A/'runtime.js').read_text())]:
   name='lane-folio.'+hashlib.sha256(content.encode()).hexdigest()[:12]+'.'+ext;(main/'assets'/name).write_text(content);assets.append('/assets/'+name)
  results=[]
  for r in lanes:
@@ -63,6 +65,8 @@ def apply_lane_folio(main,release,records,models,related):
   inner=(A/'template.html').read_text();inner=inner.replace('DIRECT GROWTH — ATLAS',html.escape(title.upper())).replace('Search all 432 instruments','Search all '+f'{len(rows):,}'+' instruments').replace('A quieter workspace for a detailed question. Explore <strong>432 direct-labelled growth instruments</strong>, with the dates, units and missing fields still in view.','Explore <strong>'+f'{len(rows):,}'+' '+html.escape(label.lower())+'</strong>. Read each saved record with its native units, reference date and source limitations in view.')
   inner=re.sub(r'<div class="lp-crumb">.*?</div>','<div class="lp-crumb"><a href="/">Home</a><span>／</span><span>'+html.escape(kind)+'</span><span>／</span><b>'+html.escape(title)+'</b></div>',inner,count=1,flags=re.S)
   inner=inner.replace('THE MUTUAL FUND REGISTER',html.escape(kind.upper())+' REGISTER').replace('This lane contains direct-labelled mutual fund growth options. A mutual fund pools money into a portfolio managed under its scheme mandate. “Direct” describes the plan’s distribution route; “growth” generally means returns stay invested rather than being paid out as distributions. Neither label identifies the asset mix or guarantees growth. Read each scheme’s mandate, expenses, exit load, tax treatment and risks before making comparisons.',html.escape(description))
+  ordinal=category_offsets.get(r['category'],0);category_offsets[r['category']]=ordinal+1
+  inner,learning,topic=apply_editorial(inner,r['category'],ordinal)
   for marker,text,design,tag in [('HERO',hero,'ink','h1'),('DIRECTORY',html.escape(label)+'.','corners','h2'),('SIMILAR','Other records.<br>Keep exploring.','flourish','h2'),('READ','A number is only<br>part of the story.','orbit','h2'),('LAB','Let the maths<br>do the talking.','ribbon','h2'),('RELATED','Same family.<br>Another shelf.','flourish','h2')]:inner=inner.replace('@@'+marker+'@@',heading_frame('<'+tag+'>'+text+'</'+tag+'>',design))
   inner=inner.replace('Direct ≠ risk-free','Illustration ≠ forecast').replace('Check expenses, exit loads, taxes and the scheme’s actual asset mix.','Read the unit, date, costs, taxes and relevant risks.').replace('Other records from the existing direct-growth category strip.','Other records from the existing '+html.escape(label.lower())+' category strip.').replace('Verify scheme identity, mandate and current disclosures with the issuer.','Verify instrument identity, terms and current source disclosures.').replace('Fund names, NAVs and source fields','Instrument names and source fields').replace('Search by fund name','Search by instrument name').replace('Fund name, symbol or inventory ID','Name, symbol or inventory ID').replace('Select a fund in the register','Select an instrument in the register')
   siblings=[v for v in meta.values() if v['record']['category']==r['category'] and v['record']['lane']!=r['lane']][:3]
@@ -86,7 +90,7 @@ def apply_lane_folio(main,release,records,models,related):
    rowhtml.append('<tr tabindex="0" data-id="'+x['id']+'" aria-selected="false" aria-controls="lane-selected-data">'+''.join(cells)+'</tr>')
   inner=inner.replace('@@ROWS@@',''.join(rowhtml)).replace('id="lp-rows"','id="lane-rows"').replace('data-lane-design="folio"','data-lane-design="folio" data-category-label="'+html.escape(label.upper(),quote=True)+'"')
   first=rows[0]['id'];detail=initial_detail((release/byid[first]['file']).read_text(),first);sample=[look[id] for id in related['groups'][r['category']]]
-  data=''.join('<script type="application/json" id="'+id+'">'+script_json(value)+'</script>' for id,value in [('lp-records',rows),('lp-detail-payload',{first:detail}),('lp-similar-payload',sample)])+'<template id="lp-chart-template">'+(A.parent/'chart-template.html').read_text()+'</template>'
+  data=''.join('<script type="application/json" id="'+id+'">'+script_json(value)+'</script>' for id,value in [('lp-records',rows),('lp-detail-payload',{first:detail}),('lp-similar-payload',sample),('lp-learning-payload',learning)])+'<template id="lp-chart-template">'+(A.parent/'chart-template.html').read_text()+'</template>'
   inner+=data;after=re.sub(r'<main\b.*?</main>',lambda m:inner,before,count=1,flags=re.S)
   after=re.sub(r'<(?:link|script)\b[^>]*(?:href|src)="/research/approved-design\.[^"]+"[^>]*>(?:</script>)?','',after)
   after=after.replace('<body>','<body class="lp-lane">',1)
@@ -95,7 +99,7 @@ def apply_lane_folio(main,release,records,models,related):
    assert re.search(pattern,before,re.S)[0]==re.search(pattern,after,re.S)[0],(r['path'],'Shared chrome changed')
   assert len(re.findall(r'<h1\b',after))==1 and len(re.findall(r'data-id=',re.search(r'<tbody id="lane-rows">(.*?)</tbody>',after,re.S)[1]))==len(rows)
   path.write_text(after);(release/r['file']).write_text(after)
-  results.append({'path':r['path'],'category':r['category'],'lane':r['lane'],'rows':len(rows),'record_ids_sha256':hashlib.sha256(script_json([x['id'] for x in rows]).encode()).hexdigest(),'first_id':first,'source_facts':len(detail['facts']),'source_points':len(detail['chart']['points'])})
- report={'passed':True,'lanes':len(results),'rows':sum(x['rows'] for x in results),'categories':len(CATEGORIES),'pages':results,'assets':assets,'source_files':{str(p.relative_to(Path(__file__).parent)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(__file__),*sorted(A.iterdir()),A.parent/'analysis-engine.js',A.parent/'chart-template.html'] if p.is_file()}}
+  results.append({'path':r['path'],'category':r['category'],'lane':r['lane'],'rows':len(rows),'record_ids_sha256':hashlib.sha256(script_json([x['id'] for x in rows]).encode()).hexdigest(),'first_id':first,'source_facts':len(detail['facts']),'source_points':len(detail['chart']['points']),'editorial_index':ordinal,'hero_message':topic['hero'],'note_message':topic['note'],'learning_model':learning['model']})
+ report={'passed':True,'lanes':len(results),'rows':sum(x['rows'] for x in results),'categories':len(CATEGORIES),'pages':results,'assets':assets,'source_files':{str(p.relative_to(Path(__file__).parent)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(__file__),Path(__file__).parent/'lane_editorial.py',*sorted(A.iterdir()),A.parent/'analysis-engine.js',A.parent/'chart-template.html'] if p.is_file()}}
  assert report['lanes']==69 and report['rows']==30456
  (main.parent/'lane-folio-validation.json').write_text(json.dumps(report,indent=2)+'\n');return report

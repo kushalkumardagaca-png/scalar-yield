@@ -25,6 +25,8 @@ assert lane['passed'] and lb['passed'] and lane['lanes']==lb['lanes']==69 and la
 assert lb['all_lane_search_selection_and_workshop'] and lb['drift_and_hover'] and lb['verified_widths']==[320,393,768,1024,1280,1440]
 assert lane['assets']==lb['assets'] and lane['source_files']==lb['source_files']
 for file,digest in lane['source_files'].items():assert hashlib.sha256((root/'tools'/file).read_bytes()).hexdigest()==digest,('Untested lane source',file)
+scope=json.loads((root/'.deployment/lane-editorial-scope-validation.json').read_text());assert scope['passed'] and scope['lane_source_payloads_unchanged']==69 and scope['only_hero_note_and_two_learning_sections_changed']
+editorial=json.loads((root/'.deployment/lane-editorial-validation.json').read_text());assert editorial['passed'] and editorial['unique_hero_messages']==69 and editorial['unique_note_messages']==69 and editorial['category_lessons']==18 and editorial['arithmetic_checks']==162
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 changed=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines()
 assert changed,'No reviewed source changes to publish'
