@@ -42,7 +42,7 @@ def verify(base,records,production=False):
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
  folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==69 and folio['rows']==30456
- for url in folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ for url in folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Check every newly themed existing page and the immutable shared theme CSS.
  theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
  for item in theme['pages']:
@@ -75,6 +75,8 @@ def verify(base,records,production=False):
   if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
   assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
   if kind in {'instrument','theme','lane','home'}:
+   assert body.count(b'data-hero-folio="folio-2026"')==1,(path,'New hero/sticky-note theme missing or duplicated')
+   for asset in json.loads((OUT/'hero-folio-validation.json').read_text())['assets']:assert asset.encode() in body,(path,'New hero stylesheet absent')
    assert body.count(b'data-site-chrome="commodity-strip"')==1,(path,'shared commodity strip missing or duplicated')
    assert body.count(b'data-header-name-motion="true"')==1 and name_css.encode() in body,(path,'name-only shared header motion missing')
    assert all(ticker[k].encode() in body for k in ['shared_css','shared_js','shared_data']),(path,'shared commodity strip dependency missing')
@@ -142,7 +144,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_instrument_folio_scope.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_approved_design_build.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_hero_folio_build.py' if (OUT/'hero-folio-validation.json').is_file() else 'tools/test_instrument_folio_scope.py'],cwd=ROOT,check=True);STATE['approved_design_validation']=json.loads((OUT/'approved-design-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

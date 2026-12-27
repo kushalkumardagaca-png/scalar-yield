@@ -8,7 +8,9 @@ if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
 fi
 # The instrument rollout has its own exhaustive data/browser gate and exact-hash
 # regression proof for every unchanged lane/service/chrome output.
-if [[ -f .deployment/instrument-folio-scope-validation.json ]]; then
+if [[ -f .deployment/hero-folio-validation.json ]]; then
+  python3 tools/validate_hero_publication.py
+elif [[ -f .deployment/instrument-folio-scope-validation.json ]]; then
   python3 tools/validate_instrument_publication.py
 else
 # Only a complete, locally verified existing-scope build can enqueue production.
