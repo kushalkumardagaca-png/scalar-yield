@@ -97,6 +97,8 @@ def prepare():
  instrument_folio=apply_instrument_folio(main,release,records)
  from hero_folio_patch import apply_hero_folio
  hero_folio=apply_hero_folio(main,release,records)
+ from market_navigation_patch import apply_market_navigation
+ market_navigation=apply_market_navigation(main,release,records)
  for w in (1,2):
   root=OUT/f'details-{w}';shutil.copytree(release/f'instrument-worker-{w}',root)
   config={'name':f'scalaryield-instruments-{w}','main':'worker.mjs','compatibility_date':'2026-11-01','assets':{'directory':'assets','binding':'ASSETS','html_handling':'auto-trailing-slash','not_found_handling':'none'},'workers_dev':False,'preview_urls':False,'keep_vars':True}

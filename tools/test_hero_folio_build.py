@@ -2,10 +2,11 @@
 from pathlib import Path
 import json,re,hashlib
 from hero_folio_patch import strip_refresh
+from market_navigation_patch import strip_market
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';M=OUT/'main';report=json.loads((OUT/'hero-folio-validation.json').read_text());baseline=json.loads((ROOT/'tools/design-assets/hero-folio/pre-hero-main-baseline.json').read_text());records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];checked=0;instruments=0;lanes=0
 for rel,digest in baseline.items():
- p=M/rel;assert p.is_file(),rel;blob=p.read_bytes();blob=strip_refresh(blob.decode()).encode() if p.suffix=='.html' else blob;assert hashlib.sha256(blob).hexdigest()==digest,('Nonhero content/shared asset changed',rel)
-new=[str(p.relative_to(M)) for p in M.rglob('*') if p.is_file() and str(p.relative_to(M)) not in baseline];assert new==[report['assets'][0].lstrip('/')],new
+ p=M/rel;assert p.is_file(),rel;blob=p.read_bytes();blob=strip_refresh(strip_market(blob.decode())).encode() if p.suffix=='.html' else blob;assert hashlib.sha256(blob).hexdigest()==digest,('Nonhero content/shared asset changed',rel)
+new=[str(p.relative_to(M)) for p in M.rglob('*') if p.is_file() and str(p.relative_to(M)) not in baseline];assert set(new)=={report['assets'][0].lstrip('/'), *[a.lstrip('/') for a in json.loads((OUT/'market-navigation-validation.json').read_text())['assets']]},new
 files=list(M.rglob('*.html'))+[OUT/'release'/r['file'] for r in records if 'id'in r]
 for p in files:
  s=p.read_text();assert s.count('data-hero-folio="folio-2026"')==1,p;assert len(re.findall(r'class="[^"]*\bhf-note(?=[\s"])',s))==1,p;assert s.count('class="hf-paperclip"')==1 and s.count('class="hf-mark"')==1,p;assert len(re.findall(r'<h1\b',s))==1,p;assert report['assets'][0] in s,p;assert strip_refresh(s).count('data-hero-folio="folio-2026"')==0;checked+=1
