@@ -18,8 +18,11 @@ def main():
    assert set(get(s,'lp-detail-payload'))=={rows[0]['id']};assert get(s,'lp-learning-payload')['category']==c['id'];assert 'data-hero-folio="folio-2026"' in s
    if l['unverified']:assert 'Classification still unresolved.' in s
  assert seen==set(a)
+ versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
+ for item in versioned.values():assert sha((OUT/'main'/item['url'].lstrip('/')).read_bytes())==item['sha256']
  for index,(id,r) in enumerate(instruments.items()):
   p=OUT/'release'/r['file'];s=p.read_text();b=baseline[id];assert sha(s.encode())==r['sha256'] and p.stat().st_size==r['bytes'],(id,'final manifest hash')
+  for item in versioned.values():assert '="'+item['url']+'"' in s,(id,'versioned chart dependency',item['url'])
   for key,pid in [('chart','chart-data'),('calculator','instrument-folio-config')]:assert sha(normalized(get(s,pid)))==b[key],(id,key)
   if 'financial_body'in b:assert sha(re.search(r'<div class="sy-data-body".*?(?=<section class="ip-workshop)',s,re.S)[0].encode())==b['financial_body'],(id,'financial_body')
   assert r['path']=='/instruments/'+id.lower()+'/' and r['lane']==a[id]['lane'];assert 'data-taxonomy-id="'+id+'"' in s and 'href="'+a[id]['path']+'"' in s

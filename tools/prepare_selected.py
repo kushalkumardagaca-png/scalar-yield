@@ -101,6 +101,11 @@ def prepare():
  meaningful_taxonomy=apply_meaningful_taxonomy(main,release,records)
  from market_navigation_patch import apply_market_navigation
  market_navigation=apply_market_navigation(main,release,records)
+ # Taxonomy updates the shared search catalogue: preserve cache-safe dependency verification.
+ asset_manifest=main/'research/chart-assets-manifest.json';versioned=json.loads(asset_manifest.read_text())
+ for item in versioned.values():
+  item['url']=meaningful_taxonomy['navigation_asset_rewrites'].get(item['url'],item['url']);item['sha256']=hashlib.sha256((main/item['url'].lstrip('/')).read_bytes()).hexdigest()
+ asset_manifest.write_text(json.dumps(versioned,indent=2));chart_renderer['versioned_assets']=versioned
  for r in records:
   p=release/r['file'];r['sha256']=hashlib.sha256(p.read_bytes()).hexdigest();r['bytes']=p.stat().st_size
  manifest=release/'route-manifest.json';value=json.loads(manifest.read_text());value['records']=records;manifest.write_text(json.dumps(value,separators=(',',':')))

@@ -16,6 +16,8 @@ class Handler(BaseHTTPRequestHandler):
    if not file.is_relative_to((OUT/'main').resolve()):self.send_error(403);return
    if file.is_dir():file=file/'index.html'
   if not file.is_file():self.send_error(404);return
-  data=file.read_bytes();self.send_response(200);self.send_header('Content-Type',mimetypes.guess_type(file.name)[0] or 'application/octet-stream');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+  data=file.read_bytes();self.send_response(200)
+  if path in owners:self.send_header('X-Robots-Tag','noindex, nofollow')
+  self.send_header('Content-Type',mimetypes.guess_type(file.name)[0] or 'application/octet-stream');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
  def log_message(self,*args):pass
 port=int(os.environ.get('SY_PREVIEW_PORT','8790'));print('Read-only prepared release preview on',port,flush=True);ThreadingHTTPServer(('0.0.0.0',port),Handler).serve_forever()
