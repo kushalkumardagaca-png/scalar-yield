@@ -11,6 +11,8 @@ with sync_playwright() as p:
   assert page.goto(BASE+'/money-atlas/',wait_until='networkidle').status==200
   assert page.locator('#ka-root > *').first.get_attribute('id')=='atlas-desk'
   assert page.locator('#ka-root .at-hero,#ka-root .at-pagelinks,#ka-tick,#ka-note').count()==0
+  assert page.get_by_role('heading',name='Every economy has its own page',exact=True).count()==0
+  assert page.locator('.at-more').count()==0
   assert page.locator('#atlas-desk,#atlas-rank,#atlas-board').count()==3
   assert page.locator('#ka-base input').is_visible()
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')

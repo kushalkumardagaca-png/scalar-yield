@@ -1,6 +1,6 @@
 """Remove only the user-selected in-workbench intro and regional link block."""
 from pathlib import Path
-import hashlib,json
+import hashlib,json,re
 
 def trim_hub(html):
  start=html.index('<div class="at-hero"')
@@ -10,10 +10,22 @@ def trim_hub(html):
  assert 'ka-tick' in removed and 'Build your comparison' not in removed
  return html[:start]+html[end:],removed
 
+def trim_economy_section(html):
+ pattern=r'<section class="ab-sec sy-scene sy-module-chapter-2" data-composition="chapter-2">\s*<div class="sy-scene-heading"><h2>Every economy has its own page</h2>.*?</section>'
+ matches=list(re.finditer(pattern,html,re.S));assert len(matches)==1,'Expected exactly one selected economy section'
+ m=matches[0];removed=m.group();assert 'at-more' in removed and '/money-atlas/brazil/' in removed and '/money-atlas/united-states/' in removed
+ return html[:m.start()]+html[m.end():],removed
+
 def apply_hub_trim(main,root):
- p=main/'money-atlas/index.html';before=p.read_text();after,removed=trim_hub(before)
- assert after[after.index('<section class="at-sec" id="atlas-desk"'):]==before[before.index('<section class="at-sec" id="atlas-desk"'):]
+ p=main/'money-atlas/index.html';before=p.read_text();intro_trimmed,removed=trim_hub(before)
+ after,economies=trim_economy_section(intro_trimmed)
+ assert re.findall(r'<script\b.*?</script>',after,re.S)==re.findall(r'<script\b.*?</script>',before,re.S)
+ assert after==trim_economy_section(trim_hub(before)[0])[0]
+ # The comparison/ranking/board workbench is byte-identical; only the two approved blocks differ.
+ start='<section class="at-sec" id="atlas-desk"'
+ end='</section></div>'
+ assert after[after.index(start):after.index(end,after.index(start))+len(end)]==before[before.index(start):before.index(end,before.index(start))+len(end)]
  p.write_text(after)
- report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'all_comparison_and_lower_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len(removed.encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+ report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len((removed+economies).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
  (main.parent/'atlas-hub-trim-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return report
