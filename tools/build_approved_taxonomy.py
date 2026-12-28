@@ -29,6 +29,8 @@ def build():
    ids.sort(key=lambda rid:(assignments[rid]['name'].casefold(),rid));l.update(id=lid,category=cid,path=path,members=ids,basis=bases[n],unverified=sum(assignments[rid]['classification_status']=='unverified' for rid in ids))
   assert sum(l['count'] for l in c['lanes'])==c['count']
   if n!=17:assert len(c['lanes'])>=4 and min(l['count'] for l in c['lanes'])>=80
+  c['name']={17:'Commodity',18:'Other Instruments'}.get(n,c['name'])
+  if n in (17,18):c['description']=c['name']+'. '+bases[n]
   categories.append(c)
  assert seen==set(source['assignments']) and len(seen)==30456
  redirects={}
