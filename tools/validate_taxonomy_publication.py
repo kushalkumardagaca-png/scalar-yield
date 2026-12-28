@@ -19,6 +19,7 @@ if (out/'atlas-observatory-validation.json').exists():
  assert trim['source_sha256']==hashlib.sha256((root/'tools/atlas_hub_trim.py').read_bytes()).hexdigest()
  atlas=read('atlas-observatory-validation.json');ab=read('atlas-observatory-browser-validation.json')
  assert atlas['passed'] and atlas['preserved_all_original_text'] and ab['passed'] and ab['pages']==len(atlas['pages']) and ab['country_pages']==186
+ tc=read('atlas-tax-band-colors-validation.json');assert tc['passed'] and tc['countries']==10 and tc['income_range_widths_unchanged'] and tc['distinct_theme_shades'] and tc['unused_bands_hatched'] and tc['assets']==atlas['assets']
  assert ab['source_files']==atlas['source_files'] and ab['assets']==atlas['assets']
  ac=read('atlas-controls-validation.json');assert ac['passed'] and all(ac[k] for k in ['country_search_selection','comparison_cards','ranking_metric_switch','board_search','manual_notes'])
  assert atlas['css_only'] and atlas['all_bodies_byte_identical'] and atlas['original_scripts_unchanged']

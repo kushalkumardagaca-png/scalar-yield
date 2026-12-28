@@ -11,3 +11,5 @@ The older `observatory.*` files and Syne/Bodoni assets are obsolete and are not 
 `test_atlas_hub_trim.py` verifies the selected block is absent and the workbench starts at Build your comparison at four widths. The general theme invariance checks compare the stylesheet pass against the authorized trimmed baseline.
 
 The hub hero heading is now the explicitly selected static text “186 economies. One financial atlas.”; the duplicate rotating-number span is removed. All other hero copy and styling are retained.
+
+Tax-frame tariff bars use seven ordered cream-to-rust/brown shades, with consistent high-contrast labels, white inset separators and hatching for bands not reached. All financial values and income-range segment widths are untouched. `test_atlas_tax_band_colors.py` checks every tariff (10 countries) at four viewport widths and verifies widths against a theme-disabled baseline.
