@@ -1,407 +1,267 @@
 {
   "instruments": 30456,
-  "categories": 5,
-  "lanes": 189,
-  "methods": {
-    "symbol-and-normalized-issuer": 10759,
-    "unverified-identity-or-classification": 2596,
-    "symbol-and-normalized-fund-name": 3619,
-    "symbol-and-distinctive-truncated-fund-name": 663,
-    "amfi-scheme-code-and-name": 12295,
-    "unverified-scheme-identity": 23,
-    "explicit-base-currency": 435,
-    "explicit-source-commodity-family": 66
-  },
-  "unverified": 2758,
+  "categories": 18,
+  "lanes": 92,
+  "unverified": 2956,
   "category_lanes": {
-    "Equities": [
+    "Technology & Communication Equities": [
       [
-        "Basic materials",
-        1628
+        "Hardware & Electronics",
+        277
       ],
       [
-        "Communication services",
-        370
+        "Media, Entertainment & Internet",
+        261
       ],
       [
-        "Consumer discretionary",
-        1127
+        "Semiconductors",
+        124
       ],
       [
-        "Energy",
+        "Software & IT Services",
+        740
+      ],
+      [
+        "Telecommunications",
+        109
+      ]
+    ],
+    "Consumer Equities": [
+      [
+        "Automotive",
+        222
+      ],
+      [
+        "Consumer Goods & Apparel",
+        383
+      ],
+      [
+        "Food, beverages & tobacco",
+        335
+      ],
+      [
+        "Household, personal-care & staples retail",
+        116
+      ],
+      [
+        "Leisure & Consumer Services",
+        306
+      ],
+      [
+        "Discretionary retail",
+        216
+      ]
+    ],
+    "Financial & Property Equities": [
+      [
+        "Banking",
+        500
+      ],
+      [
+        "Insurance",
+        163
+      ],
+      [
+        "Investing, Lending & Payments",
+        1448
+      ],
+      [
+        "Property development & services",
+        174
+      ],
+      [
+        "Real-estate-sector REITs",
+        216
+      ]
+    ],
+    "Healthcare Equities": [
+      [
+        "Biotechnology",
+        777
+      ],
+      [
+        "Healthcare services, technology & unspecified subtype",
+        208
+      ],
+      [
+        "Medical devices & supplies",
+        214
+      ],
+      [
+        "Pharmaceuticals & life-science tools",
+        281
+      ]
+    ],
+    "Industrials & Utilities Equities": [
+      [
+        "Business Services",
+        247
+      ],
+      [
+        "Construction & engineering",
+        194
+      ],
+      [
+        "Industrial equipment, aerospace & conglomerates",
+        748
+      ],
+      [
+        "Transport & Logistics",
+        216
+      ],
+      [
+        "Utilities & power producers",
+        176
+      ]
+    ],
+    "Energy & Materials Equities": [
+      [
+        "Building materials, packaging & forest products",
+        176
+      ],
+      [
+        "Chemicals",
+        324
+      ],
+      [
+        "Energy production & services",
         403
       ],
       [
-        "Financial services",
-        2111
-      ],
-      [
-        "Food & consumer staples",
-        451
-      ],
-      [
-        "Healthcare",
-        1480
-      ],
-      [
-        "Industrials",
-        1405
-      ],
-      [
-        "Real Estate",
-        390
-      ],
-      [
-        "Technology",
-        1141
-      ],
-      [
-        "Utilities",
-        176
-      ],
-      [
-        "Industry not verified",
-        1533
+        "Mining & Metals",
+        1128
       ]
     ],
-    "ETFs": [
+    "Equity ETFs": [
       [
-        "Alternatives — Alternative",
-        68
-      ],
-      [
-        "Cash — Money Market Instruments",
-        14
-      ],
-      [
-        "Commodities",
-        36
-      ],
-      [
-        "Commodities — Commodities Broad Basket",
-        7
-      ],
-      [
-        "Communication Services",
-        4
-      ],
-      [
-        "Communication Services — Developed Markets",
-        7
-      ],
-      [
-        "Communication Services — Large Cap",
-        1
-      ],
-      [
-        "Consumer Discretionary — Developed Markets",
-        14
-      ],
-      [
-        "Consumer Discretionary — Emerging Markets",
-        2
-      ],
-      [
-        "Consumer Discretionary — Large Cap",
-        1
-      ],
-      [
-        "Consumer Staples — Developed Markets",
-        7
-      ],
-      [
-        "Consumer Staples — Large Cap",
-        1
-      ],
-      [
-        "Derivatives",
-        52
-      ],
-      [
-        "Derivatives — Developed Markets",
-        39
-      ],
-      [
-        "Derivatives — Government Bonds",
-        4
-      ],
-      [
-        "Derivatives — Large Cap",
+        "Derivative-based large-cap equity",
         478
       ],
       [
-        "Derivatives — Trading",
-        625
+        "Geographic, allocation & general-equity mandates",
+        1134
       ],
       [
-        "Energy",
-        1
+        "Sector / industry equity exposure",
+        375
       ],
       [
-        "Energy — Developed Markets",
-        29
+        "Size, style & factor mandates",
+        645
+      ]
+    ],
+    "Income, Commodity & Strategy ETFs": [
+      [
+        "Commodity & alternative-exposure mandates",
+        144
       ],
       [
-        "Energy — Large Cap",
-        1
-      ],
-      [
-        "Equities",
-        43
-      ],
-      [
-        "Equities — Allocation",
-        74
-      ],
-      [
-        "Equities — Blend",
-        1
-      ],
-      [
-        "Equities — Developed Markets",
-        838
-      ],
-      [
-        "Equities — Emerging Markets",
-        122
-      ],
-      [
-        "Equities — Factors",
-        175
-      ],
-      [
-        "Equities — Frontier Markets",
-        1
-      ],
-      [
-        "Equities — Growth",
-        108
-      ],
-      [
-        "Equities — Large Cap",
-        100
-      ],
-      [
-        "Equities — Micro Cap",
-        1
-      ],
-      [
-        "Equities — Mid Cap",
-        77
-      ],
-      [
-        "Equities — Small Cap",
-        98
-      ],
-      [
-        "Equities — Value",
-        85
-      ],
-      [
-        "Financials",
-        1
-      ],
-      [
-        "Financials — Developed Markets",
-        24
-      ],
-      [
-        "Financials — Large Cap",
-        2
-      ],
-      [
-        "Fixed Income",
-        42
-      ],
-      [
-        "Fixed Income — Blend",
-        101
-      ],
-      [
-        "Fixed Income — Bonds",
-        5
-      ],
-      [
-        "Fixed Income — Cash",
-        1
-      ],
-      [
-        "Fixed Income — Corporate Bonds",
+        "Corporate bond mandates",
         193
       ],
       [
-        "Fixed Income — Emerging Markets",
-        20
+        "Credit-quality-defined bond mandates",
+        152
       ],
       [
-        "Fixed Income — Government Bonds",
-        14
+        "Government & municipal bond mandates",
+        242
       ],
       [
-        "Fixed Income — High Yield Bonds",
-        84
+        "Other fixed-income & cash mandates",
+        240
       ],
       [
-        "Fixed Income — Inflation-Protected Securities",
-        45
-      ],
-      [
-        "Fixed Income — Investment Grade Bonds",
-        68
-      ],
-      [
-        "Fixed Income — Money Market Instruments",
-        2
-      ],
-      [
-        "Fixed Income — Municipal Bonds",
-        132
-      ],
-      [
-        "Fixed Income — Treasury Bonds",
-        92
-      ],
-      [
-        "Health Care",
-        1
-      ],
-      [
-        "Health Care — Developed Markets",
-        39
-      ],
-      [
-        "Health Care — Emerging Markets",
-        1
-      ],
-      [
-        "Health Care — Large Cap",
-        1
-      ],
-      [
-        "Industrials — Developed Markets",
-        34
-      ],
-      [
-        "Industrials — Emerging Markets",
-        1
-      ],
-      [
-        "Industrials — Large Cap",
-        1
-      ],
-      [
-        "Information Technology",
-        2
-      ],
-      [
-        "Information Technology — Developed Markets",
-        103
-      ],
-      [
-        "Information Technology — Emerging Markets",
-        3
-      ],
-      [
-        "Information Technology — Large Cap",
-        13
-      ],
-      [
-        "Materials",
-        1
-      ],
-      [
-        "Materials — Developed Markets",
-        25
-      ],
-      [
-        "Materials — Emerging Markets",
-        1
-      ],
-      [
-        "Real Estate",
-        1
-      ],
-      [
-        "Real Estate — Developed Markets",
-        6
-      ],
-      [
-        "Real Estate — REITs",
-        37
-      ],
-      [
-        "Utilities",
-        1
-      ],
-      [
-        "Utilities — Developed Markets",
-        8
-      ],
-      [
-        "Utilities — Large Cap",
-        1
-      ],
-      [
-        "Exposure not verified",
-        1202
+        "Trading & derivative-strategy mandates",
+        716
       ]
     ],
-    "Mutual funds": [
+    "Diversified Active Equity Mutual Funds": [
       [
-        "10-year Constant Maturity Gilt Fund",
-        42
+        "ELSS / tax-saving equity",
+        269
       ],
       [
-        "Aggressive hybrid funds",
-        178
+        "Flexi-cap mandates",
+        179
       ],
       [
-        "Arbitrage funds",
-        191
+        "Focused equity",
+        114
       ],
       [
-        "Balanced advantage & dynamic allocation",
+        "Large & mid-cap mandates",
+        143
+      ],
+      [
+        "Large-cap mandates",
+        161
+      ],
+      [
+        "Mid-cap mandates",
+        131
+      ],
+      [
+        "Multi-cap mandates",
+        126
+      ],
+      [
+        "Small-cap mandates",
+        143
+      ],
+      [
+        "Value, contra & dividend-yield mandates",
+        154
+      ]
+    ],
+    "Sectoral & Thematic Equity Mutual Funds": [
+      [
+        "Banking & financial services",
+        116
+      ],
+      [
+        "Consumer markets",
+        119
+      ],
+      [
+        "Cross-sector & other thematic mandates",
+        443
+      ],
+      [
+        "Infrastructure, manufacturing & resources",
+        208
+      ],
+      [
+        "Technology & healthcare sectors",
+        126
+      ]
+    ],
+    "Index Mutual Funds": [
+      [
+        "Bond & money-market indices",
+        391
+      ],
+      [
+        "Broad-market & mixed-allocation indices",
+        192
+      ],
+      [
+        "Market-cap-segment equity indices",
+        196
+      ],
+      [
+        "Sector & thematic equity indices",
+        232
+      ],
+      [
+        "Style & factor equity indices",
+        242
+      ]
+    ],
+    "Open-ended Debt Mutual Funds": [
+      [
+        "Banking & PSU debt",
         151
-      ],
-      [
-        "Balanced hybrid funds",
-        6
-      ],
-      [
-        "Banking & PSU debt funds",
-        151
-      ],
-      [
-        "Children’s funds",
-        37
-      ],
-      [
-        "Closed-end fixed term plan",
-        4
-      ],
-      [
-        "Closed-end growth funds",
-        176
-      ],
-      [
-        "Closed-end income funds",
-        3281
-      ],
-      [
-        "Closed-end other debt scheme",
-        5
-      ],
-      [
-        "Closed-end tax-saving funds",
-        73
-      ],
-      [
-        "Conservative hybrid funds",
-        105
-      ],
-      [
-        "Contra Fund",
-        12
       ],
       [
         "Corporate bond funds",
@@ -412,373 +272,144 @@
         132
       ],
       [
-        "Debt exchange-traded schemes",
-        10
+        "Dynamic-duration & legacy unspecified-duration income",
+        253
       ],
       [
-        "Debt index funds",
-        60
-      ],
-      [
-        "Dividend Yield Fund",
-        46
-      ],
-      [
-        "Domestic funds of funds",
-        321
-      ],
-      [
-        "Dynamic Bond",
-        26
-      ],
-      [
-        "Dynamic Term Fund",
-        169
-      ],
-      [
-        "Equity exchange-traded schemes",
-        56
-      ],
-      [
-        "Equity index funds",
-        197
-      ],
-      [
-        "Equity savings funds",
-        155
-      ],
-      [
-        "Flexi-cap funds",
-        179
-      ],
-      [
-        "Floating Interest Rates Fund",
+        "Floating-rate debt",
         119
       ],
       [
-        "Focused Fund",
-        114
-      ],
-      [
-        "Fund of Funds Scheme (Domestic",
-        211
-      ],
-      [
-        "Gilt funds",
-        153
-      ],
-      [
-        "Gold exchange-traded schemes",
-        24
-      ],
-      [
-        "Growth funds — legacy category",
-        4
-      ],
-      [
-        "Hybrid index funds",
-        1
-      ],
-      [
-        "Income funds — legacy category",
-        58
-      ],
-      [
-        "Index funds — type not stated",
-        995
-      ],
-      [
-        "Interval funds",
-        30
-      ],
-      [
-        "Large & mid-cap funds",
-        143
-      ],
-      [
-        "Large-cap funds",
-        161
-      ],
-      [
-        "Liquid funds",
-        461
-      ],
-      [
-        "Long Duration Fund",
-        2
-      ],
-      [
-        "Long Term Fund",
-        69
-      ],
-      [
-        "Low Duration Fund",
-        12
-      ],
-      [
-        "Medium Duration Fund",
-        28
-      ],
-      [
-        "Medium Term Fund",
-        94
-      ],
-      [
-        "Medium to Long Duration Fund",
-        6
-      ],
-      [
-        "Medium to Long Term Fund",
-        98
-      ],
-      [
-        "Mid-cap funds",
-        131
-      ],
-      [
-        "Money market funds",
-        217
-      ],
-      [
-        "Multi-asset allocation funds",
-        132
-      ],
-      [
-        "Multi-cap funds",
-        126
-      ],
-      [
-        "Other exchange-traded schemes",
+        "Gilt & constant-maturity gilt",
         195
       ],
       [
-        "Overnight funds",
-        282
+        "Medium- & long-duration debt",
+        297
       ],
       [
-        "Overseas exchange-traded schemes",
-        3
+        "Money-market funds",
+        217
+      ],
+      [
+        "Overnight & liquid funds",
+        743
+      ],
+      [
+        "Short-duration / short-term debt",
+        213
+      ],
+      [
+        "Ultra-short / low-duration debt",
+        509
+      ]
+    ],
+    "Closed-ended & Interval Debt Mutual Funds": [
+      [
+        "Stated original tenor: up to 3 years",
+        107
+      ],
+      [
+        "Stated original tenor: over 3 to 5 years",
+        1634
+      ],
+      [
+        "Stated original tenor: over 5 years",
+        159
+      ],
+      [
+        "Tenor not established from retained scheme name",
+        1420
+      ]
+    ],
+    "Hybrid & Multi-Asset Mutual Funds": [
+      [
+        "Aggressive & balanced hybrid",
+        184
+      ],
+      [
+        "Arbitrage",
+        191
+      ],
+      [
+        "Balanced advantage / dynamic allocation",
+        151
+      ],
+      [
+        "Conservative hybrid",
+        105
+      ],
+      [
+        "Equity savings",
+        155
+      ],
+      [
+        "Multi-asset allocation",
+        132
+      ]
+    ],
+    "Specialised & Fund-of-Funds Mutual Funds": [
+      [
+        "Children’s & retirement mandates",
+        143
+      ],
+      [
+        "Domestic funds of funds",
+        532
+      ],
+      [
+        "Legacy growth-labelled schemes",
+        180
       ],
       [
         "Overseas funds of funds",
         182
-      ],
-      [
-        "Retirement funds",
-        106
-      ],
-      [
-        "Sector & thematic funds",
-        695
-      ],
-      [
-        "Sector funds",
-        80
-      ],
-      [
-        "Short Duration Fund",
-        53
-      ],
-      [
-        "Short Term Fund",
-        160
-      ],
-      [
-        "Silver exchange-traded schemes",
-        9
-      ],
-      [
-        "Small-cap funds",
-        143
-      ],
-      [
-        "Tax-saving funds (ELSS)",
-        196
-      ],
-      [
-        "Thematic funds",
-        237
-      ],
-      [
-        "Ultra Short Duration Fund",
-        69
-      ],
-      [
-        "Ultra Short Term Fund",
-        200
-      ],
-      [
-        "Ultra Short to Short Term Fund",
-        228
-      ],
-      [
-        "Value Fund",
-        96
-      ],
-      [
-        "Scheme category not verified",
-        23
       ]
     ],
-    "Foreign exchange": [
+    "Foreign Exchange": [
       [
-        "AED base-currency pairs",
-        4
+        "Americas base-currency pairs",
+        83
       ],
       [
-        "AUD base-currency pairs",
-        24
+        "East Asia base-currency pairs",
+        83
       ],
       [
-        "BRL base-currency pairs",
-        16
+        "Europe, Middle East & Africa base-currency pairs",
+        158
       ],
       [
-        "CAD base-currency pairs",
-        23
-      ],
-      [
-        "CHF base-currency pairs",
-        25
-      ],
-      [
-        "CNY base-currency pairs",
-        21
-      ],
-      [
-        "CZK base-currency pairs",
-        1
-      ],
-      [
-        "DKK base-currency pairs",
-        10
-      ],
-      [
-        "EUR base-currency pairs",
-        28
-      ],
-      [
-        "GBP base-currency pairs",
-        26
-      ],
-      [
-        "HKD base-currency pairs",
-        18
-      ],
-      [
-        "IDR base-currency pairs",
-        7
-      ],
-      [
-        "ILS base-currency pairs",
-        2
-      ],
-      [
-        "INR base-currency pairs",
-        20
-      ],
-      [
-        "JPY base-currency pairs",
-        27
-      ],
-      [
-        "KRW base-currency pairs",
-        17
-      ],
-      [
-        "MXN base-currency pairs",
-        15
-      ],
-      [
-        "MYR base-currency pairs",
-        6
-      ],
-      [
-        "NOK base-currency pairs",
-        11
-      ],
-      [
-        "NZD base-currency pairs",
-        22
-      ],
-      [
-        "PHP base-currency pairs",
-        5
-      ],
-      [
-        "PLN base-currency pairs",
-        9
-      ],
-      [
-        "SAR base-currency pairs",
-        3
-      ],
-      [
-        "SEK base-currency pairs",
-        12
-      ],
-      [
-        "SGD base-currency pairs",
-        19
-      ],
-      [
-        "THB base-currency pairs",
-        8
-      ],
-      [
-        "TRY base-currency pairs",
-        13
-      ],
-      [
-        "USD base-currency pairs",
-        29
-      ],
-      [
-        "ZAR base-currency pairs",
-        14
+        "South / Southeast Asia & Oceania base-currency pairs",
+        111
       ]
     ],
-    "Commodities": [
+    "Commodity Benchmarks": [
       [
-        "Base metals",
-        7
+        "All commodity benchmarks",
+        66
+      ]
+    ],
+    "Classification Review": [
+      [
+        "AMFI-scope scheme records — identity / mandate review",
+        221
       ],
       [
-        "Energy",
-        6
+        "ETF records with a legacy leveraged label — exposure review",
+        155
       ],
       [
-        "Fertilizers",
-        5
+        "Equity records — issuer / industry review",
+        1533
       ],
       [
-        "Grains",
-        9
-      ],
-      [
-        "Livestock & food",
-        8
-      ],
-      [
-        "Oilseeds",
-        10
-      ],
-      [
-        "Other",
-        1
-      ],
-      [
-        "Precious metals",
-        4
-      ],
-      [
-        "Softs",
-        11
-      ],
-      [
-        "Timber",
-        5
+        "Other ETF records — identity / exposure review",
+        1047
       ]
     ]
-  }
+  },
+  "approved_plan": "approved-plan.md",
+  "all_records_once": true,
+  "min_noncommodity_lane": 83
 }

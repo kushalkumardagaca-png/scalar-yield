@@ -97,6 +97,8 @@ def prepare():
  instrument_folio=apply_instrument_folio(main,release,records)
  from hero_folio_patch import apply_hero_folio
  hero_folio=apply_hero_folio(main,release,records)
+ from build_approved_taxonomy import build as build_approved_taxonomy
+ build_approved_taxonomy()
  from meaningful_taxonomy_patch import apply_meaningful_taxonomy
  meaningful_taxonomy=apply_meaningful_taxonomy(main,release,records)
  from market_navigation_patch import apply_market_navigation

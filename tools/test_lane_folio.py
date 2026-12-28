@@ -3,6 +3,7 @@ from pathlib import Path
 import os,json,hashlib,math
 from test_lane_learning import expected as expected_calculation
 from playwright.sync_api import sync_playwright
+BASE=os.environ.get('SY_TEST_URL','http://127.0.0.1:8790')
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.deployment';report=json.loads((OUT/'lane-folio-validation.json').read_text());checks=[];categories=set()
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path=os.environ.get('SY_BROWSER','/tmp/sy-browser/chromium-1260/chrome-linux64/chrome'),args=['--no-sandbox'])
@@ -11,7 +12,7 @@ with sync_playwright() as p:
   widths=[320,393,768,1024,1280,1440] if item['category'] not in categories else [393]
   categories.add(item['category'])
   ctx=browser.new_context(viewport={'width':widths[0],'height':1000},reduced_motion='reduce');ctx.add_init_script("localStorage.setItem('sy-consent','denied')");page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
-  page.goto('http://127.0.0.1:8790'+item['path'],wait_until='networkidle');page.wait_for_function("document.documentElement.dataset.laneSelectionReady==='true'")
+  page.goto(BASE+item['path'],wait_until='networkidle');page.wait_for_function("document.documentElement.dataset.laneSelectionReady==='true'")
   for width in widths:
    page.set_viewport_size({'width':width,'height':1000});page.evaluate('(id)=>ScalarLaneDesign.select(id,false)',item['first_id']);page.evaluate('()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))')
    state=page.evaluate('ScalarLaneDesign.getState()');assert state['total']==item['rows'] and state['windowRows']==min(50,item['rows']),(item,state)
@@ -40,7 +41,7 @@ with sync_playwright() as p:
    checks.append({'path':item['path'],'width':width,'passed':True})
   ctx.close()
  # Motion enabled: drift runs, pauses on hover, and no visible animation controls.
- ctx=browser.new_context(viewport={'width':1440,'height':1000});page=ctx.new_page();page.goto('http://127.0.0.1:8790'+report['pages'][0]['path'],wait_until='networkidle');page.wait_for_function('window.ScalarLaneDesign?.getState().shelf.span>0');a=page.evaluate('ScalarLaneDesign.getState().shelf.position');page.wait_for_timeout(400);b=page.evaluate('ScalarLaneDesign.getState().shelf.position');assert b>a
+ ctx=browser.new_context(viewport={'width':1440,'height':1000});page=ctx.new_page();page.goto(BASE+report['pages'][0]['path'],wait_until='networkidle');page.wait_for_function('window.ScalarLaneDesign?.getState().shelf.span>0');a=page.evaluate('ScalarLaneDesign.getState().shelf.position');page.wait_for_timeout(400);b=page.evaluate('ScalarLaneDesign.getState().shelf.position');assert b>a
  page.locator('.lp-shelf-viewport').hover();page.wait_for_timeout(100);a=page.evaluate('ScalarLaneDesign.getState().shelf.position');page.wait_for_timeout(250);assert page.evaluate('ScalarLaneDesign.getState().shelf.position')==a
  ctx.close();browser.close()
 result={'passed':True,'lanes':report['lanes'],'categories':report['categories'],'rows':30456,'viewport_checks':len(checks),'verified_widths':[320,393,768,1024,1280,1440],'all_lane_search_selection_and_workshop':True,'drift_and_hover':True,'assets':report['assets'],'source_files':report['source_files'],'checks':checks}

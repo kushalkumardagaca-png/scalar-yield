@@ -49,6 +49,6 @@ def main():
   payload=json.loads(re.search(r'id="lp-learning-payload">(.*?)</script>',text,re.S)[1]);assert payload['model']==l['model'] and payload['lenses']==l['lenses']
   assert l['foot'].split('.')[0] in text and '@@READ@@' not in text and '@@LAB@@' not in text
  if meaningful:assert len(heroes)==len(notes)==lane_count
- report={'passed':True,'lanes':lane_count,'unique_hero_messages':len(heroes) if meaningful else 69,'unique_note_messages':len(notes) if meaningful else 69,'category_lessons':5 if meaningful else 18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
+ report={'passed':True,'lanes':lane_count,'unique_hero_messages':len(heroes) if meaningful else 69,'unique_note_messages':len(notes) if meaningful else 69,'category_lessons':len({r['category'] for r in records if 'id'not in r}) if meaningful else 18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
  (ROOT/'.deployment/lane-editorial-validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 if __name__=='__main__':main()

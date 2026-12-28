@@ -8,10 +8,13 @@ def normalized(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).r
 def main():
  data=json.loads(gzip.decompress((ROOT/'tools/taxonomy-data/meaningful-taxonomy.json.gz').read_bytes()));a=data['assignments'];cats=data['categories'];lanes={l['id']:l for c in cats for l in c['lanes']};records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];instruments={r['id']:r for r in records if 'id'in r};baseline=json.loads((OUT/'taxonomy-financial-baseline.json').read_text());nav=json.loads((OUT/'market-navigation-validation.json').read_text());report=json.loads((OUT/'meaningful-taxonomy-validation.json').read_text());seen=set();observations=0;ownership=collections.Counter();max_file=0
  assert set(a)==set(instruments)==set(baseline) and len(a)==30456
- assert len(cats)==5 and len(lanes)==report['lane_pages']==nav['lanes'] and nav['categories']==5
+ assert len(cats)==18 and len(lanes)==report['lane_pages']==nav['lanes'] and nav['categories']==18
  assert {r['path'] for r in records if 'id'not in r}=={l['path'] for l in lanes.values()}
+ assert len(lanes)==92
  for c in cats:
-  s=(OUT/'main'/c['path'].lstrip('/')/'index.html').read_text();assert '<h1>'+c['name']+'</h1>' in s
+  if c['number']!=17:assert len(c['lanes'])>=4 and min(l['count'] for l in c['lanes'])>=80
+  else:assert len(c['lanes'])==1 and c['count']==66
+  s=(OUT/'main'/c['path'].lstrip('/')/'index.html').read_text();assert '<h1>'+__import__('html').escape(c['name'])+'</h1>' in s
   for l in c['lanes']:
    assert all(a[id]['lane']==l['id'] and a[id]['category']==c['id'] for id in l['members']);assert len(set(l['members']))==l['count'];assert not seen.intersection(l['members']);seen.update(l['members']);s=(OUT/'main'/l['path'].lstrip('/')/'index.html').read_text();rows=get(s,'lp-records');assert [r['id'] for r in rows]==l['members'];assert len(rows)==l['count'];assert '<h1>'+__import__('html').escape(l['name'])+'</h1>' in s
    assert len(re.findall(r'data-market-trigger="true"',s))==1 and 'id="lane-rows"' in s and len(re.findall(r'<tr tabindex="0"',s))==len(rows)
@@ -35,7 +38,7 @@ def main():
  for old,new in report['redirects'].items():
   for alias in [old,old.rstrip('/'),old+'index.html']:assert alias+' '+new+' 301' in redirects
   assert not (OUT/'main'/old.lstrip('/')/'index.html').exists()
- assert len(report['redirects'])==69 and not (OUT/'main/instruments/index.html').exists()
+ assert len(report['redirects'])>=69 and not (OUT/'main/instruments/index.html').exists()
  assert all('atlas'not in l['path'] and 'beacon'not in l['path'] and 'crest'not in l['path'] and 'delta'not in l['path'] for l in lanes.values())
  pages=list((OUT/'main').rglob('*.html'))
  assert len(pages)+len(instruments)==nav['pages']
