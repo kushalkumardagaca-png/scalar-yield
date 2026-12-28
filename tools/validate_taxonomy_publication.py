@@ -13,6 +13,14 @@ assert l.get('taxonomy_source_files')==a['source_files']
 assert l['assets']==read('lane-folio-validation.json')['assets'] and l['source_files']==read('lane-folio-validation.json')['source_files']
 assert l['passed'] and l['lanes']==a['lanes'] and l['rows']==30456 and l['all_lane_search_selection_and_workshop']
 for file,digest in {**a['source_files'],**m['source_files']}.items():assert hashlib.sha256((root/'tools'/file).read_bytes()).hexdigest()==digest,('untested source',file)
+if (out/'atlas-observatory-validation.json').exists():
+ atlas=read('atlas-observatory-validation.json');ab=read('atlas-observatory-browser-validation.json')
+ assert atlas['passed'] and atlas['preserved_all_original_text'] and ab['passed'] and ab['pages']==len(atlas['pages']) and ab['country_pages']==186
+ assert ab['source_files']==atlas['source_files'] and ab['assets']==atlas['assets']
+ ac=read('atlas-controls-validation.json');assert ac['passed'] and all(ac[k] for k in ['country_search_selection','comparison_cards','ranking_metric_switch','board_search','manual_notes'])
+ assert ab['motion_toggle_and_persistence'] and ab['reduced_motion'] and ab['directory_search_and_reset'] and ab['no_browser_errors']
+ for rel,digest in atlas['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested Atlas source',rel)
+ for item in atlas['pages']:assert hashlib.sha256((out/'main'/item['path'].lstrip('/')/'index.html').read_bytes()).hexdigest()==item['sha256'],item
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 print('PASS: meaningful taxonomy, exact financial data/history/calculators, redirects, Worker capacity, lane interactions and Market browser checks.')
