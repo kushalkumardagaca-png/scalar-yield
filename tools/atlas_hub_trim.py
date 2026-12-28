@@ -21,6 +21,17 @@ def update_hero_heading(html):
  assert html.count(old)==1,'Expected original Atlas hub heading'
  return html.replace(old,'<h1>186 economies. One financial atlas.</h1>',1)
 
+def sync_hub_composition_report(main,html):
+ # Earlier theme pass counted the section before this authorized removal.
+ p=main.parent/'site-design-validation.json';report=json.loads(p.read_text())
+ items=[x for x in report['pages'] if x['file']=='money-atlas/index.html'];assert len(items)==1
+ item=items[0];compositions=re.findall(r'data-composition="([^"]+)"',html)
+ assert compositions==['chapter-1','chapter-3'],compositions
+ item['sections']=len(compositions);item['content_compositions']={k:compositions.count(k) for k in compositions}
+ item['content_and_functions_unchanged']=False;item['authorized_atlas_section_removal']=True
+ report['content_led_compositions']=sum(x['sections'] for x in report['pages'])
+ p.write_text(json.dumps(report,indent=2)+'\n')
+
 def apply_hub_trim(main,root):
  p=main/'money-atlas/index.html';before=p.read_text();intro_trimmed,removed=trim_hub(before)
  after,economies=trim_economy_section(intro_trimmed)
@@ -32,6 +43,7 @@ def apply_hub_trim(main,root):
  end='</section></div>'
  assert after[after.index(start):after.index(end,after.index(start))+len(end)]==before[before.index(start):before.index(end,before.index(start))+len(end)]
  p.write_text(after)
+ sync_hub_composition_report(main,after)
  report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'static_hero_heading':'186 economies. One financial atlas.','all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len((removed+economies).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
  (main.parent/'atlas-hub-trim-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return report
