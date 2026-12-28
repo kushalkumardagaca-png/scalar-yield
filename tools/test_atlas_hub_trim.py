@@ -9,6 +9,8 @@ with sync_playwright() as p:
  for width in [320,393,768,1440]:
   page=b.new_page(viewport={'width':width,'height':1000},reduced_motion='reduce');page.on('pageerror',lambda e:errors.append(str(e)))
   assert page.goto(BASE+'/money-atlas/',wait_until='networkidle').status==200
+  assert page.locator('main h1').inner_text()=='186 economies. One financial atlas.'
+  assert page.locator('main h1 .flip,main h1 [data-words]').count()==0
   assert page.locator('#ka-root > *').first.get_attribute('id')=='atlas-desk'
   assert page.locator('#ka-root .at-hero,#ka-root .at-pagelinks,#ka-tick,#ka-note').count()==0
   assert page.get_by_role('heading',name='Every economy has its own page',exact=True).count()==0

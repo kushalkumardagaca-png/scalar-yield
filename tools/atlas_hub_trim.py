@@ -16,16 +16,22 @@ def trim_economy_section(html):
  m=matches[0];removed=m.group();assert 'at-more' in removed and '/money-atlas/brazil/' in removed and '/money-atlas/united-states/' in removed
  return html[:m.start()]+html[m.end():],removed
 
+def update_hero_heading(html):
+ old='<h1>The money numbers of <span class="flip" data-words="186,186,186">186</span> countries, on one workbench.</h1>'
+ assert html.count(old)==1,'Expected original Atlas hub heading'
+ return html.replace(old,'<h1>186 economies. One financial atlas.</h1>',1)
+
 def apply_hub_trim(main,root):
  p=main/'money-atlas/index.html';before=p.read_text();intro_trimmed,removed=trim_hub(before)
  after,economies=trim_economy_section(intro_trimmed)
+ after=update_hero_heading(after)
  assert re.findall(r'<script\b.*?</script>',after,re.S)==re.findall(r'<script\b.*?</script>',before,re.S)
- assert after==trim_economy_section(trim_hub(before)[0])[0]
+ assert after==update_hero_heading(trim_economy_section(trim_hub(before)[0])[0])
  # The comparison/ranking/board workbench is byte-identical; only the two approved blocks differ.
  start='<section class="at-sec" id="atlas-desk"'
  end='</section></div>'
  assert after[after.index(start):after.index(end,after.index(start))+len(end)]==before[before.index(start):before.index(end,before.index(start))+len(end)]
  p.write_text(after)
- report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len((removed+economies).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+ report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'static_hero_heading':'186 economies. One financial atlas.','all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len((removed+economies).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
  (main.parent/'atlas-hub-trim-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return report

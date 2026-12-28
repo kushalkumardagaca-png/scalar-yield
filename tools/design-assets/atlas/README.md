@@ -9,3 +9,5 @@ The browser gate checks all 188 pages at four widths, original controls, reduced
 The older `observatory.*` files and Syne/Bodoni assets are obsolete and are not emitted or linked by the current build.
 
 `test_atlas_hub_trim.py` verifies the selected block is absent and the workbench starts at Build your comparison at four widths. The general theme invariance checks compare the stylesheet pass against the authorized trimmed baseline.
+
+The hub hero heading is now the explicitly selected static text “186 economies. One financial atlas.”; the duplicate rotating-number span is removed. All other hero copy and styling are retained.
