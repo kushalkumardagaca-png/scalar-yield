@@ -1,6 +1,6 @@
 """Explicitly authorised taxonomy migration: financial, route and browser gate."""
 from pathlib import Path
-import json,hashlib,subprocess,sys
+import json,hashlib,subprocess,sys,re
 root=Path.cwd();out=root/'.deployment'
 def read(name):return json.loads((out/name).read_text())
 subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],check=True)
@@ -18,7 +18,11 @@ if (out/'atlas-observatory-validation.json').exists():
  assert atlas['passed'] and atlas['preserved_all_original_text'] and ab['passed'] and ab['pages']==len(atlas['pages']) and ab['country_pages']==186
  assert ab['source_files']==atlas['source_files'] and ab['assets']==atlas['assets']
  ac=read('atlas-controls-validation.json');assert ac['passed'] and all(ac[k] for k in ['country_search_selection','comparison_cards','ranking_metric_switch','board_search','manual_notes'])
- assert ab['motion_toggle_and_persistence'] and ab['reduced_motion'] and ab['directory_search_and_reset'] and ab['no_browser_errors']
+ assert atlas['css_only'] and atlas['all_bodies_byte_identical'] and atlas['original_scripts_unchanged']
+ css=(root/'tools/design-assets/atlas/theme.css').read_text();props=set(re.findall(r'(?:[;{])\s*([-a-zA-Z]+)\s*:',css))
+ assert not props.intersection({'display','position','width','height','min-width','max-width','margin','padding','gap','grid-template-columns','grid-template-rows','flex-direction','order','transform','font-size','line-height','letter-spacing'}),'Atlas must remain paint-only'
+ assert ab['css_only'] and ab['body_and_scripts_unchanged'] and ab['original_note_pause'] and ab['layout_modes_sizes_spacing_unchanged']
+ assert ab['reduced_motion'] and ab['directory_search_and_reset'] and ab['no_browser_errors']
  for rel,digest in atlas['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested Atlas source',rel)
  for item in atlas['pages']:assert hashlib.sha256((out/'main'/item['path'].lstrip('/')/'index.html').read_bytes()).hexdigest()==item['sha256'],item
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
