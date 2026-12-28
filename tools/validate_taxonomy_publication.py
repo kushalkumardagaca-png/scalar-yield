@@ -17,6 +17,10 @@ if (out/'atlas-observatory-validation.json').exists():
  trim=read('atlas-hub-trim-validation.json');tb=read('atlas-hub-trim-browser-validation.json')
  assert trim['passed'] and trim['all_nonselected_markup_byte_identical'] and trim['removed_every_economy_section'] and trim['all_scripts_unchanged'] and tb['passed']
  assert trim['source_sha256']==hashlib.sha256((root/'tools/atlas_hub_trim.py').read_bytes()).hexdigest()
+ cr=read('atlas-country-refresh-validation.json');cb=read('atlas-country-refresh-browser-validation.json')
+ assert cr['passed'] and cb['passed'] and cb['country_pages']==186 and cb['viewport_checks']==744 and cb['tax_examples']==10 and cb['source_fidelity_and_exact_authorized_scope']
+ assert cr['source_files']==cb['source_files'] and cr['assets']==cb['assets']
+ for rel,digest in cr['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested country refresh',rel)
  atlas=read('atlas-observatory-validation.json');ab=read('atlas-observatory-browser-validation.json')
  assert atlas['passed'] and atlas['preserved_all_original_text'] and ab['passed'] and ab['pages']==len(atlas['pages']) and ab['country_pages']==186
  tc=read('atlas-tax-band-colors-validation.json');assert tc['passed'] and tc['countries']==10 and tc['income_range_widths_unchanged'] and tc['distinct_theme_shades'] and tc['unused_bands_hatched'] and tc['assets']==atlas['assets']

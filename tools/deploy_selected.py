@@ -46,6 +46,11 @@ def verify(base,records,production=False):
  tests += [(old,'redirect',{'target':new}) for canonical,new in taxonomy['redirects'].items() for old in [canonical,canonical.rstrip('/'),canonical+'index.html']]
  folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==len(lane_records) and folio['rows']==30456
  for url in taxonomy['assets']+folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']+json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ # User-authorized country refresh: verify immutable dependencies before production.
+ country_refresh=json.loads((OUT/'atlas-country-refresh-validation.json').read_text())
+ assert country_refresh['passed'] and country_refresh['country_pages']==186 and len(country_refresh['tax_examples'])==10
+ country_paths={p['path'] for p in country_refresh['pages']}
+ for url in country_refresh['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Check every newly themed existing page and the immutable shared theme CSS.
  theme=json.loads((OUT/'site-design-validation.json').read_text());assert theme['existing_pages_restyled']==230
  for item in theme['pages']:
@@ -100,6 +105,11 @@ def verify(base,records,production=False):
    assert ('src="'+theme_js+'"').encode() in body and b'data-editorial-enhancement="true"' in body,(path,'editorial enhancement script missing')
    assert ('data-page-design="'+r['page_design']+'"').encode() in body,(path,'content-led page composition missing')
    assert body.count(b'data-composition=')==r['sections'],(path,'section composition count mismatch')
+   if path in country_paths:
+    assert body.count(b'class="cx-source-card"')==14 and b'data-country-refresh="true"' in body,(path,'country source ledger missing')
+    assert b'class="cp-no"' not in body and b'data-composition="limitations"' not in body and b'class="hero-trust"' not in body,(path,'requested country removal missing')
+    assert (b'data-tax-example=' in body)==(path.strip('/').split('/')[-1] in country_refresh['tax_examples']),(path,'country tax example scope mismatch')
+
    if r['page_design'] in ['contact','privacy','disclaimer','terms']:
     assert ('data-service-design="'+r['page_design']+'"').encode() in body and b'ps-financial-note' in body,(path,'Service design or financial lesson missing')
     assert body.count(b'data-service-section=')==r['sections'],(path,'Service policy section missing')
