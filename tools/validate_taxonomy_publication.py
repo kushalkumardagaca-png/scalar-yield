@@ -14,6 +14,9 @@ assert l['assets']==read('lane-folio-validation.json')['assets'] and l['source_f
 assert l['passed'] and l['lanes']==a['lanes'] and l['rows']==30456 and l['all_lane_search_selection_and_workshop']
 for file,digest in {**a['source_files'],**m['source_files']}.items():assert hashlib.sha256((root/'tools'/file).read_bytes()).hexdigest()==digest,('untested source',file)
 if (out/'atlas-observatory-validation.json').exists():
+ trim=read('atlas-hub-trim-validation.json');tb=read('atlas-hub-trim-browser-validation.json')
+ assert trim['passed'] and trim['all_comparison_and_lower_markup_byte_identical'] and trim['all_scripts_unchanged'] and tb['passed']
+ assert trim['source_sha256']==hashlib.sha256((root/'tools/atlas_hub_trim.py').read_bytes()).hexdigest()
  atlas=read('atlas-observatory-validation.json');ab=read('atlas-observatory-browser-validation.json')
  assert atlas['passed'] and atlas['preserved_all_original_text'] and ab['passed'] and ab['pages']==len(atlas['pages']) and ab['country_pages']==186
  assert ab['source_files']==atlas['source_files'] and ab['assets']==atlas['assets']

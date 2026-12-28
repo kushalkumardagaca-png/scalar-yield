@@ -5,6 +5,8 @@ A=Path(__file__).parent/'design-assets/atlas'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def apply_atlas_design(main,root=None):
  root=root or Path(__file__).resolve().parents[1];out=main.parent
+ from atlas_hub_trim import apply_hub_trim
+ apply_hub_trim(main,root)
  countries={r['slug'] for r in json.loads((root/'public/assets/atlas-countries.json').read_text())}
  blob=(A/'theme.css').read_bytes();url='/assets/atlas-theme.'+hashlib.sha256(blob).hexdigest()[:12]+'.css'
  (main/url.lstrip('/')).write_bytes(blob)
