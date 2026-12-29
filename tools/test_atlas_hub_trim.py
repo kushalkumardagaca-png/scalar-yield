@@ -14,7 +14,9 @@ with sync_playwright() as p:
   assert page.locator('#ka-root > *').first.get_attribute('id')=='atlas-desk'
   assert page.locator('#ka-root .at-hero,#ka-root .at-pagelinks,#ka-tick,#ka-note').count()==0
   assert page.get_by_role('heading',name='Every economy has its own page',exact=True).count()==0
-  assert page.locator('.at-more').count()==0
+  assert page.locator('.at-more,.me-atlas-src').count()==0
+  assert page.get_by_text('Sixteen measures, every economy.',exact=False).count()==0
+  assert page.locator('.me-atlas-ssr tbody tr').count()==30
   assert page.locator('#atlas-desk,#atlas-rank,#atlas-board').count()==3
   assert page.locator('#ka-base input').is_visible()
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')

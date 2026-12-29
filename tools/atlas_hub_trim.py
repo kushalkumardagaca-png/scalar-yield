@@ -32,18 +32,28 @@ def sync_hub_composition_report(main,html):
  report['content_led_compositions']=sum(x['sections'] for x in report['pages'])
  p.write_text(json.dumps(report,indent=2)+'\n')
 
+def remove_hub_copy(html):
+ removed=[]
+ for pattern in [r'<p class="me-atlas-src">Sources: World Bank World Development Indicators, BIS and IMF Article IV publications, compiled by SCALAR YIELD\..*?</p>',r'<p class="at-sub">Sixteen measures, every economy\..*?</p>']:
+  matches=list(re.finditer(pattern,html,re.S));assert len(matches)==1,'Expected one selected hub paragraph'
+  m=matches[0];removed.append(m.group());html=html[:m.start()]+html[m.end():]
+ return html,''.join(removed)
+
 def apply_hub_trim(main,root):
  p=main/'money-atlas/index.html';before=p.read_text();intro_trimmed,removed=trim_hub(before)
  after,economies=trim_economy_section(intro_trimmed)
  after=update_hero_heading(after)
+ after,copy=remove_hub_copy(after)
  assert re.findall(r'<script\b.*?</script>',after,re.S)==re.findall(r'<script\b.*?</script>',before,re.S)
- assert after==update_hero_heading(trim_economy_section(trim_hub(before)[0])[0])
+ assert after==remove_hub_copy(update_hero_heading(trim_economy_section(trim_hub(before)[0])[0]))[0]
+ assert re.findall(r'<table\b.*?</table>',after,re.S)==re.findall(r'<table\b.*?</table>',before,re.S)
+ clean_before,_=remove_hub_copy(before)
  # The comparison/ranking/board workbench is byte-identical; only the two approved blocks differ.
  start='<section class="at-sec" id="atlas-desk"'
  end='</section></div>'
- assert after[after.index(start):after.index(end,after.index(start))+len(end)]==before[before.index(start):before.index(end,before.index(start))+len(end)]
+ assert after[after.index(start):after.index(end,after.index(start))+len(end)]==clean_before[clean_before.index(start):clean_before.index(end,clean_before.index(start))+len(end)]
  p.write_text(after)
  sync_hub_composition_report(main,after)
- report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'static_hero_heading':'186 economies. One financial atlas.','all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_bytes':len((removed+economies).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+ report={'passed':True,'only_hub_changed':True,'removed_intro_note_ticker_and_regional_lists':True,'removed_every_economy_section':True,'all_comparison_and_lower_markup_byte_identical':False,'static_hero_heading':'186 economies. One financial atlas.','all_nonselected_markup_byte_identical':True,'all_scripts_unchanged':True,'removed_sources_credit_and_board_description':True,'removed_bytes':len((removed+economies+copy).encode()),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
  (main.parent/'atlas-hub-trim-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return report
