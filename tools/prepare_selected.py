@@ -107,6 +107,8 @@ def prepare():
  atlas_design=apply_atlas_design(main,ROOT)
  from commodity_direct_patch import apply_commodity_direct
  apply_commodity_direct(main,ROOT)
+ from currency_preference_patch import apply_currency_preference,edge_source
+ apply_currency_preference(main,release,records,ROOT)
  # Taxonomy updates the shared search catalogue: preserve cache-safe dependency verification.
  asset_manifest=main/'research/chart-assets-manifest.json';versioned=json.loads(asset_manifest.read_text())
  for item in versioned.values():
@@ -121,9 +123,9 @@ def prepare():
   (root/'wrangler.jsonc').write_text(json.dumps(config,indent=2))
   assert sum(p.is_file() for p in (root/'assets').rglob('*'))==counts[w]
  # The map excludes every unselected ID, including archived crypto IDs.
- router='const OWNERS='+json.dumps(ownership,separators=(',',':'))+';\n'+(ROOT/'tools/selected_router.mjs').read_text()
+ router='const OWNERS='+json.dumps(ownership,separators=(',',':'))+';\n'+edge_source(ROOT)+'\n'+(ROOT/'tools/selected_router.mjs').read_text()
  (main/'_worker.js').write_text(router)
- (main/'_routes.json').write_text(json.dumps({'version':1,'include':['/instruments','/instruments/*'],'exclude':[]},indent=2))
+ (main/'_routes.json').write_text(json.dumps({'version':1,'include':['/instruments','/instruments/*','/api/display-currency'],'exclude':[]},indent=2))
  config={'name':'scalar-yield','pages_build_output_dir':'../main','compatibility_date':'2026-11-01','services':[{'binding':'DETAILS_1','service':'scalaryield-instruments-1'},{'binding':'DETAILS_2','service':'scalaryield-instruments-2'}]}
  (OUT/'pages').mkdir();(OUT/'pages/wrangler.jsonc').write_text(json.dumps(config,indent=2))
  n=sum(p.is_file() for p in main.rglob('*'));assert n<20000

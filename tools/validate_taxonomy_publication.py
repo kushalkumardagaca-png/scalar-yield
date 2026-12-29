@@ -38,6 +38,12 @@ assert cd['passed'] and cdb['passed'] and cd['rows']==cdb['rows']==66 and cdb['v
 assert cd['source_files']==cdb['source_files'] and cd['sha256']==cdb['sha256']
 for rel,digest in cd['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested direct Commodity source',rel)
 assert (out/'main'/cd['entry_path'].lstrip('/')/'index.html').read_bytes()==(out/'main'/cd['original_lane_path'].lstrip('/')/'index.html').read_bytes()
+cu=read('currency-preference-validation.json');cub=read('currency-preference-browser-validation.json')
+assert cu['passed'] and cub['passed'] and cu['instrument_pages']==30456 and cu['total_pages']==cub['total_pages'] and cub['responsive_dropup_checks']==20
+assert cub['all_original_html_bodies_and_values_unchanged'] and cub['original_values_quantities_percentages_calculations_and_urls_unchanged'] and cub['session_only_preference_and_cross_page_navigation'] and cub['rate_failure_retains_source_amounts']
+assert cub['assets']==cu['assets'] and cub['source_files']==cu['source_files']
+for rel,digest in cu['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested currency preference',rel)
+subprocess.run(['node','tools/test_currency_edge.mjs'],check=True)
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 print('PASS: meaningful taxonomy, exact financial data/history/calculators, redirects, Worker capacity, lane interactions and Market browser checks.')

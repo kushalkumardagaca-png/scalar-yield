@@ -48,6 +48,10 @@ def verify(base,records,production=False):
  tests += [(old,'redirect',{'target':new}) for canonical,new in taxonomy['redirects'].items() for old in [canonical,canonical.rstrip('/'),canonical+'index.html']]
  folio=json.loads((OUT/'lane-folio-validation.json').read_text());assert folio['passed'] and folio['lanes']==len(lane_records) and folio['rows']==30456
  for url in taxonomy['assets']+folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']+json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ # Native currency preference: cache-safe assets and a private edge context.
+ currency=json.loads((OUT/'currency-preference-validation.json').read_text());assert currency['passed'] and currency['instrument_pages']==30456 and currency['all_original_bodies_scripts_tables_and_calculations_byte_identical']
+ for url in currency['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+ tests.append(('/api/display-currency','currency-context',{}))
  # User-authorized country refresh: verify immutable dependencies before production.
  country_refresh=json.loads((OUT/'atlas-country-refresh-validation.json').read_text())
  assert country_refresh['passed'] and country_refresh['country_pages']==186 and len(country_refresh['tax_examples'])==10
@@ -93,6 +97,8 @@ def verify(base,records,production=False):
    assert body.count(b'data-header-name-motion="true"')==1 and name_css.encode() in body,(path,'name-only shared header motion missing')
    assert all(ticker[k].encode() in body for k in ['shared_css','shared_js','shared_data']),(path,'shared commodity strip dependency missing')
   assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
+  if kind in {'instrument','theme','lane','home','taxonomy'}:
+   assert body.count(b'data-currency-preference=')==2 and all(url.encode() in body for url in currency['assets']),(path,'native footer currency dependencies missing')
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
@@ -118,6 +124,10 @@ def verify(base,records,production=False):
     assert body.count(b'data-service-art=')==r['sections']+1,(path,'Bespoke service section artwork missing')
 
    assert b'data-market-trigger="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
+  elif kind=='currency-context':
+   value=json.loads(body);assert value['available'] and value['base']=='USD' and value['rates']['USD']==1 and len(value['rates'])>=30,(path,'reference rates unavailable')
+   assert 'no-store' in headers.get('Cache-Control','') and 'ip' not in value,(path,'country context must not be cached or expose IP')
+   assert value['country'] is None or re.fullmatch('[A-Z]{2}',value['country']),(path,'invalid edge country')
   elif kind=='hashed':assert hashlib.sha256(body).hexdigest()==r['sha256'],(path,'wrong cached dependency content')
   elif kind=='lane':
    local=(OUT/'main'/path.strip('/')/'index.html').read_text();actual=body.decode();assert b'data-lane-design="folio"' in body and all(url.encode() in body for url in folio['assets']),(path,'approved folio missing')

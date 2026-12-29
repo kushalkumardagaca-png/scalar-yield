@@ -1,6 +1,7 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/display-currency") return scalarCurrencyContext(request);
     if (['/instruments','/instruments/','/instruments/index.html'].includes(url.pathname)) return new Response(request.method==='HEAD'?null:'This page has been removed.', {status:404,headers:{'Content-Type':'text/plain; charset=utf-8','X-Robots-Tag':'noindex, nofollow','Cache-Control':'no-store'}});
     if (!url.pathname.startsWith('/instruments/')) return env.ASSETS.fetch(request);
     const match = /^\/instruments\/([a-z]+-[0-9]+)\/(?:index\.html)?$/i.exec(url.pathname)

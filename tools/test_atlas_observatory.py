@@ -2,10 +2,11 @@
 from pathlib import Path
 import hashlib,json,os,re
 from playwright.sync_api import sync_playwright
+from currency_preference_patch import strip_currency_dependencies
 R=Path(__file__).resolve().parents[1];O=R/'.deployment';report=json.loads((O/'atlas-observatory-validation.json').read_text());BASE=os.environ.get('SY_TEST_URL','http://127.0.0.1:8802');checks=[]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 for item in report['pages']:
- p=O/'main'/item['path'].lstrip('/')/'index.html';s=p.read_text();base=(O/'atlas-before-theme'/item['path'].lstrip('/')/'index.html').read_text()
+ p=O/'main'/item['path'].lstrip('/')/'index.html';s=strip_currency_dependencies(p.read_text());base=(O/'atlas-before-theme'/item['path'].lstrip('/')/'index.html').read_text()
  assert re.sub(r'<link[^>]*data-atlas-theme="cream-rust"[^>]*>','',s)==base,item
  assert s.split('<body',1)[1]==base.split('<body',1)[1],item
  assert sha(p)==item['sha256']

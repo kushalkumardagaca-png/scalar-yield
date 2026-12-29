@@ -4,10 +4,11 @@ from decimal import Decimal,ROUND_HALF_UP
 import hashlib,json,os,re
 from playwright.sync_api import sync_playwright
 from atlas_country_refresh import refresh_country
+from currency_preference_patch import strip_currency_dependencies
 R=Path(__file__).resolve().parents[1];O=R/'.deployment';BASE=os.environ.get('SY_TEST_URL','http://127.0.0.1:8802');r=json.loads((O/'atlas-country-refresh-validation.json').read_text());live=BASE.startswith('https://');checks=[];maths=0
 for rel,digest in r['source_files'].items():assert hashlib.sha256((R/'tools'/rel).read_bytes()).hexdigest()==digest,rel
 for item in r['pages']:
- path=item['path'].lstrip('/')+'index.html';before=(O/'atlas-before-country-refresh'/path).read_text();actual=(O/'main'/path).read_text();body=re.sub(r'<link[^>]*data-atlas-theme="cream-rust"[^>]*>','',actual)
+ path=item['path'].lstrip('/')+'index.html';before=(O/'atlas-before-country-refresh'/path).read_text();actual=strip_currency_dependencies((O/'main'/path).read_text());body=re.sub(r'<link[^>]*data-atlas-theme="cream-rust"[^>]*>','',actual)
  expected,config=refresh_country(before,item['path'].strip('/').split('/')[-1]);dep='<link rel="stylesheet" href="'+r['assets'][0]+'" data-country-refresh="true"><script defer src="'+r['assets'][1]+'" data-country-refresh="true"></script>';expected=expected.replace('</head>',dep+'</head>',1)
  assert expected==body,item
  assert hashlib.sha256(body.encode()).hexdigest()==item['sha256'],item
