@@ -41,6 +41,8 @@ def verify(base,records,production=False):
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
+ direct=json.loads((OUT/'commodity-direct-validation.json').read_text());assert direct['passed'] and direct['rows']==66 and direct['exact_existing_lane_copy']
+ tests.append((direct['entry_path'],'lane',{}))
  taxonomy=json.loads((OUT/'meaningful-taxonomy-validation.json').read_text())
  tests += [(path,'taxonomy',{}) for path in taxonomy['category_pages']+['/market/','/market/methodology/']]
  tests += [(old,'redirect',{'target':new}) for canonical,new in taxonomy['redirects'].items() for old in [canonical,canonical.rstrip('/'),canonical+'index.html']]

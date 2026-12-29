@@ -105,6 +105,8 @@ def prepare():
  market_navigation=apply_market_navigation(main,release,records)
  from atlas_design_patch import apply_atlas_design
  atlas_design=apply_atlas_design(main,ROOT)
+ from commodity_direct_patch import apply_commodity_direct
+ apply_commodity_direct(main,ROOT)
  # Taxonomy updates the shared search catalogue: preserve cache-safe dependency verification.
  asset_manifest=main/'research/chart-assets-manifest.json';versioned=json.loads(asset_manifest.read_text())
  for item in versioned.values():

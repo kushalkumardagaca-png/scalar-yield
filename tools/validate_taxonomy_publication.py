@@ -33,6 +33,11 @@ if (out/'atlas-observatory-validation.json').exists():
  assert ab['reduced_motion'] and ab['directory_search_and_reset'] and ab['no_browser_errors']
  for rel,digest in atlas['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested Atlas source',rel)
  for item in atlas['pages']:assert hashlib.sha256((out/'main'/item['path'].lstrip('/')/'index.html').read_bytes()).hexdigest()==item['sha256'],item
+cd=read('commodity-direct-validation.json');cdb=read('commodity-direct-browser-validation.json')
+assert cd['passed'] and cdb['passed'] and cd['rows']==cdb['rows']==66 and cdb['viewport_checks']==12 and cdb['header_tab_opens_full_lane'] and cdb['search_selection_instrument_links_and_calculator']
+assert cd['source_files']==cdb['source_files'] and cd['sha256']==cdb['sha256']
+for rel,digest in cd['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested direct Commodity source',rel)
+assert (out/'main'/cd['entry_path'].lstrip('/')/'index.html').read_bytes()==(out/'main'/cd['original_lane_path'].lstrip('/')/'index.html').read_bytes()
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 print('PASS: meaningful taxonomy, exact financial data/history/calculators, redirects, Worker capacity, lane interactions and Market browser checks.')

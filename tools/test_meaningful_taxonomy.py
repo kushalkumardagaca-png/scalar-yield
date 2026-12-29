@@ -14,7 +14,11 @@ def main():
  for c in cats:
   if c['number']!=17:assert len(c['lanes'])>=4 and min(l['count'] for l in c['lanes'])>=80
   else:assert len(c['lanes'])==1 and c['count']==66
-  s=(OUT/'main'/c['path'].lstrip('/')/'index.html').read_text();assert '<h1>'+__import__('html').escape(c['name'])+'</h1>' in s
+  s=(OUT/'main'/c['path'].lstrip('/')/'index.html').read_text()
+  if c['number']==17:
+   original=(OUT/'main'/c['lanes'][0]['path'].lstrip('/')/'index.html').read_text()
+   assert s==original and len(get(s,'lp-records'))==66,'Commodity entry must be the complete unchanged existing lane'
+  else:assert '<h1>'+__import__('html').escape(c['name'])+'</h1>' in s
   for l in c['lanes']:
    assert all(a[id]['lane']==l['id'] and a[id]['category']==c['id'] for id in l['members']);assert len(set(l['members']))==l['count'];assert not seen.intersection(l['members']);seen.update(l['members']);s=(OUT/'main'/l['path'].lstrip('/')/'index.html').read_text();rows=get(s,'lp-records');assert [r['id'] for r in rows]==l['members'];assert len(rows)==l['count'];assert '<h1>'+__import__('html').escape(l['name'])+'</h1>' in s
    assert len(re.findall(r'data-market-trigger="true"',s))==1 and 'id="lane-rows"' in s and len(re.findall(r'<tr tabindex="0"',s))==len(rows)
