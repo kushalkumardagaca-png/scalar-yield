@@ -55,6 +55,16 @@ def verify(base,records,production=False):
  detail_paths={r['path']:OUT/'release'/r['file']for r in records if 'id'in r}
  note_paths={item['path']for item in education['pages']}|{direct['entry_path']}
  assert len(note_paths)==176
+ # Every generated instrument is statically checked before upload; live
+ # probes include all 18 source types, both Workers and the 92 browse lanes.
+ all_notes=json.loads((OUT/'all-instrument-numerical-notes-validation.json').read_text())
+ assert all_notes['all_instrument_pages']==30456 and len(all_notes['categories'])==18
+ note_paths.update(item['path']for item in all_notes['longest_name_samples'])
+ source_samples={}
+ for r in records:
+  if 'id'in r:source_samples.setdefault((r['category'],r['worker']),r['path'])
+ note_paths.update(source_samples.values())
+ note_paths.update(r['path']for r in chosen.values())
  for path in sorted(note_paths):
   local=detail_paths.get(path)or OUT/'main'/path.strip('/')/'index.html'
   tests.append((path,'worked-note',{'expected_note':worked_note_fragment(local.read_bytes())}))
@@ -178,7 +188,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
@@ -195,7 +205,7 @@ def verify_ready(base,records,production=False):
 
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
- STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);STATE['taxonomy_validation']=json.loads((OUT/'meaningful-taxonomy-test-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_all_instrument_numerical_notes.py','--static-only'],cwd=ROOT,check=True);STATE['taxonomy_validation']=json.loads((OUT/'meaningful-taxonomy-test-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

@@ -75,12 +75,28 @@ if (out/'hero-readability-validation.json').exists():
   assert edu['passed'] and edu['arithmetic_verified'] and edu['only_target_sticky_notes_changed']
   assert edu['lane_pages']==92 and edu['commodity_instruments']==66 and edu['category_pages']==17
   assert eb['passed'] and eb['worked_notes_only'] and not eb['smoke_only'] and eb['browser_pages']==176
-  assert eb['assets']==hr['assets'] and eb['source_files']==hr['source_files']
+  assert eb['assets']==hr['assets']
+  instrument_overlay=(out/'all-instrument-numerical-notes-validation.json').exists()
+  if not instrument_overlay:assert eb['source_files']==hr['source_files']
   assert eb['no_overflow_or_overlapping_notes'] and eb['large_readable_typography'] and eb['requested_clutter_hidden']
   assert edu['source_sha256']==hashlib.sha256((root/'tools/financial_sticky_lessons.py').read_bytes()).hexdigest()
   wire=" from financial_sticky_lessons import apply_financial_sticky_lessons\n apply_financial_sticky_lessons(main,release,records,Path(__file__).resolve().parents[1])\n"
   current=(root/'tools/hero_readability_patch.py').read_text();assert current.count(wire)==1
-  assert hashlib.sha256(current.replace(wire,'',1).encode()).hexdigest()==hb['source_files']['hero_readability_patch.py']
+  normalized=current.replace(wire,'',1)
+  if instrument_overlay:
+   extra=" from all_instrument_numerical_notes import apply_all_instrument_numerical_notes\n apply_all_instrument_numerical_notes(main,release,records)\n"
+   assert current.count(extra)==1
+   assert hashlib.sha256(current.replace(extra,'',1).encode()).hexdigest()==eb['source_files']['hero_readability_patch.py']
+   normalized=normalized.replace(extra,'',1)
+   all_notes=read('all-instrument-numerical-notes-validation.json');ns=read('all-instrument-numerical-notes-static-validation.json');nb=read('all-instrument-numerical-notes-browser-validation.json')
+   assert all_notes['passed'] and ns['passed'] and nb['passed']
+   assert ns['all_instrument_pages']==30456 and ns['categories']==nb['categories']==18
+   assert ns['original_non_note_markup_unchanged'] and ns['arithmetic_verified'] and nb['all_have_numeric_notes'] and nb['selected_currency_passed'] and nb['no_overflow']
+   assert ns['source_sha256']==nb['source_sha256']==all_notes['source_sha256']==hashlib.sha256((root/'tools/all_instrument_numerical_notes.py').read_bytes()).hexdigest()
+   assert ns['manifest_sha256']==hashlib.sha256((out/'release/route-manifest.json').read_bytes()).hexdigest()
+   for key,digest in eb['source_files'].items():
+    if key!='hero_readability_patch.py':assert hr['source_files'][key]==digest
+  assert hashlib.sha256(normalized.encode()).hexdigest()==hb['source_files']['hero_readability_patch.py']
   assert set(hb['source_files'])==set(hr['source_files'])
   for key,digest in hb['source_files'].items():
    if key!='hero_readability_patch.py':assert hr['source_files'][key]==digest
