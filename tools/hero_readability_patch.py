@@ -8,6 +8,8 @@ def strip(s):
  s=re.sub(r'<script\b[^>]*data-hero-readability="runtime"[^>]*></script>','',s)
  return re.sub(r'<script\b[^>]*src="(?:[^"<>]*/)?assets/(?:hero\.js|home-notes\.[a-f0-9]+\.js)"[^>]*></script>','',s)
 def apply_hero_readability(main,release,records):
+ from financial_sticky_lessons import apply_financial_sticky_lessons
+ apply_financial_sticky_lessons(main,release,records,Path(__file__).resolve().parents[1])
  assets=[]
  for ext in ['css','js']:
   blob=(A/('layout.css'if ext=='css'else'runtime.js')).read_bytes();url='/assets/hero-readability.'+sha(blob)[:12]+'.'+ext;(main/url.lstrip('/')).write_bytes(blob);assets.append(url)

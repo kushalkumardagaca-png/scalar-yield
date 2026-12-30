@@ -65,7 +65,36 @@ if (out/'hero-readability-validation.json').exists():
  assert hr['all_html_except_hero_dependencies_byte_identical'] and hb['passed'] and not hb['smoke_only']
  assert hb['noninstrument_pages']==hr['pages']-30456 and hb['instrument_category_samples']==18
  assert hb['no_overflow_or_overlapping_notes'] and hb['requested_clutter_hidden'] and hb['large_readable_typography'] and hb['nojs_print_reduced_motion_keyboard']
- assert hb['assets']==hr['assets'] and hb['source_files']==hr['source_files']
+ assert hb['assets']==hr['assets']
+ if hb['source_files']!=hr['source_files']:
+  # The previous exhaustive site-wide layout proof remains valid only when
+  # its exact CSS/runtime are unchanged. The only allowed integration change
+  # calls the separately scoped, fully tested numerical-note replacement.
+  edu=read('financial-sticky-lessons-validation.json');eb=read('financial-sticky-lessons-browser-validation.json')
+  assert edu['passed'] and edu['arithmetic_verified'] and edu['only_target_sticky_notes_changed']
+  assert edu['lane_pages']==92 and edu['commodity_instruments']==66 and edu['category_pages']==17
+  assert eb['passed'] and eb['worked_notes_only'] and not eb['smoke_only'] and eb['browser_pages']==176
+  assert eb['assets']==hr['assets'] and eb['source_files']==hr['source_files']
+  assert eb['no_overflow_or_overlapping_notes'] and eb['large_readable_typography'] and eb['requested_clutter_hidden']
+  assert edu['source_sha256']==hashlib.sha256((root/'tools/financial_sticky_lessons.py').read_bytes()).hexdigest()
+  wire=" from financial_sticky_lessons import apply_financial_sticky_lessons\n apply_financial_sticky_lessons(main,release,records,Path(__file__).resolve().parents[1])\n"
+  current=(root/'tools/hero_readability_patch.py').read_text();assert current.count(wire)==1
+  assert hashlib.sha256(current.replace(wire,'',1).encode()).hexdigest()==hb['source_files']['hero_readability_patch.py']
+  assert set(hb['source_files'])==set(hr['source_files'])
+  for key,digest in hb['source_files'].items():
+   if key!='hero_readability_patch.py':assert hr['source_files'][key]==digest
+  # Every changed note is the deterministic, audited worked example. All
+  # bytes outside that note must remain exactly the validated baseline.
+  from financial_sticky_lessons import render,validate_arithmetic
+  assert validate_arithmetic()
+  note_pattern=r'<aside\b[^>]*class="[^"]*\b(?:lp-growth-note|ip-note)\b[^"]*"[^>]*>.*?</aside>'
+  route_map={r['path']:r for r in read('release/route-manifest.json')['records']if 'id'in r}
+  for item in edu['pages']:
+   page=out/'release'/route_map[item['path']]['file']if item['instrument']else out/'main'/item['path'].lstrip('/')/'index.html'
+   text=page.read_text();assert hashlib.sha256(text.encode()).hexdigest()==item['sha256']
+   assert hashlib.sha256(re.sub(note_pattern,'NOTE',text,count=1,flags=re.S).encode()).hexdigest()==item['non_note_sha256']
+   assert re.search(note_pattern,text,re.S)[0].find('data-financial-lesson="worked-example"')>=0
+ else:assert hb['source_files']==hr['source_files']
  for rel,digest in hr['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested site-wide hero',rel)
  routes={r['path']:r for r in read('release/route-manifest.json')['records'] if 'id'in r}
  for item in hr['records']:
