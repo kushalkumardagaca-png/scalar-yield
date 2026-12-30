@@ -50,6 +50,13 @@ assert single['all_lane_templates_checked']==92 and single['instrument_categorie
 assert single['missing_quotes_and_unsupported_fx_never_become_zero'] and single['homepage_quote_reader_and_declared_currency_tables']
 assert single['assets']==cu['assets'] and single['source_files']==cu['source_files']
 assert single['test_sha256']==hashlib.sha256((root/'tools/test_currency_single_display.py').read_bytes()).hexdigest()
+# A homepage hero change also needs exact scoped source + five-width proof.
+if (root/'.deployment'/'home-hero-simplification-browser-validation.json').exists():
+ hero=read('home-hero-simplification-browser-validation.json')
+ assert hero['browser_passed'] and hero['exact_twelve_examples_preserved'] and hero['only_hero_and_two_homepage_asset_dependencies_changed']
+ assert hero['viewports']==[320,393,768,1024,1440] and hero['no_overlapping_notes'] and hero['nojs_first_note']
+ for rel,digest in hero['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested homepage hero',rel)
+ assert hashlib.sha256((root/'.deployment'/'main/index.html').read_bytes()).hexdigest()==hero['after_sha256']
 subprocess.run(['node','tools/test_currency_edge.mjs'],check=True)
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'

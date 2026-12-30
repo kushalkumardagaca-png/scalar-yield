@@ -33,11 +33,13 @@ def apply_site_design(main,root):
   assert len(re.findall(r'\bsy-unified\b',re.search(r'<body\b[^>]*>',after)[0]))==1
   if rel in SERVICE_PAGES:after=apply_service_design(after,rel,main)
   if rel=='index.html':
+   from home_hero_simplify import simplify_home_hero
+   after=simplify_home_hero(after)
    for label,ext in [('home-redesign','css'),('home-redesign','js')]:
     blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset).write_bytes(blob)
     dep='<link rel="stylesheet" href="/assets/'+asset+'" data-home-layout="bespoke">' if ext=='css' else '<script defer src="/assets/'+asset+'" data-home-runtime="true"></script>'
     after=after.replace('</head>' if ext=='css' else '</body>',dep+('</head>' if ext=='css' else '</body>'),1)
-   blob=(root/'public/assets/hero.js').read_bytes();asset='home-notes.'+hashlib.sha256(blob).hexdigest()[:12]+'.js';(main/'assets'/asset).write_bytes(blob);after=after.replace('</body>','<script defer src="/assets/'+asset+'"></script></body>',1)
+   blob=(Path(__file__).parent/'design-assets/home-notes.js').read_bytes();asset='home-notes.'+hashlib.sha256(blob).hexdigest()[:12]+'.js';(main/'assets'/asset).write_bytes(blob);after=after.replace('</body>','<script defer src="/assets/'+asset+'"></script></body>',1)
   if rel=='about/index.html':
    for label,ext in [('about-logo-motion','js')]:
     blob=(Path(__file__).parent/'design-assets'/(label+'.'+ext)).read_bytes();asset_name=label+'.'+hashlib.sha256(blob).hexdigest()[:12]+'.'+ext;(main/'assets'/asset_name).write_bytes(blob);url='/assets/'+asset_name
