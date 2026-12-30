@@ -43,6 +43,12 @@ assert cu['passed'] and cub['passed'] and cu['instrument_pages']==30456 and cu['
 assert cub['all_original_html_bodies_and_values_unchanged'] and cub['original_values_quantities_percentages_calculations_and_urls_unchanged'] and cub['session_only_preference_and_cross_page_navigation'] and cub['rate_failure_retains_source_amounts']
 assert cub['assets']==cu['assets'] and cub['source_files']==cu['source_files']
 for rel,digest in cu['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested currency preference',rel)
+single=read('currency-single-display-browser-validation.json')
+assert single['passed'] and single['single_rendered_currency_only'] and single['no_secondary_equivalents'] and single['heading_and_embedded_amounts']
+assert single['currency_input_bridges_tested'] and single['source_data_and_calculations_preserved'] and single['chart_presentation_converted_without_source_mutation']
+assert single['all_lane_templates_checked']==92 and single['instrument_categories_checked']==18 and single['native_calculator_pages_checked']==29 and single['no_invented_tax_inclusive_prices'] and single['verified_local_quote_contract_and_rejections']
+assert single['assets']==cu['assets'] and single['source_files']==cu['source_files']
+assert single['test_sha256']==hashlib.sha256((root/'tools/test_currency_single_display.py').read_bytes()).hexdigest()
 subprocess.run(['node','tools/test_currency_edge.mjs'],check=True)
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
