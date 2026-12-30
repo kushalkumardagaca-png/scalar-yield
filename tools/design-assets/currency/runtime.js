@@ -19,7 +19,7 @@ function clearChoice(){safeSet(PREF,null);try{document.cookie=COOKIE+'=; Path=/;
 function currencyName(code){try{return names?.of(code)||code;}catch(_){return code;}}
 function countryName(code){try{return countries?.of(code)||code;}catch(_){return code;}}
 function availableCodes(){return Array.from(new Set([...common,...Object.keys(state.rates||{})])).sort((a,b)=>currencyName(a).localeCompare(currencyName(b)));}
-function fmt(n,code){try{return new Intl.NumberFormat('en',{style:'currency',currency:code,currencyDisplay:'code',notation:Math.abs(n)>=1e8?'compact':'standard',minimumFractionDigits:0,maximumFractionDigits:Math.abs(n)>0&&Math.abs(n)<1?6:2}).format(n);}catch(_){return code+' '+n.toFixed(2);}}
+function fmt(n,code){if(!Number.isFinite(n))return 'Unavailable';try{return new Intl.NumberFormat('en',{style:'currency',currency:code,currencyDisplay:'code',notation:Math.abs(n)>=1e8?'compact':'standard',minimumFractionDigits:0,maximumFractionDigits:Math.abs(n)>0&&Math.abs(n)<1?6:2}).format(n);}catch(_){return code+' '+n.toFixed(2);}}
 function numeric(raw){const text=String(raw??'').trim().replace(/−/g,'-');if(!/^[+-]?(?:\d[\d,]*)(?:\.\d+)?(?:\s*[KMBT])?$/i.test(text))return null;const m=text.match(/([KMBT])$/i),scale=m?{K:1e3,M:1e6,B:1e9,T:1e12}[m[1].toUpperCase()]:1;const n=Number(text.replace(/,/g,'').replace(/[KMBT\s]/gi,''))*scale;return Number.isFinite(n)?n:null;}
 function convert(n,from,to=state.currency){return Number.isFinite(n)&&state.available&&state.rates?.[from]>0&&state.rates?.[to]>0?n/state.rates[from]*state.rates[to]:null;}
 function unit(raw){const text=String(raw||'').trim();const m=text.match(/^([A-Z]{3})(?=$|[\s/·])/);if(!m||!state.rates?.[m[1]])return null;let basis=(text.slice(3).split('·')[0]||'').trim();if(basis&&!basis.startsWith('/')&&!basis.startsWith('per '))return null;return {currency:m[1],basis};}
@@ -72,7 +72,7 @@ function genericPresentation(seen){
 }
 function labels(seen){
  const moneyLabels='.fact .cv-unit,.lp-field-card>small,.ip-quote-unit,.ip-workshop label>span,.ip-workshop-result>span,.ip-workshop .ip-valuation-note,.cl-inputunit,.lp-amount-input>span,[data-sy-calc-unit]';
- for(const el of document.querySelectorAll(moneyLabels)){const text=el.textContent;if(el.matches('.lp-amount-input>span')){present(el,state.currency,seen);continue;}const u=unit(text);if(u){present(el,state.currency+u.basis,seen);continue;}if(/\b[A-Z]{3}\b/.test(text)){const out=text.replace(/\b[A-Z]{3}\b/g,c=>state.rates?.[c]?state.currency:c);if(out!==text)present(el,out,seen);}}
+ for(const el of document.querySelectorAll(moneyLabels)){const text=el.textContent;if(el.matches('.lp-amount-input>span')){present(el,state.currency,seen);continue;}const u=unit(text);if(u){present(el,text.replace(/^[A-Z]{3}/,state.currency),seen);continue;}if(/\b[A-Z]{3}\b/.test(text)){const out=text.replace(/\b[A-Z]{3}\b/g,c=>state.rates?.[c]?state.currency:c);if(out!==text)present(el,out,seen);}}
 }
 function bridgeInputs(){
  const active=state.available&&state.currency!==ORIGINAL;const candidates=[];const nativeCards=document.querySelectorAll('[data-calc]');
@@ -116,7 +116,7 @@ function marketAdapters(seen){
  // provenance. No country taxes or retail premia are inferred from FX.
  for(const el of document.querySelectorAll('[data-local-quote]')){try{const q=JSON.parse(el.dataset.localQuote);const age=Date.now()-Date.parse(q.asOf);if(q.country===state.country&&state.rates?.[q.currency]>0&&q.instrument===el.dataset.instrumentId&&q.verified===true&&/^https:\/\//.test(q.source)&&age>=-86400000&&age<7*86400000&&Number.isFinite(q.value)&&q.value>=0&&q.unit===el.dataset.moneyUnit){present(el,fmt(convert(q.value,q.currency),state.currency)+(q.unit||''),seen);el.dataset.syPriceBasis='verified-local';el.setAttribute('aria-description','Verified local source quote · '+q.asOf+' · '+q.source+'. '+(q.taxTreatment||'Tax/fee inclusion not specified by source.'));}}catch(_){}}
 }
-function scan(){timer=null;if(!state.ready||scanning)return;scanning=true;pageCache=undefined;observer?.disconnect();try{ensureWidget();const seen=new Set();if(state.available&&state.currency!==ORIGINAL){
+function scan(){timer=null;if(!state.ready||scanning)return;scanning=true;pageCache=undefined;observer?.disconnect();try{ensureWidget();const seen=new Set();if(state.available&&state.currency!==ORIGINAL&&state.rates?.[state.currency]>0){
  bridgeInputs();refreshCharts();
  // Explicitly unit-tagged facts: rates, quantities, multiples and missing values are excluded.
  document.querySelectorAll('.fact,.lp-field-card').forEach(card=>{const u=unit(card.querySelector('.cv-unit,small')?.textContent);const val=card.querySelector('b[data-raw-value],:scope > strong');const n=numeric(card.getAttribute('data-raw-value')||val?.getAttribute('data-raw-value')||val?.textContent);if(u&&n!==null)mark(val,[{value:n,currency:u.currency}],u.basis,seen);});

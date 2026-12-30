@@ -94,6 +94,17 @@ with sync_playwright() as p:
  choose(pg,'JPY');assert pg.locator('#ip-purchase-price-display').input_value()=='30000';assert source_nodes(pg)==raw
  choose(pg,'ORIGINAL');assert pg.locator('#ip-purchase-price').is_visible();assert not pg.locator('#ip-purchase-price-display').count();assert pg.locator('#ip-purchase-price').input_value()=='200'
  choose(pg,'AUD')
+ # Missing source observations must never become zero-valued quotes after
+ # a visitor fills in their own holding valuation.
+ pg.goto(BASE+'/instruments/equi-001214/',wait_until='networkidle');ready(pg);choose(pg,'AUD')
+ assert json.loads(pg.locator('#instrument-folio-config').text_content())['saved']is None
+ pg.locator('#ip-valuation-price-display').fill('150');pg.wait_for_timeout(80)
+ assert 'Unavailable'in text(pg.locator('#ip-valuation-note'))
+ assert 'AUD\xa00'not in text(pg.locator('#ip-valuation-note'))
+ # A listed currency without a rate is not allowed to relabel source prices.
+ choose(pg,'PLN');assert pg.locator('[data-sy-fx]').count()==0
+ assert 'No rate for PLN'in pg.locator('.sy-currency-status').text_content()
+ choose(pg,'AUD')
  # Foreign tax jurisdiction is retained; the selected currency is not a tax law.
  pg.goto(BASE+'/money-atlas/italy/',wait_until='networkidle');ready(pg);choose(pg,'AUD')
  income=pg.locator('#cx-tax-amount-display');income.fill(str(50000*1.5/.9));pg.wait_for_timeout(100)
@@ -147,6 +158,6 @@ with sync_playwright() as p:
  q=offline.new_page();q.goto(BASE+'/',wait_until='networkidle');ready(q);q.evaluate("ScalarCurrencyPreference.setCurrency('AUD')");assert q.locator('[data-sy-fx]').count()==0;assert '₹80,000'in text(q.locator('.note-pane').filter(has_text='50 / 30 / 20').first.locator('.note-q'));offline.close()
  assert not errors,errors
  ctx.close();browser.close()
-result={'passed':True,'base':BASE,'single_rendered_currency_only':True,'heading_and_embedded_amounts':True,'no_secondary_equivalents':True,'source_data_and_calculations_preserved':True,'currency_input_bridges_tested':True,'chart_presentation_converted_without_source_mutation':True,'instant_switch_without_network':True,'max_switch_ms':max(latencies),'all_lane_templates_checked':len(lane_checks),'instrument_categories_checked':len(instrument_checks),'native_calculator_pages_checked':len(calculator_checks),'foreign_tax_jurisdiction_preserved':True,'verified_local_quote_contract_and_rejections':True,'no_invented_tax_inclusive_prices':True,'rate_failure_retains_source_amounts':True,'assets':proof['assets'],'source_files':proof['source_files'],'test_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'no_browser_errors':True}
+result={'passed':True,'base':BASE,'single_rendered_currency_only':True,'heading_and_embedded_amounts':True,'no_secondary_equivalents':True,'source_data_and_calculations_preserved':True,'currency_input_bridges_tested':True,'chart_presentation_converted_without_source_mutation':True,'instant_switch_without_network':True,'max_switch_ms':max(latencies),'all_lane_templates_checked':len(lane_checks),'instrument_categories_checked':len(instrument_checks),'native_calculator_pages_checked':len(calculator_checks),'foreign_tax_jurisdiction_preserved':True,'verified_local_quote_contract_and_rejections':True,'no_invented_tax_inclusive_prices':True,'missing_quotes_and_unsupported_fx_never_become_zero':True,'rate_failure_retains_source_amounts':True,'assets':proof['assets'],'source_files':proof['source_files'],'test_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'no_browser_errors':True}
 path=Path('/var/tmp/single-currency-debug-validation.json') if DEBUG else O/('currency-single-display-live-validation.json' if BASE.startswith('https://') else 'currency-single-display-browser-validation.json')
 path.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
