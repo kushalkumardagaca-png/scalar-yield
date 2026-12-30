@@ -16,7 +16,9 @@ fixture={'country':'IN','suggestedCurrency':'INR','available':True,'base':'USD',
 # unchanged source textContent in the unslotted light DOM.
 RENDER="""el=>{const read=n=>{if(n.nodeType===3)return n.data;if(n.nodeType!==1)return '';if(n.shadowRoot)return [...n.shadowRoot.childNodes].map(read).join('');return [...n.childNodes].map(read).join('')};return read(el)}"""
 def text(locator): return locator.evaluate(RENDER)
-def ready(pg): pg.wait_for_function('()=>window.ScalarCurrencyPreference?.getState().ready===true')
+def ready(pg):
+ try: pg.wait_for_function('()=>window.ScalarCurrencyPreference?.getState().ready===true')
+ except Exception as e: raise AssertionError({'url':pg.url,'page_errors':errors[-8:],'state':pg.evaluate('window.ScalarCurrencyPreference?.getState()')}) from e
 def dismiss(pg):
  b=pg.get_by_role('button',name='No thanks',exact=True)
  if b.count() and b.is_visible(): b.click()
@@ -31,6 +33,7 @@ errors=[];latencies=[];lane_checks=[];instrument_checks=[];calculator_checks=[]
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path='/tmp/sy-browser/chromium-1260/chrome-linux64/chrome',args=['--no-sandbox','--disable-dev-shm-usage'])
  ctx=browser.new_context(viewport={'width':393,'height':900},reduced_motion='reduce')
+ ctx.route('https://get.geojs.io/**',lambda r:r.fulfill(content_type='application/json',body=json.dumps({'country_code':'IN','country':'India'})))
  ctx.route('**/api/display-currency',lambda r:r.fulfill(content_type='application/json',body=json.dumps(fixture)))
  if DEBUG:
   for ext,name,mime in [('js','runtime.js','application/javascript'),('css','layout.css','text/css')]:
@@ -57,6 +60,20 @@ with sync_playwright() as p:
  choose(pg,'AUD');assert 'AUD\xa01,500'in text(pane.locator('.note-q'))
  choose(pg,'ORIGINAL');assert '₹80,000'in text(pane.locator('.note-q'));assert pg.locator('[data-sy-fx]').count()==0
  choose(pg,'AUD');assert 'AUD\xa01,500'in text(pane.locator('.note-q'))
+ # The lower homepage commodity reader must update too, not just the paper
+ # examples. Its source quote/unit pairing is explicit and remains immutable.
+ pg.wait_for_function("()=>document.querySelector('main').dataset.commodityReady==='true'")
+ home_price=pg.locator('[data-home-quote-price]');home_unit=pg.locator('[data-home-quote-unit]');source_price=home_price.text_content();source_unit=home_unit.text_content()
+ assert 'AUD'in text(home_price) and 'USD'not in text(home_unit)
+ pg.locator('[data-home-commodity]').select_option('1');pg.wait_for_timeout(80)
+ assert 'AUD'in text(home_price) and home_unit.text_content().startswith('USD')
+ pg.evaluate("()=>{const t=document.createElement('table');t.id='typedMoneyTable';t.innerHTML='<thead><tr><th><button type=button>Cost (USD)</button></th><th>Return %</th><th>Quantity</th></tr></thead><tbody><tr><td>100</td><td>12</td><td>3</td></tr></tbody>';t.querySelector('button').addEventListener('click',()=>t.dataset.clicked='yes');document.querySelector('main').append(t)}")
+ pg.wait_for_function("()=>document.querySelector('#typedMoneyTable td').hasAttribute('data-sy-fx')")
+ assert text(pg.locator('#typedMoneyTable td').nth(0))=='AUD\xa0150'
+ assert text(pg.locator('#typedMoneyTable td').nth(1))=='12' and text(pg.locator('#typedMoneyTable td').nth(2))=='3'
+ assert text(pg.locator('#typedMoneyTable th').nth(0))=='Cost (AUD)'
+ pg.locator('#typedMoneyTable button').click();assert pg.locator('#typedMoneyTable').get_attribute('data-clicked')=='yes'
+ pg.locator('#typedMoneyTable').evaluate('n=>n.remove()')
  # Test the exact future monetary/local-quote contract, including rejection of
  # a different country, stale observation, missing provenance and wrong product.
  pg.evaluate("""()=>{const e=document.createElement('b');e.id='localTest';e.dataset.moneyValue='100';e.dataset.moneyCurrency='USD';e.dataset.moneyUnit='/gram';e.dataset.instrumentId='test-gold-999';e.textContent='USD 100/gram';document.querySelector('main').append(e)}""")
@@ -134,14 +151,18 @@ with sync_playwright() as p:
  # No untagged rates, indices, quantities or percentages are converted.
  lanes=[r for r in records if 'id'not in r]
  for i,r in enumerate(lanes):
-  pg.goto(BASE+r['path'],wait_until='networkidle');ready(pg);pg.wait_for_function("()=>document.documentElement.dataset.laneSelectionReady==='true'");choose(pg,'AUD');payload=source_nodes(pg)
+  print('Checking lane:',r['path'],flush=True)
+  pg.goto(BASE+r['path'],wait_until='networkidle');ready(pg)
+  try: pg.wait_for_function("()=>document.documentElement.dataset.laneSelectionReady==='true'")
+  except Exception as e: raise AssertionError({'url':pg.url,'page_errors':errors[-8:],'lane_state':pg.evaluate('document.documentElement.dataset.laneSelectionReady'),'message':pg.locator('#lp-selected-id').text_content()}) from e
+  choose(pg,'AUD');payload=source_nodes(pg)
   row=pg.locator('#lane-rows tr').first;cells=row.locator('td');unit=cells.nth(2).locator('small').first.text_content().split('·')[0].strip();source_currency=unit[:3]
   raw_price=row.evaluate("r=>{const c=r.cells[2],h=c.querySelector(':scope>[data-sy-render]');return [...(h||c).childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim()}")
   if raw_price not in ('','—','–','-') and source_currency in rates and (len(unit)==3 or unit[3:].lstrip().startswith(('/', 'per '))):
    assert 'AUD'in text(cells.nth(2)),(r['path'],unit,text(cells.nth(2)))
   assert source_nodes(pg)==payload
   if r['path'].endswith('commodity-benchmarks-all-commodity-benchmarks/'):
-   assert pg.locator('#lane-rows tr').count()==66;assert '/tonne'in text(cells.nth(2));assert pg.locator('#lp-principal').input_value()=='100';assert not pg.locator('#lp-principal-display').count();assert 'AUD'in text(pg.locator('#lp-future'))
+   assert pg.locator('#lane-rows tr').count()==66;assert '/tonne'in text(cells.nth(2));assert cells.nth(2).locator('svg.lp-table-spark').is_visible();assert pg.locator('#lp-principal').input_value()=='100';assert not pg.locator('#lp-principal-display').count();assert 'AUD'in text(pg.locator('#lp-future'))
   lane_checks.append(r['path'])
   if i%15==0:print('Single-currency lanes:',i+1,flush=True)
  chosen={}
@@ -158,6 +179,6 @@ with sync_playwright() as p:
  q=offline.new_page();q.goto(BASE+'/',wait_until='networkidle');ready(q);q.evaluate("ScalarCurrencyPreference.setCurrency('AUD')");assert q.locator('[data-sy-fx]').count()==0;assert '₹80,000'in text(q.locator('.note-pane').filter(has_text='50 / 30 / 20').first.locator('.note-q'));offline.close()
  assert not errors,errors
  ctx.close();browser.close()
-result={'passed':True,'base':BASE,'single_rendered_currency_only':True,'heading_and_embedded_amounts':True,'no_secondary_equivalents':True,'source_data_and_calculations_preserved':True,'currency_input_bridges_tested':True,'chart_presentation_converted_without_source_mutation':True,'instant_switch_without_network':True,'max_switch_ms':max(latencies),'all_lane_templates_checked':len(lane_checks),'instrument_categories_checked':len(instrument_checks),'native_calculator_pages_checked':len(calculator_checks),'foreign_tax_jurisdiction_preserved':True,'verified_local_quote_contract_and_rejections':True,'no_invented_tax_inclusive_prices':True,'missing_quotes_and_unsupported_fx_never_become_zero':True,'rate_failure_retains_source_amounts':True,'assets':proof['assets'],'source_files':proof['source_files'],'test_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'no_browser_errors':True}
+result={'passed':True,'base':BASE,'single_rendered_currency_only':True,'heading_and_embedded_amounts':True,'homepage_quote_reader_and_declared_currency_tables':True,'no_secondary_equivalents':True,'source_data_and_calculations_preserved':True,'currency_input_bridges_tested':True,'chart_presentation_converted_without_source_mutation':True,'instant_switch_without_network':True,'max_switch_ms':max(latencies),'all_lane_templates_checked':len(lane_checks),'instrument_categories_checked':len(instrument_checks),'native_calculator_pages_checked':len(calculator_checks),'foreign_tax_jurisdiction_preserved':True,'verified_local_quote_contract_and_rejections':True,'no_invented_tax_inclusive_prices':True,'missing_quotes_and_unsupported_fx_never_become_zero':True,'rate_failure_retains_source_amounts':True,'assets':proof['assets'],'source_files':proof['source_files'],'test_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'no_browser_errors':True}
 path=Path('/var/tmp/single-currency-debug-validation.json') if DEBUG else O/('currency-single-display-live-validation.json' if BASE.startswith('https://') else 'currency-single-display-browser-validation.json')
 path.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
