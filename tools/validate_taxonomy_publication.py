@@ -4,6 +4,7 @@ import json,hashlib,subprocess,sys,re
 root=Path.cwd();out=root/'.deployment'
 def read(name):return json.loads((out/name).read_text())
 subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],check=True)
+subprocess.run([sys.executable,'tools/test_lane_learning.py'],check=True)
 a=read('meaningful-taxonomy-test-validation.json');m=read('market-navigation-validation.json');b=read('market-navigation-browser-validation.json');l=read('lane-folio-browser-validation.json')
 assert a['passed'] and a['instruments']==30456 and a['categories']==18 and a['observations_preserved']==8904983
 assert b['passed'] and b['categories']==18 and b['lanes_navigated']==a['lanes'] and b['gap_free_taxonomy_grid'] and b['stable_grid_and_adjacent_lane_flyout'] and b['hover_and_touch_open']

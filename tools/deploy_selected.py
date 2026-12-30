@@ -36,6 +36,12 @@ def normalized_homepage(body):
  text=re.sub(r'<script data-cfasync="false" src="/cdn-cgi/scripts/[a-fA-F0-9]+/cloudflare-static/email-decode.min.js"></script>','',text)
  return text
 
+def worked_note_fragment(body):
+ text=body.decode('utf-8')if isinstance(body,bytes)else body
+ note=re.search(r'<aside\b[^>]*data-financial-lesson="worked-example"[^>]*>.*?</aside>',text,re.S)
+ assert note,'Worked numerical lesson missing'
+ return note[0]
+
 def verify(base,records,production=False):
  base=base.rstrip('/');lane_records=[r for r in records if 'id' not in r];chosen={}
  for r in records:
@@ -43,6 +49,18 @@ def verify(base,records,production=False):
  tests=[(r['path'],'lane',r) for r in lane_records]+[(r['path'],'instrument',r) for r in chosen.values()]
  direct=json.loads((OUT/'commodity-direct-validation.json').read_text());assert direct['passed'] and direct['rows']==66 and direct['exact_existing_lane_copy']
  tests.append((direct['entry_path'],'lane',{}))
+ # Check every new numerical note, not just one instrument per lane. This
+ # exact-content check runs on staging before production, then on production.
+ education=json.loads((OUT/'financial-sticky-lessons-validation.json').read_text())
+ detail_paths={r['path']:OUT/'release'/r['file']for r in records if 'id'in r}
+ note_paths={item['path']for item in education['pages']}|{direct['entry_path']}
+ assert len(note_paths)==176
+ for path in sorted(note_paths):
+  local=detail_paths.get(path)or OUT/'main'/path.strip('/')/'index.html'
+  tests.append((path,'worked-note',{'expected_note':worked_note_fragment(local.read_bytes())}))
+ readability=json.loads((OUT/'hero-readability-validation.json').read_text())
+ for url in readability['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+
  taxonomy=json.loads((OUT/'meaningful-taxonomy-validation.json').read_text())
  tests += [(path,'taxonomy',{}) for path in taxonomy['category_pages']+['/market/','/market/methodology/']]
  tests += [(old,'redirect',{'target':new}) for canonical,new in taxonomy['redirects'].items() for old in [canonical,canonical.rstrip('/'),canonical+'index.html']]
@@ -88,7 +106,7 @@ def verify(base,records,production=False):
   except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
   if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
   assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
-  if kind in {'instrument','theme','lane','home'}:
+  if kind in {'instrument','theme','lane','home','worked-note'}:
    assert body.count(b'data-market-trigger="true"')==1 and b'data-market-placeholder=' not in body,(path,'Market navigator trigger missing')
    for asset in json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:assert asset.encode() in body,(path,'Market navigator asset missing')
    assert body.count(b'data-hero-folio="folio-2026"')==1,(path,'New hero/sticky-note theme missing or duplicated')
@@ -124,6 +142,9 @@ def verify(base,records,production=False):
     assert body.count(b'data-service-art=')==r['sections']+1,(path,'Bespoke service section artwork missing')
 
    assert b'data-market-trigger="true"' in body and b'href="/instruments/"' not in body,(path,'Market tab/destination mismatch')
+  elif kind=='worked-note':
+   assert worked_note_fragment(body)==r['expected_note'],(path,'numerical lesson content differs from tested build')
+   assert readability['assets'][0].encode()in body,(path,'site-wide readability CSS missing')
   elif kind=='currency-context':
    value=json.loads(body);assert value['available'] and value['base']=='USD' and value['rates']['USD']==1 and len(value['rates'])>=30,(path,'reference rates unavailable')
    assert 'no-store' in headers.get('Cache-Control','') and 'ip' not in value,(path,'country context must not be cached or expose IP')
@@ -157,7 +178,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.

@@ -37,18 +37,38 @@ def main():
  source=(ROOT/'tools/design-assets/lane-folio/learning.js').read_text()
  script="global.window={};\n"+source+"\nconst cases="+json.dumps(cases)+";let n=0;for(const c of cases){let a,error;try{a=window.ScalarLaneLearning.solve(c.model,...c.values).value;}catch(e){error=e;}if(c.invalid){if(!error)throw Error('Invalid case accepted: '+JSON.stringify(c));}else if(error||Math.abs(a-c.expected)>Math.max(1e-7,Math.abs(c.expected)*1e-9)){throw Error(JSON.stringify({c,a,error:String(error)}));}n++;}console.log(n+' independent model/default/boundary checks passed.');"
  result=subprocess.run(['node','-e',script],check=True,capture_output=True,text=True);print(result.stdout.strip())
- heroes=set();notes=set();lane_count=0
+ heroes=set();notes=set();lane_count=0;worked_notes=0
+ education=(ROOT/'.deployment/financial-sticky-lessons-validation.json').exists()
+ if education:
+  from financial_sticky_lessons import choose,render,validate_arithmetic
+  from meaningful_taxonomy_patch import load
+  assert validate_arithmetic()
+  catalogue=load();contexts={lane['path']:(category,lane)for category in catalogue['categories']for lane in category['lanes']}
+
  for r in records:
   if 'id' in r:continue
   text=(ROOT/'.deployment/main'/r['path'].strip('/')/'index.html').read_text();c=r['category'];lane_count+=1
   if meaningful:
    payload=json.loads(re.search(r'id="lp-learning-payload">(.*?)</script>',text,re.S)[1]);assert payload['model']=='cost' and payload['category']==c and len(payload['lenses'])==3 and payload['inputs']==[[1,10000,1,100],[1,500,1,50],[0,500,1,5]]
    assert 'CU is an illustrative currency unit' in text and '@@READ@@' not in text and '@@LAB@@' not in text
-   heroes.add(re.search(r'<section class="lp-hero\b.*?</section>',text,re.S)[0]);notes.add(re.search(r'<aside class="lp-growth-note.*?</aside>',text,re.S)[0]);continue
+   hero=re.search(r'<section class="lp-hero\b.*?</section>',text,re.S)[0];note=re.search(r'<aside class="lp-growth-note.*?</aside>',text,re.S)[0]
+   heroes.add(hero);notes.add(note)
+   if education:
+    category,lane=contexts[r['path']]
+    example=choose(category['id'],lane['name'],commodity=category['asset_family']=='commodities')
+    assert note==render(example,instrument=False,unverified=lane['unverified']),(r['path'],'Missing or wrong worked numerical lesson')
+    assert note.count('class="note-row"')==4 and 'data-financial-lesson="worked-example"'in note
+    assert any(symbol in example['formula']for symbol in ['×','÷','−','=']) and all(re.search(r'\d',value)for _,value in example['rows'])
+    assert example['caution'].startswith('Hypothetical')
+    worked_notes+=1
+   continue
   l=LESSONS[c]
   payload=json.loads(re.search(r'id="lp-learning-payload">(.*?)</script>',text,re.S)[1]);assert payload['model']==l['model'] and payload['lenses']==l['lenses']
   assert l['foot'].split('.')[0] in text and '@@READ@@' not in text and '@@LAB@@' not in text
- if meaningful:assert len(heroes)==len(notes)==lane_count
- report={'passed':True,'lanes':lane_count,'unique_hero_messages':len(heroes) if meaningful else 69,'unique_note_messages':len(notes) if meaningful else 69,'category_lessons':len({r['category'] for r in records if 'id'not in r}) if meaningful else 18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
+ if meaningful:
+  assert len(heroes)==lane_count
+  if education:assert worked_notes==lane_count==92
+  else:assert len(notes)==lane_count
+ report={'worked_numerical_notes_verified':worked_notes,'passed':True,'lanes':lane_count,'unique_hero_messages':len(heroes) if meaningful else 69,'unique_note_messages':len(notes) if meaningful else 69,'category_lessons':len({r['category'] for r in records if 'id'not in r}) if meaningful else 18,'arithmetic_checks':len(cases),'hypothetical_models_separate_from_source_data':True}
  (ROOT/'.deployment/lane-editorial-validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 if __name__=='__main__':main()
