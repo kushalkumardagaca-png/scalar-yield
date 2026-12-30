@@ -55,6 +55,14 @@ with sync_playwright() as p:
  assert pg.locator('main').text_content()==original
  # Generated conversion pseudo-elements are gone: there is only one amount.
  assert pane.locator('[data-sy-fx]').first.evaluate("n=>['none','normal','\"\"'].includes(getComputedStyle(n,'::after').content)")
+ # The simplified presenter correctly excludes inactive cards from accessibility.
+ # Bring this example into view using its supported keyboard navigation before
+ # asserting the selected-currency screen-reader output.
+ if pane.get_attribute('aria-hidden')=='true':
+  pg.locator('.home-hero .note').focus()
+  for _ in range(pg.locator('.note-pane').count()):
+   if pane.get_attribute('data-note-active')=='true':break
+   pg.keyboard.press('ArrowRight')
  assert '₹'not in pane.aria_snapshot() and 'AUD'in pane.aria_snapshot()
  choose(pg,'JPY');assert 'JPY\xa0150,000'in text(pane.locator('.note-q'))
  choose(pg,'AUD');assert 'AUD\xa01,500'in text(pane.locator('.note-q'))

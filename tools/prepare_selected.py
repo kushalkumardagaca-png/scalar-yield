@@ -107,6 +107,8 @@ def prepare():
  atlas_design=apply_atlas_design(main,ROOT)
  from commodity_direct_patch import apply_commodity_direct
  apply_commodity_direct(main,ROOT)
+ from hero_readability_patch import apply_hero_readability
+ apply_hero_readability(main,release,records)
  from currency_preference_patch import apply_currency_preference,edge_source
  apply_currency_preference(main,release,records,ROOT)
  # Taxonomy updates the shared search catalogue: preserve cache-safe dependency verification.

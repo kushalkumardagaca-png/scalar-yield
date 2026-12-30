@@ -56,7 +56,21 @@ if (root/'.deployment'/'home-hero-simplification-browser-validation.json').exist
  assert hero['browser_passed'] and hero['exact_twelve_examples_preserved'] and hero['only_hero_and_two_homepage_asset_dependencies_changed']
  assert hero['viewports']==[320,393,768,1024,1440] and hero['no_overlapping_notes'] and hero['nojs_first_note']
  for rel,digest in hero['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested homepage hero',rel)
- assert hashlib.sha256((root/'.deployment'/'main/index.html').read_bytes()).hexdigest()==hero['after_sha256']
+ if not (out/'hero-readability-browser-validation.json').exists():assert hashlib.sha256((out/'main/index.html').read_bytes()).hexdigest()==hero['after_sha256']
+# Site-wide extension: exact asset-only scope and all noninstrument pages plus
+# the longest-title example from each instrument family must pass browser checks.
+if (out/'hero-readability-validation.json').exists():
+ hr=read('hero-readability-validation.json');hb=read('hero-readability-browser-validation.json')
+ assert hr['passed'] and hr['pages']==cu['total_pages'] and hr['instrument_pages']==30456
+ assert hr['all_html_except_hero_dependencies_byte_identical'] and hb['passed'] and not hb['smoke_only']
+ assert hb['noninstrument_pages']==hr['pages']-30456 and hb['instrument_category_samples']==18
+ assert hb['no_overflow_or_overlapping_notes'] and hb['requested_clutter_hidden'] and hb['large_readable_typography'] and hb['nojs_print_reduced_motion_keyboard']
+ assert hb['assets']==hr['assets'] and hb['source_files']==hr['source_files']
+ for rel,digest in hr['source_files'].items():assert hashlib.sha256((root/'tools'/rel).read_bytes()).hexdigest()==digest,('Untested site-wide hero',rel)
+ routes={r['path']:r for r in read('release/route-manifest.json')['records'] if 'id'in r}
+ for item in hr['records']:
+  p=out/'release'/routes[item['path']]['file']if item['kind']=='instrument'else out/'main'/item['path'].lstrip('/')/'index.html'if item['path'].endswith('/')else out/'main'/item['path'].lstrip('/')
+  assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],('Untested final hero page',item['path'])
 subprocess.run(['node','tools/test_currency_edge.mjs'],check=True)
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
