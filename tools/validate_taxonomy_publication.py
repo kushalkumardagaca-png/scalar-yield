@@ -119,6 +119,7 @@ if (out/'hero-readability-validation.json').exists():
   assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],('Untested final hero page',item['path'])
 subprocess.run(['node','tools/test_currency_edge.mjs'],check=True)
 subprocess.run([sys.executable,'tools/sitemap_publication.py'],check=True)
+subprocess.run([sys.executable,'tools/retired_routes.py'],check=True)
 changes=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines();assert changes and all(x[3:].startswith('tools/') for x in changes),changes
 assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='main'
 print('PASS: meaningful taxonomy, exact financial data/history/calculators, redirects, Worker capacity, lane interactions and Market browser checks.')

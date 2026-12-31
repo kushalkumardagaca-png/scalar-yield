@@ -48,11 +48,13 @@ def plan(out):
   assert CANON.search(text) and 'href="'+BASE+path+'"'in CANON.search(text)[0],(path,'noncanonical sitemap entry')
  sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+escape(BASE+p)+'</loc></url>\n'for p in paths)+'</urlset>\n'
  updates[main/'sitemap.xml']=sitemap
- report={'passed':True,'sitemap_urls':len(paths),'current_lane_urls':len(lanes),'market_urls':len(markets)-1,'other_urls':len(kept),'metadata_pages':len(proof),'no_instruments_added':True,'old_lane_urls_absent':True,'obsolete_routes_remain_redirects':True,'all_bodies_scripts_values_unchanged':True,'commodity_alias':alias,'commodity_canonical':target,'pages':proof,'sitemap_sha256':digest(sitemap),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+ report={'passed':True,'sitemap_urls':len(paths),'current_lane_urls':len(lanes),'market_urls':len(markets)-1,'other_urls':len(kept),'metadata_pages':len(proof),'no_instruments_added':True,'old_lane_urls_absent':True,'obsolete_routes_return_gone':True,'all_bodies_scripts_values_unchanged':True,'commodity_alias':alias,'commodity_canonical':target,'pages':proof,'sitemap_sha256':digest(sitemap),'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
  return updates,report
 def apply(out):
  updates,report=plan(out)
  for p,s in updates.items():p.write_text(s)
+ from retired_routes import apply as apply_retired_routes
+ report['retired_routes']=apply_retired_routes(out)
  (out/'sitemap-publication-validation.json').write_text(json.dumps(report,indent=2)+'\n')
  return report
 if __name__=='__main__':

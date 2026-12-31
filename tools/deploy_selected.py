@@ -119,6 +119,10 @@ def verify(base,records,production=False):
   try:
    with urllib.request.urlopen(req,timeout=45) as response:code=response.status;body=response.read();headers=response.headers;final=response.url
   except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
+  if kind=='redirect':
+   assert code==410 and not headers.get('Location'),(path,'retired URL must be Gone without redirect',code,final)
+   assert 'noindex'in headers.get('X-Robots-Tag',''),(path,'retired URL needs noindex')
+   return
   if kind=='excluded':assert code==404,(path,'excluded path is not 404',code);return
   assert code==200,(path,code,body[:160].decode('utf-8',errors='replace'))
   if kind in {'instrument','theme','lane','home','worked-note'}:
@@ -180,7 +184,6 @@ def verify(base,records,production=False):
    assert b'id="lane-rows"' in body and b'data-id=' in body and b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'missing populated lane table')
   elif kind=='taxonomy':
    local=(OUT/'main'/path.strip('/')/'index.html').read_text();actual=body.decode();assert re.search(r'<main\b.*?</main>',local,re.S)[0]==re.search(r'<main\b.*?</main>',actual,re.S)[0],(path,'taxonomy content mismatch')
-  elif kind=='redirect':assert urllib.parse.urlsplit(final).path==r['target'],(path,'old batch redirect failed',final)
   elif kind=='hub':assert b'30,456' in body and b'/lanes/' in body,(path,'hub not connected')
   elif kind=='css':assert b'@font-face' in body
   elif kind=='js':assert b'lane-rows' in body
@@ -201,7 +204,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'sitemap_urls_verified':seo['sitemap_urls'],'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_excludes_all_instruments_and_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'sitemap_urls_verified':seo['sitemap_urls'],'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_excludes_all_instruments_and_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_retired_urls_gone_checked':len(taxonomy['redirects'])==262,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
