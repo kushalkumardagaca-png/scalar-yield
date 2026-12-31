@@ -131,6 +131,8 @@ def verify(base,records,production=False):
    if kind=='hashed':item={'sha256':hashlib.sha256((OUT/'main'/path.lstrip('/')).read_bytes()).hexdigest()}
   updated.append((path,kind,item))
  tests=updated
+ identity=json.loads((OUT/'publisher-identity-expansion-validation.json').read_text())
+ tests.extend((p,'publisher-identity',{})for p in identity['paths'])
  def one(test):
   path,kind,r=test;req=urllib.request.Request(base+path,headers={'User-Agent':'ScalarYieldDeploymentVerification/1.0'})
   class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -167,6 +169,12 @@ def verify(base,records,production=False):
    if production:assert 'noindex'not in headers.get('X-Robots-Tag','').lower(),(path,'production header blocks indexing')
    assert urllib.parse.urlsplit(final).path==path,(path,'sitemap page redirects')
    assert len(CANON.findall(text))==1 and 'href="https://scalaryield.com'+path+'"'in CANON.search(text)[0],(path,'canonical mismatch')
+  if kind=='publisher-identity':
+   text=body.decode();assert 'kushal kumar daga, a chartered accountant'not in text.lower()and'written and published by a chartered accountant'not in text.lower()and'why a chartered accountant writes'not in text.lower(),(path,'False publisher qualification')
+   if path in('/','/contact/'):
+    marker=re.search(r'<p data-publisher-identity="[^"]+">.*?</p>',text,re.S);assert marker,(path,'Publisher identity missing')
+    assert all(term in marker[0]for term in ['Kushal Kumar Daga','Kushal Daga','Kushal K. Daga','CA aspirant']),(path,'Identity wording missing')
+    assert 'href="/author/" rel="author"'in marker[0],(path,'Person link missing')
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
@@ -230,7 +238,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'sitemap_urls_verified':upgrade['sitemap_urls'],'publication_manifest_sha256':upgrade['publication_manifest_sha256'],'named_instrument_routes_verified':30456,'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_includes_all_current_instruments_excludes_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_retired_urls_gone_checked':len(taxonomy['redirects'])==262,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'publisher_identity_pages_verified':identity['paths'],'publisher_identity_source_sha256':identity['source_sha256'],'sitemap_urls_verified':upgrade['sitemap_urls'],'publication_manifest_sha256':upgrade['publication_manifest_sha256'],'named_instrument_routes_verified':30456,'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_includes_all_current_instruments_excludes_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_retired_urls_gone_checked':len(taxonomy['redirects'])==262,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
@@ -252,7 +260,10 @@ def main():
  from sitemap_publication import apply as apply_sitemap_publication
  STATE['sitemap_publication']=apply_sitemap_publication(OUT);record('CURRENT_ONLY_SITEMAP_PREPARED')
  from site_discovery_upgrade import apply as apply_discovery_upgrade
- upgrade=apply_discovery_upgrade(OUT);STATE['discovery_upgrade']={k:upgrade[k]for k in ['instrument_pages','main_pages','sitemap_urls','publication_manifest_sha256','sitemap_index_sha256']}
+ upgrade=apply_discovery_upgrade(OUT)
+ from publisher_identity_expansion import apply as apply_publisher_identity
+ identity=apply_publisher_identity(OUT);STATE['publisher_identity_expansion']={k:identity[k]for k in ['paths','source_sha256','all_non_identity_markup_and_financial_values_preserved','ca_aspirant_not_qualified']}
+ upgrade=json.loads((OUT/'site-discovery-upgrade-validation.json').read_text());STATE['discovery_upgrade']={k:upgrade[k]for k in ['instrument_pages','main_pages','sitemap_urls','publication_manifest_sha256','sitemap_index_sha256']}
  subprocess.run([sys.executable,'tools/test_site_discovery_upgrade.py','--out',str(OUT)],cwd=ROOT,check=True);record('FULL_DISCOVERY_AND_READABLE_ROUTES_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'

@@ -83,6 +83,20 @@ assert b['test_sha256']==hashlib.sha256(Path('tools/test_commodity_measurements_
 print('PASS: all readable routes, expanded discovery, 66 commodity browser tests and 264 chart/currency checks.')
 DISCOVERY_GATE
 fi
+# Additional authorized publisher identity text has an independent narrow scope.
+if [[ -f tools/publisher_identity_expansion.py ]]; then
+  python3 tools/publisher_identity_expansion.py --out "${SY_UPGRADE_OUT:-/var/tmp/sy-discovery-stage}" --check
+  python3 - <<'IDENTITY_GATE'
+from pathlib import Path
+import hashlib,json,os
+out=Path(os.environ.get('SY_UPGRADE_OUT','/var/tmp/sy-discovery-stage'))
+b=json.loads((out/'publisher-identity-expansion-browser-validation.json').read_text())
+assert b['passed']and b['viewport_checks']==25 and b['no_overflow']and b['no_browser_errors']
+assert b['source_sha256']==hashlib.sha256(Path('tools/publisher_identity_expansion.py').read_bytes()).hexdigest()
+assert b['test_sha256']==hashlib.sha256(Path('tools/test_publisher_identity_browser.py').read_bytes()).hexdigest()
+print('PASS: identity extension source and25 responsive browser checks.')
+IDENTITY_GATE
+fi
 git add -- tools
 # Separately authorised Bing API automation; exact workflow is locally tested.
 if [[ -f .github/workflows/bing-url-submission.yml ]]; then git add -- .github/workflows/bing-url-submission.yml; fi
