@@ -68,6 +68,8 @@ print('Publication gate passed: existing 30,456 instruments, 69 lanes, all sourc
 PY
 fi
 git add -- tools
+# Separately authorised Bing API automation; exact workflow is locally tested.
+if [[ -f .github/workflows/bing-url-submission.yml ]]; then git add -- .github/workflows/bing-url-submission.yml; fi
 # About narrative and homepage redesign are the separately authorised source edits.
 if ! git diff --quiet -- public/about/index.html; then git add -- public/about/index.html; fi
 if ! git diff --quiet -- public/index.html; then git add -- public/index.html; fi

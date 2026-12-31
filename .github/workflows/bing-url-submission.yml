@@ -1,0 +1,46 @@
+name: Automatic Bing URL submission
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/bing-url-submission.yml
+      - tools/bing_url_submission.py
+  workflow_run:
+    workflows: [Deploy populated instrument pages]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scalar-yield-bing-url-submission
+  cancel-in-progress: false
+jobs:
+  submit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test Bing submission safety without using credentials
+        run: python tools/test_bing_url_submission.py
+      - name: Submit eligible new or changed live URLs to Bing
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: python tools/bing_url_submission.py
+      - name: Preserve non-secret submission report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bing-url-submission-result
+          path: bing-submission-report.json
+          if-no-files-found: ignore
+          retention-days: 30
