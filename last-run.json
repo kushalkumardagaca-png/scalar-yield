@@ -1,15 +1,16 @@
 {
   "accepted_does_not_guarantee_indexing": true,
-  "automation_commit": "24b4800bdadfb0c762cda051abb892673f186064",
+  "automation_commit": "e86a31b59e71b9a6cdbb0ba418d1893953e5a105",
   "available_quota_at_start": 0,
+  "current_named_instruments_included": false,
   "eligible_urls": 339,
-  "instruments_excluded": true,
+  "legacy_instrument_urls_excluded": true,
   "pages_dev_excluded": true,
   "pending_urls": 239,
   "production_commit": "24b4800bdadfb0c762cda051abb892673f186064",
   "status": "PENDING_QUOTA",
   "submission_api": "Bing URL Submission API",
   "submitted_this_run": 0,
-  "trigger": "workflow_run",
-  "workflow_run": "52964818610"
+  "trigger": "push",
+  "workflow_run": "52981195062"
 }
