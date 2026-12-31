@@ -134,7 +134,10 @@ def verify(base,records,production=False):
    assert body.count(b'data-currency-preference=')==2 and all(url.encode() in body for url in currency['assets']),(path,'native footer currency dependencies missing')
   if kind=='indexable':
    from sitemap_publication import META,CANON
-   text=body.decode();assert 'noindex'not in (''.join(META.findall(text))+' '+headers.get('X-Robots-Tag','')).lower(),(path,'sitemap page blocks indexing')
+   text=body.decode();assert 'noindex'not in ''.join(META.findall(text)).lower(),(path,'sitemap HTML blocks indexing')
+   # Pages deliberately adds noindex to all preview hosts. Only production
+   # must be free of that platform header; never weaken preview protection.
+   if production:assert 'noindex'not in headers.get('X-Robots-Tag','').lower(),(path,'production header blocks indexing')
    assert urllib.parse.urlsplit(final).path==path,(path,'sitemap page redirects')
    assert len(CANON.findall(text))==1 and 'href="https://scalaryield.com'+path+'"'in CANON.search(text)[0],(path,'canonical mismatch')
   if kind=='instrument':
