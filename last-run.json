@@ -1,0 +1,15 @@
+{
+  "accepted_does_not_guarantee_indexing": true,
+  "automation_commit": "24b4800bdadfb0c762cda051abb892673f186064",
+  "available_quota_at_start": 100,
+  "eligible_urls": 339,
+  "instruments_excluded": true,
+  "pages_dev_excluded": true,
+  "pending_urls": 239,
+  "production_commit": "003d06185c400bb7e4f4e767db2916b9028697d2",
+  "status": "PARTIAL",
+  "submission_api": "Bing URL Submission API",
+  "submitted_this_run": 100,
+  "trigger": "push",
+  "workflow_run": "52962719746"
+}
