@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 import concurrent.futures,hashlib,json,os,re,subprocess,sys,urllib.error,urllib.parse,urllib.request,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1];BASE='https://scalaryield.com';SITE=BASE+'/';API='https://ssl.bing.com/webmaster/api.svc/json/';REF='refs/heads/bing-url-submission-state';REMOTE='refs/remotes/origin/bing-url-submission-state'
 class SafeError(Exception):pass
+_ACTIVE_VERIFICATION={};_USE_MANIFEST=False
 
 def git(*args,input=None):
  try:return subprocess.check_output(['git',*args],cwd=ROOT,input=input,stderr=subprocess.PIPE)
@@ -14,7 +15,7 @@ def git(*args,input=None):
 
 def eligible(url):
  u=urllib.parse.urlsplit(url)
- return u.scheme=='https'and u.netloc=='scalaryield.com'and not u.query and not u.fragment and not u.path.startswith('/instruments')
+ return u.scheme=='https'and u.netloc=='scalaryield.com'and not u.query and not u.fragment and not(u.path=='/instruments'or u.path.startswith('/instruments/'))
 
 class Head(HTMLParser):
  def __init__(self):super().__init__();self.canon=[];self.robots=[]
@@ -42,15 +43,38 @@ def fingerprint(url,headers,body):
  return hashlib.sha256(text.encode()).hexdigest()
 
 def live_inventory():
- _,body=fetch(BASE+'/sitemap.xml');urls=[n.text for n in ET.fromstring(body).findall('.//{*}loc')]
+ global _USE_MANIFEST
+ def sitemap(url,depth=0):
+  if depth>2 or not eligible(url):raise SafeError('Unsafe sitemap nesting')
+  _,body=fetch(url);root=ET.fromstring(body)
+  if root.tag.endswith('sitemapindex'):
+   parts=[n.text for n in root.findall('.//{*}loc')]
+   if len(parts)>100:raise SafeError('Too many sitemap parts')
+   return [u for part in parts for u in sitemap(part,depth+1)]
+  return [n.text for n in root.findall('.//{*}loc')]
+ urls=sitemap(BASE+'/sitemap.xml')
  if not urls or len(urls)!=len(set(urls))or not all(eligible(u)for u in urls):raise SafeError('Unsafe sitemap inventory; no submission')
+ expected=_ACTIVE_VERIFICATION.get('publication_manifest_sha256')
+ if expected:
+  _,raw=fetch(BASE+'/.well-known/url-publication.json')
+  if hashlib.sha256(raw).hexdigest()!=expected:raise SafeError('Publication manifest does not match verified production')
+  data=json.loads(raw);pages=data.get('pages',{})
+  if data.get('host')!='scalaryield.com'or data.get('version')!=1 or set(pages)!=set(urls)or not all(isinstance(v,str)and re.fullmatch('[0-9a-f]{64}',v)for v in pages.values()):raise SafeError('Invalid verified publication manifest')
+  _USE_MANIFEST=True;return pages
+ _USE_MANIFEST=False
  def one(url):
   headers,body=fetch(url);return url,fingerprint(url,headers,body)
  with concurrent.futures.ThreadPoolExecutor(max_workers=6)as pool:return dict(pool.map(one,sorted(urls)))
 
+def validate_live_batch(urls):
+ def check(url):
+  headers,body=fetch(url);fingerprint(url,headers,body)
+ with concurrent.futures.ThreadPoolExecutor(max_workers=6)as pool:list(pool.map(check,urls))
+
 def pending(current,accepted):
  if not all(eligible(u)for u in current)or not all(eligible(u)for u in accepted):raise SafeError('Unsafe submission state')
- return sorted(u for u,digest in current.items()if accepted.get(u)!=digest)
+ priority={u:i for i,u in enumerate([SITE,BASE+'/gold/',BASE+'/silver/',BASE+'/apple-inc/',BASE+'/about/',BASE+'/author/',BASE+'/calculators/',BASE+'/money-atlas/'])}
+ return sorted((u for u,digest in current.items()if accepted.get(u)!=digest),key=lambda u:(priority.get(u,100),u))
 
 def load_state():
  refs=git('ls-remote','--heads','origin',REF).decode().strip()
@@ -101,18 +125,21 @@ def submit(key,urls):
  if result is not None:raise SafeError('Bing did not confirm batch acceptance')
 
 def verified_production():
+ global _ACTIVE_VERIFICATION
  git('fetch','--quiet','origin','+refs/heads/selected-deployment-status:refs/remotes/origin/selected-deployment-status')
  report=json.loads(git('show','refs/remotes/origin/selected-deployment-status:deployment-status/latest.json'))
  if report.get('status')!='SUCCESS'or not report.get('production_verified'):raise SafeError('Latest production release is not verified; submission deferred')
- return report['commit']
+ _ACTIVE_VERIFICATION=report.get('production_verification',{});return report['commit']
 
 def run(key):
  production=verified_production();current=live_inventory();state,parent=load_state();accepted={u:h for u,h in state['accepted'].items()if u in current};todo=pending(current,accepted);remaining=quota(key)if todo else None
  if verified_production()!=production:raise SafeError('Production changed during checks; submission deferred to next run')
  selected=todo[:remaining]if remaining is not None else[]
- report={'status':'NO_CHANGES'if not todo else'PENDING_QUOTA','production_commit':production,'eligible_urls':len(current),'submitted_this_run':0,'pending_urls':len(todo),'available_quota_at_start':remaining,'submission_api':'Bing URL Submission API','instruments_excluded':True,'pages_dev_excluded':True,'accepted_does_not_guarantee_indexing':True,'trigger':os.environ.get('GITHUB_EVENT_NAME','manual'),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'automation_commit':os.environ.get('GITHUB_SHA')}
+ report={'status':'NO_CHANGES'if not todo else'PENDING_QUOTA','production_commit':production,'eligible_urls':len(current),'submitted_this_run':0,'pending_urls':len(todo),'available_quota_at_start':remaining,'submission_api':'Bing URL Submission API','current_named_instruments_included':_USE_MANIFEST,'legacy_instrument_urls_excluded':True,'pages_dev_excluded':True,'accepted_does_not_guarantee_indexing':True,'trigger':os.environ.get('GITHUB_EVENT_NAME','manual'),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'automation_commit':os.environ.get('GITHUB_SHA')}
  for offset in range(0,len(selected),500):
-  batch=selected[offset:offset+500];submit(key,batch)
+  batch=selected[offset:offset+500]
+  if _USE_MANIFEST:validate_live_batch(batch)
+  submit(key,batch)
   accepted.update({u:current[u]for u in batch});report['submitted_this_run']+=len(batch);report['pending_urls']=len(todo)-report['submitted_this_run'];report['status']='PARTIAL'if report['pending_urls']else'ACCEPTED'
   # Save each accepted batch before attempting another: quota/network failures
   # cannot discard the successful batches from this run.

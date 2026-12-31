@@ -67,6 +67,22 @@ for line in changed:
 print('Publication gate passed: existing 30,456 instruments, 69 lanes, all source fields/history retained, browser checks passed.')
 PY
 fi
+# Expanded discovery has an independent final-overlay proof. Do not weaken the
+# original exhaustive financial-data/calculator gates above.
+if [[ -f tools/site_discovery_upgrade.py ]]; then
+  python3 - <<'DISCOVERY_GATE'
+from pathlib import Path
+import hashlib,json,os
+out=Path(os.environ.get('SY_UPGRADE_OUT','/var/tmp/sy-discovery-stage'))
+r=json.loads((out/'site-discovery-upgrade-test-validation.json').read_text());b=json.loads((out/'site-discovery-upgrade-browser-validation.json').read_text())
+assert r['passed']and r['canonical_pages']==30795 and r['all_router_routes_tested']
+assert b['passed']and b['commodities']==66 and b['currency_chart_cases']==264 and b['zero_quantity_and_inverse_inputs']and b['original_restoration']
+assert r['source_files']==b['source_files']
+for path,digest in r['source_files'].items():assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==digest,('Untested discovery source',path)
+assert b['test_sha256']==hashlib.sha256(Path('tools/test_commodity_measurements_browser.py').read_bytes()).hexdigest()
+print('PASS: all readable routes, expanded discovery, 66 commodity browser tests and 264 chart/currency checks.')
+DISCOVERY_GATE
+fi
 git add -- tools
 # Separately authorised Bing API automation; exact workflow is locally tested.
 if [[ -f .github/workflows/bing-url-submission.yml ]]; then git add -- .github/workflows/bing-url-submission.yml; fi

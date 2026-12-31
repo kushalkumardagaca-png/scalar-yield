@@ -43,6 +43,7 @@ def worked_note_fragment(body):
  return note[0]
 
 def verify(base,records,production=False):
+ upgrade=json.loads((OUT/'site-discovery-upgrade-validation.json').read_text());rewrites=upgrade['asset_rewrites'];named={r['original_path']:r['canonical']for r in upgrade['routes'].values()}
  base=base.rstrip('/');lane_records=[r for r in records if 'id' not in r];chosen={}
  for r in records:
   if 'id' in r:chosen.setdefault(r['lane'],r)
@@ -78,6 +79,7 @@ def verify(base,records,production=False):
  for url in taxonomy['assets']+folio['assets']+json.loads((OUT/'instrument-folio-validation.json').read_text())['assets']+json.loads((OUT/'hero-folio-validation.json').read_text())['assets']+json.loads((OUT/'market-navigation-validation.json').read_text())['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  # Native currency preference: cache-safe assets and a private edge context.
  currency=json.loads((OUT/'currency-preference-validation.json').read_text());assert currency['passed'] and currency['instrument_pages']==30456 and currency['all_original_bodies_scripts_tables_and_calculations_byte_identical']
+ currency['assets']=[rewrites.get(u,u)for u in currency['assets']]
  for url in currency['assets']:tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  tests.append(('/api/display-currency','currency-context',{}))
  # User-authorized country refresh: verify immutable dependencies before production.
@@ -103,22 +105,43 @@ def verify(base,records,production=False):
  name_css=json.loads((OUT/'validation.json').read_text())['site_chrome']['navigation_stylesheet'];tests.append((name_css,'hashed',{'sha256':hashlib.sha256((OUT/'main'/name_css.lstrip('/')).read_bytes()).hexdigest()}))
  ticker=json.loads((OUT/'commodity-ticker-validation.json').read_text())
  for key in ['shared_css','shared_js','shared_data']:
-  url=ticker[key];tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
+  ticker[key]=rewrites.get(ticker[key],ticker[key]);url=ticker[key];tests.append((url,'hashed',{'sha256':hashlib.sha256((OUT/'main'/url.lstrip('/')).read_bytes()).hexdigest()}))
  tests += [('/instruments/','excluded',{}),('/research/selected-pages.css','css',{}),('/research/selected-pages.js','js',{}),('/research/scalar-chart.js','chartjs',{}),('/','home',{})]
  versioned=json.loads((OUT/'main/research/chart-assets-manifest.json').read_text())
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
  for path in ['/instruments','/instruments/index.html','/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
   tests.append((path,'excluded',{}))
  seo=json.loads((OUT/'sitemap-publication-validation.json').read_text())
- tests.append(('/sitemap.xml','hashed',{'sha256':seo['sitemap_sha256']}))
+ tests.append(('/sitemap.xml','hashed',{'sha256':upgrade['sitemap_index_sha256']}))
+ tests.append(('/.well-known/url-publication.json','hashed',{'sha256':upgrade['publication_manifest_sha256']}))
  import xml.etree.ElementTree as ET
- for loc in ET.parse(OUT/'main/sitemap.xml').findall('.//{*}loc'):
-  tests.append((urllib.parse.urlsplit(loc.text).path,'indexable',{}))
+ for part in upgrade['sitemap_files']:
+  tests.append((part,'hashed',{'sha256':hashlib.sha256((OUT/'main'/part.lstrip('/')).read_bytes()).hexdigest()}))
+  if part.endswith('/pages.xml'):
+   for loc in ET.parse(OUT/'main'/part.lstrip('/')).findall('.//{*}loc'):tests.append((urllib.parse.urlsplit(loc.text).path,'indexable',{}))
+ for ident in ['COMM-187690','EQUI-000025']:
+  route=upgrade['routes'][ident];tests.append((route['original_path'],'moved',{'canonical':route['canonical']}));tests.append((route['canonical'],'indexable',{}))
+ # Transform request addresses only after original data/note expectations have
+ # been loaded by physical location; source route manifests stay immutable.
+ updated=[]
+ for path,kind,item in tests:
+  if kind!='moved':path=named.get(path,path)
+  if path in rewrites:
+   path=rewrites[path]
+   if kind=='hashed':item={'sha256':hashlib.sha256((OUT/'main'/path.lstrip('/')).read_bytes()).hexdigest()}
+  updated.append((path,kind,item))
+ tests=updated
  def one(test):
   path,kind,r=test;req=urllib.request.Request(base+path,headers={'User-Agent':'ScalarYieldDeploymentVerification/1.0'})
+  class NoRedirect(urllib.request.HTTPRedirectHandler):
+   def redirect_request(self,*args,**kwargs):return None
+  opener=urllib.request.build_opener(NoRedirect).open if kind=='moved'else urllib.request.urlopen
   try:
-   with urllib.request.urlopen(req,timeout=45) as response:code=response.status;body=response.read();headers=response.headers;final=response.url
+   with opener(req,timeout=45) as response:code=response.status;body=response.read();headers=response.headers;final=response.url
   except urllib.error.HTTPError as ex:code=ex.code;body=ex.read();headers=ex.headers;final=base+path
+  if kind=='moved':
+   assert code==301 and urllib.parse.urlsplit(headers.get('Location','')).path==r['canonical'],(path,'moved instrument failed permanent migration',code,final)
+   return
   if kind=='redirect':
    assert code==410 and not headers.get('Location'),(path,'retired URL must be Gone without redirect',code,final)
    assert 'noindex'in headers.get('X-Robots-Tag',''),(path,'retired URL needs noindex')
@@ -150,7 +173,10 @@ def verify(base,records,production=False):
    assert b'data-site-chrome="header"' in body and b'data-site-chrome="footer"' in body,(path,'standard site chrome missing')
    assert b'data-instrument-folio="true"' in body and b'id="instrument-folio-config"' in body and b'ip-context-tabs' not in body and r['id'].encode() in body and b'mandatory fields' in body,(path,'missing populated detail content')
    local_config=re.search(r'<script type="application/json" id="instrument-folio-config">(.*?)</script>',local,re.S)[1];live_config=re.search(rb'<script type="application/json" id="instrument-folio-config">(.*?)</script>',body,re.S);assert live_config and json.loads(live_config[1])==json.loads(local_config),(path,'calculator category/currency configuration mismatch')
-   assert 'noindex' in headers.get('X-Robots-Tag',''),(path,'noindex missing')
+   if production:assert 'noindex'not in headers.get('X-Robots-Tag','').lower(),(path,'instrument header blocks indexing')
+   from sitemap_publication import META,CANON
+   assert 'noindex'not in ''.join(META.findall(body.decode())).lower(),(path,'instrument meta blocks indexing')
+   assert ('href="https://scalaryield.com'+path+'"').encode()in body,(path,'wrong named canonical')
    for item in versioned.values():assert ('="'+item['url']+'"').encode() in body,(path,'chart dependency not versioned')
   elif kind=='theme':
    assert b'sy-unified' in body and b'data-site-design="approved-shared"' in body,(path,'shared approved theme missing')
@@ -204,7 +230,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'sitemap_urls_verified':seo['sitemap_urls'],'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_excludes_all_instruments_and_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_retired_urls_gone_checked':len(taxonomy['redirects'])==262,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'sitemap_urls_verified':upgrade['sitemap_urls'],'publication_manifest_sha256':upgrade['publication_manifest_sha256'],'named_instrument_routes_verified':30456,'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_includes_all_current_instruments_excludes_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_retired_urls_gone_checked':len(taxonomy['redirects'])==262,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
@@ -225,6 +251,9 @@ def main():
  # Apply authorised index/canonical metadata only after immutable content checks.
  from sitemap_publication import apply as apply_sitemap_publication
  STATE['sitemap_publication']=apply_sitemap_publication(OUT);record('CURRENT_ONLY_SITEMAP_PREPARED')
+ from site_discovery_upgrade import apply as apply_discovery_upgrade
+ upgrade=apply_discovery_upgrade(OUT);STATE['discovery_upgrade']={k:upgrade[k]for k in ['instrument_pages','main_pages','sitemap_urls','publication_manifest_sha256','sitemap_index_sha256']}
+ subprocess.run([sys.executable,'tools/test_site_discovery_upgrade.py','--out',str(OUT)],cwd=ROOT,check=True);record('FULL_DISCOVERY_AND_READABLE_ROUTES_VALIDATED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous

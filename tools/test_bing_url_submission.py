@@ -47,6 +47,26 @@ class Tests(unittest.TestCase):
   with patch.object(b,'verified_production',side_effect=['one','two']),patch.object(b,'live_inventory',return_value={b.SITE:'a'}),patch.object(b,'load_state',return_value=({'version':1,'site':b.SITE,'accepted':{}},None)),patch.object(b,'quota',return_value=10),patch.object(b,'submit')as submit:
    with self.assertRaises(b.SafeError):b.run('secret')
    submit.assert_not_called()
+ def test_nested_sitemaps_verified_manifest(self):
+  import hashlib
+  pages={b.SITE:'a'*64,b.BASE+'/gold/':'b'*64};raw=json.dumps({'version':1,'host':'scalaryield.com','pages':pages}).encode()
+  contents={b.BASE+'/sitemap.xml':b'<sitemapindex><sitemap><loc>https://scalaryield.com/sitemaps/part.xml</loc></sitemap></sitemapindex>',b.BASE+'/sitemaps/part.xml':('<urlset>'+''.join('<url><loc>'+u+'</loc></url>'for u in pages)+'</urlset>').encode(),b.BASE+'/.well-known/url-publication.json':raw}
+  with patch.object(b,'_ACTIVE_VERIFICATION',{'publication_manifest_sha256':hashlib.sha256(raw).hexdigest()}),patch.object(b,'_USE_MANIFEST',False),patch.object(b,'fetch',side_effect=lambda u:({},contents[u])):
+   self.assertEqual(b.live_inventory(),pages);self.assertTrue(b._USE_MANIFEST)
+  with patch.object(b,'_ACTIVE_VERIFICATION',{'publication_manifest_sha256':'0'*64}),patch.object(b,'fetch',side_effect=lambda u:({},contents[u])):
+   with self.assertRaises(b.SafeError):b.live_inventory()
+ def test_untrusted_sitemap_part_rejected(self):
+  with patch.object(b,'fetch',return_value=({},b'<sitemapindex><sitemap><loc>https://evil.test/map.xml</loc></sitemap></sitemapindex>'))as fetch:
+   with self.assertRaises(b.SafeError):b.live_inventory()
+   self.assertEqual(fetch.call_count,1)
+ def test_named_instruments_eligible_not_legacy(self):
+  self.assertTrue(b.eligible(b.BASE+'/gold/'));self.assertTrue(b.eligible(b.BASE+'/apple-inc/'))
+  self.assertFalse(b.eligible(b.BASE+'/instruments/'));self.assertFalse(b.eligible(b.BASE+'/instruments/equi-000025/'))
+ def test_manifest_batches_checked_before_submission(self):
+  text=('<meta name="robots" content="index,follow"><link rel="canonical" href="'+b.BASE+'/gold/">').encode()
+  with patch.object(b,'fetch',return_value=({},text)):b.validate_live_batch([b.BASE+'/gold/'])
+  with patch.object(b,'fetch',return_value=({'X-Robots-Tag':'noindex'},text)):
+   with self.assertRaises(b.SafeError):b.validate_live_batch([b.BASE+'/gold/'])
  def test_workflow_wiring(self):
   w=(b.ROOT/'.github/workflows/bing-url-submission.yml').read_text()
   for required in ['workflow_run:','schedule:','workflow_dispatch:','secrets.BING_WEBMASTER_API_KEY','python tools/bing_url_submission.py','cancel-in-progress: false','contents: write']:
