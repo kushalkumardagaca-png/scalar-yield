@@ -109,6 +109,11 @@ def verify(base,records,production=False):
  tests.extend((item['url'],'hashed',item) for item in versioned.values())
  for path in ['/instruments','/instruments/index.html','/instruments/cryp-000001/','/instruments/equi-999999/','/lanes/crypto/']:
   tests.append((path,'excluded',{}))
+ seo=json.loads((OUT/'sitemap-publication-validation.json').read_text())
+ tests.append(('/sitemap.xml','hashed',{'sha256':seo['sitemap_sha256']}))
+ import xml.etree.ElementTree as ET
+ for loc in ET.parse(OUT/'main/sitemap.xml').findall('.//{*}loc'):
+  tests.append((urllib.parse.urlsplit(loc.text).path,'indexable',{}))
  def one(test):
   path,kind,r=test;req=urllib.request.Request(base+path,headers={'User-Agent':'ScalarYieldDeploymentVerification/1.0'})
   try:
@@ -127,6 +132,11 @@ def verify(base,records,production=False):
   assert urllib.parse.urlsplit(final).hostname==urllib.parse.urlsplit(base).hostname,(path,'unexpected cross-host redirect')
   if kind in {'instrument','theme','lane','home','taxonomy'}:
    assert body.count(b'data-currency-preference=')==2 and all(url.encode() in body for url in currency['assets']),(path,'native footer currency dependencies missing')
+  if kind=='indexable':
+   from sitemap_publication import META,CANON
+   text=body.decode();assert 'noindex'not in (''.join(META.findall(text))+' '+headers.get('X-Robots-Tag','')).lower(),(path,'sitemap page blocks indexing')
+   assert urllib.parse.urlsplit(final).path==path,(path,'sitemap page redirects')
+   assert len(CANON.findall(text))==1 and 'href="https://scalaryield.com'+path+'"'in CANON.search(text)[0],(path,'canonical mismatch')
   if kind=='instrument':
    local=(OUT/'release'/r['file']).read_text();expected=re.search(r'<script type="application/json" id="chart-data">(.*?)</script>',local,re.S)[1];actual=re.search(rb'<script type="application/json" id="chart-data">(.*?)</script>',body,re.S)
    assert actual and json.loads(actual[1])==json.loads(expected),(path,'chart changed or absent')
@@ -188,7 +198,7 @@ def verify(base,records,production=False):
    assert re.findall(r'<link\b[^>]*>',actual)==re.findall(r'<link\b[^>]*>',expected),'Homepage stylesheet, canonical or resource links changed'
    STATE['homepage_matches_tested_build_content_and_assets']=True
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:list(executor.map(one,tests))
- return {'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
+ return {'sitemap_urls_verified':seo['sitemap_urls'],'current_indexable_lanes_verified':seo['current_lane_urls'],'sitemap_excludes_all_instruments_and_retired_lanes':True,'all_instrument_notes_source_validated':30456,'instrument_note_categories_verified':18,'numerical_lesson_urls_checked':len(note_paths),'sitewide_readability_assets_verified':True,'urls_checked':len(tests),'detail_samples':len(chosen),'all_current_lanes_checked':len(lane_records)==taxonomy['lane_pages'],'all_old_lane_redirects_checked':len(taxonomy['redirects'])>=69,'sample_charts_match_original':True,'crypto_and_unselected_404':True,'all_230_remaining_pages_themed':True}
 
 def verify_ready(base,records,production=False):
  # Bounded retries only for propagation of our newly deployed assets.
@@ -206,6 +216,9 @@ def verify_ready(base,records,production=False):
 def main():
  assert TOKEN and re.fullmatch('[a-fA-F0-9]{32}',ACCOUNT),'Required GitHub secrets missing or Account ID malformed'
  STATE['validation']=prepare();subprocess.run([sys.executable,'tools/test_meaningful_taxonomy.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_lane_learning.py'],cwd=ROOT,check=True);subprocess.run([sys.executable,'tools/test_all_instrument_numerical_notes.py','--static-only'],cwd=ROOT,check=True);STATE['taxonomy_validation']=json.loads((OUT/'meaningful-taxonomy-test-validation.json').read_text());subprocess.run(['node','tools/test_selected_router.mjs'],cwd=ROOT,check=True);records=json.loads((OUT/'release/route-manifest.json').read_text())['records'];record('POPULATED_RELEASE_VALIDATED')
+ # Apply authorised index/canonical metadata only after immutable content checks.
+ from sitemap_publication import apply as apply_sitemap_publication
+ STATE['sitemap_publication']=apply_sitemap_publication(OUT);record('CURRENT_ONLY_SITEMAP_PREPARED')
  p=project();prod_branch=p.get('production_branch') or 'main';assert prod_branch=='main','Unexpected Pages production branch'
  domains=p.get('domains',[]);assert 'scalaryield.com' in domains,'Expected hostname is not attached to this Pages project'
  previous=(p.get('canonical_deployment') or {}).get('id');STATE['previous_production_deployment_id']=previous
