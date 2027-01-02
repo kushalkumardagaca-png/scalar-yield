@@ -6,11 +6,11 @@
   "eligible_urls": 30795,
   "legacy_instrument_urls_excluded": true,
   "pages_dev_excluded": true,
-  "pending_urls": 30695,
+  "pending_urls": 30595,
   "production_commit": "43493131c7ccf9a7e476e221b386f1b695acca86",
   "status": "PARTIAL",
   "submission_api": "Bing URL Submission API",
   "submitted_this_run": 100,
-  "trigger": "workflow_run",
-  "workflow_run": "53148438202"
+  "trigger": "schedule",
+  "workflow_run": "53277465134"
 }
